@@ -1,0 +1,126 @@
+<p class="lead">Every OSA setting that comes from the environment: where it is read, its default and what it
+changes. Credentials are only ever read from the environment (or a chmod 600 file that exports them), never from the
+command line, so they do not show up in <code>ps</code> or the logs.</p>
+
+<h2>How the environment is set</h2>
+<p>Each wrapper in <code>automate/</code> starts the same way: it sets <code>TZ</code> and <code>OSA_PUBLIC_REPO</code>
+when they are empty, then sources <code>bash/env/set_vars.sh</code>, which fills in every other OSA variable that is
+not already set and runs <code>bash/env/make_osa_dirs.sh</code> to create the folders. Most wrappers then export
+<code>OSA_DATA=$OSAdata</code> for the Python programs. A value you export first always wins, so you can point a test
+run at another folder:</p>
+<pre><code>OSAdata=/tmp/osa_test OSA_UPLOAD=0 ~/git/osa_public/automate/run_osa_sip_model.sh --source seed</code></pre>
+
+<pre class="flow" title="Where the environment of a cron run comes from">
+[s] cron line (CRON_TZ=America/New_York, OSA_UPLOAD_KEY=...)
+. ~/.finviz_auth :: exports FINVIZ_AUTH_TOKEN; the SIP manager and osa_update.sh source the file named by FINVIZ_AUTH
+automate/&lt;wrapper&gt;.sh sets TZ, OSA_PUBLIC_REPO
+bash/env/set_vars.sh sets OSAdata, OSAlogs, OSAproc, ... | bash/env/make_osa_dirs.sh creates the folders
+export OSA_DATA=$OSAdata, run $OSA_PYTHON (default python3) :: the trader also sources ~/.config/osa/webull.env
+[o] Python model reads OSA_DATA, FINVIZ_AUTH_TOKEN, OSA_SIP_PROGRESS_FILE, ...
+</pre>
+
+<h2>Paths and folders</h2>
+<table class="sortable">
+<thead><tr><th>Variable</th><th>Default</th><th>Set by / read by</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>TZ</code></td><td><code>America/New_York</code></td><td>every wrapper, the SIP manager</td><td>All OSA times are US Eastern. Cron lines also set <code>CRON_TZ</code>.</td></tr>
+<tr><td><code>OSA_PUBLIC_REPO</code></td><td><code>~/git/osa_public</code></td><td>every wrapper, SIP manager</td><td>The repository checkout the scripts run from.</td></tr>
+<tr><td><code>WEBSITES_REPO</code></td><td><code>~/git/websites</code></td><td><code>osa_update.sh</code></td><td>The web site checkout that <code>update</code> pulls.</td></tr>
+<tr><td><code>OSAdata</code></td><td><code>~/osa_data</code></td><td><code>set_vars.sh</code></td><td>Root of all data, logs and state.</td></tr>
+<tr><td><code>OSA_DATA</code></td><td><code>$OSAdata</code> or <code>~/osa_data</code></td><td>Python models (<code>--data-dir</code> overrides)</td><td>The same root, as the Python programs read it. SIP also accepts <code>OSAdata</code>.</td></tr>
+<tr><td><code>OSA_BASH_HOME</code></td><td><code>$OSA_PUBLIC_REPO/bash</code></td><td><code>set_vars.sh</code></td><td>BASH script folder.</td></tr>
+<tr><td><code>OSA_PYTHON_HOME</code></td><td><code>$OSA_PUBLIC_REPO/python</code></td><td><code>set_vars.sh</code></td><td>Python program folder.</td></tr>
+<tr><td><code>OSA_CPP_HOME</code></td><td><code>$OSA_PUBLIC_REPO/cpp</code></td><td><code>set_vars.sh</code></td><td>C++ folder (binaries in <code>cpp/bin</code>).</td></tr>
+<tr><td><code>OSAproc</code></td><td><code>$OSAdata/proc</code></td><td><code>set_vars.sh</code>, Finviz downloaders</td><td>Processing area: downloaded Finviz tables in <code>proc/stock_market_data</code>, TAM ticker lists in <code>proc/osa_tam</code>.</td></tr>
+<tr><td><code>OSAlogs</code></td><td><code>$OSAdata/logs</code></td><td><code>set_vars.sh</code>, SIP manager</td><td>Every log file (see <a href="logging.html">Logging</a>).</td></tr>
+<tr><td><code>OSAetc</code></td><td><code>$OSAdata/etc</code></td><td><code>set_vars.sh</code></td><td>Configuration such as <code>profiles.dat</code>.</td></tr>
+<tr><td><code>OSAvar</code></td><td><code>$OSAdata/var</code></td><td><code>set_vars.sh</code>, SIP manager, <code>osa_update.sh</code></td><td>State: <code>var/osa_sip_manager</code>, <code>var/osa_update</code>.</td></tr>
+<tr><td><code>OSAall_stocks</code></td><td><code>$OSAdata/all_stocks</code></td><td><code>make_osa_dirs.sh</code></td><td>TAM output and every model's <code>osa_*_last_update.txt</code>.</td></tr>
+<tr><td><code>OSAprofiles</code></td><td><code>$OSAdata/profiles</code></td><td><code>set_vars.sh</code></td><td>User profiles with their watch lists and reports.</td></tr>
+<tr><td><code>OSAdefault_profile</code></td><td><code>openstock</code></td><td><code>set_vars.sh</code></td><td>Profile created by <code>make_osa_dirs.sh</code>.</td></tr>
+<tr><td><code>OSAscreeners</code></td><td><code>$OSAdata/screeners</code></td><td><code>set_vars.sh</code></td><td>Screener output; SIP writes <code>screeners/sip</code>.</td></tr>
+<tr><td><code>OSAdefault_screener</code></td><td><code>top10</code></td><td><code>set_vars.sh</code></td><td>Folder made for the legacy top 10 screener.</td></tr>
+<tr><td><code>OPEN_STOCK_DATA_DIR</code>, <code>OPEN_STOCK_DIR</code></td><td>(none)</td><td>legacy <code>top10_screener.sh</code>, <code>highrisk_screener.sh</code></td><td>Old names used by the 2022 screeners only.</td></tr>
+</tbody>
+</table>
+
+<h2>Programs</h2>
+<table class="sortable">
+<thead><tr><th>Variable</th><th>Default</th><th>Read by</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_PYTHON</code></td><td><code>python3</code></td><td>SIP, TAM, FAM wrappers, quote poller</td><td>Python that runs the models (a venv's <code>bin/python3</code>).</td></tr>
+<tr><td><code>OSA_MANAGER_PYTHON</code></td><td><code>python3</code></td><td><code>osa_sip_manager.sh</code></td><td>Python for the SIP process manager (standard library only).</td></tr>
+<tr><td><code>OSA_TRADER_PYTHON</code></td><td><code>python3</code></td><td><code>osa_trader.sh</code></td><td>Python with the Webull SDK installed.</td></tr>
+</tbody>
+</table>
+
+<h2>Credentials</h2>
+<table class="sortable">
+<thead><tr><th>Variable</th><th>Where to keep it</th><th>Read by</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>FINVIZ_AUTH_TOKEN</code></td><td><code>~/.finviz_auth</code> (chmod 600), sourced by each cron line</td><td>SIP, FAM, quote poller, <code>finvizelite</code> downloader</td><td>Finviz Elite export token. Passed to child processes through the environment only.</td></tr>
+<tr><td><code>FINVIZ_AUTH</code></td><td>-</td><td>SIP manager, <code>osa_update.sh</code></td><td>Path of the file that exports the token (default <code>~/.finviz_auth</code>). Each run sources it, so a new token needs no restart. (The trend forecast prototypes in <code>technical_analysis/examples/TREND</code> read the token itself from this name.)</td></tr>
+<tr><td><code>WEBULL_PAPER_APP_KEY</code>, <code>WEBULL_PAPER_APP_SECRET</code></td><td><code>~/.config/osa/webull.env</code> (chmod 600)</td><td>SIP trader, paper mode</td><td>Webull sandbox OpenAPI keys. <code>WEBULL_PAPER_ACCOUNT_ID</code> is optional.</td></tr>
+<tr><td><code>WEBULL_ENV</code></td><td>-</td><td><code>osa_trader.sh</code></td><td>Path of the Webull env file (default <code>~/.config/osa/webull.env</code>).</td></tr>
+<tr><td><code>WEBULL_OPENAPI_TOKEN_DIR</code></td><td>-</td><td>SIP trader</td><td>Where the SDK keeps the 2FA token (default <code>~/osa_data/trading/webull/&lt;mode&gt;</code>, mode 700).</td></tr>
+<tr><td><code>OSA_UPLOAD_KEY</code></td><td>set in the crontab</td><td><code>osa_upload.sh</code></td><td>Private ssh key used for the upload, when it is not one of ssh's defaults.</td></tr>
+<tr><td><code>ALPHAVANTAGE_API_KEY</code>, <code>APCA_API_KEY_ID</code>, <code>APCA_API_SECRET_KEY</code>, <code>APCA_API_BASE_URL</code></td><td>-</td><td>prototype scripts in <code>technical_analysis/examples</code></td><td>Alpha Vantage and Alpaca keys; not used by the production models.</td></tr>
+</tbody>
+</table>
+
+<h2>Upload settings</h2>
+<p>Read by <code>automate/osa_upload.sh</code>, which every model wrapper sources.</p>
+<table class="sortable">
+<thead><tr><th>Variable</th><th>Default</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_UPLOAD</code></td><td><code>1</code></td><td><code>0</code> skips the upload (testing).</td></tr>
+<tr><td><code>OSA_UPLOAD_HOST</code></td><td><code>web.example.com</code></td><td>Web host.</td></tr>
+<tr><td><code>OSA_UPLOAD_PORT</code></td><td><code>2222</code></td><td>ssh port.</td></tr>
+<tr><td><code>OSA_UPLOAD_DEST</code></td><td><code>/home/USER/osa_data</code></td><td>Data folder on the host that the PHP pages read.</td></tr>
+<tr><td><code>OSA_UPLOAD_RETRIES</code></td><td><code>4</code></td><td>Extra attempts after a failed upload.</td></tr>
+<tr><td><code>OSA_UPLOAD_WAIT</code></td><td><code>30</code></td><td>Seconds before the first retry, doubled each time.</td></tr>
+<tr><td><code>OSA_UPLOAD_IO_TIMEOUT</code></td><td><code>300</code></td><td>rsync <code>--timeout</code>: seconds with no data.</td></tr>
+<tr><td><code>OSA_UPLOAD_MAX_TIME</code></td><td><code>1800</code></td><td>Time limit for one attempt (needs <code>timeout</code>).</td></tr>
+<tr><td><code>OSA_UPLOAD_CONNECT_TIMEOUT</code></td><td><code>30</code></td><td>ssh connect timeout.</td></tr>
+</tbody>
+</table>
+
+<h2>Retention</h2>
+<p>Read by <code>automate/osa_archive.sh</code> and <code>automate/osa_log_rotate.sh</code> (<code>OSA_LOG_KEEP_DAYS</code> is used by both; minimum 2 for the rotate job); see <a href="archiving.html">Data archiving</a>.</p>
+<table>
+<thead><tr><th>Variable</th><th>Default</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_WEB_KEEP_DAYS</code></td><td><code>3</code></td><td>Days of TAM / FAM runs kept in the live (uploaded) folders.</td></tr>
+<tr><td><code>OSA_LOG_KEEP_DAYS</code></td><td><code>30</code></td><td>Days of per-run logs kept.</td></tr>
+<tr><td><code>OSA_ARCHIVE_KEEP_DAYS</code></td><td><code>0</code></td><td>Days of archived history kept; <code>0</code> keeps it forever.</td></tr>
+<tr><td><code>OSA_LOG_ROTATE_MB</code></td><td><code>50</code></td><td><code>osa_log_rotate.sh</code>: an un-stamped log bigger than this is rotated (0 = never).</td></tr>
+<tr><td><code>OSA_LOG_MIN_AGE_MIN</code></td><td><code>60</code></td><td><code>osa_log_rotate.sh</code>: a log changed more recently is left alone.</td></tr>
+<tr><td><code>OSA_LOG_ARCHIVE_MAX_MB</code></td><td><code>0</code></td><td><code>osa_log_rotate.sh</code>: size cap for <code>logs/archive</code> (0 = age only).</td></tr>
+<tr><td><code>OSA_LOG_SELF_ROTATING</code></td><td><code>osa_sip.log osa_tam.log osa_fam.log osa_sip_manager.log</code></td><td>Logs Python rotates itself; <code>osa_log_rotate.sh</code> skips them.</td></tr>
+</tbody>
+</table>
+
+<h2>SIP process manager and code updates</h2>
+<table class="sortable">
+<thead><tr><th>Variable</th><th>Default</th><th>Read by</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_SIP_MANAGER_DIR</code></td><td><code>$OSAvar/osa_sip_manager</code></td><td>SIP manager</td><td>State folder (lock, state.json, history.jsonl, config.json).</td></tr>
+<tr><td><code>OSA_SIP_PROGRESS_FILE</code></td><td>set by the manager</td><td>SIP analyzer, <code>osa_sip_screener.sh</code></td><td>JSON file the run writes its stage to. Unset for hand runs (no progress written).</td></tr>
+<tr><td><code>OSA_UPDATE_STATE</code></td><td><code>$OSAvar/osa_update</code></td><td><code>osa_update.sh</code></td><td>Crontab backup and the list of stopped jobs.</td></tr>
+<tr><td><code>OSA_UPDATE_BRANCH</code></td><td><code>main</code></td><td><code>osa_update.sh</code></td><td>Branch <code>update</code> pulls.</td></tr>
+</tbody>
+</table>
+
+<h2>Trading safety switches</h2>
+<table>
+<thead><tr><th>Variable</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_TRADING_DISABLED</code></td><td>Any value but empty or <code>0</code> makes every trader command except <code>kill</code> refuse to run (exit 2), including <code>cycle</code> and the 15:55 <code>flatten</code>. To stop new buys but keep the protective exits and the flatten, use the kill switch instead (<code>osa_trader.sh kill</code>, which writes <code>~/osa_data/trading/KILL</code>).</td></tr>
+<tr><td><code>OSA_WEBULL_LIVE</code></td><td>Ignored since 12/10/2026: live trading is the per-broker live switch in the data folder (<code>automate/osa_trader.sh switch</code>, off by default).</td></tr>
+</tbody>
+</table>
+
+<h2>Test-only variables</h2>
+<p><code>FAKE_FINVIZ_DIR</code>, <code>FAKE_FINVIZ_FAIL</code>, <code>FAKE_SLEEP</code>, <code>FAKE_RC</code> and
+<code>FAKE_OUT</code> drive the fake Finviz and fake run scripts in <code>python/osa_sip/tests</code>. Never set them in
+production.</p>

@@ -1,0 +1,6 @@
+Ticker  Date                   Close    Chg%   Volume  SAR     Buy ago     Sell ago          MACD    Signal      Hist  Cross              RSI   ADX Score  Trend    Signal
+GOVX    07/29/2022              2.73       -  179.53M  Buy     4d ago      7d ago           0.234    0.0170     0.218  -                    -     -     -  -        Bullish
+AMZN    07/29/2022            134.95       -  148.52M  Buy     32d ago     49d ago           3.28      1.70      1.58  -                    -     -     -  -        Bullish
+NRXP    07/29/2022            0.7930       -  104.77M  Buy     today       64d ago        -0.0280   -0.0570    0.0290  -                    -     -     -  -        Bullish
+TBLT    07/29/2022              7.09       -   78.89M  Buy     35d ago     49d ago          0.613     0.119     0.494  -                    -     -     -  -        Bullish
+SNAP    07/29/2022              9.88       -   73.04M  Sell    22d ago     7d ago           -1.41     -1.06    -0.351  -                    -     -     -  -        Bearish

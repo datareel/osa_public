@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--top=abc",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The top switch requires a count of 1 or more\n",
+ "stderr": ""
+}

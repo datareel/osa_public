@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":0,"error":"ApiError: benzinga: every request failed, the last: ApiError: benzinga: bad token","urls":["https://api.benzinga.com/api/v2/news?token=SECRETtoken12345&tickers=XRX&pageSize=100&displayOutput=abstract&dateFrom=2026-10-27"],"headers":[{"Accept":"application/json"}],"available":""}

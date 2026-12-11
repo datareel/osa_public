@@ -1,0 +1,1 @@
+{"api": "benzinga", "symbols": ["XRX"], "since": 0, "data": "@T12d@", "settings": {}, "responses": [{"match": "api.benzinga.com", "body": "{\"message\": \"bad token\"}"}], "fake_now": 1793390400.0}

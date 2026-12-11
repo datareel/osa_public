@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--Bogus-Switch=3",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - Unknown command line switch --bogus_switch\n",
+ "stderr": ""
+}

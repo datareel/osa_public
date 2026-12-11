@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--sortby=rsi",
+  "--descending",
+  "in/finvizelite_technical_extra.csv",
+  "ex/finvizelite_technical.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, RSI = 70.50, \"Price = $335.76\", Change = 0.64%, Volume = 1, Change from Open = 0.31%, Gap = 0.33%, ATR = 5.82, Beta = 1.21, SMA20 = 1%, SMA50 = 4.3%, SMA200 = 12.5%, 50D High = -2%, 52W High = -3.2%, 52W Low = 48.7%, 52W Range = 10 - 20\nZZZ, RSI = 50.00, \"Price = -\", Change = -, Volume = 3, Change from Open = -, Gap = -, ATR = -, Beta = -, SMA20 = 0%, SMA50 = -, SMA200 = -, 50D High = 1%, 52W High = -, 52W Low = -, 52W Range = -\nSNDL, RSI = 34.80, \"Price = $1.95\", Change = -3.47%, Volume = 2.5M, Change from Open = -2.1%, Gap = -1.4%, ATR = 0.14, Beta = 3.05, SMA20 = -6.2%, SMA50 = -12.1%, SMA200 = -25.4%, 50D High = -, 52W High = -58.3%, 52W Low = 4.1%, 52W Range = -\nNEW, RSI = 20.00, \"Price = -\", Change = -, Volume = 2, Change from Open = -, Gap = -, ATR = -, Beta = -, SMA20 = -3%, SMA50 = -, SMA200 = -, 50D High = -, 52W High = -, 52W Low = -, 52W Range = 5 - 9\n",
+ "stderr": "Opening file in/finvizelite_technical_extra.csv\nINFO - Reading CSV file in/finvizelite_technical_extra.csv\nINFO - in/finvizelite_technical_extra.csv: technical table, elite format\nINFO - CSV file read complete, 3 stocks\nOpening file ex/finvizelite_technical.csv\nINFO - Reading CSV file ex/finvizelite_technical.csv\nINFO - ex/finvizelite_technical.csv: technical table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

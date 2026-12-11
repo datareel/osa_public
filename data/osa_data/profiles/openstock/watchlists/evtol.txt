@@ -1,0 +1,5 @@
+# NAME:Electric Vertical Takeoff and Landing Stocks
+# PROC:YES
+ACHR
+EVTL
+JOBY

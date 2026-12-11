@@ -1,0 +1,1 @@
+{"status": "OK", "count": 1, "results": [{"id": "m1", "publisher": {"name": "Investing.com"}, "title": "Xandar Imaging stock plunges 40% on outlook cut", "author": "x", "published_utc": "2026-10-30T15:00:00Z", "article_url": "https://example.com/ms1", "tickers": ["XRX", "HPQ"], "description": "Shares fell.", "insights": [{"ticker": "XRX", "sentiment": "negative"}]}]}

@@ -1,0 +1,8 @@
+{"time": "2026-11-18T09:31:05", "event": "ticket", "ticket": "b10001", "status": "active", "reason": ""}
+{"time": "2026-11-18T09:31:06", "event": "placed", "ticket": "b10001", "intent": {"ticker": "ABCD", "side": "BUY", "quantity": 100, "limit_price": 2.5, "order_type": "LIMIT", "purpose": "manual_buy", "leg": "b1", "client_order_id": "osm261118b10001b1v1"}, "order_id": "X1", "version": 1, "day": "2026-11-18"}
+{"time": "2026-11-18T09:40:00", "event": "status", "ticket": "b10001", "client_order_id": "osm261118b10001b1v1", "status": "FILLED", "filled_qty": 100, "filled_price": 2.49}
+{"time": "2026-11-18T16:00:00", "event": "ticket", "ticket": "b10001", "status": "ended", "reason": "the day is over"}
+{"time": "2026-11-19T10:05:05", "event": "blocked", "ticket": "b10002", "reason": "only 0 WXYZ are free"}
+{"time": "2026-11-19T10:05:06", "event": "ticket", "ticket": "b10002", "status": "active"}
+{"time": "2026-11-20T08:00:05", "event": "warning", "ticket": "b10003", "warnings": ["outside 9:30-16:00"]}
+{"time": "2026-11-20T08:00:06", "event": "note", "ticket": "zzzzzz"}

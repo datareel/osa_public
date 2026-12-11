@@ -1,0 +1,9 @@
+Ticker  Date                   Close    Chg%   Volume  SAR     Buy ago     Sell ago          MACD    Signal      Hist  Cross              RSI   ADX Score  Trend    Signal
+AAA     07/29/2022             11.00       -     1.5K  Sell    28d ago     9d ago           0.500     0.400     0.100  -                    -     -     -  -        Mixed
+BBB     07/29/2022            0.0000       -        -  Neutral 5d ago      5d ago          -0.500    -0.300    -0.200  -                    -     -     -  -        Mixed
+CCC     07/30/2022              5.00       - 1000.00B  Neutral today       -                    -         -     0.100  -                    -     -     -  -        Mixed
+GG,G    07/29/2022            0.0000       -        -  Buy     1d ago      28d ago              -         -         -  -                    -     -     -  -        Mixed
+HHH     07/29/2022            0.6000       -      999  Neutral today       today           0.0010    0.0005    0.0005  -                    -     -     -  -        Mixed
+III     07/29/2022              1.00       -      100  Neutral -           -                 2.00      2.00    0.0000  -                    -     -     -  -        Mixed
+QQQ     07/29/2022            0.0000       -        -  Sell    28d ago     9d ago               -         -         -  -                    -     -     -  -        Mixed
+SAR_CSV1:FFF07/29/2022            0.0000       -        -  Buy     1d ago      28d ago              -         -         -  -                    -     -     -  -        Mixed

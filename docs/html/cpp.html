@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ build and programs - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/cpp.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html" class="here" aria-current="page">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>C++ build and programs</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#layout">Layout</a></li><li><a href="#build">Build</a></li><li><a href="#tests">Tests</a></li><li><a href="#programs">Programs</a></li><li><a href="#osa-support-library-include-common">OSA support library (include/, common/)</a></li><li><a href="#datareel-library">DataReel library</a></li><li><a href="#writing-a-new-program">Writing a new program</a></li></ol></details>
+<p class="lead">The C++ programs read the CSV files the Python downloaders and analyzers write and turn them into
+sorted text, CSV or HTML tables. They are built with CMake on the DataReel 7 C++ library, a pinned copy of which
+ships with the repository in <code>cpp/3plibs/datareel</code>, so a new DataReel release never changes OSA until
+that copy is updated.</p>
+
+<div class="tip"><b>osa_public is Python (11/23/2026).</b> C++ stays here only where Python cannot do the job: the
+DataReel 7.4 object databases and the market bar store (cpp/README.md). Every other C++ program (the managers, the
+ensure fast path, osa_fetch, the SIP run, the core engine evaluator, the cone, ...) is osa_prod's; osa_public runs
+its Python twin, and the parity tests run osa_prod's build from <code>$OSA_PROD_REPO/cpp/bin</code>.</div>
+
+<h2 id="layout">Layout<a class="anchor" href="#layout" aria-label="Link to this section">#</a></h2>
+<pre class="tree"><code>cpp/
+  CMakeLists.txt              the build: DataReel, the OSA support library and every program
+  include/  common/           OSA support library osa_common: m_log, m_utils, m_data_structs (.h / .cpp)
+  bin/                        the built programs (committed, so a git pull installs them)
+  read_finviz_stocks_list/    program: Finviz screener tables -&gt; sorted CSV / HTML, top 10 lists
+  read_sar_macd_data/         program: SAR + MACD readings of the trend CSV files -&gt; CSV / text / HTML
+  read_trend_forecast/        program: trend forecast CSV files -&gt; ranking, CSV, HTML reports (testdata/ for tests)
+  osa_ingest/ osa_learn_db/ osa_news_db/ osa_market/ osa_forecast_db/
+                              the DataReel object database and bar store writers and readers (no Python API)
+  3plibs/datareel/            DataReel 7.0 beta: library, database utilities, CMake build, AI guides (VENDORED.txt)
+  build/                      CMake build folder (not committed)</code></pre>
+
+<h2 id="build">Build<a class="anchor" href="#build" aria-label="Link to this section">#</a></h2>
+<p>Needs CMake 3.16 or newer, a C++17 compiler and the OpenSSL, zlib and pthread development packages (DataReel 7
+requires OpenSSL). RHEL 8, 9 and 10:</p>
+<pre><code>sudo dnf install cmake gcc-c++ make openssl-devel zlib-devel
+cd ~/git/osa_public/cpp
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j              # writes bin/read_finviz_stocks_list, bin/read_sar_macd_data, bin/read_trend_forecast</code></pre>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 324" role="img" aria-label="What the build does" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M410.0,46 V61.0 H410.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,124 V139.0 H410.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,186 V201.0 H410.0 V214" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,248 V263.0 H410.0 V276" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="780.0" height="32" rx="16.0"/><text class="fl-t" x="410.0" y="34.0" text-anchor="middle">cmake --build build</text><rect class="fl-box" x="20.0" y="76" width="780.0" height="48" rx="6"/><text class="fl-t" x="410.0" y="96.0" text-anchor="middle">3plibs/datareel: the DataReel 7 static library (64-bit database engine, native types, as the 5.10 makefiles</text><text class="fl-t" x="410.0" y="112.0" text-anchor="middle">used)</text><rect class="fl-box" x="20.0" y="154" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="174.0" text-anchor="middle">common/: the osa_common static library (m_log, m_utils, m_data_structs)</text><rect class="fl-box" x="20.0" y="216" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="236.0" text-anchor="middle">each program: &lt;program&gt;/&lt;program&gt;.cpp + m_thread.cpp, linked with osa_common, DataReel, OpenSSL, zlib</text><path class="fl-out" d="M20.0,278 H790.0 L800.0,288 V310 H20.0 Z"/><text class="fl-t" x="410.0" y="298.0" text-anchor="middle">cpp/bin/&lt;program&gt;</text></svg><figcaption>What the build does</figcaption></figure>
+<p>A clean rebuild: <code>rm -rf build</code> and run both commands again. The programs link the system OpenSSL
+(<code>libssl.so.3</code> / <code>libcrypto.so.3</code> on RHEL 9 and 10, 1.1 on RHEL 8) and zlib.</p>
+<div class="tip"><b>Installing on a node.</b> The binaries in <code>cpp/bin</code> are in git, so
+<code>osa_update.sh</code>'s pull installs them. They are built on RHEL 10; on a node with an older RHEL release run
+the two build commands there instead (the built files then show as changed in <code>git status</code>). A node that still has a hand built
+<code>cpp/bin/read_trend_forecast</code> that is not in git must move it aside before the first pull that adds it, or
+git refuses the pull.</div>
+<p><b>RHEL 9</b> (checked 2026-10-31 in a Rocky Linux 9 container, GCC 11.5, CMake 3.31): every target builds with no
+source changes and no warnings: DataReel, osa_common, the three readers, testprog, osa_ensure, osamon_model,
+osamon_human_test and, with the static wx 3.3.4 RHEL 9 build (<code>-DOSA_WX_CONFIG=~/3plibs/wxWidgets-3.3.4_epdb_rhel9/bin/wx-config</code>),
+osamon_view and the six monitor GUIs. Extra packages for the GUIs: <code>gtk3-devel libX11-devel libSM-devel libXtst-devel
+libXxf86vm-devel libcurl-devel libxkbcommon-devel wayland-devel</code> (CRB enabled). The CMake file passes the wx folder
+as wx-config's <code>--prefix</code>, so a wx build made elsewhere (the RHEL 8 / 9 ones were made with prefix /wx) works.
+Parity of the RHEL 9 binaries with the RHEL 10 ones: read_trend_forecast 51 of 51 cases the same, read_finviz_stocks_list
+examples 46 passed; the readers and osa_ensure run on a plain UBI 9 (the GUIs need the GTK 3 runtime).</p>
+
+<h2 id="tests">Tests<a class="anchor" href="#tests" aria-label="Link to this section">#</a></h2>
+<pre><code>cd ~/git/osa_public/cpp
+read_finviz_stocks_list/examples/run_tests.sh                     # 46 table checks
+read_trend_forecast/check_html_parity.sh read_trend_forecast/testdata/daily     # HTML = trend_report.py
+read_trend_forecast/check_html_parity.sh read_trend_forecast/testdata/intraday
+read_trend_forecast/testdata/run_parity.sh bin/read_trend_forecast OTHER_BUILD  # 51 cases, two builds
+build/osamon_chart_test          # the chart trading view's logic: tick snapping, click-to-order, armed, fat-finger</code></pre>
+<p>The DataReel 7 port was checked byte for byte (stdout, stderr, exit code and files written) against the DataReel
+5.10 builds: read_finviz_stocks_list over 10,816 runs, read_sar_macd_data over 110, read_trend_forecast over 51
+cases, 0 differences. The one intended change: a folder given through a symbolic link is now read.</p>
+
+<h2 id="programs">Programs<a class="anchor" href="#programs" aria-label="Link to this section">#</a></h2>
+<h3 id="read-finviz-stocks-list-version-3-00">read_finviz_stocks_list (version 3.00)<a class="anchor" href="#read-finviz-stocks-list-version-3-00" aria-label="Link to this section">#</a></h3>
+<p>Reads a Finviz overview table CSV (written by
+<code>python/get_market_data/finvizfinance/get_finvizfinance_stock_table.py</code> or the older <code>finviz</code>
+package) and prints it as CSV or an HTML table, filtered and sorted. Used by the legacy
+<code>automate/top10_screener.sh</code> and <code>highrisk_screener.sh</code>.</p>
+<table>
+<thead><tr><th>Option</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>--sortby=KEY</code></td><td>ticker, volume, change, price, cap, pe, company, sector, industry, country</td></tr>
+<tr><td><code>--change=N</code></td><td>Percent change filter: <code>10</code> over 10%, <code>-10</code> under -10%</td></tr>
+<tr><td><code>--upper_volume=N</code></td><td>Volume filter, e.g. <code>10M</code>, <code>100M</code></td></tr>
+<tr><td><code>--lower_price=N</code></td><td>Price filter, e.g. <code>15</code> (under $15)</td></tr>
+<tr><td><code>--top10</code></td><td>Top 10 gainers and top 10 losers</td></tr>
+<tr><td><code>--html</code>, <code>--html_title=T</code>, <code>--html_date=D</code></td><td>HTML table output with a title and date</td></tr>
+<tr><td><code>--quote_link[=URL]</code></td><td>Link each ticker (default <code>https://finviz.com/quote.ashx?t=</code>)</td></tr>
+<tr><td><code>--help</code>, <code>--version</code>, <code>--debug[=N]</code>, <code>--verbose</code></td><td>Standard switches</td></tr>
+</tbody>
+</table>
+<pre><code>read_finviz_stocks_list --top10 --sortby=change --lower_price=10 --upper_volume=5M table.csv &gt; high_risk_top10.csv
+read_finviz_stocks_list --top10 --html --html_title="OSA" --quote_link --html_date=" -- $(date)" table.csv &gt; top10.html</code></pre>
+<p>Input: the overview columns <code>No, Ticker, Company, Sector, Industry, Country, Market Cap, P/E, Price, Change,
+Volume</code> (see <code>finvizfinance_stocks_list_example.csv</code>). The parser reads the overview table only; the
+other Finviz views (valuation, financial, ownership, performance, technical) are not parsed yet.</p>
+
+<h3 id="read-sar-macd-data-version-3-00">read_sar_macd_data (version 3.00)<a class="anchor" href="#read-sar-macd-data-version-3-00" aria-label="Link to this section">#</a></h3>
+<p>Reads the per bar CSV files of the Python trend scripts (<code>&lt;TICKER&gt;_&lt;name&gt;_YYYYMMDD_HHMMSS.csv</code>
+with PSAR, SAR_Trend, MACD, MACD_Signal and MACD_Hist columns) and prints the newest readings for every ticker: the
+last SAR buy and sell flips, the last MACD cross and a Bullish / Bearish / Mixed signal. The older combined report
+(<code>sar_csv1:</code> and <code>macd_csv1:</code> lines) is still read when such a file is named on the command
+line. See <code>cpp/read_sar_macd_data/README.txt</code>.</p>
+<table>
+<thead><tr><th>Option</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>--text</code>, <code>--html</code>, <code>--html_fragment</code></td><td>Text table, full HTML page (sortable, filterable) or the table only, instead of CSV</td></tr>
+<tr><td><code>--buy_signals</code>, <code>--sell_signals</code></td><td>Only SAR buys with MACD at or above its signal line, or the opposite</td></tr>
+<tr><td><code>--sortby=KEY</code>, <code>--reverse</code>, <code>--top=N</code></td><td>ticker, buy, sell, volume, change, close, macd, hist, rsi, adx, score</td></tr>
+<tr><td><code>--html_title</code>, <code>--html_date</code>, <code>--quote_link</code></td><td>As above</td></tr>
+</tbody>
+</table>
+<pre><code>read_sar_macd_data --text --sortby=buy ~/osa_data/trend
+read_sar_macd_data --html --html_title="SAR and MACD" --quote_link --sortby=buy sar_macd_combined_report.txt</code></pre>
+
+<h3 id="read-trend-forecast">read_trend_forecast<a class="anchor" href="#read-trend-forecast" aria-label="Link to this section">#</a></h3>
+<p>Reads the trend forecast CSV files written by
+<code>python/technical_analysis/examples/TREND/alpaca/squeeze_forecast.py</code> and <code>alpaca_squeeze_forecast.py</code>
+(<code>*squeeze_trend_forecast_summary_YYYYMMDD_HHMMSS.csv</code>, plus the catalyst CSV and chart PNG files next to
+them) and lists the newest forecast for every ticker, most bullish first, or rebuilds the HTML reports byte for byte
+the same as <code>trend_report.py</code>.</p>
+<table>
+<thead><tr><th>Option</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>--csv</code></td><td>CSV instead of a text table (all columns plus Rank and Summary_File)</td></tr>
+<tr><td><code>--all</code></td><td>Every row of every file, not only the newest per ticker</td></tr>
+<tr><td><code>--sortby=COLUMN</code>, <code>--ascending</code>, <code>--top=N</code></td><td>Sort by any CSV column (default Bullish_Score, descending), first N rows</td></tr>
+<tr><td><code>--html</code></td><td>Rebuild each run's HTML report</td></tr>
+<tr><td><code>--html_latest[=NAME]</code></td><td>One report of the newest forecast per ticker (default <code>trend_report_latest.html</code>)</td></tr>
+<tr><td><code>--outdir=DIR</code>, <code>--table_url=URL</code></td><td>Where reports go (charts are copied there), link to the sortable table page</td></tr>
+</tbody>
+</table>
+<pre><code>read_trend_forecast ~/openstock_runs
+read_trend_forecast --sortby=Short_Percent_Of_Float --top=10 ~/openstock_runs
+read_trend_forecast --html_latest=latest.html --outdir=site/data ~/openstock_runs
+./check_html_parity.sh FOLDER       # compare its HTML with trend_report.py, byte for byte</code></pre>
+<p><code>trend_report.py</code> is no longer in <code>python/technical_analysis/examples/TREND</code>; its last
+version is <code>cpp/read_trend_forecast/testdata/trend_report.py</code>, which the parity check uses. The current
+<code>squeeze_forecast.py</code> no longer writes <code>Bullish_Score</code>, so its summary files rank every ticker
+the same; the test runs in <code>testdata/</code> were made with the last version that did.</p>
+
+<h2 id="osa-support-library-include-common">OSA support library (include/, common/)<a class="anchor" href="#osa-support-library-include-common" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>m_data_structs.h/.cpp</code></td><td><code>FinvizData</code> (one overview row: No, Ticker, Company, Sector, Industry, Country, Market_Cap, P_E, Price, Change, Volume) with comparison operators that sort by the row's <code>sortby</code> key; <code>StockSortType</code> (every sort key); <code>OutputFormatType</code> (csv, html, text).</td></tr>
+<tr><td><code>m_log.h/.cpp</code></td><td><code>LogConfig</code> and the message functions: <code>PrintMessage</code>, <code>PrintLines</code>, <code>ConsoleWrite</code>, <code>ConsoleWriteErr</code> and thread safe <code>NT_</code> variants, <code>print_block</code>.</td></tr>
+<tr><td><code>m_utils.h/.cpp</code></td><td><code>TrimLeadingChar</code>, <code>TrimTrailingChar</code>, <code>FilterString</code> and <code>SplitEqualArg</code>: the 6.x <code>gxString</code> behaviours the programs rely on, on <code>std::string</code>.</td></tr>
+<tr><td><code>&lt;program&gt;/m_thread.h/.cpp</code></td><td>Per program includes (standard C++ threads, <code>m_log.h</code>).</td></tr>
+</tbody>
+</table>
+
+<h2 id="datareel-library">DataReel library<a class="anchor" href="#datareel-library" aria-label="Link to this section">#</a></h2>
+<p>DataReel (<code>cpp/3plibs/datareel</code>, version 7.0 beta, from the DataReel repository at master 49f221e) is
+DataReel Software Development's cross-platform C++ toolkit for database, communication and multi-threaded programs.
+Version 7 drops the 6.x string, list and file classes for the standard library, so the OSA programs use
+<code>std::string</code> with <code>str_append()</code> / <code>str_cat()</code> and <code>to_upper()</code> /
+<code>to_lower()</code> / <code>to_int()</code> (<code>strutil.h</code>), the standard containers,
+<code>std::fstream</code> and <code>std::filesystem</code>, and DataReel's <code>LogFile</code> and
+<code>systime.h</code>. The library also has the B-tree object database engine (used next by the monitor's realtime
+and archive databases), sockets (HTTP, SSL), threads and an HTML driver.</p>
+<p>Its guides are in <code>cpp/3plibs/datareel/docs/ai/</code>: <code>building.md</code>,
+<code>object-database.md</code>, <code>porting-from-6x.md</code> (every 6.x class and its replacement) and samples.
+<code>VENDORED.txt</code> says which DataReel commit the copy is; open_crypto vendors the same copy.</p>
+
+<h2 id="writing-a-new-program">Writing a new program<a class="anchor" href="#writing-a-new-program" aria-label="Link to this section">#</a></h2>
+<pre><code>cp -r cpp/project_template cpp/my_program
+mv cpp/my_program/testprog.cpp cpp/my_program/my_program.cpp
+# add my_program to OSA_PROGRAMS in cpp/CMakeLists.txt
+cmake --build cpp/build -j          # writes cpp/bin/my_program</code></pre>
+<p>Follow the existing programs for argument parsing (<code>ProcessArgs</code> / <code>ProcessDashDashArg</code>),
+<code>--help</code> / <code>--version</code> and output formats.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="bash.html">&larr; BASH scripts</a><a class="next" href="python.html">Python programs &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

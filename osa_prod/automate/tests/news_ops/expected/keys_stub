@@ -1,0 +1,15 @@
+Key                    record             store  dev file  loaded
+OSA_SEC_USER_AGENT     news/sec           yes    no        no    
+APCA_API_KEY_ID        news/alpaca        yes    no        no    
+APCA_API_SECRET_KEY    news/alpaca        yes    no        no    
+MASSIVE_API_KEY        news/massive       no     no        no    
+FINNHUB_API_KEY        news/finnhub       no     no        no    
+ALPHAVANTAGE_API_KEY   news/alphavantage  no     no        no    
+MARKETAUX_API_TOKEN    news/marketaux     no     no        no    
+BENZINGA_API_KEY       news/benzinga      no     no        no    
+POLYGON_API_KEY        news/polygon       no     no        no    
+TIINGO_API_KEY         news/tiingo        no     no        no    
+FRED_API_KEY           news/fred          no     no        no    
+(plaintext key file refused: SCRATCH/keys.env; move the keys into the encrypted secrets store: automate/osa_key_files_migrate.sh --dry-run, then automate/osa_key_files_migrate.sh)
+
+rc=0

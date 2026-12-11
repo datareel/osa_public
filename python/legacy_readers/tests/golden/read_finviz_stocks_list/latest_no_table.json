@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--latest",
+  "--data_dir=in/latest"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - The latest switch requires --table\n"
+}

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--top10",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\nERROR - Cannot rank by change: no such column in the input table\n"
+}

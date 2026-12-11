@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAM model - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/tam.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html" class="here" aria-current="page">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>TAM model</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#the-model-in-one-picture">The model in one picture</a></li><li><a href="#the-stock-pool">The stock pool</a></li><li><a href="#the-swing-score-and-rating">The swing score and rating</a></li><li><a href="#the-plan">The plan</a></li><li><a href="#following-the-plans-hour-by-hour">Following the plans hour by hour</a></li><li><a href="#watch-lists">Watch lists</a></li><li><a href="#outputs">Outputs</a></li><li><a href="#how-to-run-the-swing-trades">How to run the swing trades</a></li><li><a href="#the-detailed-technical-report">The detailed technical report</a></li><li><a href="#manual-testing">Manual testing</a></li><li><a href="#validate-that-a-production-run-was-right">Validate that a production run was right</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#all-start-up-options">All start-up options of the detailed report</a></li></ol></details>
+<p class="lead">OSA TAM (Technical Analysis Model) lists the <b>best 10 stock swing trades</b>: stocks to buy and hold
+for days, weeks, possibly months. Each pick has a dated plan (an entry zone with a buy-by time, two average-down levels,
+three sell points with expected dates, a stop, a time stop and a max hold) that keeps its levels until it closes and is
+followed hour by hour through the session, with sell warnings that say when it is time to sell. Every watch list gets the
+same plans under its profile. A second part, the <b>detailed technical report</b> of one stock (trend, options, squeeze,
+catalysts, BUY / HOLD / SELL / SHORT SELL), backs up each card.</p>
+
+<div class="note"><b>Code</b>: the swing trades are <code>python/osa_tam/osa_tam/swing.py</code> (script
+<code>osa_tam_swing_trades.py</code>) on the shared plan engine <code>python/osa_hold</code>; the detailed report is
+<code>python/osa_tam/osa_tam/</code> (script <code>osa_tam_analyzer.py</code>). Cron wrapper
+<code>automate/run_osa_tam_model.sh</code>. Package notes: <code>python/osa_tam/README.md</code>,
+<code>python/osa_hold/README.md</code>, <code>docs/osa_tam/README.md</code>. Not financial advice: a rules based estimate
+from public market data.</div>
+
+<h2 id="the-model-in-one-picture">The model in one picture<a class="anchor" href="#the-model-in-one-picture" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 636" role="img" aria-label="One full TAM run (after the close)" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M410.0,46 V61.0 H410.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,124 V139.0"/><path class="fl-line" d="M145.3,139.0 H674.7"/><path class="fl-line" d="M145.3,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M674.7,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M145.3,202 V217.0"/><path class="fl-line" d="M410.0,202 V217.0"/><path class="fl-line" d="M674.7,202 V217.0"/><path class="fl-line" d="M145.3,217.0 H674.7"/><path class="fl-line" d="M410.0,217.0 V230" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,280 V295.0 H410.0 V308" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,358 V373.0 H410.0 V386" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,420 V435.0 H410.0 V448" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,482 V497.0 H410.0 V510" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,544 V559.0"/><path class="fl-line" d="M145.3,559.0 H674.7"/><path class="fl-line" d="M145.3,559.0 V572" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,559.0 V572" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M674.7,559.0 V572" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="780.0" height="32" rx="16.0"/><text class="fl-t" x="410.0" y="34.0" text-anchor="middle">run_osa_tam_model.sh (cron 03:00 and 20:30, weekdays)</text><rect class="fl-box" x="20.0" y="76" width="780.0" height="48" rx="6"/><text class="fl-t" x="410.0" y="96.0" text-anchor="middle">osa_tam_swing_trades.py: the stock pool, the 150 most traded US stocks ($10+, $2B+ market cap, $20M+ a day, no</text><text class="fl-t" x="410.0" y="112.0" text-anchor="middle">ETFs)</text><rect class="fl-src" x="20.0" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="145.3" y="174.0" text-anchor="middle">daily bars (600 days, one batch</text><text class="fl-t" x="145.3" y="190.0" text-anchor="middle">download)</text><rect class="fl-src" x="284.7" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="410.0" y="182.0" text-anchor="middle">SPY, the market</text><rect class="fl-src" x="549.3" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="674.7" y="174.0" text-anchor="middle">next earnings dates (detailed</text><text class="fl-t" x="674.7" y="190.0" text-anchor="middle">reports)</text><rect class="fl-box" x="20.0" y="232" width="780.0" height="48" rx="6"/><text class="fl-t" x="410.0" y="252.0" text-anchor="middle">swing.py: trend 30 + momentum vs SPY 25 + setup 25 + room 20 = swing score 0-100; BUY / PULLBACK / WATCH /</text><text class="fl-t" x="410.0" y="268.0" text-anchor="middle">AVOID</text><rect class="fl-box" x="20.0" y="310" width="780.0" height="48" rx="6"/><text class="fl-t" x="410.0" y="330.0" text-anchor="middle">plans.py: the plan book; active plans followed on hourly bars; new plans for the top 10 BUY and PULLBACK</text><text class="fl-t" x="410.0" y="346.0" text-anchor="middle">scores</text><rect class="fl-box" x="20.0" y="388" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="408.0" text-anchor="middle">the same for every watch list under profiles/&lt;user&gt;, each with its own plan book</text><rect class="fl-box" x="20.0" y="450" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="470.0" text-anchor="middle">osa_tam_watchlists.sh -a -x: the detailed report of every watch list stock and every TAM and FAM top 10 stock</text><rect class="fl-box" x="20.0" y="512" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="532.0" text-anchor="middle">osa_tam_swing_trades.py --follow: the pages again, now linking to the detailed reports</text><path class="fl-out" d="M20.0,574 H260.7 L270.7,584 V622 H20.0 Z"/><text class="fl-t" x="145.3" y="594.0" text-anchor="middle">screeners/tam/reports (top 10</text><text class="fl-t" x="145.3" y="610.0" text-anchor="middle">page, CSV, plan book)</text><path class="fl-out" d="M284.7,574 H525.3 L535.3,584 V622 H284.7 Z"/><text class="fl-t" x="410.0" y="602.0" text-anchor="middle">profiles/&lt;user&gt;/reports/tam</text><path class="fl-out" d="M549.3,574 H790.0 L800.0,584 V622 H549.3 Z"/><text class="fl-t" x="674.7" y="602.0" text-anchor="middle">all_stocks/&lt;TICKER&gt;</text></svg><figcaption>One full TAM run (after the close)</figcaption></figure>
+
+<h2 id="the-stock-pool">The stock pool<a class="anchor" href="#the-stock-pool" aria-label="Link to this section">#</a></h2>
+<p><code>osa_hold/universe.py</code> reads the first source that answers (<code>--pool-source auto</code>):</p>
+<ol>
+<li><b>tables</b>: the newest overview and ownership screener tables OSA SIP already saved in
+<code>~/osa_data/proc/stock_market_data</code> (up to 96 hours old, so a long weekend still works); no extra download.</li>
+<li><b>elite</b>: the screener subscription export, when its token is in the environment.</li>
+<li><b>nasdaq</b>: the free Nasdaq stock screener.</li>
+<li><b>seed</b>: the fixed list of about 160 large, liquid US stocks in <code>osa_hold/seed_pool.txt</code>.</li>
+</ol>
+<p>Then the floors (price $10, market cap $2B, $20M of average dollar volume, no exchange traded funds), ranked by
+dollar volume, the first <code>--pool</code> (150) kept. A stock needs 220 daily bars. Watch list tickers never join
+the pool.</p>
+
+<h2 id="the-swing-score-and-rating">The swing score and rating<a class="anchor" href="#the-swing-score-and-rating" aria-label="Link to this section">#</a></h2>
+<table class="sortable">
+<thead><tr><th>Part</th><th class="num">Points</th><th>How</th></tr></thead>
+<tbody>
+<tr><td>Trend</td><td class="num">30</td><td>close &gt; SMA 50 &gt; SMA 200 (10; over the 200 only: 5), SMA 50 rising (5), ADX 20+ with +DI over -DI (5), close over EMA 21 (5), SMA 200 rising (5)</td></tr>
+<tr><td>Momentum</td><td class="num">25</td><td>30 day return vs SPY (10, from -3% to +12%), 90 day vs SPY (5, from -5% to +20%), MACD over its signal (5), RSI 50-70 (5; 45-50 or 70-75: 3)</td></tr>
+<tr><td>Setup</td><td class="num">25</td><td>pullback to EMA 21 (within 1 ATR: 15, 1-2 ATR: 8) or a breakout over the prior 55 day high in the last 5 days on 1.2x volume (15); volume trend (5); ATR under 90% of its 50 day mean (5)</td></tr>
+<tr><td>Room</td><td class="num">20</td><td>ATRs to the 52 week high: 6+ or a new high 20, 4+ 14, 2+ 8, less 3</td></tr>
+</tbody>
+</table>
+<p>Rating: <span class="badge ok">BUY</span> uptrend (close over the 50 and 200 day averages, the 50 rising), score 55+
+(<code>--min-score</code>) and price within 1 ATR of EMA 21; <b>PULLBACK</b> the same but stretched; <b>WATCH</b>
+overheated (RSI 80+ or 3.5 ATR over EMA 21) or under the score; <span class="badge bad">AVOID</span> no uptrend. The top
+10 are the best BUY and PULLBACK scores not cooling down after a stop or sell signal (3 days).</p>
+
+<h2 id="the-plan">The plan<a class="anchor" href="#the-plan" aria-label="Link to this section">#</a></h2>
+<p>ATR is the 14 day average true range, capped so the stop is at most 25% under the entry; days are NYSE trading days
+(<code>osa_hold/market_days.py</code>), and every date is a 16:00 ET daily close.</p>
+<table>
+<thead><tr><th>Part</th><th>Level</th><th>Size / rule</th></tr></thead>
+<tbody>
+<tr><td>Entry</td><td>EMA 21 - 0.5 ATR up to the price (BUY, buy by the 3rd close) or EMA 21 + 0.75 ATR (PULLBACK, by the 7th)</td><td>half the full size</td></tr>
+<tr><td>Average down 1 / 2</td><td>entry - 1.75 ATR (or the SMA 50 when near) / entry - 3 ATR</td><td>a quarter each, only before Sell 1</td></tr>
+<tr><td>Stop</td><td>1 ATR under Average down 2 (about 4 ATR under the entry)</td><td>any trade at or under it; break-even after Sell 1</td></tr>
+<tr><td>Sell 1 / 2 / 3</td><td>entry + 2 ATR (or under the prior 55 day high) / + 4 ATR (or under the 52 week high) / + 7 ATR</td><td>a third / half the rest / the rest; ETAs from the EMA 21 slope (0.15-0.6 ATR a day)</td></tr>
+<tr><td>Time stop</td><td>twice Sell 1's expected days (10-45)</td><td>sell if Sell 1 has not come</td></tr>
+<tr><td>Max hold</td><td>Sell 3's date + 20 trading days, at most 126</td><td>the plan closes</td></tr>
+</tbody>
+</table>
+<p>Sell warnings on daily closes: close under the SMA 50 or a death cross (SELL); two closes under EMA 21 (TRIM; SELL
+after Sell 1); RSI 80+ or 4 ATR over EMA 21 (TRIM); a MACD cross down (WATCH; TRIM after RSI 70+); SAR over the price
+(WATCH); SPY under its SMA 50 (WATCH) or SMA 200 (TRIM); earnings within 5 trading days (WATCH). A SELL closes the plan
+(and cancels a waiting one).</p>
+
+<h2 id="following-the-plans-hour-by-hour">Following the plans hour by hour<a class="anchor" href="#following-the-plans-hour-by-hour" aria-label="Link to this section">#</a></h2>
+<p><code>osa_hold/plans.py</code> moves every active plan on the regular session hourly bars since its last check (9:30
+to 16:00 ET; only bars that ended after the plan was issued): an entry fills when a bar trades in the zone, an
+average-down or sell point when a bar reaches it, the stop when a bar's low reaches it (on a bar that also hits a sell
+point the stop is taken first). Every fill and warning keeps the hour it happened. A waiting plan is cancelled when its
+stock leaves the top 10 or the buy-by time passes; a bought one stays ("still open") until it closes. A plan whose stock
+has had no price for 10 trading days is closed at the last price.</p>
+<p>A <b>follow run</b> (<code>--follow</code>, cron at :35 from 10:35 to 15:35 and at 16:10) reads only the stocks with an
+active plan: their hourly bars move the plans and the pages are written again. The scores, the top 10 and the warnings
+stay those of the last full run, since they come from daily closes.</p>
+
+<h2 id="watch-lists">Watch lists<a class="anchor" href="#watch-lists" aria-label="Link to this section">#</a></h2>
+<p>Every <code>*.txt</code> under <code>~/osa_data/profiles/&lt;user&gt;/watchlists</code> (subfolders too,
+<code>archive</code> folders skipped; the default user is <code>openstock</code>) is a watch list:</p>
+<pre><code># NAME:Space Exploration Stocks
+# PROC:YES
+ASTS
+LUNR, RKLB      # more than one ticker per line is fine</code></pre>
+<ul>
+<li><code># NAME:</code> names the list (else the file name); a <code># PROC:NO</code> line skips the file.</li>
+<li>Each list gets its own plan book: a stock rated BUY or PULLBACK gets a plan, and every stock gets its sell warnings.
+A waiting plan is not cancelled when the stock is still on the list.</li>
+<li>Output: <code>profiles/&lt;user&gt;/reports/tam/&lt;list&gt;.html</code> (and <code>.inc.html</code>,
+<code>.csv</code>, <code>_plans.json</code>) and <code>watchlists.json</code> (names, tickers, run time) for the site.</li>
+<li>Watch list tickers stay under the profile: never on the public top 10, the left menu or the site's summaries.</li>
+</ul>
+
+<h2 id="outputs">Outputs<a class="anchor" href="#outputs" aria-label="Link to this section">#</a></h2>
+<pre class="tree"><code>~/osa_data/screeners/tam/
+  reports/tam_top10.html, tam_top10.inc.html   the page: top 10 cards, plans still open, closed plans, all stocks
+  reports/tam_top10.csv                        the top 10 and open plans with every level, date and warning
+  reports/tam_candidates.csv                   every scored pool stock, best first
+  reports/tam_plans.json                       the plan book (active and closed plans)
+  reports/tam_rows.json                        the last full run's rows, for the follow runs
+  reports/tam_summary.json                     run time, kind (full / follow), counts, the top 10 tickers
+  reports/archive/tam_top10_&lt;stamp&gt;.*          each run's page and CSV files (the newest 60 kept)
+  css/osa_hold.css
+~/osa_data/profiles/&lt;user&gt;/reports/tam/
+  &lt;list&gt;.html, &lt;list&gt;.inc.html, &lt;list&gt;.csv, &lt;list&gt;_plans.json, watchlists.json
+~/osa_data/logs/osa_tam_swing.log, osa_tam_swing_run_&lt;stamp&gt;.log</code></pre>
+<p>The site shows them at <code>/stocks/tam/</code> (the top 10) and <code>/stocks/profiles/?p=&lt;user&gt;</code>
+(the watch lists, with a TAM and a FAM tab per list).</p>
+
+<h2 id="how-to-run-the-swing-trades">How to run the swing trades<a class="anchor" href="#how-to-run-the-swing-trades" aria-label="Link to this section">#</a></h2>
+<pre><code>cd ~/git/osa_public/python/osa_tam
+./osa_tam_swing_trades.py                       # a full run: the top 10 and every watch list
+./osa_tam_swing_trades.py --follow              # move the active plans on the latest hourly bars
+./osa_tam_swing_trades.py --user personal          # only that profile's watch lists
+./osa_tam_swing_trades.py --watchlists-only     # only the watch lists
+./osa_tam_swing_trades.py --pool-source seed --data-dir /tmp/tam_test   # a scratch run on the seed list
+~/git/osa_public/automate/run_osa_tam_model.sh           # what cron runs after the close (also uploads)
+~/git/osa_public/automate/run_osa_tam_model.sh --follow  # what cron runs every hour of the session</code></pre>
+<p>Exit codes: 0 done, 2 some stocks failed (the rest were written), 1 nothing analyzed, 3 another run holds the lock
+(<code>~/osa_data/screeners/tam/.osa_tam_plans.lock</code>), 64 bad options.</p>
+<h4>Arguments</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>tickers</code></td><td>Tickers added to the pool, e.g. AAPL MSFT</td></tr></tbody></table><h4>General</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>--top TOP</code></td><td>Stocks on the list (default 10)</td></tr><tr><td><code>--min-score MIN_SCORE</code></td><td>Score a stock needs for a plan (default 55)</td></tr><tr><td><code>--pool POOL</code></td><td>Stocks considered, most traded (TAM) or largest (FAM) first (default 150)</td></tr><tr><td><code>--pool-source POOL_SOURCE</code></td><td>Where the stock pool comes from (default auto: the saved screener tables, the screener subscription, the Nasdaq screener, then the seed list) <span class="badge">auto, tables, elite, nasdaq, seed</span></td></tr><tr><td><code>--follow</code></td><td>Only move the active plans on the latest hourly bars and write the pages again (the scores and the top 10 stay those of the last full run)</td></tr><tr><td><code>--no-watchlists</code></td><td>Skip the watch lists of the profiles</td></tr><tr><td><code>--user USER</code></td><td>Only this profile&#x27;s watch lists (default: every profile)</td></tr><tr><td><code>--watchlists-only</code></td><td>Only the watch lists (the top 10 page and plan book are left as they are)</td></tr><tr><td><code>--request-delay SECONDS</code></td><td>Seconds between data downloads (default 2)</td></tr><tr><td><code>--keep-runs KEEP_RUNS</code></td><td>Archived runs kept</td></tr><tr><td><code>--data-dir DATA_DIR</code></td><td>Data folder (default $OSA_DATA, $OSAdata or ~/osa_data)</td></tr><tr><td><code>--log-level LOG_LEVEL</code></td><td> <span class="badge">DEBUG, INFO, WARNING, ERROR</span></td></tr><tr><td><code>--version</code></td><td>show program&#x27;s version number and exit</td></tr></tbody></table>
+
+<h2 id="the-detailed-technical-report">The detailed technical report<a class="anchor" href="#the-detailed-technical-report" aria-label="Link to this section">#</a></h2>
+<p><code>osa_tam_analyzer.py</code> reads one stock's trend from seven indicators, checks it against the options market,
+news and short interest, projects how long the trend should last from the stock's own past trends, and states
+<b>BUY, HOLD, SELL or SHORT SELL</b> with buy and sell targets and a stop. The full run analyzes every watch list stock
+and every TAM and FAM top 10 stock (<code>osa_tam_watchlists.sh -a -x</code>); the swing trade cards link to the report.</p>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 572" role="img" aria-label="One detailed report, per ticker" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M410.0,46 V61.0"/><path class="fl-line" d="M145.3,61.0 H674.7"/><path class="fl-line" d="M145.3,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M674.7,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M145.3,124 V139.0"/><path class="fl-line" d="M410.0,124 V139.0"/><path class="fl-line" d="M674.7,124 V139.0"/><path class="fl-line" d="M145.3,139.0 H674.7"/><path class="fl-line" d="M410.0,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,186 V201.0 H410.0 V214" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,248 V263.0 H410.0 V276" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,310 V325.0 H410.0 V338" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,372 V387.0 H410.0 V400" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,434 V449.0 H410.0 V462" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,496 V511.0 H410.0 V524" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="780.0" height="32" rx="16.0"/><text class="fl-t" x="410.0" y="34.0" text-anchor="middle">osa_tam_watchlists.sh -a -x top10 tickers: one analyzer run for all unique tickers</text><rect class="fl-src" x="20.0" y="76" width="250.7" height="48" rx="4"/><text class="fl-t" x="145.3" y="104.0" text-anchor="middle">price history (5y daily)</text><rect class="fl-src" x="284.7" y="76" width="250.7" height="48" rx="4"/><text class="fl-t" x="410.0" y="96.0" text-anchor="middle">option chains (6 expirations</text><text class="fl-t" x="410.0" y="112.0" text-anchor="middle">within 45 days)</text><rect class="fl-src" x="549.3" y="76" width="250.7" height="48" rx="4"/><text class="fl-t" x="674.7" y="96.0" text-anchor="middle">news, analyst actions, earnings,</text><text class="fl-t" x="674.7" y="112.0" text-anchor="middle">short interest</text><rect class="fl-box" x="20.0" y="154" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="174.0" text-anchor="middle">indicators.py: ADX, SAR, MACD, SMA 50/200, EMA 9/20, VWAP, RSI, ATR -&gt; 7 votes per bar</text><rect class="fl-box" x="20.0" y="216" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="236.0" text-anchor="middle">Trend per bar: Bullish / Bearish / Sideways, confirmed after 3 bars</text><rect class="fl-box" x="20.0" y="278" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="298.0" text-anchor="middle">forecast.py: trend age, expected bars left, chance of continuing, action, price targets</text><rect class="fl-box" x="20.0" y="340" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="360.0" text-anchor="middle">options.py: put/call bias confirms or holds back the action; gamma squeeze check</text><rect class="fl-box" x="20.0" y="402" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="422.0" text-anchor="middle">squeeze.py: short squeeze check, short interest pattern, final squeeze-adjusted action</text><rect class="fl-box" x="20.0" y="464" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="484.0" text-anchor="middle">scoring.py: 0-100 bullish score</text><path class="fl-out" d="M20.0,526 H790.0 L800.0,536 V558 H20.0 Z"/><text class="fl-t" x="410.0" y="546.0" text-anchor="middle">per ticker report + charts + CSV</text></svg><figcaption>One detailed report, per ticker</figcaption></figure>
+<p>With about 12 downloads per ticker and a 2 second spacing, allow about 25 seconds per ticker: 200 tickers take about
+80 minutes.</p>
+
+<h3 id="step-1-indicators">Step 1: indicators<a class="anchor" href="#step-1-indicators" aria-label="Link to this section">#</a></h3>
+<p>All indicators are computed on every bar (<code>indicators.calculate_indicators</code>). Default bars are daily
+(<code>--interval 1d</code>, five years of history); intraday intervals are allowed for testing.</p>
+<table class="sortable">
+<thead><tr><th>Indicator</th><th>Settings</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td>Parabolic SAR</td><td>Wilder, step 0.02, max 0.2</td><td>Vote (SAR below price bullish), stop level</td></tr>
+<tr><td>MACD</td><td>EMA 12 - EMA 26, signal EMA 9</td><td>Vote (MACD above its signal)</td></tr>
+<tr><td>SMA 50 / SMA 200</td><td>simple</td><td>Vote (50 above 200: the golden cross side)</td></tr>
+<tr><td>EMA 9 / EMA 20</td><td>exponential</td><td>Vote (9 above 20); EMA 20 is the buy-the-dip / sell-the-rally level</td></tr>
+<tr><td>VWAP</td><td>daily bars: rolling 20 bar VWAP; intraday: session VWAP</td><td>Vote (close above VWAP)</td></tr>
+<tr><td>RSI 14</td><td>Wilder</td><td>Vote (above 50); 70 overbought, 30 oversold in the action</td></tr>
+<tr><td>ADX 14, +DI / -DI</td><td>Wilder</td><td>Vote (+DI above -DI); ADX under 20 means no trend</td></tr>
+<tr><td>ATR 14</td><td>Wilder</td><td>Price targets, stops, forecast range</td></tr>
+</tbody>
+</table>
+<p>Charts draw SAR green (below price) and red (above), VWAP yellow, SMA 200 black, SMA 50 blue, EMA 9 gray and EMA 20
+light purple.</p>
+
+<h3 id="step-2-the-trend">Step 2: the trend<a class="anchor" href="#step-2-the-trend" aria-label="Link to this section">#</a></h3>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 426" role="img" aria-label="indicators.classify_trend, every bar" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M300.0,46 V61.0 H300.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,108 V123.0 H300.0 V136" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,170 V185.0"/><path class="fl-line" d="M84.8,185.0 H515.2"/><path class="fl-line" d="M84.8,185.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M228.2,185.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M371.8,185.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M515.2,185.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M84.8,248 V263.0"/><path class="fl-line" d="M228.2,248 V263.0"/><path class="fl-line" d="M371.8,248 V263.0"/><path class="fl-line" d="M515.2,248 V263.0"/><path class="fl-line" d="M84.8,263.0 H515.2"/><path class="fl-line" d="M300.0,263.0 V276" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,310 V325.0 H300.0 V338" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="560.0" height="32" rx="16.0"/><text class="fl-t" x="300.0" y="34.0" text-anchor="middle">7 votes, each +1 bullish / -1 bearish / 0 missing</text><rect class="fl-box" x="20.0" y="76" width="560.0" height="32" rx="6"/><text class="fl-t" x="300.0" y="96.0" text-anchor="middle">Score = sum of the votes (-7 to +7)</text><polygon class="fl-dec" points="32.0,138 568.0,138 580.0,154.0 568.0,170 32.0,170 20.0,154.0"/><text class="fl-t" x="300.0" y="158.0" text-anchor="middle">ADX 14 under 20 (--adx-threshold)?</text><rect class="fl-box" x="20.0" y="200" width="129.5" height="48" rx="6"/><text class="fl-t" x="84.8" y="228.0" text-anchor="middle">Sideways</text><rect class="fl-box" x="163.5" y="200" width="129.5" height="48" rx="6"/><text class="fl-t" x="228.2" y="220.0" text-anchor="middle">Score &gt;= +3:</text><text class="fl-t" x="228.2" y="236.0" text-anchor="middle">Bullish</text><rect class="fl-box" x="307.0" y="200" width="129.5" height="48" rx="6"/><text class="fl-t" x="371.8" y="220.0" text-anchor="middle">Score &lt;= -3:</text><text class="fl-t" x="371.8" y="236.0" text-anchor="middle">Bearish</text><rect class="fl-box" x="450.5" y="200" width="129.5" height="48" rx="6"/><text class="fl-t" x="515.2" y="220.0" text-anchor="middle">otherwise</text><text class="fl-t" x="515.2" y="236.0" text-anchor="middle">Sideways</text><polygon class="fl-dec" points="32.0,278 568.0,278 580.0,294.0 568.0,310 32.0,310 20.0,294.0"/><text class="fl-t" x="300.0" y="298.0" text-anchor="middle">Has the new call held 3 bars in a row (--confirm-bars)?</text><path class="fl-out" d="M20.0,340 H570.0 L580.0,350 V412 H20.0 Z"/><text class="fl-t" x="300.0" y="380.0" text-anchor="middle">Trend (confirmed)</text><line class="fl-dash" x1="582" y1="376.0" x2="598" y2="376.0"/><text class="fl-n" x="602" y="356.0">Raw_Trend keeps the</text><text class="fl-n" x="602" y="372.0">unconfirmed call; the first</text><text class="fl-n" x="602" y="388.0">bars before ADX exists are</text><text class="fl-n" x="602" y="404.0">Warmup</text></svg><figcaption>indicators.classify_trend, every bar</figcaption></figure>
+<p>The confirmation filter stops the label from flipping back and forth around the thresholds: the confirmed
+<code>Trend</code> keeps its old value until a new raw call has held for <code>--confirm-bars</code> bars.</p>
+
+<h3 id="step-3-how-long-will-it-last-and-the-action">Step 3: how long will it last, and the action<a class="anchor" href="#step-3-how-long-will-it-last-and-the-action" aria-label="Link to this section">#</a></h3>
+<p><code>forecast.py</code> measures the current trend's age in bars and every finished past run of the same trend in
+the ticker's history (the first, cut-off run and the current one are left out). <b>Survivors</b> are the past runs
+that lasted at least as long as the current one.</p>
+<ul>
+<li><b>Expected_Remaining_Bars</b> = median length of the survivors - current age (at least 0), when there are 3 or more survivors.</li>
+<li><b>Prob_Continue</b> = share of survivors that went on for <code>--horizon</code> (5) more bars.</li>
+<li><b>Confidence</b>: High with 15 or more survivors, Medium with 8 or more, otherwise Low.</li>
+<li>A trend is <b>mature</b> when at most 1 bar is expected to be left, or when it has outlasted almost every past run
+(3 or more past runs but fewer than 3 survivors).</li>
+</ul>
+<table>
+<thead><tr><th>Trend</th><th>Condition (checked in order)</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td rowspan="4">Bullish</td><td>Age &lt;= 5 bars (<code>--fresh-bars</code>)</td><td><span class="badge ok">BUY</span> new uptrend</td></tr>
+<tr><td>Mature</td><td><span class="badge warn">SELL</span> take profit at the sell targets</td></tr>
+<tr><td>RSI &gt;= 70</td><td><span class="badge warn">SELL</span> overbought</td></tr>
+<tr><td>Otherwise</td><td>HOLD: hold longs, sell into the sell targets, buy dips at the buy target</td></tr>
+<tr><td rowspan="4">Bearish</td><td>Age &lt;= 5 bars</td><td><span class="badge bad">SHORT SELL</span> new downtrend</td></tr>
+<tr><td>Mature</td><td><span class="badge ok">BUY</span> at the buy targets / cover shorts</td></tr>
+<tr><td>RSI &lt;= 30</td><td><span class="badge ok">BUY</span> oversold</td></tr>
+<tr><td>Otherwise</td><td><span class="badge warn">SELL</span> stay out of longs, buy only at the buy targets</td></tr>
+<tr><td>Sideways</td><td>Always</td><td>HOLD: buy near the range low, sell near the range high</td></tr>
+</tbody>
+</table>
+
+<h4>Price targets</h4>
+<p>From the last bar's close, ATR 14, EMA 20, SAR and the 20 bar high / low range (<code>forecast.price_targets</code>):</p>
+<table>
+<thead><tr><th>Trend</th><th>Buy targets</th><th>Sell targets</th><th>Stop</th></tr></thead>
+<tbody>
+<tr><td>Bullish</td><td>1: EMA 20 (buy the dip)</td><td>1: max(close + 1 ATR, 20 bar high); 2: close + 2 ATR; 3: close + 3 ATR</td><td>min(SAR, close - 2 ATR)</td></tr>
+<tr><td>Bearish</td><td>1: min(close - 1 ATR, 20 bar low); 2: close - 2 ATR; 3: close - 3 ATR</td><td>1: EMA 20 (sell the rally)</td><td>max(SAR, close + 2 ATR) (short stop)</td></tr>
+<tr><td>Sideways</td><td>1: 20 bar low; 2: low - 1 ATR</td><td>1: 20 bar high; 2: high + 1 ATR</td><td>none</td></tr>
+</tbody>
+</table>
+<p>The chart's forecast line projects the trend's expected end date and price, kept inside a random walk range of
+ATR x &radic;bars.</p>
+
+<h3 id="step-4-options-confirmation-and-the-gamma-squeeze">Step 4: options confirmation and the gamma squeeze<a class="anchor" href="#step-4-options-confirmation-and-the-gamma-squeeze" aria-label="Link to this section">#</a></h3>
+<p><code>options.py</code> downloads up to <code>--max-expirations</code> (6) chains expiring within
+<code>--option-days</code> (45) days.</p>
+<ul>
+<li><b>Bias</b> from the put/call volume ratio: &lt;= 0.7 Bullish (<code>--bullish-pc</code>), &gt;= 1.0 Bearish
+(<code>--bearish-pc</code>). In between, unusual flow breaks the tie (contracts with volume &gt;= 500,
+<code>--unusual-volume</code>; unusual calls more than twice unusual puts is Bullish, and the reverse Bearish), else
+Neutral.</li>
+<li><b>Implied move</b> to the nearest expiration from the at-the-money implied volatility: price x IV x &radic;(days/365).</li>
+<li><b>Confirmation</b>: Confirmed when the bias matches the trend, Conflicting when it is the opposite. A
+Conflicting bias holds a BUY or SHORT SELL back to HOLD until options agree.</li>
+</ul>
+<p>The <b>gamma squeeze</b> check computes Black-Scholes gamma for every contract (<code>--rate</code> 4%), gamma
+exposure (GEX) by strike, the <b>call wall</b> and <b>put wall</b> (strikes with the most open interest), and passes 0 to 5
+checks:</p>
+<ol>
+<li>Calls dominate (call volume at least 2x puts)</li>
+<li>Short dated out-of-the-money calls are at least 50% of call volume (expiring within <code>--near-days</code>, 14)</li>
+<li>Unusual call volume is at least 25% of call volume</li>
+<li>The call wall is within 10% above the price</li>
+<li>Price moving up (bullish trend or a 5 bar gain)</li>
+</ol>
+<p>Risk: <b>High</b> at 4 or more, <b>Moderate</b> at 3, otherwise Low.</p>
+
+<h3 id="step-5-catalysts-and-the-short-squeeze">Step 5: catalysts and the short squeeze<a class="anchor" href="#step-5-catalysts-and-the-short-squeeze" aria-label="Link to this section">#</a></h3>
+<p><code>catalysts.py</code> collects the last <code>--news-days</code> (7) days of headlines, tagged by type, analyst
+upgrades and downgrades of the last <code>--analyst-days</code> (30) days, the next earnings date and the ex-dividend
+date. <code>squeeze.py</code> scores the <b>short squeeze</b> with 0 to 6 checks:</p>
+<ol>
+<li>Short interest &gt;= 15% of float</li>
+<li>Short interest &gt;= 25% of float</li>
+<li>Days to cover &gt;= 5</li>
+<li>Breakout: close above the prior 20 bar high (the Breakout_Level), or a bullish trend at most 5 bars old</li>
+<li>Volume surge: at least 1.5x the 20 bar average</li>
+<li>A news catalyst in the last 7 days</li>
+</ol>
+<p>Risk: <b>High</b> at 5 or more, <b>Moderate</b> at 3 or more. The <b>short interest pattern</b> compares short
+interest with the prior month (a change of 5% or more): rising into an uptrend is squeeze fuel, falling in an uptrend
+is short covering that confirms it, rising in a downtrend confirms it.</p>
+<h4>The final action</h4>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 442" role="img" aria-label="From the technical action to Final_Action" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M300.0,46 V61.0 H300.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,108 V123.0 H300.0 V136" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,170 V185.0 H300.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,232 V247.0"/><path class="fl-line" d="M108.7,247.0 H491.3"/><path class="fl-line" d="M108.7,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M491.3,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M108.7,326 V341.0"/><path class="fl-line" d="M300.0,326 V341.0"/><path class="fl-line" d="M491.3,326 V341.0"/><path class="fl-line" d="M108.7,341.0 H491.3"/><path class="fl-line" d="M300.0,341.0 V354" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="560.0" height="32" rx="16.0"/><text class="fl-t" x="300.0" y="34.0" text-anchor="middle">Technical action (step 3)</text><polygon class="fl-dec" points="32.0,76 568.0,76 580.0,92.0 568.0,108 32.0,108 20.0,92.0"/><text class="fl-t" x="300.0" y="96.0" text-anchor="middle">Options bias conflicts with the trend and the action is BUY or SHORT SELL?</text><rect class="fl-box" x="20.0" y="138" width="560.0" height="32" rx="6"/><text class="fl-t" x="300.0" y="158.0" text-anchor="middle">Options_Action: held back to HOLD, otherwise unchanged</text><polygon class="fl-dec" points="32.0,200 568.0,200 580.0,216.0 568.0,232 32.0,232 20.0,216.0"/><text class="fl-t" x="300.0" y="220.0" text-anchor="middle">Gamma or short squeeze risk High?</text><rect class="fl-box" x="20.0" y="262" width="177.3" height="64" rx="6"/><text class="fl-t" x="108.7" y="298.0" text-anchor="middle">SHORT SELL -&gt; HOLD</text><rect class="fl-box" x="211.3" y="262" width="177.3" height="64" rx="6"/><text class="fl-t" x="300.0" y="282.0" text-anchor="middle">Bullish SELL -&gt; HOLD</text><text class="fl-t" x="300.0" y="298.0" text-anchor="middle">(hold for the squeeze</text><text class="fl-t" x="300.0" y="314.0" text-anchor="middle">targets)</text><rect class="fl-box" x="402.7" y="262" width="177.3" height="64" rx="6"/><text class="fl-t" x="491.3" y="290.0" text-anchor="middle">Sideways: watch for</text><text class="fl-t" x="491.3" y="306.0" text-anchor="middle">the breakout</text><path class="fl-out" d="M20.0,356 H570.0 L580.0,366 V428 H20.0 Z"/><text class="fl-t" x="300.0" y="396.0" text-anchor="middle">Final_Action + Squeeze_Target_1/2</text><line class="fl-dash" x1="582" y1="392.0" x2="598" y2="392.0"/><text class="fl-n" x="602" y="372.0">squeeze targets: the call</text><text class="fl-n" x="602" y="388.0">wall and close + 3 ATR,</text><text class="fl-n" x="602" y="404.0">when risk is High or</text><text class="fl-n" x="602" y="420.0">Moderate</text></svg><figcaption>From the technical action to Final_Action</figcaption></figure>
+
+<h3 id="step-6-the-bullish-score">Step 6: the bullish score<a class="anchor" href="#step-6-the-bullish-score" aria-label="Link to this section">#</a></h3>
+<p><code>scoring.bullish_score</code> sums up the report (0-100), and it is the score next to each ticker in the site's left menu:</p>
+<table class="sortable">
+<thead><tr><th>Part</th><th class="num">Points</th><th>How</th></tr></thead>
+<tbody>
+<tr><td>Indicator votes</td><td class="num">45</td><td>45 x (Score + 7) / 14</td></tr>
+<tr><td>Confirmed trend</td><td class="num">15</td><td>Bullish 15, Sideways 7.5, Bearish 0</td></tr>
+<tr><td>Options flow</td><td class="num">15</td><td>Bullish 15, Neutral or unavailable 7.5, Bearish 0</td></tr>
+<tr><td>Gamma squeeze</td><td class="num">10</td><td>10 x score / 5 (5 when unavailable)</td></tr>
+<tr><td>Short squeeze</td><td class="num">10</td><td>10 x score / 6 (5 when unavailable)</td></tr>
+<tr><td>Short pattern</td><td class="num">5</td><td>Confirms an uptrend 5, neutral 2.5, confirms a downtrend 0</td></tr>
+</tbody>
+</table>
+
+<h3 id="watch-list-options-of-the-detailed-reports">Watch list options of the detailed reports<a class="anchor" href="#watch-list-options-of-the-detailed-reports" aria-label="Link to this section">#</a></h3>
+<p><code>osa_tam_watchlists.sh</code> reads the same watch lists. The run's tickers are kept in
+<code>~/osa_data/proc/osa_tam/osa_tam_tickers.txt</code> and one line per run goes to
+<code>~/osa_data/logs/osa_tam_runtimes.csv</code>. Options: <code>-n</code> dry run (list the lists and tickers),
+<code>-a</code> analysis only (cron: the swing trade plans of each list replace the older per-list pages),
+<code>-x FILE</code> extra tickers (cron: the TAM and FAM top 10), <code>-r</code> rewrite the older per-list pages from
+the last results, and <code>-- options</code> passed to the analyzer.</p>
+
+<h3 id="detailed-report-outputs">Detailed report outputs<a class="anchor" href="#detailed-report-outputs" aria-label="Link to this section">#</a></h3>
+<pre class="tree"><code>~/osa_data/all_stocks/
+  AAPL/AAPL.html, AAPL.inc.html          latest report (stand-alone page, PHP include fragment)
+  AAPL/AAPL_report_&lt;stamp&gt;.html         each run's report
+  AAPL/AAPL_summary_&lt;stamp&gt;.csv         one row: action, targets, projection, every check
+  AAPL/AAPL_bars_&lt;stamp&gt;.csv            every bar: indicators, votes, trend, action
+  AAPL/AAPL_options_&lt;stamp&gt;.csv, AAPL_gamma_by_strike_&lt;stamp&gt;.csv, AAPL_catalysts_&lt;stamp&gt;.csv
+  AAPL/AAPL_trend_&lt;stamp&gt;.png, AAPL_gamma_&lt;stamp&gt;.png
+  summary_reports/all_stocks_summary.csv / .html / .inc.html   newest row per ticker (the site lists only the top 10 stocks)
+  css/osa_trend.css
+  .osa_tam_last_update.txt               finish time, read by the site's data status page</code></pre>
+<p>Each run replaces its tickers' rows in the summary (<code>--replace-summary</code> lists only this run's), and the
+newest <code>--keep-runs</code> (10) runs are kept per ticker. Files are written under a temporary name and renamed.
+The site shows a report at <code>tam/ticker.php?t=AAPL</code>. See <a href="data_sets.html">Production data sets</a>.</p>
+
+<h3 id="how-to-run-the-detailed-report">How to run the detailed report<a class="anchor" href="#how-to-run-the-detailed-report" aria-label="Link to this section">#</a></h3>
+<pre><code>cd ~/git/osa_public/python/osa_tam
+./osa_tam_analyzer.py AAPL MSFT NVDA                       # a few tickers
+./osa_tam_analyzer.py --tickers-file tickers.example.txt --log-level WARNING
+~/git/osa_public/automate/osa_tam_watchlists.sh -n         # list the watch lists and tickers only
+~/git/osa_public/automate/osa_tam_watchlists.sh -a -x extra.txt   # what cron runs: watch lists + extra tickers
+~/git/osa_public/automate/osa_tam_watchlists.sh -- --request-delay 3   # options after -- go to the analyzer</code></pre>
+
+<h2 id="manual-testing">Manual testing<a class="anchor" href="#manual-testing" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><b>Unit tests</b> (offline, fake market data): <code>cd python/osa_tam &amp;&amp; python3 -m unittest discover -s tests</code>
+(the swing trades are <code>tests/test_swing.py</code>; the plan engine's calendar is <code>python/osa_hold/tests</code>).</li>
+<li><b>A swing trade run into a scratch folder</b>: <code>./osa_tam_swing_trades.py --data-dir /tmp/tam_test --pool-source seed --pool 30</code>,
+then open <code>/tmp/tam_test/screeners/tam/reports/tam_top10.html</code>; every level of a card must be in order:
+stop &lt; Average down 2 &lt; Average down 1 &lt; entry &lt; Sell 1 &lt; Sell 2 &lt; Sell 3.</li>
+<li><b>One ticker into a scratch folder</b>: <code>./osa_tam_analyzer.py --data-dir /tmp/tam_test --max-expirations 2 AAPL</code>,
+then open <code>/tmp/tam_test/all_stocks/AAPL/AAPL.html</code>.</li>
+<li><b>Check the votes</b>: open <code>AAPL_bars_&lt;stamp&gt;.csv</code>; the last row's <code>Vote_*</code> columns,
+<code>Score</code>, <code>ADX_14</code>, <code>Raw_Trend</code> and <code>Trend</code> must agree with the rules in step 2.</li>
+<li><b>Check the action</b>: in <code>AAPL_summary_&lt;stamp&gt;.csv</code> compare <code>Trend_Age_Bars</code>,
+<code>Expected_Remaining_Bars</code>, <code>RSI_14</code> with the action table, then <code>Options_Confirmation</code>
+and the squeeze risks with the final action.</li>
+<li><b>Watch lists without the network</b>: <code>osa_tam_watchlists.sh -n</code> prints what would run.</li>
+</ol>
+
+<h2 id="validate-that-a-production-run-was-right">Validate that a production run was right<a class="anchor" href="#validate-that-a-production-run-was-right" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>~/osa_data/logs/run_osa_tam_model_&lt;stamp&gt;.log</code> ends with "TAM model run completed", the run
+statistics, and the tickers that failed by name.</li>
+<li>Exit 2 means some tickers failed; the rest were written and the update time moved.</li>
+<li><code>osa_tam_runtimes.csv</code> shows whether the run time is growing (more tickers, or the data source throttling).</li>
+<li><code>screeners/tam/reports/tam_summary.json</code>: <code>kind</code> is <code>full</code> after 20:30 and
+<code>follow</code> during the session, <code>full_run</code> the last full run, <code>source</code> where the pool came
+from (<code>tables</code> on a normal weekday), <code>top10</code> the tickers.</li>
+<li><code>run_osa_tam_follow_&lt;stamp&gt;.log</code> every hour of the session, each a few seconds long.</li>
+<li>The data status page on the site shows the TAM update time after 03:xx and 20:xx.</li>
+<li>Spot check one ticker: a long uptrend with RSI over 70 should say SELL; a 2 bar old bearish trend SHORT SELL
+(or HOLD when options conflict or a squeeze is High).</li>
+</ul>
+
+<h2 id="troubleshooting">Troubleshooting<a class="anchor" href="#troubleshooting" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Symptom</th><th>Cause and fix</th></tr></thead>
+<tbody>
+<tr><td>Exit 3, "another TAM model run is active"</td><td>The lock <code>~/osa_data/.osa_tam.lock</code> is held. The 20:30 run may still be going at 03:00 with a long watch list; check <code>ps</code> before removing a stale lock.</td></tr>
+<tr><td>Run takes hours</td><td>Too many tickers for the 2 s spacing. Lower <code>--max-expirations</code>, or split watch lists.</td></tr>
+<tr><td>Many tickers fail with retry lines</td><td>The market data source is rate limiting. Raise <code>--request-delay</code> to 3-4.</td></tr>
+<tr><td>Swing trade pool source <code>seed</code></td><td>No saved screener table in the last 96 hours (SIP not running), no subscription token and the Nasdaq screener unreachable. The seed list still gives a top 10.</td></tr>
+<tr><td>A plan never moves during the day</td><td>No hourly bars came back: the follow run logs "no hourly bars this run"; the next run catches up from the plan's last check.</td></tr>
+<tr><td>Options columns "Unavailable"</td><td>No option chains (no listed options, or the download failed). The action stays the technical one.</td></tr>
+<tr><td>Short interest blank</td><td>The data source has no short data for that ticker; the short squeeze part scores 5 of 10.</td></tr>
+<tr><td>Confidence Low on everything</td><td>Too little history for past runs: a young listing, or a short <code>--period</code>.</td></tr>
+<tr><td>Watch list missing from the reports</td><td>A <code># PROC:NO</code> line, a file not ending in <code>.txt</code>, or it is in an <code>archive</code> folder.</td></tr>
+</tbody>
+</table>
+
+<h2 id="all-start-up-options">All start-up options of the detailed report<a class="anchor" href="#all-start-up-options" aria-label="Link to this section">#</a></h2>
+<p><code>osa_tam_analyzer.py --help</code> prints the same list. Options after <code>--</code> on
+<code>osa_tam_watchlists.sh</code> pass through to the analyzer.</p>
+<h4>Arguments</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>tickers</code></td><td>Ticker symbols, for example AAPL MSFT NVDA</td></tr></tbody></table><h4>General</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>-f, --tickers-file TICKERS_FILE</code></td><td>File with ticker symbols (one or more per line, # starts a comment)</td></tr><tr><td><code>--data-dir DATA_DIR</code></td><td>Data directory (default: $OSA_DATA or ~/osa_data)</td></tr><tr><td><code>--interval INTERVAL</code></td><td>Bar size: 1d, 1wk, 1h, 30m, 15m, 5m (default: 1d)</td></tr><tr><td><code>--period PERIOD</code></td><td>History to download (default: 5y daily, 60d intraday)</td></tr><tr><td><code>--version</code></td><td>show program&#x27;s version number and exit</td></tr></tbody></table><h4>Trend detection</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>--adx-threshold ADX_THRESHOLD</code></td><td>ADX below this is sideways (default: 20)</td></tr><tr><td><code>--score-threshold SCORE_THRESHOLD</code></td><td>Indicator votes needed for bullish or bearish (default: 3)</td></tr><tr><td><code>--confirm-bars CONFIRM_BARS</code></td><td>Bars a new trend must hold before it is confirmed (default: 3)</td></tr><tr><td><code>--fresh-bars FRESH_BARS</code></td><td>A trend this young is new: BUY / SHORT SELL (default: 5)</td></tr><tr><td><code>--horizon HORIZON</code></td><td>Bars ahead for the chance-of-continuing figure (default: 5)</td></tr><tr><td><code>--plot-bars PLOT_BARS</code></td><td>Most recent bars drawn on the chart (default: 300)</td></tr></tbody></table><h4>Options, catalysts and squeeze checks</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>--option-days OPTION_DAYS</code></td><td>Use option expirations within this many days (default: 45)</td></tr><tr><td><code>--max-expirations MAX_EXPIRATIONS</code></td><td>Most option expirations to download (default: 6)</td></tr><tr><td><code>--unusual-volume UNUSUAL_VOLUME</code></td><td>Minimum contract volume counted as unusual (default: 500)</td></tr><tr><td><code>--bullish-pc BULLISH_PC</code></td><td>Put/call volume ratio at or below this is bullish (default: 0.7)</td></tr><tr><td><code>--bearish-pc BEARISH_PC</code></td><td>Put/call volume ratio at or above this is bearish (default: 1)</td></tr><tr><td><code>--near-days NEAR_DAYS</code></td><td>Options expiring within this many days are short dated (default: 14)</td></tr><tr><td><code>--rate RATE</code></td><td>Risk free rate for option gamma (default: 0.04)</td></tr><tr><td><code>--news-days NEWS_DAYS</code></td><td>Days of news to use (default: 7)</td></tr><tr><td><code>--analyst-days ANALYST_DAYS</code></td><td>Days of analyst rating changes to use (default: 30)</td></tr></tbody></table><h4>Production</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>--retries RETRIES</code></td><td>Retries per download (default: 3)</td></tr><tr><td><code>--retry-wait RETRY_WAIT</code></td><td>Seconds before the first retry, doubled each time (default: 2)</td></tr><tr><td><code>--request-delay SECONDS</code></td><td>Seconds to wait between data downloads (price history, option chains, news, analyst actions, earnings calendar, short interest) (default: 2)</td></tr><tr><td><code>--pause PAUSE</code></td><td>Extra seconds between tickers (default: 0)</td></tr><tr><td><code>--keep-runs KEEP_RUNS</code></td><td>Runs of files kept per ticker; older ones are deleted (default: 10)</td></tr><tr><td><code>--replace-summary</code></td><td>Summary lists only the tickers of this run (default: merge with earlier runs)</td></tr><tr><td><code>--no-charts</code></td><td>Skip the PNG charts</td></tr><tr><td><code>--log-level LOG_LEVEL</code></td><td>Console log level; the log files always get DEBUG (default: INFO) <span class="badge">DEBUG, INFO, WARNING, ERROR</span></td></tr><tr><td><code>--site-url SITE_URL</code></td><td>Public site URL printed at the end (default: https://ocacore.com/stocks/tam)</td></tr></tbody></table>
+<p>Exit codes: 0 done, 2 some tickers failed, 1 every ticker failed, 3 another run active, 64 bad options.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="sip_trader.html">&larr; SIP trader</a><a class="next" href="fam.html">FAM model &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

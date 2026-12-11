@@ -1,0 +1,13 @@
+{
+ "day": "@TODAY@",
+ "at": "@TODAY@T10:15:03",
+ "stamp": "@STAMP@_101500",
+ "phase": "regular",
+ "counts": {"gainer": {"listed": 3, "analyzed-not-listed": 2, "screened-not-analyzed": 0, "missed": 5}, "loser": {"listed": 0, "analyzed-not-listed": 1, "screened-not-analyzed": 4, "missed": 5}},
+ "missing_top10": ["AAAA", "BBBB"],
+ "miss_runs": {"AAAA": 3, "BBBB": 1},
+ "warn": ["AAAA"],
+ "requests": 2,
+ "errors": ["FetchError: HTTP 429 Too Many Requests"],
+ "feed": {"written": ["CCCC", "DDDD"], "removed": [], "kept": [], "skipped": {}}
+}

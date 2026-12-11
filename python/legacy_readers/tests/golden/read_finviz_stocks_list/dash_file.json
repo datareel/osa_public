@@ -1,0 +1,10 @@
+{
+ "args": [
+  "-"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file -\nERROR - Cannot open file -\n"
+}

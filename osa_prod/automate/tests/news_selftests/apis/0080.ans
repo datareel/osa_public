@@ -1,0 +1,1 @@
+{"available":"","settings":{"enabled":true,"poll_sec":20,"slow_poll_sec":900,"rate_per_min":10,"batch_size":1,"max_symbols":50,"timeout_sec":20,"lookback_hours":72,"sip_direct":false,"max_requests_per_day":0,"backoff_max_sec":20,"alert_after_failures":2},"kind":"market_wide","title":"Nasdaq Trader trading halts","implemented":true}

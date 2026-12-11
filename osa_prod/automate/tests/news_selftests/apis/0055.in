@@ -1,0 +1,1 @@
+{"api": "sec", "symbols": [], "since": 0, "data": "@T49d@", "settings": {"user_agent": "Test Operator ops@example.com"}, "responses": [{"match": "company_tickers.json", "body_file": "@FX@/sec_tickers.json"}, {"match": "browse-edgar", "body_file": "@FX@/sec_current.atom"}], "fake_now": 1793390400.0}

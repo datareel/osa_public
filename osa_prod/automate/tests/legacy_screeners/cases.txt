@@ -1,0 +1,38 @@
+# name|program|argument|argument|... (one argument per field) (run in a fresh copy of inputs/; the program is cpp/bin/<program>, or the Python twin
+# <OSA_LEGACY_PY_DIR>/<program>.py; stdout, stderr and the exit code are compared, a "generated" time is masked)
+# --- read_finviz_stocks_list: the screener call forms (top10_screener.sh, highrisk_screener.sh)
+f_top10_example|read_finviz_stocks_list|--top10|finviz_stocks_list_example.csv
+f_top10_finvizfinance|read_finviz_stocks_list|--top10|finvizfinance_overview.csv
+f_top10_elite|read_finviz_stocks_list|--top10|elite_export_overview.csv
+f_top10_ties|read_finviz_stocks_list|--top10|ties_overview.csv
+f_top10_html_ties|read_finviz_stocks_list|--top10|--html|--html_title=OSA|--quote_link|--html_date= -- 11/23/2026 04:05 PM|ties_overview.csv
+f_top10_html_example|read_finviz_stocks_list|--top10|--html|--html_title=OSA|--quote_link|--html_date= -- 11/23/2026 04:05 PM|finviz_stocks_list_example.csv
+f_highrisk_csv_ties|read_finviz_stocks_list|--top10|--sortby=change|--lower_price=10|--upper_volume=5M|ties_overview.csv
+f_highrisk_csv_example|read_finviz_stocks_list|--top10|--sortby=change|--lower_price=10|--upper_volume=5M|finvizfinance_stocks_list_example.csv
+f_highrisk_html_ties|read_finviz_stocks_list|--top10|--lower_price=10|--upper_volume=5M|--html|--html_title=OSA High Risk|--quote_link|--html_date= -- 11/23/2026 04:05 PM|ties_overview.csv
+# --- read_finviz_stocks_list: other flags
+f_csv_columns|read_finviz_stocks_list|--csv|--columns=price,change,volume|ties_overview.csv
+f_join|read_finviz_stocks_list|--csv|--columns=company,rsi,short_float|elite_export_overview.csv|finvizelite_technical.csv|finvizfinance_ownership.csv
+f_list_columns|read_finviz_stocks_list|--list_columns|finvizfinance_technical.csv
+f_top_by_rsi|read_finviz_stocks_list|--top=1|--top_by=rsi|--columns=rsi|finvizfinance_technical.csv
+f_min_max|read_finviz_stocks_list|--min=price:10|--max=change:5%|--sortby=volume|ties_overview.csv
+f_change|read_finviz_stocks_list|--change=5|finviz_stocks_list_example.csv
+f_err_sort|read_finviz_stocks_list|--sortby=rsi|elite_export_overview.csv
+f_err_table|read_finviz_stocks_list|--table=bogus|elite_export_overview.csv
+f_missing_file|read_finviz_stocks_list|--top10|no_such_file.csv
+f_version|read_finviz_stocks_list|--version
+# --- read_sar_macd_data: the daily report call form and the sorts
+s_report_html|read_sar_macd_data|--html|--html_title=SAR and MACD Descending All Buy to All Sell Signals|--html_date= -- 11/23/2026 04:05 PM|--quote_link|--sortby=buy|sar_macd_combined_report.txt
+s_report_text|read_sar_macd_data|--sortby=buy|sar_macd_combined_report.txt
+s_report_sell|read_sar_macd_data|--sortby=sell|sar_macd_combined_report.txt
+s_trend_dir|read_sar_macd_data|sar_trend
+s_trend_html|read_sar_macd_data|--html|--quote_link|sar_trend
+s_missing|read_sar_macd_data|no_such_file.txt
+s_version|read_sar_macd_data|--version
+# --- read_trend_forecast
+t_daily|read_trend_forecast|trend_daily
+t_daily_csv_all|read_trend_forecast|--csv|--all|trend_daily
+t_edge_sort|read_trend_forecast|--sortby=Close|--top=3|trend_edge
+t_daily_edge_all|read_trend_forecast|--all|trend_daily|trend_edge
+t_html_outdir|read_trend_forecast|--html|--outdir=out|trend_daily
+t_no_folder|read_trend_forecast|no_such_folder

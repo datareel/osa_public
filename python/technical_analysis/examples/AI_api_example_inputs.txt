@@ -1,0 +1,35 @@
+Strings used in file names to identify the AI API used to create example code:
+
+OpenAI = _oai_
+Anthropic Claude Code = _cc_
+Gemini = _gem_
+Deepseek = _ds_
+
+For example:
+An unmodified Claude Code script would be named: plot_50_and_200_sma_cc_example.py
+An unmodifed Gemini script would be named: plot_50_and_200_sma_gem_example.py
+
+Strings used to generate AI code:
+--------------------------------
+free stock data downloads similar to yahoo finance
+yfinance python script sma 50 and 200 detect bearish trend
+yfinance python script sma 50 and 200 detect bearish trend write values to csv file and plot graph
+yfinance python script sar detect bearish trend write values to csv file and plot graph
+yfinance python script ema 9 and 20 detect bearish trend write values to csv file and plot graph
+yfinance python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend output data to csv file and plot output
+
+yfinance python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend output data to csv file and plot output with time and date stamps SAR in green and red VWAP in yellow SMA 200 in black SMA 50 in blue EMA 9 in gray and EMA 20 light purple
+
+yfinance python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend project how long tread is likely to continue stating hold  sell buy or short sell with future price targets to buy on down trade sell on uptrend output data to csv file and plot output with time and date stamps SAR in green and red VWAP in yellow SMA 200 in black SMA 50 in blue EMA 9 in gray and EMA 20 light purple
+
+alphavantage apikey python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend project how long tread is likely to continue stating hold sell buy or short sell with future price targets to buy on down trade sell on uptrend output data to csv file and plot output with time and date stamps SAR in green and red VWAP in yellow SMA 200 in black SMA 50 in blue EMA 9 in gray and EMA 20 light purple 
+
+yfinance python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend confirm with options call and put volume identify potential gamma squeeze add recent new catylist confirm with short interest identify short squeeze and project how long tread is likely to continue stating hold  sell buy or short sell with future price targets to buy on down trade sell on uptrend output data to csv file and plot output with time and date stamps SAR in green and red VWAP in yellow SMA 200 in black SMA 50 in blue EMA 9 in gray and EMA 20 light purple
+
+Alpaca Markets python script ADX SAR MACD SMA 50 SMA 200 VWAP RSI EMA 9 EMA 20 detect sideways trading or bullish trend or bearish trend confirm with options call and put volume identify potential gamma squeeze add recent new catylist confirm with short interest identify short squeeze and project how long tread is likely to continue stating hold  sell buy or short sell with future price targets to buy on down trade sell on uptrend output data to csv file and plot output with time and date stamps SAR in green and red VWAP in yellow SMA 200 in black SMA 50 in blue EMA 9 in gray and EMA 20 light purple 
+
+
+
+
+
+

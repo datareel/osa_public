@@ -1,0 +1,1208 @@
+true
+{"id":"f9d34064322ce360","symbols":["XRX"],"time":"2026-10-30T16:28:56Z","title":"Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap","summary":"","url":"https://example.com/xrx-debt","publisher":"Pitchbook","publishers":["Pitchbook"],"api":"finviz","apis":["finviz"],"kind":"news","tags":["Earnings","Guidance","Capital"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"bad words","rating_conf":0.3}
+{"id":"73aedaf339ab17e9","symbols":["XRX"],"time":"2026-10-30T14:24:00Z","title":"Xandar Imaging stock plunges 40.3% despite an earnings beat","summary":"","url":"https://example.com/xrx-plunge","publisher":"Zacks","publishers":["Zacks"],"api":"finviz","apis":["finviz"],"kind":"news","tags":["Earnings"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"id":"8d53d3a15c4c9063","symbols":["ZTPH"],"time":"2026-10-29T20:05:00Z","title":"Zeta Pharma announces FDA approval","summary":"","url":"https://example.com/zeta","publisher":"Business Wire","publishers":["Business Wire"],"api":"finviz","apis":["finviz"],"kind":"press_release","tags":["Regulatory"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+null
+null
+null
+null
+null
+{"id":"f9d34064322ce360","symbols":["XRX"],"time":"2026-10-30T16:28:56Z","title":"Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap","summary":"","url":"https://example.com/xrx-debt","publisher":"Pitchbook","publishers":["Pitchbook"],"api":"finviz","apis":["finviz"],"kind":"news","tags":["Earnings","Guidance","Capital"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"bad words","rating_conf":0.3}
+{"id":"73aedaf339ab17e9","symbols":["XRX"],"time":"2026-10-30T14:24:00Z","title":"Xandar Imaging stock plunges 40.3% despite an earnings beat","summary":"","url":"https://example.com/xrx-plunge","publisher":"Zacks","publishers":["Zacks"],"api":"finviz","apis":["finviz"],"kind":"news","tags":["Earnings"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+null
+null
+{"id":"1106b6cbd58c55f3","symbols":["XRX"],"time":"2026-10-30T12:01:00Z","title":"Globex Securities Downgrades Xandar Imaging to Underweight, Lowers Price Target to $3","summary":"Analyst action.","url":"https://example.com/bz1","publisher":"Benzinga","publishers":["Benzinga"],"api":"benzinga","apis":["benzinga"],"kind":"analyst","tags":["Guidance","Analyst"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"downgrade","rating_conf":0.6}
+{"id":"a27b4e4f9755cd96","symbols":["BOOM"],"time":"2026-10-30T11:00:00Z","title":"Boom Holdings Prices $20 Million Registered Direct Offering","summary":"","url":"https://example.com/bz2","publisher":"Benzinga","publishers":["Benzinga"],"api":"benzinga","apis":["benzinga"],"kind":"press_release","tags":["Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"id":"f9d34064322ce360","symbols":["XRX"],"time":"2026-10-30T16:28:56Z","title":"Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap","summary":"Bonds fell.","url":"https://example.com/al1","publisher":"Benzinga","publishers":["Benzinga"],"api":"alpaca","apis":["alpaca"],"kind":"news","tags":["Earnings","Guidance","Capital"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"bad words","rating_conf":0.3}
+{"id":"00214346c85a6394","symbols":["XRX"],"time":"2026-10-30T14:24:00Z","title":"Xandar Imaging shares slide after results","summary":"Shares fell.","url":"https://example.com/fh1","publisher":"Reuters","publishers":["Reuters"],"api":"finnhub","apis":["finnhub"],"kind":"news","tags":["Earnings"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"8756c7a88575438c","symbols":["XRX"],"time":"2026-10-30T12:30:00Z","title":"Xandar Imaging to be acquired by Globex for $9 per share in cash","summary":"Deal.","url":"https://example.com/av1","publisher":"Benzinga","publishers":["Benzinga"],"api":"alphavantage","apis":["alphavantage"],"kind":"news","tags":["M&A"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+{"id":"c5ecbe1bd1acc6bf","symbols":["BOOM"],"time":"2026-10-30T12:00:00Z","title":"Boom Holdings wins contract","summary":"Contract.","url":"https://example.com/mx1","publisher":"globenewswire.com","publishers":["globenewswire.com"],"api":"marketaux","apis":["marketaux"],"kind":"news","tags":["Product"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"contract / launch","rating_conf":0.4}
+{"id":"218ba8466dd3c33b","symbols":["XRX"],"time":"2026-10-30T15:00:00Z","title":"Xandar Imaging stock plunges 40% on outlook cut","summary":"Shares fell.","url":"https://example.com/ms1","publisher":"Investing.com","publishers":["Investing.com"],"api":"massive","apis":["massive"],"kind":"news","tags":["Guidance"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"id":"6accbfebfc469b74","symbols":["XRX"],"time":"2026-10-30T12:01:00Z","title":"Globex Securities Downgrades Xandar Imaging to Underweight","summary":"Analyst.","url":"https://example.com/benzinga/123","publisher":"Benzinga","publishers":["Benzinga"],"api":"massive","apis":["massive"],"kind":"analyst","tags":["Analyst"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"downgrade","rating_conf":0.6}
+{"id":"d75e8453cc26ee5e","symbols":["XRX"],"time":"2026-10-30T17:00:00Z","title":"Xandar Imaging Shareholder Urges Strategic Review","summary":"","url":"https://www.nasdaq.com/articles/xandar-shareholder-urges-review","publisher":"RTTNews","publishers":["RTTNews"],"api":"nasdaq","apis":["nasdaq"],"kind":"news","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"217f615a0f942ef2","symbols":["XRX"],"time":"2026-10-27T04:00:00Z","title":"Older Xandar Imaging story","summary":"","url":"https://example.com/nasdaq/older","publisher":"Zacks","publishers":["Zacks"],"api":"nasdaq","apis":["nasdaq"],"kind":"news","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"fe8742cc7144acd2","symbols":["XRX"],"time":"2026-10-30T11:01:12Z","title":"8-K Xandar Imaging Corp: results of operations","summary":"Filed: 2026-10-30 AccNo: 0001-26 Size: 1 MB Item 2.02: Results of Operations Item 9.01: Exhibits","url":"https://www.sec.gov/Archives/edgar/data/9770450/x-index.htm","publisher":"SEC EDGAR","publishers":["SEC EDGAR"],"api":"sec","apis":["sec"],"kind":"filing","tags":["Earnings"],"fetched":"2026-10-30T20:00:00Z","extra":{"form":"8-K","role":"Filer"},"rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"518159235e43b5c2","symbols":["BOOM"],"time":"2026-10-30T21:30:00Z","title":"424B5 Boom Holdings Inc","summary":"Filed: 2026-10-30","url":"https://www.sec.gov/b","publisher":"SEC EDGAR","publishers":["SEC EDGAR"],"api":"sec","apis":["sec"],"kind":"filing","tags":["Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","extra":{"form":"424B5","role":"Filer"},"rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"id":"fe8742cc7144acd2","symbols":["XRX"],"time":"2026-10-30T11:01:12Z","title":"8-K Xandar Imaging Corp: results of operations","summary":"","url":"https://www.sec.gov/Archives/edgar/data/9770450/000977045026000101/xrx-8k.htm","publisher":"SEC EDGAR","publishers":["SEC EDGAR"],"api":"sec_filings","apis":["sec_filings"],"kind":"filing","tags":["Earnings"],"fetched":"2026-10-30T20:00:00Z","extra":{"form":"8-K"},"rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"3689f7eb5a1a5085","symbols":["BOOM"],"time":"2026-10-30T12:00:00Z","title":"Boom Holdings Announces Pricing of $20 Million Registered Direct Offering","summary":"NEW YORK, Oct. 30, 2026 /PRNewswire/ -- Boom Holdings (NASDAQ: BOOM) today announced ...","url":"https://example.com/prnewswire/boom","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"id":"711d568d1a0a0bb8","symbols":["ALP","BETA","GAMMA"],"time":"2026-10-30T13:00:00Z","title":"Two listed companies merge","summary":"Alpha Corp (NYSE: ALP) and Beta Inc. (Nasdaq: BETA) agree to merge; OTCQB: GAMMA also.","url":"https://example.com/prnewswire/merge","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"id":"e43a36e6bfb44455","symbols":["QRTO"],"time":"2026-10-30T23:50:00Z","title":"QRTO trading halted (T1 news pending)","summary":"Quorto Eco Systems (NASDAQ)","url":"https://www.nasdaqtrader.com/trader.aspx?id=TradeHalts","publisher":"Nasdaq Trader","publishers":["Nasdaq Trader"],"api":"nasdaq_halts","apis":["nasdaq_halts"],"kind":"halt","tags":["Halt"],"fetched":"2026-10-30T20:00:00Z","extra":{"reason":"T1","resumed":""},"rating":"up_little","rating_rule":"halt T1: direction unknown","rating_conf":0.2}
+{"id":"73d7b13b02c8f7b5","symbols":["ZTPH"],"time":"2026-10-30T14:15:02Z","title":"ZTPH trading halted (LUDP volatility pause (LULD)), resumed 10/30/2026 10:20:02 ET","summary":"Zeta Pharma (NASDAQ)","url":"https://www.nasdaqtrader.com/trader.aspx?id=TradeHalts","publisher":"Nasdaq Trader","publishers":["Nasdaq Trader"],"api":"nasdaq_halts","apis":["nasdaq_halts"],"kind":"halt","tags":["Halt"],"fetched":"2026-10-30T20:00:00Z","extra":{"reason":"LUDP","resumed":"10/30/2026 10:20:02"},"rating":"up_little","rating_rule":"halt LUDP: direction unknown","rating_conf":0.2}
+{"id":"42951e3fd981adcb","symbols":["QZSI"],"time":"2026-10-30T14:00:00Z","title":"Quasarion (QZSI) shares jump on new sequencer","summary":"","url":"https://example.com/google/abc","publisher":"Investing.com","publishers":["Investing.com"],"api":"google","apis":["google"],"kind":"news","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"good words","rating_conf":0.2}
+{"id":"b9dfa0dddf668281","symbols":["BOOM","BRK.B"],"time":"2026-10-30T13:31:02Z","title":"Boom Holdings soars 45% on buyout talk","summary":"Shares > up","url":"u","publisher":"Benzinga","publishers":["Benzinga"],"api":"alpaca_stream","apis":["alpaca_stream"],"kind":"news","tags":["M&A"],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+null
+"stock e"
+"Stock: É"
+true
+"stock: é"
+"STOCK: É"
+{"id":"99077d357777b619","symbols":["BOOM","C"],"time":"2026-10-30T13:31:02Z","title":"İ(NASDAQ: XRX)record, é: Reuters. weakshort squeeze. lawsuit:","summary":"Rosen Law —Kbeats","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Legal","Short squeeze","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"i nasdaq xrx record reuters weakshort squeeze lawsuit"
+"İ(Nasdaq: Xrx)Record, &Eacute: Reuters. Weakshort Squeeze. Lawsuit: "
+false
+"i̇(nasdaq: xrx)record, &eacute: reuters. weakshort squeeze. lawsuit: "
+"İ(NASDAQ: XRX)RECORD, &EACUTE: REUTERS. WEAKSHORT SQUEEZE. LAWSUIT: "
+{"id":"4c4bc1ebdd8d56e9","symbols":["XRX"],"time":"2026-10-25T21:27:00Z","title":"investors who lost, NYSE: ABCjumps. recordS-3. investors who lost ’: CEO: 424B5. ſ phase 3multi-billion order","summary":"contract with the U.S. Army","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Product","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"investors who lost nyse abcjumps records 3 investors who lost ceo 424b5 phase 3multi billion order"
+"Investors Who Lost, Nyse: Abcjumps. Records-3. Investors Who Lost &#8217;: Ceo: 424B5. S Phase 3Multi-Billion Order "
+false
+"investors who lost, nyse: abcjumps. records-3. investors who lost &#8217;: ceo: 424b5. ſ phase 3multi-billion order "
+"INVESTORS WHO LOST, NYSE: ABCJUMPS. RECORDS-3. INVESTORS WHO LOST &#8217;: CEO: 424B5. S PHASE 3MULTI-BILLION ORDER "
+{"id":"1f299bb32b9dfeb2","symbols":["C","BRK.B"],"time":"2026-10-30T13:31:02Z","title":"ß. : Fast Track_45%_IND: &","summary":"deficiencyİ -: growth guidance: upgrade. İ: : é_45%, FDA é_halt_ - . Reuters: K. ı resigns, guidance. deficiency424B5upgradeoffering, CEO_shares Fast Track, CRLſbuyout,","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Guidance","Analyst","M&A","Regulatory","Capital","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+"fast track 45 ind"
+"Ss.  : Fast Track_45%_Ind: &Amp;"
+false
+"ß.  : fast track_45%_ind: &amp;"
+"SS.  : FAST TRACK_45%_IND: &AMP;"
+{"id":"412eedee4dd2b24d","symbols":["BOOM","C"],"time":"2026-10-30T04:00:00Z","title":"lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3","summary":"stock_offering: jumps, ı plunges: é_K. approval_K","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Regulatory","Legal","Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"lawsuit tender offer for all fast track reverse split q3 s 3"
+"Lawsuit: Tender Offer For All, Fast Track Σreverse Split Q3. S-3 "
+false
+"lawsuit: tender offer for all, fast track σreverse split q3. s-3 "
+"LAWSUIT: TENDER OFFER FOR ALL, FAST TRACK ΣREVERSE SPLIT Q3. S-3 "
+{"id":"09af247fc83a6e42","symbols":["XRX"],"time":"2026-10-30T17:31:00Z","title":"beats, Nasdaq İapproves: IND. topline_ : :","summary":"CRL FDA clears, Reuters raises: FDA_weak. estimates, deficiencyloss IND_🚀, Reutersmulti-billion orderİı, soars İ_record, loss up 300%: İ, soars K_raisesNYSE: ABC: down 35% go private topline. Rosen LawIND: go private, soars_topline FDA clears resignsdeficiencyupgrade Q3: record_plunges:","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","Analyst","Regulatory","Product","Management"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"beats nasdaq b i approves ind topline b"
+"Beats, Nasdaq <B>İapproves: Ind. Topline_\n: </B>: "
+false
+"beats, nasdaq <b>i̇approves: ind. topline_\n: </b>: "
+"BEATS, NASDAQ <B>İAPPROVES: IND. TOPLINE_\n: </B>: "
+{"id":"c4bfe3b6c0d9b59e","symbols":["ZTPH","XRX"],"time":"2026-10-30T04:00:00Z","title":"plunges soars: 45% per share in cash, _stock:","summary":"stock: — S-3:","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"plunges b soars 45 per share in cash b stock"
+"Plunges</B> Soars: 45% Per Share In Cash, <B>_Stock: "
+true
+"plunges</b> soars: 45% per share in cash, <b>_stock: "
+"PLUNGES</B> SOARS: 45% PER SHARE IN CASH, <B>_STOCK: "
+{"id":"bc6bbc7ebe45131c","symbols":["BOOM","XRX","ZTPH"],"time":"2026-10-30T13:31:00Z","title":"CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é","summary":"İ. 45%: sharesıcontract with the U.S. Army: CRLrecordİ. -: weak_contract with the U.S. Army &: reverse split: Rosen Law - guidance. price target, FDA clears. contract with the U.S. Army jumps ’: go private_raises. NYSE: ABC_price target Q3","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","Analyst","Regulatory","Legal","Capital","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"crl fda approval fda lawsuit topline raises s 3 nasdaqind"
+"Crl Fda. Approval, Fda_É Lawsuit, Topline. Raises: S-3. Nasdaqind: É"
+false
+"crl fda. approval, fda_é lawsuit, topline. raises: s-3. nasdaqind: é"
+"CRL FDA. APPROVAL, FDA_É LAWSUIT, TOPLINE. RAISES: S-3. NASDAQIND: É"
+{"id":"716a7deb41f9a551","symbols":["BRK.B","XRX"],"time":"5138-11-16T09:46:40Z","title":"eps. Σ: plunges,","summary":"’, short squeezeFDA clearsReuters. éé S-3, ß: CEO. 424B5 approval phase 3: İshares,","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Earnings","Regulatory","Management","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"short squeeze","rating_conf":0.5}
+"eps plunges"
+"Eps. Σ: Plunges, "
+false
+"eps. σ: plunges, "
+"EPS. Σ: PLUNGES, "
+{"id":"1e9aee41e1077dc1","symbols":["C","XRX"],"time":"2026-03-08T07:30:00Z","title":"é: reverse split","summary":"S-3. é. growth.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+"reverse split"
+"&Eacute: Reverse Split "
+true
+"&eacute: reverse split "
+"&EACUTE: REVERSE SPLIT "
+null
+"plunges approvalshort squeeze nasdaq e lossgo private"
+"Iplunges, Approvalshort Squeeze. Nasdaq. I, É: Lossgo Private&#8217; "
+false
+"ıplunges, approvalshort squeeze. nasdaq. ı, é: lossgo private&#8217; "
+"IPLUNGES, APPROVALSHORT SQUEEZE. NASDAQ. I, É: LOSSGO PRIVATE&#8217; "
+null
+"reverse split topline shares plunges"
+"Reverse Split. Topline\n, —: \n&Amp;: Shares: Plunges. "
+true
+"reverse split. topline\n, —: \n&amp;: shares: plunges. "
+"REVERSE SPLIT. TOPLINE\n, —: \n&AMP;: SHARES: PLUNGES. "
+null
+"stock per share in cash halt"
+"Stock &Eacute, Ss, Per Share In Cash Halt  : \t "
+true
+"stock &eacute, ß, per share in cash halt  : \t "
+"STOCK &EACUTE, SS, PER SHARE IN CASH HALT  : \t "
+{"id":"a5d0691711467e55","symbols":["BRK.B"],"time":"2026-11-01T06:30:00Z","title":"é:","summary":"tender offer for all é_’ 🚀, stock, ıplungesoffering_beats. -_—. : CRL— . offering. halt: recordß buyout: _deficiency. Nasdaq: 45%Σ - 45% : (NASDAQ: XRX)resigns (NASDAQ: XRX)_price target CRL weak, go private, soars. plunges, 🚀:","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Analyst","M&A","Capital","Management","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+""
+"É: "
+true
+"é: "
+"É: "
+{"id":"fe4193bb7e8157ba","symbols":["C"],"time":"2026-11-01T06:30:00Z","title":"jumps_é_","summary":"go private_stock haltΣΣCRL_Rosen LawFast Track_","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"jumps e"
+"Jumps_É_"
+true
+"jumps_é_"
+"JUMPS_É_"
+{"id":"b335016b49358de3","symbols":["BOOM","C","ZTPH"],"time":"2026-10-18T00:35:00Z","title":"short squeeze soars growth Nasdaq’: price target: jumps, 45%, ı","summary":"(NASDAQ: XRX) beats: tender offer for all: phase 3: -lawsuit. FDA clears. estimates: CEO. contract with the U.S. Army Rosen Law, beats_plunges record deficiency, resigns plungesjumps: down 35% - , up 300% down 35% upgrade_go private Σ 🚀Q3, jumps. multi-billion orderprice target","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Analyst","Regulatory","Legal","Product","Management","Short squeeze"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"short squeeze soars growth nasdaq price target jumps 45"
+"Short Squeeze Soars Growth Nasdaq&#8217;: Price Target: Jumps, 45%, I "
+false
+"short squeeze soars growth nasdaq&#8217;: price target: jumps, 45%, ı "
+"SHORT SQUEEZE SOARS GROWTH NASDAQ&#8217;: PRICE TARGET: JUMPS, 45%, I "
+null
+"resigns s 3 resigns loss tender offer for all nasdaq xrx deficiency jumps 424b5 topline soars to buy"
+"Resigns S-3_Resigns: Loss_Tender Offer For All (Nasdaq: Xrx). Deficiency. Jumps: 424B5_Topline: Soars_To Buy. "
+false
+"resigns s-3_resigns: loss_tender offer for all (nasdaq: xrx). deficiency. jumps: 424b5_topline: soars_to buy. "
+"RESIGNS S-3_RESIGNS: LOSS_TENDER OFFER FOR ALL (NASDAQ: XRX). DEFICIENCY. JUMPS: 424B5_TOPLINE: SOARS_TO BUY. "
+{"id":"b2b44835489d1367","symbols":["BOOM","C"],"time":"2026-10-30T13:31:00Z","title":"FDA:","summary":"’","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Regulatory"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+"fda"
+"Fda: "
+false
+"fda: "
+"FDA: "
+null
+"b to buy contract with the u s army reuters price target b"
+"</B>, To Buy: Contract With The U.S. Army, Reuters Price Target <B> "
+false
+"</b>, to buy: contract with the u.s. army, reuters price target <b> "
+"</B>, TO BUY: CONTRACT WITH THE U.S. ARMY, REUTERS PRICE TARGET <B> "
+{"id":"9264ca2b0b5e9ceb","symbols":["ZTPH","XRX"],"time":"2026-11-01T05:30:00Z","title":"contract with the U.S. Army offering up 300%_ : 424B5. Rosen Law, K: jumps: _ß.","summary":"éRosen Lawsoars approvalFDA éplunges. İ. deficiency Rosen Law","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Regulatory","Capital","Product","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"contract with the u s army offering up 300 b 424b5 rosen law k jumps"
+"Contract With The U.S. Army &Nbsp; Offering Up 300%_<B>: 424B5. Rosen Law, K: Jumps: \n_Ss. "
+false
+"contract with the u.s. army &nbsp; offering up 300%_<b>: 424b5. rosen law, k: jumps: \n_ß. "
+"CONTRACT WITH THE U.S. ARMY &NBSP; OFFERING UP 300%_<B>: 424B5. ROSEN LAW, K: JUMPS: \n_SS. "
+{"id":"ff9b15a35850ac52","symbols":["XRX","BOOM","BRK.B"],"time":"2026-10-30T13:31:00Z","title":"é - İ, 424B5Nasdaqé record, CRL:","summary":"é: phase 3: shares: approval, eps, éß weak - tender offer for all, go private, phase 3: &_& upgrade_short squeeze: stock FDA: Σ, (NASDAQ: XRX) ı. — multi-billion order","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Earnings","Analyst","Regulatory","Product","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"e"
+"É -  İ, \n  424B5Nasdaqé Record, Crl: "
+false
+"é -  i̇, \n  424b5nasdaqé record, crl: "
+"É -  İ, \n  424B5NASDAQÉ RECORD, CRL: "
+{"id":"15f750f88c0492d5","symbols":["BOOM"],"time":"2026-10-30T13:31:00Z","title":", 424B5","summary":"CRL_up 300%_ topline_— eps: Khalt_","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+"424b5"
+"\n,   &Nbsp; 424B5 "
+false
+"\n,   &nbsp; 424b5 "
+"\n,   &NBSP; 424B5 "
+{"id":"03352853bf916688","symbols":["BOOM"],"time":"2026-10-30T16:05:00Z","title":"S-3é growth estimates: investors who lost approves. upgrade ’estimates. up 300%stock deficiency_","summary":"(NASDAQ: XRX). lawsuit_weak : ß. loss. IND. topline. S-3_eps. deficiency, soarsshort squeeze. S-3-:","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Analyst","Legal","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"s 3 growth estimates investors who lost approves upgrade estimates up 300 stock deficiency"
+"S-3É Growth Estimates: Investors Who Lost Approves. Upgrade &#8217;Estimates. Up 300%Stock Deficiency_"
+false
+"s-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"
+"S-3É GROWTH ESTIMATES: INVESTORS WHO LOST APPROVES. UPGRADE &#8217;ESTIMATES. UP 300%STOCK DEFICIENCY_"
+{"id":"7fee2178fd704193","symbols":["C"],"time":"2026-10-30T13:31:00Z","title":"contract with the U.S. Army: K, (NASDAQ: XRX)","summary":"Nasdaq_","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Product"],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+"contract with the u s army k nasdaq xrx"
+"Contract With The U.S. Army: K, (Nasdaq: Xrx) "
+false
+"contract with the u.s. army: k, (nasdaq: xrx) "
+"CONTRACT WITH THE U.S. ARMY: K, (NASDAQ: XRX) "
+{"id":"38e05e72618f0b46","symbols":["ZTPH"],"time":"2026-10-30T14:00:00Z","title":"price target, upgrade, phase 3Σ guidance: é ,","summary":"stock record: approves, upgrade CRL. NYSE: ABC, ſ: - . , multi-billion order, down 35%. Fast Track, —: İ soars NYSE: ABC, NYSE: ABC down 35%.","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Guidance","Analyst","Product","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"price target upgrade phase 3 guidance b"
+"Price Target, Upgrade, Phase 3Σ Guidance: &Eacute</B>, "
+false
+"price target, upgrade, phase 3σ guidance: &eacute</b>, "
+"PRICE TARGET, UPGRADE, PHASE 3Σ GUIDANCE: &EACUTE</B>, "
+null
+"beats short squeeze short squeeze crl plunges b to buy fda go private jumps"
+"Beats_Short Squeeze_Short Squeeze, Crl: Σ. Plunges_</B> To Buy. &Amp; Fda Go Private: Jumps, "
+false
+"beats_short squeeze_short squeeze, crl: σ. plunges_</b> to buy. &amp; fda go private: jumps, "
+"BEATS_SHORT SQUEEZE_SHORT SQUEEZE, CRL: Σ. PLUNGES_</B> TO BUY. &AMP; FDA GO PRIVATE: JUMPS, "
+{"id":"d0850c4aaf8139fe","symbols":["BRK.B"],"time":"2026-10-03T08:50:00Z","title":"lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track","summary":"🚀offering go privateup 300%_🚀shares. offering: 424B5 FDA clears eps ß. tender offer for all_","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Earnings","Regulatory","Legal","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"lawsuit plunges halt lawsuit estimates estimates fast track"
+"Lawsuit Plunges, Halt, Lawsuit: Estimates. Estimates Fast Track "
+false
+"lawsuit plunges, halt, lawsuit: estimates. estimates fast track "
+"LAWSUIT PLUNGES, HALT, LAWSUIT: ESTIMATES. ESTIMATES FAST TRACK "
+{"id":"7cec14eca4f5cf8e","symbols":["XRX"],"time":"2026-10-30T17:31:00Z","title":"424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak:","summary":"per share in cash. İ eps. deficiency: Reuters. ſ Fast Track: up 300% guidance_ - _é: loss. FDA: 424B5: price target","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Earnings","Guidance","Analyst","Regulatory","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"424b5 loss plunges nyse abc sharesupgrade weak"
+"424B5. Loss: 🚀. Plunges-, Nyse: Abc. Sharesupgrade, I. Weak: "
+false
+"424b5. loss: 🚀. plunges-, nyse: abc. sharesupgrade, ı. weak: "
+"424B5. LOSS: 🚀. PLUNGES-, NYSE: ABC. SHARESUPGRADE, I. WEAK: "
+null
+"upgrade per share in cash lawsuit nasdaq"
+"Upgrade_Per Share In Cash: Lawsuit, Nasdaq, "
+false
+"upgrade_per share in cash: lawsuit, nasdaq, "
+"UPGRADE_PER SHARE IN CASH: LAWSUIT, NASDAQ, "
+{"id":"0298e91550e4b32f","symbols":["ZTPH"],"time":"2026-11-01T05:30:00Z","title":"🚀. phase 3 CEO:","summary":"45%halt. soars_S-3_to buy . go private. reverse split 45%Nasdaq İ é_upgrade_ : upgrade_ß. investors who lost. halt FDA clearsupgrade per share in cash growth, _contract with the U.S. Army. halt_ reverse split 424B5. Fast Track. S-3 ı 🚀to buy. IND, shares. İ: - : &_","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Analyst","Regulatory","Capital","Product","Management","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"phase 3 ceo"
+"🚀. Phase 3 Ceo: "
+false
+"🚀. phase 3 ceo: "
+"🚀. PHASE 3 CEO: "
+{"id":"0da00643e514a57a","symbols":["XRX"],"time":"2026-10-30T04:00:00Z","title":"Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&CEO:","summary":"é resigns_price target offering approval_S-3. down 35%_weak ſ ß soars approval.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Analyst","Regulatory","Capital","Product","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"45 go private rosen law contract with the u s army ceo"
+"Σ: 45%. Go Private, Ss Rosen Law, Contract With The U.S. Army_&Amp;Ceo: "
+false
+"σ: 45%. go private, ß rosen law, contract with the u.s. army_&amp;ceo: "
+"Σ: 45%. GO PRIVATE, SS ROSEN LAW, CONTRACT WITH THE U.S. ARMY_&AMP;CEO: "
+{"id":"53aa207ae2708cf7","symbols":["BOOM"],"time":"2026-10-30T17:31:00Z","title":"shares. deficiency: IND: offering lawsuit_","summary":"price target. approval: &: _up 300%_Q3 lawsuit, stockIND","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Earnings","Analyst","Regulatory","Legal","Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"lawsuit / probe","rating_conf":0.5}
+"shares deficiency ind offering lawsuit"
+"Shares. Deficiency: Ind: Offering Lawsuit_"
+false
+"shares. deficiency: ind: offering lawsuit_"
+"SHARES. DEFICIENCY: IND: OFFERING LAWSUIT_"
+{"id":"9f2f698f532fa5e8","symbols":["XRX","ZTPH"],"time":"2026-10-30T08:31:02Z","title":"ı_resigns FDA: CEO. 45%, 45%, resigns ı.","summary":"é. beats. per share in cash, phase 3. upgrade, 🚀 beats, recordı é 🚀_raises🚀. weak (NASDAQ: XRX)é, estimates éto buy_’ approvalphase 3, estimates, é . plunges. approvalé, soars ß: (NASDAQ: XRX)","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Guidance","Analyst","Regulatory","Management"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"resigns fda ceo 45 45 resigns"
+"I_Resigns Fda: Ceo. 45%, 45%, Resigns I. "
+false
+"ı_resigns fda: ceo. 45%, 45%, resigns ı. "
+"I_RESIGNS FDA: CEO. 45%, 45%, RESIGNS I. "
+{"id":"d3fa9c6118c8804e","symbols":["BOOM","BRK.B"],"time":"2026-01-05T14:05:07Z","title":"soars, to buy stock_","summary":"é Σ. deficiency: , raises. é: loss. FDAı, offering. ıbeats, tender offer for all: ſ ſ. & short squeeze éRosen Lawloss S-3: (NASDAQ: XRX) lawsuit","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Guidance","Regulatory","Legal","Capital","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"soars to buy stock"
+"Soars, To Buy Stock_"
+true
+"soars, to buy stock_"
+"SOARS, TO BUY STOCK_"
+{"id":"98ce8886446320df","symbols":["C","BRK.B","ZTPH"],"time":"2026-10-30T17:31:02Z","title":"ı: go private. estimates_multi-billion order_plunges. é NYSE: ABC. INDé up 300% jumps eps_","summary":"_price target, contract with the U.S. Army: IND: lossı: upgrade_guidance. Σ","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","Analyst","Product"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"go private estimates multi billion order plunges nyse abc inde up 300 jumps eps"
+"I: Go Private. Estimates_Multi-Billion Order_Plunges. &Eacute Nyse: Abc. Indé Up 300% Jumps Eps_"
+false
+"ı: go private. estimates_multi-billion order_plunges. &eacute nyse: abc. indé up 300% jumps eps_"
+"I: GO PRIVATE. ESTIMATES_MULTI-BILLION ORDER_PLUNGES. &EACUTE NYSE: ABC. INDÉ UP 300% JUMPS EPS_"
+{"id":"3ec2bee5046d5ba7","symbols":["ZTPH","BRK.B","XRX"],"time":"2026-10-30T03:05:07Z","title":"buyout_stockhalt approves, - contract with the U.S. Army. , halt","summary":"424B5. é. 45%, . Reuters up 300% buyout CEO: 🚀_45% go private_ 424B5 -, İ_weak, raises. . down 35% Rosen Law halt. short squeezesharesresigns.","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Guidance","M&A","Product","Management","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"buyout stockhalt approves"
+"Buyout_Stockhalt Approves, - Contract With The U.S. Army. <B>, Halt"
+false
+"buyout_stockhalt approves, - contract with the u.s. army. <b>, halt"
+"BUYOUT_STOCKHALT APPROVES, - CONTRACT WITH THE U.S. ARMY. <B>, HALT"
+{"id":"f19e3aa102662fd5","symbols":["XRX"],"time":"2026-11-02T13:00:00Z","title":"offering: Reuters sharesS-3. per share in cashNYSE: ABC","summary":"45%: approval. offering: K é : shares FDA clears_ . soars : Nasdaq. é_NYSE: ABC_growthweak. beats. CRLresignsReuterssoars guidance. NYSE: ABC. resigns 45% down 35%,","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Guidance","Regulatory","Capital","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"offering reuters sharess 3 per share in cashnyse abc"
+"Offering: Reuters Sharess-3. Per Share In Cashnyse: Abc "
+false
+"offering: reuters sharess-3. per share in cashnyse: abc "
+"OFFERING: REUTERS SHARESS-3. PER SHARE IN CASHNYSE: ABC "
+{"id":"a022c94485646369","symbols":["BRK.B","ZTPH"],"time":"2026-10-30T20:05:00Z","title":"halt, Σ ’. halt &. weakRosen Law.","summary":"phase 3 offering, 424B5_to buy_beats_approves_Fast Track: guidance_K _beats Rosen Lawbeats halt (NASDAQ: XRX) estimates, stock, ı. - approval —, approves - : buyout, plunges_ -","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Guidance","M&A","Regulatory","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"halt halt weakrosen law"
+"Halt, Σ &#8217;. Halt &Amp;. Weakrosen Law. "
+false
+"halt, σ &#8217;. halt &amp;. weakrosen law. "
+"HALT, Σ &#8217;. HALT &AMP;. WEAKROSEN LAW. "
+{"id":"f4b4d74b64fcbd4a","symbols":["XRX","BOOM"],"time":"2026-11-01T06:30:00Z","title":"plunges","summary":"NYSE: ABC. ’_weak: FDA clears: ’ upgrade: CRL beats éReuters: per share in cash contract with the U.S. Army go private_K_İ, é, S-3é_ .","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Analyst","Regulatory","Product"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"plunges"
+"Plunges "
+true
+"plunges "
+"PLUNGES "
+{"id":"e0838bf954294b72","symbols":["BOOM"],"time":"2026-10-30T13:31:02Z","title":"&CRL é, é","summary":"ß ’topline: up 300%_approval growth CRL K FDA clears:","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Regulatory"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"FDA CRL","rating_conf":0.8}
+"crl e e"
+"&Amp;Crl É, É"
+false
+"&amp;crl é, é"
+"&AMP;CRL É, É"
+null
+"jumps b q3 b tender offer for all up 300 multi billion order b topline"
+"🚀: Jumps<B>, Q3 </B>, \t. Tender Offer For All, Up 300% Multi-Billion Order: <B>. Topline , "
+false
+"🚀: jumps<b>, q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "
+"🚀: JUMPS<B>, Q3 </B>, \t. TENDER OFFER FOR ALL, UP 300% MULTI-BILLION ORDER: <B>. TOPLINE , "
+null
+""
+"—  - "
+false
+"—  - "
+"—  - "
+null
+""
+" - _Buyout, Reverse Split: Fda: "
+false
+" - _buyout, reverse split: fda: "
+" - _BUYOUT, REVERSE SPLIT: FDA: "
+{"id":"4f368da28457c4d3","symbols":["ZTPH","BOOM"],"time":"2026-10-30T13:31:00Z","title":"to buy—:","summary":"halt. FDA_offeringIND ’.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Regulatory","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"good words","rating_conf":0.2}
+"to buy"
+"To Buy—: "
+true
+"to buy—: "
+"TO BUY—: "
+null
+"offering tender offer for allhalt tender offer for allto buy lawsuit upgrade nyse abc"
+"Offering. I Tender Offer For Allhalt Tender Offer For Allto Buy. Lawsuit I Upgrade_— Nyse: Abc: "
+false
+"offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— nyse: abc: "
+"OFFERING. I TENDER OFFER FOR ALLHALT TENDER OFFER FOR ALLTO BUY. LAWSUIT I UPGRADE_— NYSE: ABC: "
+{"id":"3466e0208ffdc0fb","symbols":["BRK.B"],"time":"2026-11-01T05:30:00Z","title":"-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze","summary":"record: reverse split: İ: 424B5émulti-billion order_Reuters. deficiency, CEO: jumps - 🚀, Nasdaq Σ_approves CEO, jumps contract with the U.S. Army. to buy_🚀. multi-billion order per share in cash: raises Nasdaq","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","Legal","Capital","Product","Management","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"eps beatslawsuit per share in cash s 3 crl 45 nasdaq short squeeze"
+"-: Eps_Beatslawsuit. Per Share In Cash: S-3 Crl, 45% Nasdaq Short Squeeze "
+false
+"-: eps_beatslawsuit. per share in cash: s-3 crl, 45% nasdaq short squeeze "
+"-: EPS_BEATSLAWSUIT. PER SHARE IN CASH: S-3 CRL, 45% NASDAQ SHORT SQUEEZE "
+{"id":"758edca0485821e2","symbols":["C"],"time":"2026-10-29T00:27:00Z","title":"(NASDAQ: XRX): Rosen Law: ’_short squeeze per share in cash, ’_424B5","summary":"investors who lost, approvaloffering. beats. down 35%: CRL. 45%, CEO FDA up 300% CRL. reverse splittopline_up 300% _Q3eps. - :","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Earnings","Regulatory","Capital","Management","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"nasdaq xrx rosen law short squeeze per share in cash 424b5"
+"(Nasdaq: Xrx): Rosen Law: &#8217;_Short Squeeze Per Share In Cash, &#8217;_424B5 "
+false
+"(nasdaq: xrx): rosen law: &#8217;_short squeeze per share in cash, &#8217;_424b5 "
+"(NASDAQ: XRX): ROSEN LAW: &#8217;_SHORT SQUEEZE PER SHARE IN CASH, &#8217;_424B5 "
+{"id":"57e9a3442b67ccba","symbols":["XRX","BOOM"],"time":"2026-10-12T09:42:00Z","title":"beats, Q3. K éoffering :","summary":". stock. Rosen Law, jumps:","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Earnings","Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"beats q3 k e offering b"
+"Beats, &Nbsp;Q3. K ÉOffering <B>: "
+false
+"beats, &nbsp;q3. k éoffering <b>: "
+"BEATS, &NBSP;Q3. K ÉOFFERING <B>: "
+{"id":"de88b36cf1f155a4","symbols":["XRX","C"],"time":"2026-10-30T17:31:02Z","title":"Rosen Lawapproval,","summary":"NYSE: ABC. buyout: upgrade investors who lostphase 3_lawsuit_Nasdaq guidanceé_","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Guidance","Analyst","M&A","Regulatory","Legal","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"rosen lawapproval"
+"Rosen Lawapproval, "
+false
+"rosen lawapproval, "
+"ROSEN LAWAPPROVAL, "
+{"id":"c9e70f4f8f23c9b5","symbols":["BRK.B","BOOM"],"time":"2026-10-30T10:35:00Z","title":"-. S-3. é","summary":"shares: shares: CRL. stock guidanceresigns’: buyouté, lawsuit : soars investors who lost buyoutdeficiency_S-3 short squeeze buyout per share in cash_contract with the U.S. Army45% jumps phase 3_","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Guidance","M&A","Legal","Product","Management","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"s 3"
+"-. S-3. É "
+false
+"-. s-3. é "
+"-. S-3. É "
+{"id":"9167c203ceeadb24","symbols":["C","ZTPH"],"time":"2026-10-30T13:31:02Z","title":"multi-billion order","summary":"Nasdaq multi-billion order stockgo private Reuters, to buy, approval stock_short squeeze _guidance Rosen Law, deficiency. -ı. contract with the U.S. Army stock_halt. —upgrade FDA clears_topline. reverse split: per share in cash, é: é resignsbuyout beats","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Guidance","Analyst","M&A","Regulatory","Capital","Product","Management","Short squeeze"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"multi billion order"
+"Multi-Billion Order "
+true
+"multi-billion order "
+"MULTI-BILLION ORDER "
+{"id":"34eb1907e754dace","symbols":["ZTPH","C"],"time":"2026-10-30T17:00:00Z","title":"up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps","summary":"soars beatsbuyout plunges_S-3_to buy K. multi-billion order, record, 45%: multi-billion order FDA clears, stocké ’ - S-3 - _ - shares. 424B5, - éFDA. & İ, Fast Track approval. tender offer for alllawsuit approves. loss","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Earnings","Guidance","Analyst","M&A","Regulatory","Legal","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"up 300 to buy 424b5 shares price target raisesapproves phase 3 jumps eps"
+"Up 300%. To Buy: 424B5 Shares Price Target —_Raisesapproves. Phase 3 Jumps Eps "
+false
+"up 300%. to buy: 424b5 shares price target —_raisesapproves. phase 3 jumps eps "
+"UP 300%. TO BUY: 424B5 SHARES PRICE TARGET —_RAISESAPPROVES. PHASE 3 JUMPS EPS "
+null
+"45 investors who lost weak nasdaq xrx upgrade resigns growthcontract with the u s army record up 300"
+"Σ: 45%_Investors Who Lost. Weak_(Nasdaq: Xrx)_Upgrade: Resigns_Growthcontract With The U.S. Army Record Up 300% "
+false
+"σ: 45%_investors who lost. weak_(nasdaq: xrx)_upgrade: resigns_growthcontract with the u.s. army record up 300% "
+"Σ: 45%_INVESTORS WHO LOST. WEAK_(NASDAQ: XRX)_UPGRADE: RESIGNS_GROWTHCONTRACT WITH THE U.S. ARMY RECORD UP 300% "
+null
+"i rosen lawgo privatebeats approves record upgrade q3"
+"İ_Rosen Lawgo Privatebeats Approves_Record. Upgrade: Q3_"
+false
+"i̇_rosen lawgo privatebeats approves_record. upgrade: q3_"
+"İ_ROSEN LAWGO PRIVATEBEATS APPROVES_RECORD. UPGRADE: Q3_"
+{"id":"bf4b0ef132768a05","symbols":["XRX","C"],"time":"2026-10-30T04:00:00Z","title":"deficiency_go private &","summary":"-, soars. halt - , go private. 424B5, é: raises deficiency. beatsreverse split_loss. CRL approves_upgrade.","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Guidance","Analyst","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"deficiency go private"
+"Deficiency_Go Private &Amp; "
+true
+"deficiency_go private &amp; "
+"DEFICIENCY_GO PRIVATE &AMP; "
+{"id":"7471860020cae26a","symbols":["XRX","C","BOOM"],"time":"1973-03-03T09:46:40Z","title":", ß_’, go private, price target: price target. &_’go private: 424B5: contract with the U.S. Army ,","summary":"_phase 3: record, Fast Track_ı, eps: approval: short squeeze. plunges: ’, jumps, eps_ raises: Σ(NASDAQ: XRX) short squeeze (NASDAQ: XRX). IND_short squeeze estimates go private, beats, IND: Σ_offering (NASDAQ: XRX) _growth. multi-billion order, &_S-3: — 424B5_contract with the U.S. Army phase 3_multi-billion order: loss","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Earnings","Guidance","Analyst","Regulatory","Capital","Product","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"b go private price target price target go private 424b5 contract with the u s army"
+"</B>, Ss_&#8217;, Go Private, Price Target: Price Target. &Amp;_&#8217;Go Private: 424B5: Contract With The U.S. Army \n, "
+false
+"</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424b5: contract with the u.s. army \n, "
+"</B>, SS_&#8217;, GO PRIVATE, PRICE TARGET: PRICE TARGET. &AMP;_&#8217;GO PRIVATE: 424B5: CONTRACT WITH THE U.S. ARMY \n, "
+{"id":"c07e27fdb2e9c77f","symbols":["XRX","BRK.B"],"time":"2026-10-11T14:14:00Z","title":"estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. raises","summary":"-, S-3 shares, upgrade_growthſ_estimates_🚀beats: jumps_raises, guidance_-go privateΣ. -. jumps raises up 300%_eps go private: contract with the U.S. Armymulti-billion order_-. reverse split: raises upgrade: Σ ’_weak CEO ß: (NASDAQ: XRX): estimates. FDA clears🚀 FDA","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Earnings","Guidance","Analyst","Regulatory","Capital","Product","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"estimates per share in cash nasdaq weak resigns loss b raises"
+"Estimates, Per Share In Cash Nasdaq Σ. Sweak: Resigns_Loss. <B> Raises "
+false
+"estimates, per share in cash nasdaq σ. ſweak: resigns_loss. <b> raises "
+"ESTIMATES, PER SHARE IN CASH NASDAQ Σ. SWEAK: RESIGNS_LOSS. <B> RAISES "
+{"id":"127f0edeb5513d9a","symbols":["XRX"],"time":"2026-10-30T16:05:00Z","title":"IND_approval CRL topline’:","summary":"—: : estimatesloss. to buy tender offer for all: - : K_loss ſ_deficiency, price target, deficiency. go private. 424B5: record_S-3 Rosen Law_go private S-3 🚀_424B5 Rosen Law to buyß, investors who lost_per share in cash, S-3, CRL upgrade_ : approval","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Analyst","Regulatory","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"ind approval crl topline"
+"Ind_Approval Crl Topline&#8217;: "
+false
+"ind_approval crl topline&#8217;: "
+"IND_APPROVAL CRL TOPLINE&#8217;: "
+{"id":"f17fd569ff40129c","symbols":["XRX"],"time":"2026-10-30T18:21:00Z","title":"&: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, , deficiency, ſ:","summary":"","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Capital","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"resigns soars soars offering phase 3 tender offer for all plungeseps b deficiency"
+"&Amp;: Resigns_Soars Soars, Offering. Phase 3. Tender Offer For All Plungeseps, </B>, Deficiency, S: "
+true
+"&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "
+"&AMP;: RESIGNS_SOARS SOARS, OFFERING. PHASE 3. TENDER OFFER FOR ALL PLUNGESEPS, </B>, DEFICIENCY, S: "
+null
+"fda fda tender offer for all go private stock fda jumpse investors who lost"
+"Fda. &Eacutefda: Tender Offer For All: Go Private. Stock Fda: Jumpsé, Investors Who Lost. "
+false
+"fda. &eacutefda: tender offer for all: go private. stock fda: jumpsé, investors who lost. "
+"FDA. &EACUTEFDA: TENDER OFFER FOR ALL: GO PRIVATE. STOCK FDA: JUMPSÉ, INVESTORS WHO LOST. "
+{"id":"7b232d423ecd2be4","symbols":["XRX","C","BOOM"],"time":"2026-10-30T13:31:01Z","title":"up 300%, INDmulti-billion order. sharesİ_plunges, record é: ,","summary":"S-3Nasdaq. 45%_Nasdaq. reverse split_ Fast Track halt _offeringgo private, İ, Nasdaq: per share in cash: beats_eps: Reuters, IND: price target, estimates. loss: price target - _estimates —. IND contract with the U.S. ArmyQ3","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Earnings","Analyst","Capital","Product","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"up 300 indmulti billion order sharesi plunges record"
+"Up 300%, Indmulti-Billion Order. Sharesi̇_Plunges, Record &Eacute: &Nbsp;, "
+false
+"up 300%, indmulti-billion order. sharesi̇_plunges, record &eacute: &nbsp;, "
+"UP 300%, INDMULTI-BILLION ORDER. SHARESİ_PLUNGES, RECORD &EACUTE: &NBSP;, "
+{"id":"bf5b2c9ed4c68784","symbols":["BRK.B","ZTPH"],"time":"2026-10-03T13:44:00Z","title":"- _soars, record: jumps, offering. weak, FDA clears weak. stock","summary":"investors who lost: price target CRL, reverse split, ß: CRL, , tender offer for all. 424B5_guidance. investors who lost per share in cash. approval phase 3 halt. per share in cashRosen Law soars, haltS-3 Rosen Law NYSE: ABC","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"filing","tags":["Guidance","Analyst","Regulatory","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"soars record jumps offering weak fda clears weak stock"
+" - _Soars, Record: \tJumps, Offering. Weak, Fda Clears Weak. Stock \n &Nbsp; "
+false
+" - _soars, record: \tjumps, offering. weak, fda clears weak. stock \n &nbsp; "
+" - _SOARS, RECORD: \tJUMPS, OFFERING. WEAK, FDA CLEARS WEAK. STOCK \n &NBSP; "
+{"id":"1cd3d52d19cfe8b3","symbols":["ZTPH"],"time":"2026-10-13T20:32:00Z","title":"reverse split. price targetdeficiency_Rosen Law","summary":"multi-billion order: 424B5, phase 3 CRL_Nasdaq, ,","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Analyst","Capital","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"b reverse split price targetdeficiency rosen law"
+"<B>Reverse Split. Price Targetdeficiency_Rosen Law "
+false
+"<b>reverse split. price targetdeficiency_rosen law "
+"<B>REVERSE SPLIT. PRICE TARGETDEFICIENCY_ROSEN LAW "
+{"id":"8f8abf33021036c1","symbols":["BOOM","XRX"],"time":"2026-10-03T08:50:00Z","title":"reverse split soars","summary":"shares: -_upgrade_topline é: investors who lost— FDA clears CEO: Q3, eps🚀: &investors who lost weak halt_stock. growth, ſ . ſ_S-3: weakNasdaq é. -, investors who lost topline_🚀 İ_Q3, CRL, up 300% Reuters record:","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Earnings","Analyst","Regulatory","Capital","Management","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"reverse split soars"
+"Reverse Split Soars "
+true
+"reverse split soars "
+"REVERSE SPLIT SOARS "
+null
+"raises guidance shares contract with the u s armyfda clears raises down 35 k q3"
+"Raises: Guidance:   Shares Contract With The U.S. Armyfda Clears: Raises, Down 35% K, Q3, "
+false
+"raises: guidance:   shares contract with the u.s. armyfda clears: raises, down 35% k, q3, "
+"RAISES: GUIDANCE:   SHARES CONTRACT WITH THE U.S. ARMYFDA CLEARS: RAISES, DOWN 35% K, Q3, "
+null
+"i per share in cash"
+"İ Per Share In Cash, "
+false
+"i̇ per share in cash, "
+"İ PER SHARE IN CASH, "
+{"id":"52853659c2ca3486","symbols":["XRX","BOOM"],"time":"2026-10-30T03:05:07Z","title":"guidance: FDA_plunges plungesoffering raises K: jumps:","summary":"halt loss reverse split. stock,","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Guidance","Regulatory","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"delisting / going concern","rating_conf":0.7}
+"guidance b fda plunges plungesoffering raises k jumps"
+"Guidance: <B>Fda_Plunges Plungesoffering Raises K: Jumps: "
+false
+"guidance: <b>fda_plunges plungesoffering raises k: jumps: "
+"GUIDANCE: <B>FDA_PLUNGES PLUNGESOFFERING RAISES K: JUMPS: "
+{"id":"134425c3a46fbf54","symbols":["ZTPH"],"time":"2026-03-08T07:30:00Z","title":"🚀_approves approves. upgrade: upgrade. halt_shares 424B5 . price target ,","summary":"Reuters_-: eps. deficiency, phase 3.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Analyst","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+"approves approves upgrade upgrade halt shares 424b5 price target"
+"🚀_Approves Approves. Upgrade: Upgrade. Halt_Shares 424B5 \n. Price Target \t, "
+false
+"🚀_approves approves. upgrade: upgrade. halt_shares 424b5 \n. price target \t, "
+"🚀_APPROVES APPROVES. UPGRADE: UPGRADE. HALT_SHARES 424B5 \n. PRICE TARGET \t, "
+{"id":"d45fe5aa64b122f0","symbols":["XRX","BOOM"],"time":"2026-05-05T04:00:00Z","title":"424B5 İ, estimates. go private offering, Σı,","summary":"beats. tender offer for all: - 424B5Rosen Law_ß, é. é. (NASDAQ: XRX) plungesstock","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Capital","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"424b5 i estimates go private offering"
+"424B5 İ, Estimates. Go Private Offering, Σı, "
+false
+"424b5 i̇, estimates. go private offering, σı, "
+"424B5 İ, ESTIMATES. GO PRIVATE OFFERING, ΣI, "
+{"id":"3b1c313b47ee84f0","symbols":["XRX","BOOM"],"time":"2026-10-30T23:05:00Z","title":"raises contract with the U.S. Army: ’, FDAup 300%Rosen Law, approves soarsQ3:","summary":"é. 45%: é. &. upgrade, 🚀 soarsİ: loss, — K_","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","Analyst","Regulatory","Product"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"raises contract with the u s army fdaup 300 rosen law approves soarsq3"
+"Raises Contract With The U.S. Army: &#8217;, Fdaup 300%Rosen Law, Approves Soarsq3: "
+false
+"raises contract with the u.s. army: &#8217;, fdaup 300%rosen law, approves soarsq3: "
+"RAISES CONTRACT WITH THE U.S. ARMY: &#8217;, FDAUP 300%ROSEN LAW, APPROVES SOARSQ3: "
+{"id":"136d498e2c2905a2","symbols":["XRX"],"time":"2026-10-30T08:31:02Z","title":"Nasdaq é 424B5","summary":"upgrade_reverse split multi-billion order. approves_Σ, soars: ßFDA_reverse split. é_ſS-3_🚀 tender offer for all, price target, Σ_é: Fast Track","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Analyst","Regulatory","Capital","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"nasdaq 424b5 b"
+"Nasdaq &Eacute 424B5   </B>"
+false
+"nasdaq &eacute 424b5   </b>"
+"NASDAQ &EACUTE 424B5   </B>"
+{"id":"70a97275141308da","symbols":["BOOM"],"time":"2026-10-30T11:31:02Z","title":"CEO approves:","summary":"S-3: Σ FDA clears. Σ, plunges approval, guidance","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Guidance","Regulatory","Management","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+"ceo approves"
+"Ceo Approves: "
+false
+"ceo approves: "
+"CEO APPROVES: "
+{"id":"3372be476f28514d","symbols":["C","ZTPH"],"time":"2026-10-04T14:29:00Z","title":"weakdeficiency","summary":"resigns —. raises Nasdaq, short squeezeſ: shares. resigns İgrowthhalt: guidance_halt_record_IND growthIND. contract with the U.S. Army: _ı. per share in cash_ record stock: 🚀. éestimates, - to buy. down 35%","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Guidance","Product","Management","Short squeeze","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"weakdeficiency"
+"Weakdeficiency"
+true
+"weakdeficiency"
+"WEAKDEFICIENCY"
+{"id":"33748ce215d024e7","symbols":["C","ZTPH"],"time":"2026-10-30T04:00:00Z","title":"- approval topline, phase 3: soars per share in cash.","summary":"plunges, Q3. FDA clearsFDA approval up 300%, beats: stock, record 🚀: jumps down 35%, tender offer for allſ. shares per share in cash_—","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Regulatory"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"approval topline phase 3 soars per share in cash"
+"- Approval Topline, \n Phase 3: Soars Per Share In Cash. "
+true
+"- approval topline, \n phase 3: soars per share in cash. "
+"- APPROVAL TOPLINE, \n PHASE 3: SOARS PER SHARE IN CASH. "
+null
+"buyout contract with the u s army phase 3 k go private s 3 45 rosen law lawsuit"
+"Buyout. Contract With The U.S. Army. Phase 3, K: 🚀, 🚀 Go Private: S-3. 45%. Rosen Law: Lawsuit_"
+false
+"buyout. contract with the u.s. army. phase 3, k: 🚀, 🚀 go private: s-3. 45%. rosen law: lawsuit_"
+"BUYOUT. CONTRACT WITH THE U.S. ARMY. PHASE 3, K: 🚀, 🚀 GO PRIVATE: S-3. 45%. ROSEN LAW: LAWSUIT_"
+{"id":"3ab994674b0b18a8","symbols":["XRX"],"time":"2026-10-11T14:14:00Z","title":"per share in cash, 🚀: é, FDA clears investors who lost FDA clears_","summary":"ßapproval, İup 300%, to buy. : down 35%S-3, ß: down 35%, loss. growthReuters. , jumps. tender offer for all(NASDAQ: XRX). raises éS-3_45% investors who lost short squeeze - , upgrade ß. loss, IND: short squeeze, halt, , short squeeze, ı_424B5 45% Fast Track ReutersNasdaq, tender offer for all.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Guidance","Analyst","Regulatory","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"per share in cash e fda clears investors who lost fda clears"
+"Per Share In Cash, 🚀: É, Fda Clears Investors Who Lost Fda Clears_"
+false
+"per share in cash, 🚀: é, fda clears investors who lost fda clears_"
+"PER SHARE IN CASH, 🚀: É, FDA CLEARS INVESTORS WHO LOST FDA CLEARS_"
+{"id":"a47727a9531b832e","symbols":["ZTPH"],"time":"2026-10-12T22:27:00Z","title":"— phase 3, (NASDAQ: XRX)K to buy,","summary":"’. - , é: short squeeze. down 35%: record45% Rosen Law. S-3. İ FDA. 424B5_","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Regulatory","Short squeeze","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"phase 3 nasdaq xrx k to buy"
+"— Phase 3, (Nasdaq: Xrx)K To Buy, "
+false
+"— phase 3, (nasdaq: xrx)k to buy, "
+"— PHASE 3, (NASDAQ: XRX)K TO BUY, "
+{"id":"debb039c1b6ca806","symbols":["BRK.B","C"],"time":"2026-05-05T04:00:00Z","title":"shares_halt","summary":"Σ: IND’. raises é_raises buyout. ßé. guidance. 424B5 to buyFDAstock. 🚀 approval short squeezeraises go private 🚀: shares_ß. up 300%_CEO,","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Guidance","M&A","Regulatory","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"shares halt"
+"Shares_Halt"
+true
+"shares_halt"
+"SHARES_HALT"
+{"id":"6073a8c6aeb71be2","symbols":["C","ZTPH"],"time":"2026-11-01T06:30:00Z","title":"IND’, short squeeze, Fast Track, approval loss ı","summary":"price target.","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"news","tags":["Analyst","Regulatory","Short squeeze"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+"ind short squeeze fast track approval loss"
+"Ind&#8217;, Short Squeeze, Fast Track, Approval Loss I "
+false
+"ind&#8217;, short squeeze, fast track, approval loss ı "
+"IND&#8217;, SHORT SQUEEZE, FAST TRACK, APPROVAL LOSS I "
+{"id":"4b36cc3a52f56aca","symbols":["BOOM","ZTPH","XRX"],"time":"2026-11-01T05:30:00Z","title":"Fast Track Σ . -_","summary":"offering K_weak Q3 short squeeze short squeeze go private: eps - soars: offering up 300%: contract with the U.S. Army -","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"halt","tags":["Earnings","Capital","Product","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"fast track"
+"Fast Track Σ  . -_"
+false
+"fast track σ  . -_"
+"FAST TRACK Σ  . -_"
+{"id":"ae07c79b31acc04c","symbols":["XRX","BRK.B"],"time":"2026-10-25T21:27:00Z","title":"lawsuit multi-billion order","summary":"NYSE: ABC_Σ_CEOé. approvesFDA_multi-billion order. guidance: ı halt. Reuters stockjumpsFDA clearsı: stock_reverse splitdeficiency. buyout, ıCRL. approvesraises. K. é short squeezeReuters contract with the U.S. Army: topline, offering_soars: Q3","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","M&A","Regulatory","Legal","Capital","Product","Short squeeze","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"short squeeze","rating_conf":0.5}
+"lawsuit multi billion order"
+"Lawsuit Multi-Billion Order "
+true
+"lawsuit multi-billion order "
+"LAWSUIT MULTI-BILLION ORDER "
+{"id":"0641dc4bb50831b9","symbols":["BRK.B"],"time":"2026-11-02T13:00:00Z","title":"K: to buyé eps, topline","summary":"loss_to buy ’_Q3 ı45%_424B5 é 424B5. shares_soars contract with the U.S. Army 🚀: é,","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"analyst","tags":["Earnings","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+"k to buy eps topline"
+"K: To Buy&Eacute  Eps, Topline "
+false
+"k: to buy&eacute  eps, topline "
+"K: TO BUY&EACUTE  EPS, TOPLINE "
+{"id":"5ec1a9b8a66f016c","symbols":["ZTPH"],"time":"2026-10-12T22:27:00Z","title":"(NASDAQ: XRX): halt, é. :","summary":"_ . (NASDAQ: XRX): - İ_phase 3İ. ’. Nasdaqapproval:","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"press_release","tags":["Regulatory","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"contract / launch","rating_conf":0.4}
+"nasdaq xrx halt"
+"(Nasdaq: Xrx): Halt, É.  : "
+false
+"(nasdaq: xrx): halt, é.  : "
+"(NASDAQ: XRX): HALT, É.  : "
+{"id":"745c463b5e1b2925","symbols":["BRK.B"],"time":"2026-10-03T17:56:00Z","title":"ß, offering estimates — deficiency,","summary":"-: buyout investors who lostofferingReuters: CEOK, Q3 shares deficiency_halt weak: FDA ſ_phase 3K IND shares: reverse splitupgrade, : ß_beats Reuters (NASDAQ: XRX) —_é, - investors who losteps: down 35% loss Kdown 35%. IND. ß: weak","url":"","publisher":"PR Newswire","publishers":["PR Newswire"],"api":"wires","apis":["wires"],"kind":"halt","tags":["Earnings","Analyst","M&A","Regulatory","Capital","Offering","Halt"],"fetched":"2026-10-30T20:00:00Z","rating":"up_little","rating_rule":"halt ?: direction unknown","rating_conf":0.2}
+"offering estimates deficiency"
+"Ss, Offering Estimates — Deficiency, "
+true
+"ß, offering estimates — deficiency, "
+"SS, OFFERING ESTIMATES — DEFICIENCY, "
+null
+"fda clears deficiency investors who lost nasdaq"
+"Fda Clears, Deficiency: Investors Who Lost_Nasdaq—: "
+false
+"fda clears, deficiency: investors who lost_nasdaq—: "
+"FDA CLEARS, DEFICIENCY: INVESTORS WHO LOST_NASDAQ—: "
+null
+"crl shares approval guidance"
+"Crl Sharesé: Approval: Guidance. "
+false
+"crl sharesé: approval: guidance. "
+"CRL SHARESÉ: APPROVAL: GUIDANCE. "
+null
+"short squeeze growth sharesceo crl"
+"Short Squeeze: &Amp;_Growth Sharesceo Crl_"
+false
+"short squeeze: &amp;_growth sharesceo crl_"
+"SHORT SQUEEZE: &AMP;_GROWTH SHARESCEO CRL_"
+{"id":"3b1a3165c609ceb3","symbols":["BOOM","BRK.B"],"time":"2026-10-30T04:00:00Z","title":"estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_","summary":"stock. Fast Trackper share in cash: _’ 🚀upgrade plunges : deficiency_ſdown 35%_ _CEO_tender offer for all: Nasdaq approves, growth stock: . Kshort squeeze deficiency. İ éé, reverse splitup 300%, _ - jumps","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"filing","tags":["Analyst","M&A","Capital","Short squeeze"],"fetched":"2026-10-30T20:00:00Z","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+"estimates down 35 deficiency to buy buyout i nyse abc recordk nyse abc"
+"Estimates_Down 35%_Deficiency, To Buy. Buyout İ: Nyse: Abc, Recordk: Nyse: Abc_"
+false
+"estimates_down 35%_deficiency, to buy. buyout i̇: nyse: abc, recordk: nyse: abc_"
+"ESTIMATES_DOWN 35%_DEFICIENCY, TO BUY. BUYOUT İ: NYSE: ABC, RECORDK: NYSE: ABC_"
+{"id":"4e804cea5c5ee594","symbols":["BOOM","XRX"],"time":"2026-03-08T07:30:00Z","title":"- , tender offer for all. Rosen Law. lawsuithalt ß_FDA_CRL, raises Nasdaq. Fast Track_","summary":"deficiency buyout investors who lost deficiencymulti-billion order_Q3 soars offering - jumps, ı: (NASDAQ: XRX), 🚀 45%_424B5 45% jumpsjumps, &FDA","url":"","publisher":"","publishers":[],"api":"wires","apis":["wires"],"kind":"news","tags":["Earnings","Guidance","M&A","Regulatory","Legal","Capital","Product","Offering"],"fetched":"2026-10-30T20:00:00Z","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+"tender offer for all rosen law lawsuithalt b fda crl raises nasdaq fast track"
+" - , Tender Offer For All. Rosen Law. Lawsuithalt</B>Ss_Fda_Crl, Raises Nasdaq. Fast Track_"
+false
+" - , tender offer for all. rosen law. lawsuithalt</b>ß_fda_crl, raises nasdaq. fast track_"
+" - , TENDER OFFER FOR ALL. ROSEN LAW. LAWSUITHALT</B>SS_FDA_CRL, RAISES NASDAQ. FAST TRACK_"
+"424b5 upgrade"
+"424B5, Upgrade "
+false
+"424b5, upgrade "
+"424B5, UPGRADE "
+"phase 3 s 3 upgradefda clears 424b5 q3 go private nasdaq nasdaq xrx b"
+"Phase 3. S-3 Upgradefda Clears. 424B5_Q3: Go Private, Nasdaq: (Nasdaq: Xrx). <B>_-: "
+false
+"phase 3. s-3 upgradefda clears. 424b5_q3: go private, nasdaq: (nasdaq: xrx). <b>_-: "
+"PHASE 3. S-3 UPGRADEFDA CLEARS. 424B5_Q3: GO PRIVATE, NASDAQ: (NASDAQ: XRX). <B>_-: "
+"fast track investors who lost fda clears down 35"
+"Fast Track: Investors Who Lost. Fda Clears&Amp;. Down 35%, "
+false
+"fast track: investors who lost. fda clears&amp;. down 35%, "
+"FAST TRACK: INVESTORS WHO LOST. FDA CLEARS&AMP;. DOWN 35%, "
+"contract with the u s army"
+"Contract With The U.S. Army.  -  I Σ_I45%. "
+false
+"contract with the u.s. army.  -  ı σ_ı45%. "
+"CONTRACT WITH THE U.S. ARMY.  -  I Σ_I45%. "
+"loss ceo lawsuit b halt reuters go private"
+"Loss, Ceo Lawsuit </B>_Halt: Reuters. Go Private   "
+false
+"loss, ceo lawsuit </b>_halt: reuters. go private   "
+"LOSS, CEO LAWSUIT </B>_HALT: REUTERS. GO PRIVATE   "
+"nasdaq xrx jumps s 3 up 300 halt k rosen law approves"
+"Ss (Nasdaq: Xrx). Jumps_É S-3: Up 300%: Sshalt. &Eacute: K Rosen Law Approves_"
+false
+"ß (nasdaq: xrx). jumps_é s-3: up 300%: ßhalt. &eacute: k rosen law approves_"
+"SS (NASDAQ: XRX). JUMPS_É S-3: UP 300%: SSHALT. &EACUTE: K ROSEN LAW APPROVES_"
+"s 3 approves k i s 3"
+"S-3, \t:  - Approves K İs-3, "
+false
+"s-3, \t:  - approves k i̇s-3, "
+"S-3, \t:  - APPROVES K İS-3, "
+"e stock go privatetopline"
+"É_Stock: Go Privatetopline  - : \n Jumps: "
+true
+"é_stock: go privatetopline  - : \n jumps: "
+"É_STOCK: GO PRIVATETOPLINE  - : \n JUMPS: "
+"jumps b"
+"\t, Jumps <B>&#8217;, "
+true
+"\t, jumps <b>&#8217;, "
+"\t, JUMPS <B>&#8217;, "
+"buyout to buy beats q3"
+"Buyout To Buy: &Nbsp; Beats, Q3"
+false
+"buyout to buy: &nbsp; beats, q3"
+"BUYOUT TO BUY: &NBSP; BEATS, Q3"
+"up 300"
+"Up 300%: I: "
+true
+"up 300%: ı: "
+"UP 300%: I: "
+"plungesjumpsfda b"
+"Plungesjumpsfda: &Amp;: </B>. "
+false
+"plungesjumpsfda: &amp;: </b>. "
+"PLUNGESJUMPSFDA: &AMP;: </B>. "
+"guidance topline up 300 e crl topline"
+"Guidance. &#8217;. Topline. Up 300%, É_🚀 Crl. Topline. "
+false
+"guidance. &#8217;. topline. up 300%, é_🚀 crl. topline. "
+"GUIDANCE. &#8217;. TOPLINE. UP 300%, É_🚀 CRL. TOPLINE. "
+"ceo reverse splitprice targetcrl lawsuit"
+"Ceo: Reverse Splitprice Targetcrl, Lawsuit_"
+false
+"ceo: reverse splitprice targetcrl, lawsuit_"
+"CEO: REVERSE SPLITPRICE TARGETCRL, LAWSUIT_"
+"approval i 45 price target contract with the u s army upgrade lawsuit go private"
+"Approval_İ: 45% Price Target: Contract With The U.S. Army: Upgrade. Lawsuit Go Private, "
+false
+"approval_i̇: 45% price target: contract with the u.s. army: upgrade. lawsuit go private, "
+"APPROVAL_İ: 45% PRICE TARGET: CONTRACT WITH THE U.S. ARMY: UPGRADE. LAWSUIT GO PRIVATE, "
+"fast track e"
+"Fast Track É, "
+false
+"fast track é, "
+"FAST TRACK É, "
+"tender offer for all 424b5 ceo beats multi billion order b nasdaq"
+"Tender Offer For All 424B5. Ceo: Beats Multi-Billion Order. <B>. Nasdaq "
+false
+"tender offer for all 424b5. ceo: beats multi-billion order. <b>. nasdaq "
+"TENDER OFFER FOR ALL 424B5. CEO: BEATS MULTI-BILLION ORDER. <B>. NASDAQ "
+"record soars guidance nasdaq multi billion order reverse split 45 nasdaq xrx approves ceo"
+"Record Soars Guidance, Nasdaq_Multi-Billion Order Reverse Split: 45%_(Nasdaq: Xrx)Approves: Ceo, "
+false
+"record soars guidance, nasdaq_multi-billion order reverse split: 45%_(nasdaq: xrx)approves: ceo, "
+"RECORD SOARS GUIDANCE, NASDAQ_MULTI-BILLION ORDER REVERSE SPLIT: 45%_(NASDAQ: XRX)APPROVES: CEO, "
+"per share in cash record"
+"  Per Share In Cash, Record "
+true
+"  per share in cash, record "
+"  PER SHARE IN CASH, RECORD "
+"contract with the u s army raises buyout offering"
+"S Contract With The U.S. Army, Raises Buyout Offering: "
+false
+"ſ contract with the u.s. army, raises buyout offering: "
+"S CONTRACT WITH THE U.S. ARMY, RAISES BUYOUT OFFERING: "
+"ind k upgrade short squeeze ind ceo weak fda clears 424b5"
+"Ind, K &#8217; Upgrade Short Squeeze Ind Ceo Weak. Fda Clears 424B5 "
+false
+"ind, k &#8217; upgrade short squeeze ind ceo weak. fda clears 424b5 "
+"IND, K &#8217; UPGRADE SHORT SQUEEZE IND CEO WEAK. FDA CLEARS 424B5 "
+"deficiency"
+"Deficiency: "
+true
+"deficiency: "
+"DEFICIENCY: "
+"halt fast track jumps"
+"Halt_Fast Track. Jumps, "
+false
+"halt_fast track. jumps, "
+"HALT_FAST TRACK. JUMPS, "
+"nyse abc lossdown 35 weak raises soars soars 45 beats buyout shares record"
+"Nyse: Abc_Lossdown 35%: Weak_Raises_Soars: Soars_45% Beats. Buyout. Shares. Record "
+false
+"nyse: abc_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "
+"NYSE: ABC_LOSSDOWN 35%: WEAK_RAISES_SOARS: SOARS_45% BEATS. BUYOUT. SHARES. RECORD "
+"short squeeze q3 short squeeze 45 weak ceo ind"
+"Short Squeeze Q3: Short Squeeze. 45%_Weak Σ, Ceo. Ind. S. "
+false
+"short squeeze q3: short squeeze. 45%_weak σ, ceo. ind. ſ. "
+"SHORT SQUEEZE Q3: SHORT SQUEEZE. 45%_WEAK Σ, CEO. IND. S. "
+"short squeeze ceo phase 3"
+"Short Squeeze_Ceo Phase 3. "
+false
+"short squeeze_ceo phase 3. "
+"SHORT SQUEEZE_CEO PHASE 3. "
+"reuters nasdaq xrx tender offer for all crl"
+"Reuters.  (Nasdaq: Xrx)_Tender Offer For All, Crl: "
+false
+"reuters.  (nasdaq: xrx)_tender offer for all, crl: "
+"REUTERS.  (NASDAQ: XRX)_TENDER OFFER FOR ALL, CRL: "
+"shares"
+"Shares "
+true
+"shares "
+"SHARES "
+"upgrade ceo contract with the u s army deficiency reverse split 45 e"
+"Upgrade Ceo, Contract With The U.S. Army: Deficiency. Reverse Split, 45%: É: "
+false
+"upgrade ceo, contract with the u.s. army: deficiency. reverse split, 45%: é: "
+"UPGRADE CEO, CONTRACT WITH THE U.S. ARMY: DEFICIENCY. REVERSE SPLIT, 45%: É: "
+"topline b fast track 45 fast track lawsuit lawsuit beats"
+"Topline, </B>, Fast Track_45% \n. Fast Track: Lawsuit: Lawsuit_&#8217;, Beats. &Nbsp; "
+false
+"topline, </b>, fast track_45% \n. fast track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "
+"TOPLINE, </B>, FAST TRACK_45% \n. FAST TRACK: LAWSUIT: LAWSUIT_&#8217;, BEATS. &NBSP; "
+"go private multi billion order contract with the u s army beats approves approval fda fda"
+"Go Private: Smulti-Billion Order_ : &Nbsp; Contract With The U.S. Army. Beats Approves_Approval: Fda. Fda: "
+false
+"go private: ſmulti-billion order_ : &nbsp; contract with the u.s. army. beats approves_approval: fda. fda: "
+"GO PRIVATE: SMULTI-BILLION ORDER_ : &NBSP; CONTRACT WITH THE U.S. ARMY. BEATS APPROVES_APPROVAL: FDA. FDA: "
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM","XRX"],"time":"2026-10-30T12:59:00Z","title":"Boom Holdings soars","summary":"more","url":"https://u","publisher":"Benzinga","publishers":["Benzinga","Reuters"],"api":"finviz","apis":["finviz","alpaca"],"kind":"press_release","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM","XRX"],"time":"2026-10-30T12:59:00Z","title":"Boom Holdings soars","summary":"more","url":"https://u","publisher":"Reuters","publishers":["Reuters","Benzinga"],"api":"alpaca","apis":["alpaca","finviz"],"kind":"press_release","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM"],"time":"2026-10-30T13:00:00Z","title":"Boom Holdings soars","summary":"","url":"","publisher":"Benzinga","publishers":["Benzinga"],"api":"finviz","apis":["finviz"],"kind":"news","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":false}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM"],"time":"2026-10-30T13:00:00Z","title":"Boom Holdings soars","summary":"","url":"","publisher":"Benzinga","publishers":["Benzinga"],"api":"finviz","apis":["finviz","sec"],"kind":"filing","tags":["13D"],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM"],"time":"2026-10-30T13:00:00Z","title":"Boom Holdings soars","summary":"","url":"","publisher":"Benzinga","publishers":["Benzinga"],"api":"sec","apis":["sec","finviz"],"kind":"filing","tags":["13D"],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"item":{"id":"x","symbols":["BOOM"],"publishers":["Benzinga"],"apis":["finviz"],"time":"2026-10-30T13:00:00Z","publisher":"Benzinga","kind":"news"},"changed":true}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM"],"time":"2026-10-30T13:00:00Z","title":"Boom Holdings soars","summary":"","url":"","publisher":"Benzinga","publishers":["Benzinga"],"api":"finviz","apis":["finviz"],"kind":"news","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":false}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM","XRX"],"time":"2026-10-30T12:59:00Z","title":"Boom Holdings soars","summary":"more","url":"https://u","publisher":"Benzinga","publishers":["Reuters"],"api":"finviz","apis":["finviz","alpaca"],"kind":"press_release","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"item":{"id":"69730a0c191a0093","symbols":["BOOM","XRX"],"time":"2026-10-30T12:59:00Z","title":"Boom Holdings soars","summary":"more","url":"https://u","publisher":"Benzinga","publishers":["Benzinga","Reuters"],"api":"finviz","apis":["finviz","alpaca"],"kind":"weird","tags":[],"fetched":"2026-10-30T20:00:00Z","rating":"up_lot","rating_rule":"surge","rating_conf":0.5},"changed":true}
+{"title":"Rosen Law Firm reminds investors who lost money","summary":"","kind":"news","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+{"title":"Rosen Law Firm reminds investors who lost money","summary":"a summary that says beats estimates","kind":"news","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+{"title":"Rosen Law Firm reminds investors who lost money","summary":"loss","kind":"news","rating":"down_little","rating_rule":"law firm ad","rating_conf":0.3}
+{"title":"SEC charges CEO with fraud","summary":"","kind":"news","rating":"dumped","rating_rule":"fraud / charges","rating_conf":0.8}
+{"title":"SEC charges CEO with fraud","summary":"a summary that says beats estimates","kind":"news","rating":"dumped","rating_rule":"fraud / charges","rating_conf":0.8}
+{"title":"SEC charges CEO with fraud","summary":"loss","kind":"news","rating":"dumped","rating_rule":"fraud / charges","rating_conf":0.8}
+{"title":"files for bankruptcy","summary":"","kind":"news","rating":"dumped","rating_rule":"bankruptcy","rating_conf":0.9}
+{"title":"files for bankruptcy","summary":"a summary that says beats estimates","kind":"news","rating":"dumped","rating_rule":"bankruptcy","rating_conf":0.9}
+{"title":"files for bankruptcy","summary":"loss","kind":"news","rating":"dumped","rating_rule":"bankruptcy","rating_conf":0.9}
+{"title":"FDA rejects drug","summary":"","kind":"news","rating":"dumped","rating_rule":"FDA rejection","rating_conf":0.8}
+{"title":"FDA rejects drug","summary":"a summary that says beats estimates","kind":"news","rating":"dumped","rating_rule":"FDA rejection","rating_conf":0.8}
+{"title":"FDA rejects drug","summary":"loss","kind":"news","rating":"dumped","rating_rule":"FDA rejection","rating_conf":0.8}
+{"title":"auditor resigns","summary":"","kind":"news","rating":"dumped","rating_rule":"auditor resigns","rating_conf":0.7}
+{"title":"auditor resigns","summary":"a summary that says beats estimates","kind":"news","rating":"dumped","rating_rule":"auditor resigns","rating_conf":0.7}
+{"title":"auditor resigns","summary":"loss","kind":"news","rating":"dumped","rating_rule":"auditor resigns","rating_conf":0.7}
+{"title":"delays annual report","summary":"","kind":"news","rating":"dumped","rating_rule":"late filing","rating_conf":0.7}
+{"title":"delays annual report","summary":"a summary that says beats estimates","kind":"news","rating":"dumped","rating_rule":"late filing","rating_conf":0.7}
+{"title":"delays annual report","summary":"loss","kind":"news","rating":"dumped","rating_rule":"late filing","rating_conf":0.7}
+{"title":"increase authorized shares","summary":"","kind":"news","rating":"down_lot","rating_rule":"authorized share increase","rating_conf":0.7}
+{"title":"increase authorized shares","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"authorized share increase","rating_conf":0.7}
+{"title":"increase authorized shares","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"authorized share increase","rating_conf":0.7}
+{"title":"at-the-market offering","summary":"","kind":"news","rating":"down_lot","rating_rule":"ATM program","rating_conf":0.7}
+{"title":"at-the-market offering","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"ATM program","rating_conf":0.7}
+{"title":"at-the-market offering","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"ATM program","rating_conf":0.7}
+{"title":"approves 1-for-10 reverse split","summary":"","kind":"news","rating":"down_lot","rating_rule":"reverse split approval","rating_conf":0.7}
+{"title":"approves 1-for-10 reverse split","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"reverse split approval","rating_conf":0.7}
+{"title":"approves 1-for-10 reverse split","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"reverse split approval","rating_conf":0.7}
+{"title":"agrees to be acquired for $5 per share in cash","summary":"","kind":"news","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+{"title":"agrees to be acquired for $5 per share in cash","summary":"a summary that says beats estimates","kind":"news","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+{"title":"agrees to be acquired for $5 per share in cash","summary":"loss","kind":"news","rating":"explode","rating_rule":"buyout","rating_conf":0.8}
+{"title":"complete response letter","summary":"","kind":"news","rating":"down_lot","rating_rule":"FDA CRL","rating_conf":0.8}
+{"title":"complete response letter","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"FDA CRL","rating_conf":0.8}
+{"title":"complete response letter","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"FDA CRL","rating_conf":0.8}
+{"title":"IND clearance","summary":"","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"IND clearance","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"IND clearance","summary":"loss","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"FDA approves Zeta drug","summary":"","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"FDA approves Zeta drug","summary":"a summary that says beats estimates","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"FDA approves Zeta drug","summary":"loss","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"submits NDA to the FDA","summary":"","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"submits NDA to the FDA","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"submits NDA to the FDA","summary":"loss","kind":"news","rating":"up_little","rating_rule":"FDA filing / designation","rating_conf":0.4}
+{"title":"FDA approval for Zeta","summary":"","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"FDA approval for Zeta","summary":"a summary that says beats estimates","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"FDA approval for Zeta","summary":"loss","kind":"news","rating":"explode","rating_rule":"FDA approval","rating_conf":0.8}
+{"title":"short squeeze sends shares up","summary":"","kind":"news","rating":"explode","rating_rule":"short squeeze","rating_conf":0.5}
+{"title":"short squeeze sends shares up","summary":"a summary that says beats estimates","kind":"news","rating":"explode","rating_rule":"short squeeze","rating_conf":0.5}
+{"title":"short squeeze sends shares up","summary":"loss","kind":"news","rating":"explode","rating_rule":"short squeeze","rating_conf":0.5}
+{"title":"short squeeze candidates list","summary":"","kind":"news","rating":"up_little","rating_rule":"no rule (neutral)","rating_conf":0.1}
+{"title":"short squeeze candidates list","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"short squeeze candidates list","summary":"loss","kind":"news","rating":"down_little","rating_rule":"bad words","rating_conf":0.3}
+{"title":"prices $20 million public offering","summary":"","kind":"news","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"title":"prices $20 million public offering","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"title":"prices $20 million public offering","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"offering","rating_conf":0.7}
+{"title":"cuts full-year guidance","summary":"","kind":"news","rating":"down_lot","rating_rule":"guidance cut","rating_conf":0.7}
+{"title":"cuts full-year guidance","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"guidance cut","rating_conf":0.7}
+{"title":"cuts full-year guidance","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"guidance cut","rating_conf":0.7}
+{"title":"fails to meet primary endpoint","summary":"","kind":"news","rating":"down_lot","rating_rule":"trial failure","rating_conf":0.8}
+{"title":"fails to meet primary endpoint","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"trial failure","rating_conf":0.8}
+{"title":"fails to meet primary endpoint","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"trial failure","rating_conf":0.8}
+{"title":"regains compliance","summary":"","kind":"news","rating":"up_little","rating_rule":"regains compliance","rating_conf":0.6}
+{"title":"regains compliance","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"regains compliance","rating_conf":0.6}
+{"title":"regains compliance","summary":"loss","kind":"news","rating":"up_little","rating_rule":"regains compliance","rating_conf":0.6}
+{"title":"receives Nasdaq deficiency notice","summary":"","kind":"news","rating":"down_lot","rating_rule":"delisting / going concern","rating_conf":0.7}
+{"title":"receives Nasdaq deficiency notice","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"delisting / going concern","rating_conf":0.7}
+{"title":"receives Nasdaq deficiency notice","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"delisting / going concern","rating_conf":0.7}
+{"title":"shares plunge","summary":"","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"shares plunge","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"shares plunge","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"stock sank 45%","summary":"","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"stock sank 45%","summary":"a summary that says beats estimates","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"stock sank 45%","summary":"loss","kind":"news","rating":"down_lot","rating_rule":"plunge","rating_conf":0.6}
+{"title":"beats estimates and raises guidance","summary":"","kind":"news","rating":"up_lot","rating_rule":"beat and raise","rating_conf":0.7}
+{"title":"beats estimates and raises guidance","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"beat and raise","rating_conf":0.7}
+{"title":"beats estimates and raises guidance","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"beat and raise","rating_conf":0.7}
+{"title":"positive topline phase 3 data","summary":"","kind":"news","rating":"up_lot","rating_rule":"pivotal data","rating_conf":0.7}
+{"title":"positive topline phase 3 data","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"pivotal data","rating_conf":0.7}
+{"title":"positive topline phase 3 data","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"pivotal data","rating_conf":0.7}
+{"title":"upgraded to buy","summary":"","kind":"news","rating":"up_lot","rating_rule":"upgrade","rating_conf":0.6}
+{"title":"upgraded to buy","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"upgrade","rating_conf":0.6}
+{"title":"upgraded to buy","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"upgrade","rating_conf":0.6}
+{"title":"wins $2 billion contract","summary":"","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"wins $2 billion contract","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"wins $2 billion contract","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"partnership with Nvidia","summary":"","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"partnership with Nvidia","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"partnership with Nvidia","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"big deal","rating_conf":0.6}
+{"title":"stock soars","summary":"","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"stock soars","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"stock soars","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"jumps 50%","summary":"","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"jumps 50%","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"jumps 50%","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"surge","rating_conf":0.5}
+{"title":"added to the S&P 500","summary":"","kind":"news","rating":"up_lot","rating_rule":"uplisting / index add","rating_conf":0.6}
+{"title":"added to the S&P 500","summary":"a summary that says beats estimates","kind":"news","rating":"up_lot","rating_rule":"uplisting / index add","rating_conf":0.6}
+{"title":"added to the S&P 500","summary":"loss","kind":"news","rating":"up_lot","rating_rule":"uplisting / index add","rating_conf":0.6}
+{"title":"downgrade","summary":"","kind":"news","rating":"down_little","rating_rule":"downgrade","rating_conf":0.6}
+{"title":"downgrade","summary":"a summary that says beats estimates","kind":"news","rating":"down_little","rating_rule":"downgrade","rating_conf":0.6}
+{"title":"downgrade","summary":"loss","kind":"news","rating":"down_little","rating_rule":"downgrade","rating_conf":0.6}
+{"title":"misses estimates","summary":"","kind":"news","rating":"down_little","rating_rule":"miss","rating_conf":0.6}
+{"title":"misses estimates","summary":"a summary that says beats estimates","kind":"news","rating":"down_little","rating_rule":"miss","rating_conf":0.6}
+{"title":"misses estimates","summary":"loss","kind":"news","rating":"down_little","rating_rule":"miss","rating_conf":0.6}
+{"title":"lawsuit filed","summary":"","kind":"news","rating":"down_little","rating_rule":"lawsuit / probe","rating_conf":0.5}
+{"title":"lawsuit filed","summary":"a summary that says beats estimates","kind":"news","rating":"down_little","rating_rule":"lawsuit / probe","rating_conf":0.5}
+{"title":"lawsuit filed","summary":"loss","kind":"news","rating":"down_little","rating_rule":"lawsuit / probe","rating_conf":0.5}
+{"title":"CEO resigns","summary":"","kind":"news","rating":"down_little","rating_rule":"executive leaves","rating_conf":0.5}
+{"title":"CEO resigns","summary":"a summary that says beats estimates","kind":"news","rating":"down_little","rating_rule":"executive leaves","rating_conf":0.5}
+{"title":"CEO resigns","summary":"loss","kind":"news","rating":"down_little","rating_rule":"executive leaves","rating_conf":0.5}
+{"title":"beats consensus","summary":"","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"beats consensus","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"beats consensus","summary":"loss","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"raises price target","summary":"","kind":"news","rating":"up_little","rating_rule":"price target raised","rating_conf":0.6}
+{"title":"raises price target","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"raises price target","summary":"loss","kind":"news","rating":"up_little","rating_rule":"price target raised","rating_conf":0.6}
+{"title":"announces buyback","summary":"","kind":"news","rating":"up_little","rating_rule":"buyback / dividend","rating_conf":0.5}
+{"title":"announces buyback","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"announces buyback","summary":"loss","kind":"news","rating":"up_little","rating_rule":"buyback / dividend","rating_conf":0.5}
+{"title":"new contract","summary":"","kind":"news","rating":"up_little","rating_rule":"contract / launch","rating_conf":0.4}
+{"title":"new contract","summary":"a summary that says beats estimates","kind":"news","rating":"up_little","rating_rule":"beat","rating_conf":0.6}
+{"title":"new contract","summary":"loss","kind":"news","rating":"up_little","rating_rule":"contract / launch","rating_conf":0.4}
+[]
+["GOOG"]
+["AST"]
+["C"]
+["C"]
+["XRX"]
+["A","B"]
+[]
+["A","B","C"]
+["XRX"]
+"Acme & Co"
+"Acme & Co"
+"Ac..."
+"Acme & Co"
+"Acme & Co"
+"Acme & Co"
+[]
+"Acme &amp; Co"
+"&x"
+"&x"
+"&x"
+"&x"
+"&x"
+"&x"
+[]
+"&ampx"
+"&"
+"&"
+"&"
+"&"
+"&"
+"&"
+[]
+"&amp"
+"&"
+"&"
+"&"
+"&"
+"&"
+"&"
+[]
+"&AMP;"
+"¬it; ∉ ¬"
+"¬it; ∉ ¬"
+"¬i..."
+"¬it; ∉ ¬"
+"¬it; ∉ ¬"
+"¬it; ∉ ¬"
+[]
+"&notit; &notin; &not"
+"€€–�\r��"
+"€€–� ��"
+"€€..."
+"€€–� ��"
+"€€–� ��"
+"€€–� ��"
+[]
+"&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;"
+"�"
+"�"
+"�"
+"�"
+"�"
+"�"
+[]
+"&#99999999999999999999;"
+"&#x;&#;&#xZ"
+"&#x;&#;&#xZ"
+"&#..."
+"&#x;&#;&#xZ"
+"&#x;&#;&#xZ"
+"&#x;&#;&#xZ"
+[]
+"&#x;&#;&#xZ"
+"ABz"
+"ABz"
+"ABz"
+"ABz"
+"ABz"
+"ABz"
+[]
+"&#65&#x42z"
+"&;&&&;"
+"&;&&&;"
+"&;..."
+"&;&&&;"
+"&;&&&;"
+"&;&&&;"
+[]
+"&;&&&;"
+"a &unknownentityname; b"
+"a &unknownentityname; b"
+"a..."
+"a &unknownentityname; b"
+"a &unknownentityname; b"
+"a &unknownentityname; b"
+[]
+"a &unknownentityname; b"
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+"&a..."
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+[]
+"&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"
+"   x"
+"x"
+"x"
+"x"
+"x"
+"x"
+[]
+"&nbsp;&nbsp x"
+"<b>bold</b>"
+"<b>bold</b>"
+"<b..."
+"<b>bold</b>"
+"<b>bold</b>"
+"<b>bold</b>"
+[]
+"&lt;b&gt;bold&lt;/b&gt;"
+"Café “quoted” — dash"
+"Café “quoted” — dash"
+"Ca..."
+"Café “quoted” — dash"
+"Café “quoted” — dash"
+"Café “quoted” — dash"
+[]
+"Café “quoted” — dash"
+"İstanbul Biotech K"
+"İstanbul Biotech K"
+"İs..."
+"İstanbul Biotech K"
+"İstanbul Biotech K"
+"İstanbul Biotech K"
+[]
+"İstanbul Biotech K"
+"Emoji 🚀 rockets"
+"Emoji 🚀 rockets"
+"Em..."
+"Emoji 🚀 rockets"
+"Emoji 🚀 rockets"
+"Emoji 🚀 rockets"
+[]
+"Emoji 🚀 rockets"
+"tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end"
+"tabs and new lines end"
+"ta..."
+"tabs and new lines end"
+"tabs and new lines end"
+"tabs and new lines end"
+[]
+"tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end"
+"<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c"
+"Para link > <> a c"
+"Pa..."
+"Para link > <> a c"
+"Para link > <> a c"
+"Para link > <> a c"
+[]
+"<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c"
+"<unclosed tag text"
+"<unclosed tag text"
+"<u..."
+"<unclosed tag text"
+"<unclosed tag text"
+"<unclosed tag text"
+[]
+"<unclosed tag text"
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"xx..."
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..."
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..."
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+[]
+"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+"éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+"éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+"éé..."
+"ééééééééééééééééééééééééééééééééééééééééééééééééééééééééé..."
+"ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé..."
+"ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé..."
+[]
+"éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+" lead and trail           "
+"lead and trail"
+"le..."
+"lead and trail"
+"lead and trail"
+"lead and trail"
+[]
+"lead and trail"
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+"Q3..."
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+["Earnings"]
+"Q3 results: EPS $1.20 beats; revenue up 12%"
+"  "
+[]
+""
+""
+[]
+""
+"ßŉǰ ẞ title"
+[]
+"ßŉǰ ẞ title"
+"O'Reilly's 3rd-quarter vs. o'neil"
+["Earnings"]
+"O'Reilly's 3rd-quarter vs. o'neil"
+"hello WORLD Hello-World x1b2"
+[]
+"hello WORLD Hello-World x1b2"
+"ǅungla ǈ ǋ"
+[]
+"ǅungla ǈ ǋ"
+"ΣΑΣ σ"
+[]
+"ΣΑΣ σ"
+"ＡＢＣ fullwidth"
+[]
+"ＡＢＣ fullwidth"
+"DŽ dž ﬃ ﬁ"
+[]
+"DŽ dž ﬃ ﬁ"
+"e5b56388a7f3be54"
+"e5b56388a7f3be54"
+"1a8261095e175192"
+"aaf523acdb9dcd1c"
+"60ffddf546a12416"
+"60ffddf546a12416"
+["XRX","BRK.B","A","AB-C","X.Y.Z","SS"]
+1793390700.0
+1793390700.0
+1793376300.0
+1793376300.0
+1793376300.0
+1793376300.0
+1793394300.0
+1793394300.0
+1793401500.0
+1793401500.0
+1793390700.0
+1793376300.0
+1793390700.0
+1793376300.0
+1793356500.0
+1793356500.0
+1793329507.0
+1793329507.0
+1793511000.0
+1793496600.0
+1772955000.0
+1772937000.0
+1793512799.0
+1793512799.0
+null
+null
+null
+null
+1793367062.0
+1793367062.0
+1793367062.123456
+1793367062.123456
+1793367062.123456
+1793367062.123456
+1793381462.0
+1793367062.0
+1793332800.0
+1793318400.0
+1793379600.0
+1793365200.0
+1793381460.0
+1793367060.0
+1793367060.5
+1793352660.5
+1793511000.0
+1793496600.0
+1772955000.0
+1772937000.0
+1772955000.0
+1772940600.0
+1793514600.0
+1793514600.0
+1793359862.0
+1793359862.0
+1793349062.0
+1793349062.0
+null
+null
+null
+null
+null
+null
+1793381460.0
+1793367060.0
+1793367060.0
+1793352660.0
+1767621907.0
+1767603907.0
+1793332800.0
+1793318400.0
+1793367060.0
+1793352660.0
+null
+null
+1793332800.0
+1793318400.0
+1793332800.0
+1793318400.0
+1793332800.0
+1793318400.0
+null
+null
+1777953600.0
+1777939200.0
+1793368800.0
+1793354400.0
+null
+null
+null
+null
+1793367062.0
+1793367062.0
+null
+null
+1793624400.0
+1793606400.0
+1793367060.0
+1793367060.0
+1793367060.123
+1793367060.123
+1793367060.5
+1793367060.5
+1793367061.0
+1793367061.0
+0.0
+0.0
+100000000000.0
+100000000000.0
+100000000.001
+100000000.001
+null
+null
+null
+null
+"2026-10-30"
+"2026-03-08"
+"2026-03-08"
+"2026-11-01"
+"2026-11-01"
+"2026-11-01"
+"1969-12-31"
+"1969-12-31"

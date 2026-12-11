@@ -1,0 +1,8 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# A made-up stand-in for a cloud CLI in the osa_keystore kms tests (test_keys_cli.sh): no network, no account.
+# Each call appends its arguments to $FAKE_LOG (the tests check the password never appears there); values live
+# in $FAKE_STORE.
+# A password manager's command line: prints the password kept in $FAKE_STORE/cmdpw on its first line
+echo "pwcmd $*" >> "$FAKE_LOG"
+cat "$FAKE_STORE/cmdpw"

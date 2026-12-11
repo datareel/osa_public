@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Forecast Report</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f5f1; --surface: #fcfcfb; --surface-2: #f0efea; --border: #e2e0d8;
+  --text: #0b0b0b; --text-2: #52514e; --muted: #8a8880;
+  --accent: #2a78d6; --up: #0b7a0b; --down: #c0392b;
+  --buy-bg: #e3f4e3; --buy-fg: #0b6b0b; --sell-bg: #fbe5e3; --sell-fg: #b03228;
+  --short-bg: #f6d7d3; --short-fg: #8e1f16; --hold-bg: #ecebe6; --hold-fg: #4a4945;
+  --warn-bg: #fdf0d5; --warn-fg: #8a5a00; --bar: #2a78d6; --bar-track: #e6e4dd;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --border: #33322f;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86;
+    --accent: #3987e5; --up: #4cc04c; --down: #ef6b5e;
+    --buy-bg: #163a16; --buy-fg: #7fdc7f; --sell-bg: #42201c; --sell-fg: #f19a90;
+    --short-bg: #52221c; --short-fg: #ffb3a8; --hold-bg: #2b2b29; --hold-fg: #c3c2b7;
+    --warn-bg: #3f3115; --warn-fg: #f0c060; --bar: #3987e5; --bar-track: #33322f;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color: var(--accent); }
+header.page { padding: 28px 16px 8px; max-width: 1200px; margin: 0 auto; }
+header.page h1 { margin: 0 0 4px; font-size: 26px; }
+header.page p { margin: 0; color: var(--text-2); }
+main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 40px; }
+section.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+               padding: 20px; margin: 18px 0; }
+h2 { margin: 0; font-size: 22px; }
+h3 { margin: 18px 0 8px; font-size: 15px; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; }
+.card-head { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
+.card-head .left { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; }
+.price { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.asof { color: var(--muted); font-size: 13px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.badge.buy { background: var(--buy-bg); color: var(--buy-fg); }
+.badge.sell { background: var(--sell-bg); color: var(--sell-fg); }
+.badge.short { background: var(--short-bg); color: var(--short-fg); }
+.badge.hold { background: var(--hold-bg); color: var(--hold-fg); }
+.badge.warn { background: var(--warn-bg); color: var(--warn-fg); }
+.badge.big { font-size: 16px; padding: 4px 14px; }
+.score { display: flex; align-items: center; gap: 8px; min-width: 180px; }
+.score .track { flex: 1; height: 8px; background: var(--bar-track); border-radius: 4px; overflow: hidden; }
+.score .fill { height: 100%; background: var(--bar); border-radius: 4px; }
+.score b { font-variant-numeric: tabular-nums; min-width: 36px; text-align: right; }
+.reason { margin: 12px 0 0; color: var(--text-2); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; }
+.stat .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.stat .value { font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stat .sub { color: var(--text-2); font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--border); }
+th { color: var(--text-2); font-weight: 600; font-size: 13px; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.up { color: var(--up); } .down { color: var(--down); }
+.tbl-wrap { overflow-x: auto; }
+ul.catalysts { margin: 0; padding-left: 18px; }
+ul.catalysts li { margin: 3px 0; }
+ul.catalysts .when { color: var(--muted); font-size: 13px; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.charts { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 8px; }
+.toplinks { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 16px; }
+footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) { section.card { padding: 14px; } .price { font-size: 19px; } }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Trend forecast report</h1>
+  <p>Generated 2026-10-29 11:27:42 &middot; 6 tickers, ranked from most to least bullish</p>
+  <div class="toplinks"><a href="trend_table.html">Open the sortable table of all runs</a></div>
+</header>
+<main>
+  <section class="card"><h2>Ranking</h2><div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Ticker</th><th>Bullish score</th><th>Action</th><th>Trend</th><th class="num">Close</th><th class="num">Sell T1</th><th class="num">Buy T1</th><th>Options</th><th>Gamma squeeze</th><th>Short squeeze</th></tr></thead><tbody><tr><td class="num">1</td><td><a href="#AAPL"><b>AAPL</b></a></td><td><div class="score" title="Bullish score 66 of 100"><div class="track"><div class="fill" style="width:66%"></div></div><b>66</b></div></td><td><span class="badge hold">HOLD</span></td><td><span class="badge hold">Sideways</span></td><td class="num">348.67</td><td class="num">351.73 <span class="up">+0.9%</span></td><td class="num">330.61 <span class="down">-5.2%</span></td><td>Neutral</td><td>High</td><td>Low</td></tr><tr><td class="num">2</td><td><a href="#TSLA"><b>TSLA</b></a></td><td><div class="score" title="Bullish score 66 of 100"><div class="track"><div class="fill" style="width:66%"></div></div><b>66</b></div></td><td><span class="badge hold">HOLD</span></td><td><span class="badge hold">Sideways</span></td><td class="num">405.65</td><td class="num">410.85 <span class="up">+1.3%</span></td><td class="num">349.33 <span class="down">-13.9%</span></td><td>Neutral</td><td>High</td><td>Low</td></tr><tr><td class="num">3</td><td><a href="#AMD"><b>AMD</b></a></td><td><div class="score" title="Bullish score 44 of 100"><div class="track"><div class="fill" style="width:44%"></div></div><b>44</b></div></td><td><span class="badge sell">SELL</span></td><td><span class="badge sell">Bearish</span></td><td class="num">571.30</td><td class="num">562.97 <span class="down">-1.5%</span></td><td class="num">502.60 <span class="down">-12.0%</span></td><td>Neutral</td><td>High</td><td>Low</td></tr><tr><td class="num">4</td><td><a href="#SPY"><b>SPY</b></a></td><td><div class="score" title="Bullish score 42 of 100"><div class="track"><div class="fill" style="width:42%"></div></div><b>42</b></div></td><td><span class="badge hold">HOLD</span></td><td><span class="badge hold">Sideways</span></td><td class="num">770.13</td><td class="num">781.62 <span class="up">+1.5%</span></td><td class="num">758.68 <span class="down">-1.5%</span></td><td>Bearish</td><td>High</td><td>Unavailable</td></tr><tr><td class="num">5</td><td><a href="#NVDA"><b>NVDA</b></a></td><td><div class="score" title="Bullish score 30 of 100"><div class="track"><div class="fill" style="width:30%"></div></div><b>30</b></div></td><td><span class="badge hold">HOLD</span></td><td><span class="badge hold">Sideways</span></td><td class="num">213.85</td><td class="num">243.37 <span class="up">+13.8%</span></td><td class="num">210.18 <span class="down">-1.7%</span></td><td>Neutral</td><td>High</td><td>Low</td></tr><tr><td class="num">6</td><td><a href="#GME"><b>GME</b></a></td><td><div class="score" title="Bullish score 26 of 100"><div class="track"><div class="fill" style="width:26%"></div></div><b>26</b></div></td><td><span class="badge hold">HOLD</span></td><td><span class="badge sell">Bearish</span></td><td class="num">23.90</td><td class="num">24.82 <span class="up">+3.9%</span></td><td class="num">22.87 <span class="down">-4.3%</span></td><td>Bullish</td><td>Low</td><td>Low</td></tr></tbody></table></div></section>
+  
+<section class="card" id="AAPL">
+  <div class="card-head">
+    <div class="left"><h2>AAPL</h2><span class="price">348.67</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big hold">HOLD</span><div class="score" title="Bullish score 66 of 100"><div class="track"><div class="fill" style="width:66%"></div></div><b>66</b></div></div>
+  </div>
+  <p class="reason">sideways range - buy near the range low, sell near the range high; squeeze risk is high - watch for a break above 351.73</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold">Sideways</span></div><div class="sub">for 49 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">not enough history</div><div class="sub">2 comparable past runs</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">5 of 7</div><div class="sub">ADX 20.6, RSI 61.2</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">HOLD</div><div class="sub">options: N/A (sideways)</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Squeeze target 2</td><td class="num">367.47</td><td class="num"><span class="up">+5.4%</span></td></tr><tr><td>Sell target 2</td><td class="num">358.00</td><td class="num"><span class="up">+2.7%</span></td></tr><tr><td>Sell target 1</td><td class="num">351.73</td><td class="num"><span class="up">+0.9%</span></td></tr><tr><td>Squeeze target 1</td><td class="num">350.00</td><td class="num"><span class="up">+0.4%</span></td></tr><tr><td>Call wall</td><td class="num">350.00</td><td class="num"><span class="up">+0.4%</span></td></tr><tr><td>Buy target 1</td><td class="num">330.61</td><td class="num"><span class="down">-5.2%</span></td></tr><tr><td>Put wall</td><td class="num">330.00</td><td class="num"><span class="down">-5.4%</span></td></tr><tr><td>Buy target 2</td><td class="num">324.34</td><td class="num"><span class="down">-7.0%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Neutral</div><div class="sub">put/call volume 0.93</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;3.73</div><div class="sub">by 2026-10-30</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge sell">High</span></div><div class="sub">score 4 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 0 of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">0.9%</div><div class="sub">3.5 days to cover</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">2026-11-02</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">42.9</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">8.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">0.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li><span class="when">2026-11-02 00:00:00 &middot; Earnings (upcoming) &middot; Earnings</span><br>Next earnings report 2026-11-02</li><li><span class="when">2026-10-20 18:00:28 &middot; Analyst &middot; Analyst</span><br>MoffettNathanson: main Neutral -&gt; Neutral</li><li><span class="when">2026-10-20 09:46:57 &middot; Analyst &middot; Analyst</span><br>Loop Capital: down Buy -&gt; Hold</li><li><span class="when">2026-10-12 18:47:46 &middot; Analyst &middot; Analyst</span><br>JP Morgan: main Overweight -&gt; Overweight</li><li><span class="when">2026-10-01 15:55:51 &middot; Analyst &middot; Analyst</span><br>Morgan Stanley: main Overweight -&gt; Overweight</li><li><span class="when">2026-10-01 11:00:30 &middot; Analyst &middot; Analyst</span><br>Needham: reit Hold -&gt; Hold</li><li><span class="when">2026-09-29 17:40:43 &middot; Analyst &middot; Analyst</span><br>Morgan Stanley: reit Overweight -&gt; Overweight</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="AAPL_squeeze_forecast_20261029_112742.png" target="_blank"><img src="AAPL_squeeze_forecast_20261029_112742.png" alt="AAPL trend forecast with price targets" loading="lazy"></a><figcaption>AAPL trend forecast with price targets</figcaption></figure><figure><a href="AAPL_gamma_20261029_112742.png" target="_blank"><img src="AAPL_gamma_20261029_112742.png" alt="AAPL options open interest and gamma by strike" loading="lazy"></a><figcaption>AAPL options open interest and gamma by strike</figcaption></figure></div>
+</section>
+<section class="card" id="TSLA">
+  <div class="card-head">
+    <div class="left"><h2>TSLA</h2><span class="price">405.65</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big hold">HOLD</span><div class="score" title="Bullish score 66 of 100"><div class="track"><div class="fill" style="width:66%"></div></div><b>66</b></div></div>
+  </div>
+  <p class="reason">sideways range - buy near the range low, sell near the range high; squeeze risk is high - watch for a break above 410.85</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold">Sideways</span></div><div class="sub">for 21 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">~13 more bars</div><div class="sub">to 2026-11-17 00:00:00, medium confidence</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">5 of 7</div><div class="sub">ADX 15.6, RSI 64.1</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">HOLD</div><div class="sub">options: N/A (sideways)</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Squeeze target 2</td><td class="num">445.20</td><td class="num"><span class="up">+9.7%</span></td></tr><tr><td>Sell target 2</td><td class="num">424.03</td><td class="num"><span class="up">+4.5%</span></td></tr><tr><td>Squeeze target 1</td><td class="num">420.00</td><td class="num"><span class="up">+3.5%</span></td></tr><tr><td>Call wall</td><td class="num">420.00</td><td class="num"><span class="up">+3.5%</span></td></tr><tr><td>Sell target 1</td><td class="num">410.85</td><td class="num"><span class="up">+1.3%</span></td></tr><tr><td>Projected price at trend end</td><td class="num">405.65</td><td class="num"><span class="">+0.0%</span></td></tr><tr><td>Buy target 1</td><td class="num">349.33</td><td class="num"><span class="down">-13.9%</span></td></tr><tr><td>Buy target 2</td><td class="num">336.15</td><td class="num"><span class="down">-17.1%</span></td></tr><tr><td>Put wall</td><td class="num">250.00</td><td class="num"><span class="down">-38.4%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Neutral</div><div class="sub">put/call volume 0.84</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;6.78</div><div class="sub">by 2026-10-30</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge sell">High</span></div><div class="sub">score 4 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 0 of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">2.0%</div><div class="sub">2.0 days to cover</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">&ndash;</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">42.9</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">8.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">0.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li><span class="when">2026-10-26 13:05:56 &middot; Analyst &middot; Analyst</span><br>Barclays: up Equal-Weight -&gt; Overweight</li><li><span class="when">2026-10-22 19:42:25 &middot; Analyst &middot; Analyst</span><br>UBS: main Neutral -&gt; Neutral</li><li><span class="when">2026-10-22 18:41:45 &middot; Analyst &middot; Analyst</span><br>CLSA: up Underperform -&gt; Hold</li><li><span class="when">2026-10-22 18:08:28 &middot; Analyst &middot; Analyst</span><br>Canaccord Genuity: main Buy -&gt; Buy</li><li><span class="when">2026-10-22 17:39:08 &middot; Analyst &middot; Analyst</span><br>Morgan Stanley: main Equal-Weight -&gt; Equal-Weight</li><li><span class="when">2026-10-22 16:43:01 &middot; Analyst &middot; Analyst</span><br>BNP Paribas: up Underperform -&gt; Neutral</li><li><span class="when">2026-10-22 16:08:49 &middot; Analyst &middot; Analyst</span><br>RBC Capital: reit Outperform -&gt; Outperform</li><li><span class="when">2026-10-22 13:53:04 &middot; Analyst &middot; Analyst</span><br>JP Morgan: main Neutral -&gt; Neutral</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="TSLA_squeeze_forecast_20261029_112742.png" target="_blank"><img src="TSLA_squeeze_forecast_20261029_112742.png" alt="TSLA trend forecast with price targets" loading="lazy"></a><figcaption>TSLA trend forecast with price targets</figcaption></figure><figure><a href="TSLA_gamma_20261029_112742.png" target="_blank"><img src="TSLA_gamma_20261029_112742.png" alt="TSLA options open interest and gamma by strike" loading="lazy"></a><figcaption>TSLA options open interest and gamma by strike</figcaption></figure></div>
+</section>
+<section class="card" id="AMD">
+  <div class="card-head">
+    <div class="left"><h2>AMD</h2><span class="price">571.30</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big sell">SELL</span><div class="score" title="Bullish score 44 of 100"><div class="track"><div class="fill" style="width:44%"></div></div><b>44</b></div></div>
+  </div>
+  <p class="reason">downtrend still running - stay out of longs, buy only at the buy targets; options flow is neutral; squeeze risk is high - expect larger and faster moves than the targets suggest</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge sell">Bearish</span></div><div class="sub">for 10 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">~8 more bars</div><div class="sub">to 2026-11-10 00:00:00, medium confidence</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">1 of 7</div><div class="sub">ADX 19.7, RSI 52.0</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">SELL</div><div class="sub">options: Unconfirmed</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Squeeze target 2</td><td class="num">649.29</td><td class="num"><span class="up">+13.7%</span></td></tr><tr><td>Stop</td><td class="num">623.29</td><td class="num"><span class="up">+9.1%</span></td></tr><tr><td>Squeeze target 1</td><td class="num">620.00</td><td class="num"><span class="up">+8.5%</span></td></tr><tr><td>Call wall</td><td class="num">620.00</td><td class="num"><span class="up">+8.5%</span></td></tr><tr><td>Sell target 1</td><td class="num">562.97</td><td class="num"><span class="down">-1.5%</span></td></tr><tr><td>Projected price at trend end</td><td class="num">524.72</td><td class="num"><span class="down">-8.2%</span></td></tr><tr><td>Buy target 2</td><td class="num">519.31</td><td class="num"><span class="down">-9.1%</span></td></tr><tr><td>Buy target 1</td><td class="num">502.60</td><td class="num"><span class="down">-12.0%</span></td></tr><tr><td>Buy target 3</td><td class="num">493.31</td><td class="num"><span class="down">-13.7%</span></td></tr><tr><td>Put wall</td><td class="num">440.00</td><td class="num"><span class="down">-23.0%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Neutral</div><div class="sub">put/call volume 0.71</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;17.60</div><div class="sub">by 2026-10-30</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge sell">High</span></div><div class="sub">score 4 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 0 of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">2.3%</div><div class="sub">1.7 days to cover</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">2026-11-03</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">28.6</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">0.0</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">8.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">0.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li><span class="when">2026-11-03 00:00:00 &middot; Earnings (upcoming) &middot; Earnings</span><br>Next earnings report 2026-11-03</li><li><span class="when">2026-10-28 12:19:01 &middot; Analyst &middot; Analyst</span><br>Susquehanna: main Positive -&gt; Positive</li><li><span class="when">2026-10-21 12:41:06 &middot; Analyst &middot; Analyst</span><br>Susquehanna: main Positive -&gt; Positive</li><li><span class="when">2026-10-20 12:36:25 &middot; Analyst &middot; Analyst</span><br>Wedbush: reit Outperform -&gt; Outperform</li><li><span class="when">2026-10-06 18:00:15 &middot; Analyst &middot; Analyst</span><br>Citigroup: main Buy -&gt; Buy</li><li><span class="when">2026-10-06 12:51:20 &middot; Analyst &middot; Analyst</span><br>Mizuho: main Outperform -&gt; Outperform</li><li><span class="when">2026-10-05 11:05:28 &middot; Analyst &middot; Analyst</span><br>Stifel: main Buy -&gt; Buy</li><li><span class="when">2026-09-29 13:37:31 &middot; Analyst &middot; Analyst</span><br>StoneX: reit Buy -&gt; Buy</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="AMD_squeeze_forecast_20261029_112742.png" target="_blank"><img src="AMD_squeeze_forecast_20261029_112742.png" alt="AMD trend forecast with price targets" loading="lazy"></a><figcaption>AMD trend forecast with price targets</figcaption></figure><figure><a href="AMD_gamma_20261029_112742.png" target="_blank"><img src="AMD_gamma_20261029_112742.png" alt="AMD options open interest and gamma by strike" loading="lazy"></a><figcaption>AMD options open interest and gamma by strike</figcaption></figure></div>
+</section>
+<section class="card" id="SPY">
+  <div class="card-head">
+    <div class="left"><h2>SPY</h2><span class="price">770.13</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big hold">HOLD</span><div class="score" title="Bullish score 42 of 100"><div class="track"><div class="fill" style="width:42%"></div></div><b>42</b></div></div>
+  </div>
+  <p class="reason">sideways range - buy near the range low, sell near the range high; options lean bearish - watch for a breakout that way; squeeze risk is high - watch for a break above nan</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold">Sideways</span></div><div class="sub">for 47 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">not enough history</div><div class="sub">2 comparable past runs</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">-1 of 7</div><div class="sub">ADX 13.4, RSI 51.5</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">HOLD</div><div class="sub">options: N/A (sideways)</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Squeeze target 2</td><td class="num">790.54</td><td class="num"><span class="up">+2.7%</span></td></tr><tr><td>Sell target 2</td><td class="num">788.42</td><td class="num"><span class="up">+2.4%</span></td></tr><tr><td>Sell target 1</td><td class="num">781.62</td><td class="num"><span class="up">+1.5%</span></td></tr><tr><td>Squeeze target 1</td><td class="num">780.00</td><td class="num"><span class="up">+1.3%</span></td></tr><tr><td>Call wall</td><td class="num">780.00</td><td class="num"><span class="up">+1.3%</span></td></tr><tr><td>Buy target 1</td><td class="num">758.68</td><td class="num"><span class="down">-1.5%</span></td></tr><tr><td>Buy target 2</td><td class="num">751.88</td><td class="num"><span class="down">-2.4%</span></td></tr><tr><td>Put wall</td><td class="num">570.00</td><td class="num"><span class="down">-26.0%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Bearish</div><div class="sub">put/call volume 1.07</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;3.99</div><div class="sub">by 2026-10-29</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge sell">High</span></div><div class="sub">score 4 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Unavailable</span></div><div class="sub">score &ndash; of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">&ndash;</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">&ndash;</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">21.4</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">0.0</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">8.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">5.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li>None found</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="SPY_squeeze_forecast_20261029_112742.png" target="_blank"><img src="SPY_squeeze_forecast_20261029_112742.png" alt="SPY trend forecast with price targets" loading="lazy"></a><figcaption>SPY trend forecast with price targets</figcaption></figure><figure><a href="SPY_gamma_20261029_112742.png" target="_blank"><img src="SPY_gamma_20261029_112742.png" alt="SPY options open interest and gamma by strike" loading="lazy"></a><figcaption>SPY options open interest and gamma by strike</figcaption></figure></div>
+</section>
+<section class="card" id="NVDA">
+  <div class="card-head">
+    <div class="left"><h2>NVDA</h2><span class="price">213.85</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big hold">HOLD</span><div class="score" title="Bullish score 30 of 100"><div class="track"><div class="fill" style="width:30%"></div></div><b>30</b></div></div>
+  </div>
+  <p class="reason">sideways range - buy near the range low, sell near the range high; squeeze risk is high - watch for a break above 243.37</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold">Sideways</span></div><div class="sub">for 49 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">not enough history</div><div class="sub">2 comparable past runs</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">-5 of 7</div><div class="sub">ADX 18.4, RSI 42.5</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">HOLD</div><div class="sub">options: N/A (sideways)</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Sell target 2</td><td class="num">249.09</td><td class="num"><span class="up">+16.5%</span></td></tr><tr><td>Sell target 1</td><td class="num">243.37</td><td class="num"><span class="up">+13.8%</span></td></tr><tr><td>Squeeze target 2</td><td class="num">231.01</td><td class="num"><span class="up">+8.0%</span></td></tr><tr><td>Squeeze target 1</td><td class="num">230.00</td><td class="num"><span class="up">+7.6%</span></td></tr><tr><td>Call wall</td><td class="num">230.00</td><td class="num"><span class="up">+7.6%</span></td></tr><tr><td>Buy target 1</td><td class="num">210.18</td><td class="num"><span class="down">-1.7%</span></td></tr><tr><td>Buy target 2</td><td class="num">204.46</td><td class="num"><span class="down">-4.4%</span></td></tr><tr><td>Put wall</td><td class="num">190.00</td><td class="num"><span class="down">-11.2%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Neutral</div><div class="sub">put/call volume 0.91</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;3.24</div><div class="sub">by 2026-10-30</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge sell">High</span></div><div class="sub">score 4 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 0 of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">1.3%</div><div class="sub">2.8 days to cover</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">2026-11-17</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">7.1</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">7.5</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">8.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">0.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li><span class="when">2026-11-17 00:00:00 &middot; Earnings (upcoming) &middot; Earnings</span><br>Next earnings report 2026-11-17</li><li><span class="when">2026-10-22 09:50:43 &middot; Analyst &middot; Analyst</span><br>Needham: reit Buy -&gt; Buy</li><li><span class="when">2026-10-01 10:34:36 &middot; Analyst &middot; Analyst</span><br>Cantor Fitzgerald: reit Overweight -&gt; Overweight</li><li><span class="when">2026-09-29 12:14:23 &middot; Analyst &middot; Analyst</span><br>Rosenblatt: main Buy -&gt; Buy</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="NVDA_squeeze_forecast_20261029_112742.png" target="_blank"><img src="NVDA_squeeze_forecast_20261029_112742.png" alt="NVDA trend forecast with price targets" loading="lazy"></a><figcaption>NVDA trend forecast with price targets</figcaption></figure><figure><a href="NVDA_gamma_20261029_112742.png" target="_blank"><img src="NVDA_gamma_20261029_112742.png" alt="NVDA options open interest and gamma by strike" loading="lazy"></a><figcaption>NVDA options open interest and gamma by strike</figcaption></figure></div>
+</section>
+<section class="card" id="GME">
+  <div class="card-head">
+    <div class="left"><h2>GME</h2><span class="price">23.90</span>
+      <span class="asof">as of 2026-10-29 00:00:00 &middot; 1d bars &middot; yfinance</span></div>
+    <div class="left"><span class="badge big hold">HOLD</span><div class="score" title="Bullish score 26 of 100"><div class="track"><div class="fill" style="width:26%"></div></div><b>26</b></div></div>
+  </div>
+  <p class="reason">new downtrend (3 bars old); options flow is bullish against a bearish trend - SHORT SELL held back until options agree</p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge sell">Bearish</span></div><div class="sub">for 3 bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">~11 more bars</div><div class="sub">to 2026-11-13 00:00:00, high confidence</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">-5 of 7</div><div class="sub">ADX 38.5, RSI 45.1</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value">SHORT SELL</div><div class="sub">options: Conflicting</div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody><tr><td>Call wall</td><td class="num">30.00</td><td class="num"><span class="up">+25.5%</span></td></tr><tr><td>Stop</td><td class="num">26.89</td><td class="num"><span class="up">+12.5%</span></td></tr><tr><td>Sell target 1</td><td class="num">24.82</td><td class="num"><span class="up">+3.9%</span></td></tr><tr><td>Projected price at trend end</td><td class="num">23.02</td><td class="num"><span class="down">-3.7%</span></td></tr><tr><td>Put wall</td><td class="num">23.00</td><td class="num"><span class="down">-3.8%</span></td></tr><tr><td>Buy target 1</td><td class="num">22.87</td><td class="num"><span class="down">-4.3%</span></td></tr><tr><td>Buy target 2</td><td class="num">21.84</td><td class="num"><span class="down">-8.6%</span></td></tr><tr><td>Buy target 3</td><td class="num">20.81</td><td class="num"><span class="down">-12.9%</span></td></tr></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value">Bullish</div><div class="sub">put/call volume 0.13</div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&plusmn;0.55</div><div class="sub">by 2026-10-30</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 2 of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold">Low</span></div><div class="sub">score 0 of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">10.3%</div><div class="sub">4.3 days to cover</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">2026-12-08</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">7.1</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">0.0</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">15.0</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">4.0</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">0.0</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li><span class="when">2026-12-08 00:00:00 &middot; Earnings (upcoming) &middot; Earnings</span><br>Next earnings report 2026-12-08</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"><figure><a href="GME_squeeze_forecast_20261029_112742.png" target="_blank"><img src="GME_squeeze_forecast_20261029_112742.png" alt="GME trend forecast with price targets" loading="lazy"></a><figcaption>GME trend forecast with price targets</figcaption></figure></div>
+</section>
+</main>
+<footer>
+  <p><b>Bullish score</b> (0&ndash;100): indicator votes up to 50, confirmed trend up to 15, options flow up to 15,
+  gamma squeeze up to 10, short squeeze up to 10. Trend durations are estimated from this ticker's own past trends.
+  Options, catalysts and short interest are snapshots taken when the report was generated; short interest is reported
+  twice a month and can be weeks old.</p>
+  <p>This report is a rules based estimate from public market data. It is not financial advice.</p>
+</footer>
+</body>
+</html>

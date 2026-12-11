@@ -1,0 +1,2 @@
+HTTP 422
+{"code":42210000,"message":"invalid underlying symbols: ZZZZZQ"}

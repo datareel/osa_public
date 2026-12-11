@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--columns=price,change,volume",
+  "finvizelite_financial.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume\nAAPL,335.76,0.64,7081848\nSNDL,1.95,-3.47,2500100\n",
+ "stderr": "Opening file finvizelite_financial.csv\nINFO - Reading CSV file finvizelite_financial.csv\nINFO - finvizelite_financial.csv: financial table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

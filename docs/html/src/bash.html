@@ -1,0 +1,112 @@
+<p class="lead">The BASH code: the production scripts in <code>automate/</code>, the environment scripts in
+<code>bash/env</code>, and the older calculators, queries and screeners in <code>bash/</code>. Every script that
+needs the OSA environment sources <code>bash/env/set_vars.sh</code> first.</p>
+
+<h2>Script conventions</h2>
+<ul>
+<li>Start: set <code>TZ=America/New_York</code> and <code>OSA_PUBLIC_REPO</code> when empty, fail with
+<code>ERROR - Missing ENV cfg file</code> if <code>set_vars.sh</code> is missing, then source it.</li>
+<li>Logs: <code>${OSAlogs}/&lt;script&gt;_$(date +%Y%m%d_%H%M%S).log</code>, written with <code>tee -a</code> so the cron
+log gets the same lines.</li>
+<li>Exit codes: taken from the analyzer with <code>${PIPESTATUS[0]}</code> (not <code>$?</code>, which would be
+<code>tee</code>'s); 0 done, 1 error, 2 partial, 3 busy, 64 bad options.</li>
+<li>Messages start with <code>INFO -</code>, <code>WARNING -</code> or <code>ERROR -</code> so they can be grepped.</li>
+<li>Status files are written to a temporary name and moved into place.</li>
+<li>Secrets are sourced from files (<code>~/.finviz_auth</code>, <code>~/.config/osa/webull.env</code>), never passed
+as arguments.</li>
+</ul>
+
+<h2>Production scripts (automate/)</h2>
+<table class="sortable">
+<thead><tr><th>Script</th><th>Role</th><th>Usage</th><th>Exit codes</th></tr></thead>
+<tbody>
+<tr><td><code>run_osa_sip_model.sh</code></td><td>SIP cron / manager entry point. Adds <code>--finviz-max-age 0.5 --keep-runs 60</code>, then <code>exec</code>s the worker.</td><td><code>run_osa_sip_model.sh [analyzer options]</code></td><td>from the worker</td></tr>
+<tr><td><code>osa_sip_screener.sh</code></td><td>SIP worker: analyzer, update time, progress <code>upload</code> stage, upload.</td><td><code>osa_sip_screener.sh [analyzer options]</code></td><td>0, 1, 2, 3, 64</td></tr>
+<tr><td><code>osa_sip_validate.sh</code></td><td>Validates the previous weekday and rebuilds the confidence model, then uploads.</td><td><code>osa_sip_validate.sh [--validate YYYY-MM-DD]</code></td><td>0, 1</td></tr>
+<tr><td><code>osa_sip_manager.sh</code></td><td>Front end of the SIP process manager.</td><td><code>start | ensure | stop | status | run | pause | resume | drain | stop-run | reload | config | history | plan</code></td><td>status: 3 when not running</td></tr>
+<tr><td><code>osa_sip_quote_poller.sh</code></td><td>One Finviz poll of the day trade top 10 prices into <code>quotes/&lt;date&gt;.csv</code>.</td><td>no options</td><td>0, 1</td></tr>
+<tr><td><code>osa_trader.sh</code></td><td>SIP trader front end; sources <code>webull.env</code>.</td><td><code>check | cycle | flatten | status | goal | kill | unkill --mode MODE</code></td><td>0, 1 broker error, 2 config error</td></tr>
+<tr><td><code>run_osa_tam_model.sh</code></td><td>TAM cron entry: watch lists, update time, uploads of all_stocks, profiles and screeners.</td><td>no options</td><td>0, 1, 2, 3</td></tr>
+<tr><td><code>osa_tam_watchlists.sh</code></td><td>TAM worker: reads every watch list, one analyzer run, one report per list, index pages, run statistics.</td><td><code>[-n|--dry-run] [-r|--reports-only] [-- analyzer options]</code></td><td>0, 1, 2, 3</td></tr>
+<tr><td><code>run_osa_fam_model.sh</code></td><td>FAM cron entry; <code>exec</code>s the worker.</td><td><code>[analyzer options]</code></td><td>from the worker</td></tr>
+<tr><td><code>osa_fam_watchlists.sh</code></td><td>FAM worker: analyzer with <code>--watchlists</code>, update time, upload.</td><td><code>[analyzer options]</code></td><td>0, 1, 2, 3, 64</td></tr>
+<tr><td><code>osa_upload.sh</code></td><td>Sourced library: <code>osa_upload SRC SUBDIR [rsync options]</code> with timeouts and retries.</td><td><code>source automate/osa_upload.sh</code></td><td>rsync code (24 counts as 0)</td></tr>
+<tr><td><code>osa_archive.sh</code></td><td>Archives old TAM / FAM runs off the web folders, purges old logs.</td><td><code>[--dry-run]</code></td><td>0, 1, 64</td></tr>
+<tr><td><code>osa_log_rotate.sh</code></td><td>Files per-run logs by day (gzipped) and purges old days. See <a href="logging.html#log-rotate-and-purge">Logging</a>.</td><td><code>rotate | purge | status | all [--dry-run]</code></td><td>0, 1, 64, 75 locked</td></tr>
+<tr><td><code>osa_sip_process_check.sh</code></td><td>Checks a day's SIP processing against the schedule; report, CSV, PNG. See <a href="process_check.html">SIP process checker</a>.</td><td><code>[--date D] [--days N] [--quiet] [--upload] ...</code></td><td>0, 1, 64</td></tr>
+<tr><td><code>osa_admin_upload.sh</code></td><td>Uploads <code>~/osa_data/proc/admin</code> (or folders under it) outside the web root for the admin pages.</td><td><code>[FOLDER ...]</code></td><td>0, 1, 64</td></tr>
+<tr><td><code>osa_update.sh</code></td><td>Safe code updates: pause cron, drain, stop, pull, merge crontab, restart.</td><td><code>update | stop | start | status [options]</code></td><td>0, 1, 64</td></tr>
+<tr><td><code>download_finvizfinance_table.sh</code></td><td>Downloads one Finviz table with the free scraper unless one is newer than N hours.</td><td><code>download_finvizfinance_table.sh [table] [hours]</code></td><td>downloader's code</td></tr>
+<tr><td><code>top10_screener.sh</code>, <code>highrisk_screener.sh</code></td><td>Legacy 2022 screeners built on the C++ readers (replaced by SIP).</td><td>no options</td><td>0, 1</td></tr>
+<tr><td><code>user_profile_analysis.sh</code></td><td>Placeholder (sets up the environment and exits).</td><td>-</td><td>0</td></tr>
+<tr><td><code>osa_models_prod2.crontab</code></td><td>The production schedule (managed OSA block). <code>prod1</code> is the previous version.</td><td>install with <code>osa_update.sh start --crontab</code></td><td>-</td></tr>
+<tr><td><code>osa_sip_manager.config.example.json</code></td><td>Every SIP manager setting with its default and meaning.</td><td>copy keys to <code>config.json</code></td><td>-</td></tr>
+</tbody>
+</table>
+
+<h3>osa_tam_watchlists.sh in detail</h3>
+<pre class="flow" title="automate/osa_tam_watchlists.sh">
+[s] osa_tam_watchlists.sh [-n] [-r] [-- analyzer options]
+Find $OSAprofiles/*/watchlists/**/*.txt, skip archive folders
+Per file: skip if "# PROC:NO", read "# NAME:", collect tickers (comments, commas, spaces) :: invalid symbols reported
+[d] Dry run (-n)? :: list watch lists and tickers, then exit 0
+Write unique tickers to $OSAproc/osa_tam/osa_tam_tickers_&lt;stamp&gt;.txt :: a ticker in several lists runs once
+osa_tam_analyzer.py -f tickers file :: skipped with -r (reports only)
+osa_tam_watchlist_report.py --manifest: one report per list + index.html per reports folder
+[o] run statistics on screen and in the log; a line in logs/osa_tam_runtimes.csv
+</pre>
+
+<h2>Environment (bash/env)</h2>
+<table>
+<thead><tr><th>Script</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>set_vars.sh</code></td><td>Sets <code>TZ</code>, <code>OSAdata</code>, <code>OSA_PUBLIC_REPO</code>, <code>OSA_BASH_HOME</code>, <code>OSA_PYTHON_HOME</code>, <code>OSA_CPP_HOME</code>, <code>OSAproc</code>, <code>OSAlogs</code>, <code>OSAetc</code>, <code>OSAvar</code>, <code>OSAprofiles</code>, <code>OSAdefault_profile</code>, <code>OSAscreeners</code>, <code>OSAdefault_screener</code> when unset, then sources <code>make_osa_dirs.sh</code>.</td></tr>
+<tr><td><code>make_osa_dirs.sh</code></td><td>Sets <code>OSAall_stocks</code> and creates the data folders with <code>mkdir -pv</code> (wrappers send its output to <code>/dev/null</code>).</td></tr>
+</tbody>
+</table>
+<p>See <a href="environment.html">Environment variables</a> for every value.</p>
+
+<h2>Utilities (bash/utils)</h2>
+<ul>
+<li><code>calc_runtime.sh</code>: sourced; <code>calc_runtime $START $FINISH</code> prints a run time from two
+<code>date +%s</code> values.</li>
+<li><code>noop.sh</code>: does nothing; a stand-in for process testing.</li>
+</ul>
+
+<h2>Calculators (bash/calculators)</h2>
+<p>Small <code>bc</code> calculators for trade planning. Each prints a usage error when an argument is missing.</p>
+<table>
+<thead><tr><th>Script</th><th>Arguments</th><th>Prints</th></tr></thead>
+<tbody>
+<tr><td><code>calc_DT_price_targets.sh</code></td><td>current price</td><td>Day trade take profit (+10%) and stop loss (-7%).</td></tr>
+<tr><td><code>calc_price_targets.sh</code></td><td>price, shares, take profit %, stop loss %</td><td>Target and stop prices and the dollar gain / loss.</td></tr>
+<tr><td><code>calc_PL_return.sh</code></td><td>purchase price, shares, sale price</td><td>Profit or loss and percent return.</td></tr>
+<tr><td><code>calc_percent_change.sh</code>, <code>calc_increase_change.sh</code>, <code>calc_decrese_percent_change.sh</code></td><td>start value, end value</td><td>Percent change, increase or decrease.</td></tr>
+<tr><td><code>limit_order.sh</code></td><td>buying power (settled cash), share price</td><td>Daily limit per trade (buying power / 5 trading days), shares to buy, the minimum gain (3%) and maximum loss (2% of buying power) in dollars, and the stop and take profit prices.</td></tr>
+</tbody>
+</table>
+
+<h2>Legacy queries and screeners</h2>
+<p>These come from the 2021-2022 swing trade workflow and read the old <code>~/open_stock_data</code> folder, not
+<code>~/osa_data</code>. They are kept for reference and for searching old profile files.</p>
+<table>
+<thead><tr><th>Script</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>queries/get_top_10_swing_trades.sh [date]</code></td><td>Top 10 <code>sts_csv2</code> swing trade scores.</td></tr>
+<tr><td><code>queries/get_high_ROE.sh</code>, <code>get_high_short_interest.sh [date]</code></td><td>Swing trade rows sorted by ROE / short interest.</td></tr>
+<tr><td><code>queries/get_macd.sh [date]</code>, <code>get_sar.sh [date]</code></td><td><code>macd_csv1</code> / <code>sar_csv1</code> rows from the old indicator files.</td></tr>
+<tr><td><code>queries/get_earnings_dates.sh</code></td><td>Earnings dates from detailed summaries.</td></tr>
+<tr><td><code>queries/get_swing_trade_analysis.sh [date] [watch list]</code></td><td>Swing trade analysis text of a day or watch list.</td></tr>
+<tr><td><code>stock_screeners/quick_screen.sh SYMBOL</code></td><td>Quick look at one stock with the post analysis Python scripts.</td></tr>
+<tr><td><code>stock_screeners/search_doc_archives.sh SYMBOL</code></td><td>Searches <code>~/Desktop</code> and <code>~/Documents</code> for notes on a symbol.</td></tr>
+<tr><td><code>social_media/get_wallstreetbets_top_stocks.sh</code></td><td>Downloads the nbshare reddit feed JSON.</td></tr>
+<tr><td><code>post_analysis/make_stock_profiles.sh</code>, <code>fundamental_analysis.sh</code>, <code>technical_analysis.sh</code></td><td>Batch runners of the original profile, news, chart and indicator scripts over watch lists (<code>-w</code>, <code>-W</code>, <code>-S</code>, <code>-s</code>, <code>-o</code>, <code>-l</code>, <code>-e</code>, <code>-t</code>, <code>-h</code>).</td></tr>
+</tbody>
+</table>
+<div class="warn"><b>Known gaps in the legacy scripts.</b> <code>quick_screen.sh</code> and
+<code>technical_analysis.sh</code> call Python scripts that are no longer in the repository
+(<code>post_analysis/get_macd_data.py</code>, <code>get_sar_signals.py</code>, <code>get_stock_news_headlines.py</code>,
+<code>get_charts/plot_macd.py</code>, <code>plot_sar.py</code>); the news script now lives in
+<code>python/new_readers</code>. <code>top10_screener.sh</code> calls <code>${CPP_HOME}/bin/read_sar_macd_data</code>,
+a variable <code>set_vars.sh</code> does not set (it should be <code>OSA_CPP_HOME</code>). The production models do not
+use any of these.</div>

@@ -1,0 +1,3 @@
+{"id": "msg_fake_3", "type": "message", "role": "assistant", "model": "fake", "content": [],
+ "stop_reason": "refusal", "stop_details": {"type": "refusal", "category": null, "explanation": ""},
+ "usage": {"input_tokens": 10, "output_tokens": 0}}

@@ -1,0 +1,6 @@
+Date,Time,Timezone,Open,High,Low,Close,Volume,PSAR,SAR_Trend,MACD,MACD_Signal,MACD_Hist,RSI_14,ADX_14,Score,Raw_Trend,Trend,Trend_Change,Trend_Age,Action
+2026-11-02,00:00:00,America/New_York,10,11,9.5,10.5,1200000,9.1,1,0.2,0.1,0.1,55,25,3,1,Bullish,0,4,HOLD
+2026-11-03,00:00:00,America/New_York,10.5,11,10,10.2,1300000,11.2,-1,0.05,0.1,-0.05,48,24,-1,-1,Bullish,0,5,HOLD
+2026-11-04,00:00:00,America/New_York,10.2,10.4,9.8,9.9,1250000,11.0,-1,-0.02,0.06,-0.08,44,22,-2,-1,Sideways,1,1,HOLD
+2026-11-05,00:00:00,America/New_York,9.9,10.9,9.9,10.8,2500000,9.6,1,0.08,0.05,0.03,58,23,2,1,Sideways,0,2,WATCH
+2026-11-06,00:00:00,America/New_York,10.8,11.5,10.7,11.4,3100000,9.9,1,0.15,0.07,0.08,72.5,27.25,5,1,Bullish,1,1,BUY

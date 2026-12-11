@@ -1,0 +1,22 @@
+Usage: sar_macd_read [args] folder|file [folder|file ...]
+Reads the <TICKER>_<name>_YYYYMMDD_HHMMSS.csv bar files written by the Python trend
+scripts (newest file per ticker) or an older sar_csv1/macd_csv1 combined report.
+args: 
+     --help                Print help message and exit
+     --version             Print version number and exit
+     --debug               Enable debug mode default level --debug=1
+     --verbose             Turn on verbose messaging to stderr
+     --buy_signals         Only SAR buy with MACD at or above its signal line
+     --sell_signals        Only SAR sell with MACD below its signal line
+     --sortby=KEY          ticker (default), buy, sell, volume, change, close,
+                           macd, hist, rsi, adx, score
+                           (buy/sell: most recent signal first; numbers: largest first)
+     --reverse             Reverse the sort order
+     --top=N               Only list the first N rows
+     --text                Output a text table instead of CSV
+     --html                Output an HTML page with a sortable table instead of CSV
+     --html_fragment       Output only the HTML table block, to add to another page
+     --html_title          Title string for HTML table
+     --html_date           Date string for HTML table
+     --quote_link          Use default quote link or provide custom link
+

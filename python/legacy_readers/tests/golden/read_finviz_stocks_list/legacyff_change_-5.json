@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--change=-5",
+  "finvizfinance_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAOI, Volume = 3.18M, Change = -7.92%, \"Price = $108.23\", Market Cap = 10.27B, P/E = -, Country = USA, Company = Applied Optoelectronics Inc, Sector = Technology, Industry = Communication Equipment\n",
+ "stderr": "Opening file finvizfinance_stocks_list_example.csv\nINFO - Reading CSV file finvizfinance_stocks_list_example.csv\nINFO - finvizfinance_stocks_list_example.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 6 stocks\n"
+}

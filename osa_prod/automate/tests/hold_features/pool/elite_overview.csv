@@ -1,0 +1,269 @@
+No.,Ticker,Company,Sector,Industry,Country,Market Cap,P/E,Price,Change,Volume
+1,T000,"""Quoted"" T000",,Biotechnology,USA,807523.26,-,251.16,-1.78%,17369858
+2,T001,"Company T001, Inc.",Technology,Biotechnology,USA,5037.19,-,349.8,-0.98%,15018614
+3,T002,"Company T002, Inc.",Technology,Software - Application,USA,250799.52,-,123.3,-1.86%,21598153
+4,T003,"Company T003, Inc.",Technology,Biotechnology,USA,895951.61,-,222.74,-3.80%,24239529
+5,T004,"Company T004, Inc.",Technology,Banks - Regional,USA,144442.77,-,88.48,0.54%,25730605
+6,T005,"Company T005, Inc.",Technology,Biotechnology,USA,-,-,207.41,-0.10%,24262965
+7,T006,"Company T006, Inc.",Technology,Software - Application,USA,222989.18,-,200.26,-1.96%,29797885
+8,T007,"""Quoted"" T007",Technology,Software - Application,USA,332771.82,-,82.64,1.77%,14695983
+9,T008,"Company T008, Inc.",Technology,Banks - Regional,USA,792334.84,-,109.24,-2.45%,5627647
+10,T009,"Company T009, Inc.",Technology,Banks - Regional,USA,82618.6,-,297.48,0.24%,7372324
+11,T010,"Company T010, Inc.",Technology,Software - Application,USA,538486.21,-,146.42,0.15%,3291406
+12,T011,"Company T011, Inc.",,Banks - Regional,USA,734759.39,-,62.63,1.33%,12059892
+13,T012,"Company T012, Inc.",Technology,Biotechnology,USA,574305.52,-,243.21,0.25%,16437209
+14,T013,"Company T013, Inc.",Technology,Software - Application,USA,362427.72,-,98.11,2.29%,24793476
+15,T014,"""Quoted"" T014",Technology,Biotechnology,USA,270587.95,-,269.69,-0.93%,14936905
+16,T015,"Company T015, Inc.",Technology,Biotechnology,USA,850469.87,-,338.49,-0.74%,18225592
+17,T016,"Company T016, Inc.",Technology,Banks - Regional,USA,835136.74,-,79.41,0.71%,7401090
+18,T017,"Company T017, Inc.",Technology,Banks - Regional,USA,512853.94,-,257.7,-0.89%,1865401
+19,T018,"Company T018, Inc.",Technology,Banks - Regional,USA,788634.06,-,18.11,-0.68%,17047589
+20,T019,"Company T019, Inc.",Technology,Banks - Regional,USA,22969.62,-,301.28,0.69%,21625899
+21,T020,"Company T020, Inc.",Technology,Banks - Regional,USA,592087.33,-,386.96,0.33%,21850141
+22,T021,"""Quoted"" T021",Technology,Biotechnology,USA,531384.8,-,139.65,0.99%,8423863
+23,T022,"Company T022, Inc.",,Software - Application,USA,818288.63,-,306.8,-2.07%,29975452
+24,T023,"Company T023, Inc.",Technology,Software - Application,USA,729530.99,-,301.93,-1.72%,19333197
+25,T024,"Company T024, Inc.",Technology,Biotechnology,USA,565727.21,-,8.67,-0.24%,14586000
+26,T025,"Company T025, Inc.",Technology,Banks - Regional,USA,178909.48,-,92.89,1.69%,27303588
+27,T026,"Company T026, Inc.",Technology,Banks - Regional,USA,516127.45,-,379.41,0.26%,29593591
+28,T027,"Company T027, Inc.",Technology,Banks - Regional,USA,882361.16,-,179.46,-0.55%,4784011
+29,T028,"""Quoted"" T028",Technology,Banks - Regional,USA,522713.38,-,297.88,-0.10%,24949119
+30,T029,"Company T029, Inc.",Technology,Banks - Regional,USA,62123.2,-,369.34,-0.31%,7481308
+31,T030,"Company T030, Inc.",Technology,Biotechnology,USA,725493.42,-,102.65,-1.12%,20411030
+32,T031,"Company T031, Inc.",Technology,Banks - Regional,USA,299613.51,-,388.71,-2.76%,18588840
+33,T032,"Company T032, Inc.",Technology,Biotechnology,USA,823943.32,-,87.52,0.67%,24437903
+34,T033,"Company T033, Inc.",,Software - Application,USA,593449.72,-,239.09,-3.52%,11302660
+35,T034,"Company T034, Inc.",Technology,Software - Application,USA,571813.0,-,252.36,0.91%,2754493
+36,T035,"""Quoted"" T035",Technology,Biotechnology,USA,733755.04,-,306.32,2.67%,26869319
+37,T036,"Company T036, Inc.",Technology,Banks - Regional,USA,789958.92,-,321.41,-1.02%,26686562
+38,T037,"Company T037, Inc.",Technology,Software - Application,USA,18487.95,-,15.02,2.35%,7805745
+39,T038,"Company T038, Inc.",Technology,Banks - Regional,USA,35375.56,-,228.12,1.90%,9210468
+40,T039,"Company T039, Inc.",Technology,Biotechnology,USA,279720.01,-,11.37,1.66%,17123644
+41,T040,"Company T040, Inc.",Technology,Software - Application,USA,549792.48,-,264.24,1.72%,7147695
+42,T041,"Company T041, Inc.",Technology,Biotechnology,USA,864075.8,-,321.26,-2.29%,27021659
+43,T042,"""Quoted"" T042",Technology,Banks - Regional,USA,101711.48,-,129.25,1.68%,9075159
+44,T043,"Company T043, Inc.",Technology,Software - Application,USA,717475.08,-,345.54,-0.49%,9184367
+45,T044,"Company T044, Inc.",,Banks - Regional,USA,516404.97,-,81.32,-1.94%,11612003
+46,T045,"Company T045, Inc.",Technology,Biotechnology,USA,568869.67,-,265.49,-1.98%,27382942
+47,T046,"Company T046, Inc.",Technology,Biotechnology,USA,780585.87,-,289.65,-1.57%,14005421
+48,T047,"Company T047, Inc.",Technology,Banks - Regional,USA,193444.24,-,261.37,1.78%,4968995
+49,T048,"Company T048, Inc.",Technology,Banks - Regional,USA,411022.09,-,103.35,1.49%,29786205
+50,T049,"""Quoted"" T049",Technology,Biotechnology,USA,596302.87,-,56.09,-0.04%,20426785
+51,T050,"Company T050, Inc.",Technology,Software - Application,USA,193787.48,-,217.19,-1.37%,21336869
+52,T051,"Company T051, Inc.",Technology,Banks - Regional,USA,677533.1,-,35.37,-1.88%,23196715
+53,T052,"Company T052, Inc.",Technology,Software - Application,USA,118231.77,-,305.98,0.08%,15080013
+54,T053,"Company T053, Inc.",Technology,Software - Application,USA,242539.1,-,362.84,1.02%,25264376
+55,T054,"Company T054, Inc.",Technology,Biotechnology,USA,391501.63,-,77.3,-0.01%,5480946
+56,T055,"Company T055, Inc.",,Biotechnology,USA,654674.1,-,41.43,1.54%,2149589
+57,T056,"""Quoted"" T056",Technology,Banks - Regional,USA,58071.54,-,150.18,0.17%,6968703
+58,T057,"Company T057, Inc.",Technology,Biotechnology,USA,482647.2,-,108.7,0.67%,6373359
+59,T058,"Company T058, Inc.",Technology,Banks - Regional,USA,719643.41,-,76.16,-3.63%,13547412
+60,T059,"Company T059, Inc.",Technology,Biotechnology,USA,758769.65,-,375.85,0.22%,2685532
+61,T060,"Company T060, Inc.",Technology,Biotechnology,USA,683617.17,-,76.22,3.02%,17750067
+62,T061,"Company T061, Inc.",Technology,Software - Application,USA,377967.91,-,153.14,3.21%,14319951
+63,T062,"Company T062, Inc.",Technology,Biotechnology,USA,493361.48,-,156.84,-0.13%,656278
+64,T063,"""Quoted"" T063",Technology,Software - Application,USA,348872.84,-,368.03,0.22%,23813602
+65,T064,"Company T064, Inc.",Technology,Biotechnology,USA,641494.31,-,61.75,-1.54%,27370075
+66,T065,"Company T065, Inc.",Technology,Software - Application,USA,889088.06,-,39.45,1.21%,3261642
+67,T066,"Company T066, Inc.",,Software - Application,USA,675427.85,-,180.17,0.92%,25652862
+68,T067,"Company T067, Inc.",Technology,Banks - Regional,USA,61122.89,-,308.34,0.64%,7800920
+69,T068,"Company T068, Inc.",Technology,Banks - Regional,USA,647857.67,-,126.96,2.16%,7471266
+70,T069,"Company T069, Inc.",Technology,Software - Application,USA,824716.64,-,355.81,-0.39%,19821288
+71,T070,"""Quoted"" T070",Technology,Banks - Regional,USA,30011.63,-,52.59,2.96%,29593380
+72,T071,"Company T071, Inc.",Technology,Software - Application,USA,435973.22,-,344.61,0.58%,28263492
+73,T072,"Company T072, Inc.",Technology,Banks - Regional,USA,254872.7,-,212.19,-0.08%,24729635
+74,T073,"Company T073, Inc.",Technology,Biotechnology,USA,711795.17,-,160.05,1.18%,5512220
+75,T074,"Company T074, Inc.",Technology,Biotechnology,USA,881643.18,-,47.94,-2.82%,28927747
+76,T075,"Company T075, Inc.",Technology,Banks - Regional,USA,455976.47,-,85.5,-0.74%,13297850
+77,T076,"Company T076, Inc.",Technology,Software - Application,USA,540097.24,-,128.19,-1.56%,29528157
+78,T077,"""Quoted"" T077",,Biotechnology,USA,684935.28,-,352.7,0.23%,23722576
+79,T078,"Company T078, Inc.",Technology,Biotechnology,USA,613424.58,-,340.33,-0.95%,29195693
+80,T079,"Company T079, Inc.",Technology,Biotechnology,USA,149503.82,-,303.34,-2.60%,11853274
+81,T080,"Company T080, Inc.",Technology,Banks - Regional,USA,139870.71,-,374.85,2.00%,8854566
+82,T081,"Company T081, Inc.",Technology,Software - Application,USA,723358.84,-,231.42,-0.75%,3078073
+83,T082,"Company T082, Inc.",Technology,Banks - Regional,USA,855521.36,-,258.54,1.61%,6589519
+84,T083,"Company T083, Inc.",Technology,Biotechnology,USA,301767.9,-,334.52,2.69%,13643809
+85,T084,"""Quoted"" T084",Technology,Biotechnology,USA,59063.86,-,308.36,-0.35%,22100329
+86,T085,"Company T085, Inc.",Technology,Biotechnology,USA,368341.05,-,189.06,-0.77%,1696962
+87,T086,"Company T086, Inc.",Technology,Banks - Regional,USA,506643.85,-,36.65,-2.09%,12098531
+88,T087,"Company T087, Inc.",Technology,Banks - Regional,USA,568076.3,-,182.77,-1.65%,2111954
+89,T088,"Company T088, Inc.",,Biotechnology,USA,176235.6,-,91.21,1.77%,8570103
+90,T089,"Company T089, Inc.",Technology,Banks - Regional,USA,636671.65,-,300.86,1.71%,3303994
+91,T090,"Company T090, Inc.",Technology,Biotechnology,USA,737079.3,-,249.29,-0.45%,11036044
+92,T091,"""Quoted"" T091",Technology,Biotechnology,USA,356655.57,-,224.65,-0.09%,5061762
+93,T092,"Company T092, Inc.",Technology,Banks - Regional,USA,453439.12,-,302.92,-1.81%,1902196
+94,T093,"Company T093, Inc.",Technology,Banks - Regional,USA,706780.79,-,338.36,-3.61%,28873478
+95,T094,"Company T094, Inc.",Technology,Banks - Regional,USA,774342.22,-,157.75,-2.18%,8621851
+96,T095,"Company T095, Inc.",Technology,Banks - Regional,USA,525363.35,-,272.04,-1.44%,11406339
+97,T096,"Company T096, Inc.",Technology,Biotechnology,USA,387841.21,-,119.29,-3.23%,17069691
+98,T097,"Company T097, Inc.",Technology,Biotechnology,USA,523410.54,-,150.54,0.49%,23215486
+99,T098,"""Quoted"" T098",Technology,Banks - Regional,USA,795993.42,-,108.96,-2.08%,9358374
+100,T099,"Company T099, Inc.",,Banks - Regional,USA,281874.76,-,347.02,-2.67%,16225068
+101,T100,"Company T100, Inc.",Technology,Banks - Regional,USA,744873.05,-,331.74,-0.71%,4817834
+102,T101,"Company T101, Inc.",Technology,Software - Application,USA,491436.31,-,151.22,2.08%,9082018
+103,T102,"Company T102, Inc.",Technology,Biotechnology,USA,51320.31,-,308.89,2.77%,5455099
+104,T103,"Company T103, Inc.",Technology,Software - Application,USA,614717.06,-,27.79,-0.79%,17407854
+105,T104,"Company T104, Inc.",Technology,Banks - Regional,USA,232543.95,-,255.95,-0.13%,8772718
+106,T105,"""Quoted"" T105",Technology,Software - Application,USA,865857.35,-,83.66,-1.53%,10415306
+107,T106,"Company T106, Inc.",Technology,Biotechnology,USA,380803.74,-,29.79,-2.09%,29118458
+108,T107,"Company T107, Inc.",Technology,Biotechnology,USA,289488.72,-,57.36,-1.45%,23825094
+109,T108,"Company T108, Inc.",Technology,Biotechnology,USA,558929.83,-,263.58,-0.01%,24089739
+110,T109,"Company T109, Inc.",Technology,Banks - Regional,USA,394027.96,-,105.03,-0.59%,2235889
+111,T110,"Company T110, Inc.",,Software - Application,USA,122402.34,-,257.01,-0.85%,24672520
+112,T111,"Company T111, Inc.",Technology,Software - Application,USA,23504.43,-,384.8,0.18%,453419
+113,T112,"""Quoted"" T112",Technology,Software - Application,USA,412518.45,-,8.98,-0.28%,4922267
+114,T113,"Company T113, Inc.",Technology,Banks - Regional,USA,555530.81,-,76.07,0.49%,4456977
+115,T114,"Company T114, Inc.",Technology,Biotechnology,USA,831452.06,-,66.88,1.27%,6396461
+116,T115,"Company T115, Inc.",Technology,Biotechnology,USA,540432.81,-,266.33,2.34%,10768014
+117,T116,"Company T116, Inc.",Technology,Software - Application,USA,103187.12,-,354.82,-0.29%,8333564
+118,T117,"Company T117, Inc.",Technology,Banks - Regional,USA,890831.38,-,366.29,-1.27%,11297183
+119,T118,"Company T118, Inc.",Technology,Banks - Regional,USA,857194.89,-,229.35,3.19%,26862012
+120,T119,"""Quoted"" T119",Technology,Biotechnology,USA,651796.44,-,10.41,0.85%,7856346
+121,T120,"Company T120, Inc.",Technology,Software - Application,USA,303215.13,-,302.94,-0.11%,15868011
+122,T121,"Company T121, Inc.",,Biotechnology,USA,402929.9,-,123.66,-0.62%,16697108
+123,T122,"Company T122, Inc.",Technology,Banks - Regional,USA,768187.58,-,273.14,-0.11%,5622025
+124,T123,"Company T123, Inc.",Technology,Biotechnology,USA,128489.44,-,100.45,-1.73%,1802675
+125,T124,"Company T124, Inc.",Technology,Software - Application,USA,845316.08,-,109.23,-1.20%,22672733
+126,T125,"Company T125, Inc.",Technology,Banks - Regional,USA,106095.73,-,326.57,1.09%,27435014
+127,T126,"""Quoted"" T126",Technology,Software - Application,USA,76233.34,-,339.11,0.60%,5896279
+128,T127,"Company T127, Inc.",Technology,Banks - Regional,USA,566124.82,-,127.18,3.91%,11060062
+129,T128,"Company T128, Inc.",Technology,Biotechnology,USA,572216.04,-,303.82,-0.06%,6076722
+130,T129,"Company T129, Inc.",Technology,Software - Application,USA,348923.76,-,280.28,1.57%,3691905
+131,T130,"Company T130, Inc.",Technology,Software - Application,USA,657807.25,-,84.28,-1.32%,14688801
+132,T131,"Company T131, Inc.",Technology,Software - Application,USA,259419.51,-,180.88,-0.95%,18046175
+133,T132,"Company T132, Inc.",,Software - Application,USA,155920.31,-,110.63,-1.71%,21208262
+134,T133,"""Quoted"" T133",Technology,Software - Application,USA,830298.23,-,296.29,-1.85%,18654982
+135,T134,"Company T134, Inc.",Technology,Biotechnology,USA,112649.48,-,32.82,1.83%,25663032
+136,T135,"Company T135, Inc.",Technology,Biotechnology,USA,535453.38,-,29.43,4.00%,13484673
+137,T136,"Company T136, Inc.",Technology,Biotechnology,USA,332293.57,-,210.12,-1.95%,16998606
+138,T137,"Company T137, Inc.",Technology,Banks - Regional,USA,422759.73,-,325.62,-2.87%,29364172
+139,T138,"Company T138, Inc.",Technology,Software - Application,USA,353163.09,-,19.56,1.24%,427561
+140,T139,"Company T139, Inc.",Technology,Banks - Regional,USA,521592.99,-,381.57,-2.05%,15742355
+141,T140,"""Quoted"" T140",Technology,Biotechnology,USA,530479.58,-,301.64,-0.44%,2185894
+142,T141,"Company T141, Inc.",Technology,Software - Application,USA,441994.98,-,234.34,5.06%,5485622
+143,T142,"Company T142, Inc.",Technology,Biotechnology,USA,490587.79,-,56.63,-0.47%,25301148
+144,T143,"Company T143, Inc.",,Biotechnology,USA,487666.16,-,150.8,-1.02%,12289804
+145,T144,"Company T144, Inc.",Technology,Software - Application,USA,831496.58,-,327.7,-4.05%,18214915
+146,T145,"Company T145, Inc.",Technology,Software - Application,USA,40133.1,-,364.38,-0.68%,16030123
+147,T146,"Company T146, Inc.",Technology,Software - Application,USA,63434.87,-,368.87,-1.21%,23609393
+148,T147,"""Quoted"" T147",Technology,Software - Application,USA,394086.13,-,298.96,2.22%,20909089
+149,T148,"Company T148, Inc.",Technology,Biotechnology,USA,104975.03,-,301.04,-2.41%,13242289
+150,T149,"Company T149, Inc.",Technology,Software - Application,USA,784181.76,-,8.05,-3.02%,16426514
+151,T150,"Company T150, Inc.",Technology,Software - Application,USA,149108.37,-,204.62,-1.08%,14992340
+152,T151,"Company T151, Inc.",Technology,Banks - Regional,USA,117355.48,-,88.97,3.96%,18324097
+153,T152,"Company T152, Inc.",Technology,Software - Application,USA,30809.77,-,114.51,-0.11%,7813840
+154,T153,"Company T153, Inc.",Technology,Banks - Regional,USA,679550.45,-,163.61,-0.17%,25977671
+155,T154,"""Quoted"" T154",,Software - Application,USA,662446.5,-,126.28,-0.48%,14891737
+156,T155,"Company T155, Inc.",Technology,Software - Application,USA,842051.13,-,242.18,1.84%,20469330
+157,T156,"Company T156, Inc.",Technology,Biotechnology,USA,875400.45,-,55.29,0.17%,5934507
+158,T157,"Company T157, Inc.",Technology,Software - Application,USA,83665.51,-,43.93,-1.06%,24593351
+159,T158,"Company T158, Inc.",Technology,Software - Application,USA,550566.94,-,367.53,1.50%,26098573
+160,T159,"Company T159, Inc.",Technology,Biotechnology,USA,663562.03,-,226.9,-4.15%,25405521
+161,T160,"Company T160, Inc.",Technology,Biotechnology,USA,370160.36,-,325.7,0.62%,19975414
+162,T161,"""Quoted"" T161",Technology,Biotechnology,USA,407808.56,-,108.62,-1.84%,9089162
+163,T162,"Company T162, Inc.",Technology,Banks - Regional,USA,365480.27,-,376.26,-0.10%,22465985
+164,T163,"Company T163, Inc.",Technology,Banks - Regional,USA,347691.26,-,180.93,0.21%,3743108
+165,T164,"Company T164, Inc.",Technology,Biotechnology,USA,508180.6,-,302.34,0.78%,14087927
+166,T165,"Company T165, Inc.",,Software - Application,USA,250334.4,-,95.81,0.42%,13026705
+167,T166,"Company T166, Inc.",Technology,Software - Application,USA,572780.52,-,131.31,-3.42%,23497829
+168,T167,"Company T167, Inc.",Technology,Banks - Regional,USA,266939.23,-,303.31,-1.28%,14681814
+169,T168,"""Quoted"" T168",Technology,Banks - Regional,USA,228300.65,-,232.45,5.14%,19921506
+170,T169,"Company T169, Inc.",Technology,Software - Application,USA,636011.72,-,64.21,-2.30%,5568616
+171,T170,"Company T170, Inc.",Technology,Biotechnology,USA,180510.4,-,103.66,-0.95%,5710191
+172,T171,"Company T171, Inc.",Technology,Software - Application,USA,855076.05,-,396.28,-0.37%,23727318
+173,T172,"Company T172, Inc.",Technology,Software - Application,USA,302517.61,-,281.85,-0.16%,17679374
+174,T173,"Company T173, Inc.",Technology,Software - Application,USA,68575.63,-,221.37,-1.60%,22376256
+175,T174,"Company T174, Inc.",Technology,Banks - Regional,USA,834250.33,-,15.25,1.88%,29324851
+176,T175,"""Quoted"" T175",Technology,Biotechnology,USA,220742.02,-,6.75,-1.00%,11638210
+177,T176,"Company T176, Inc.",,Software - Application,USA,286450.35,-,40.0,-3.48%,12664208
+178,T177,"Company T177, Inc.",Technology,Software - Application,USA,570003.12,-,53.09,0.63%,6192833
+179,T178,"Company T178, Inc.",Technology,Software - Application,USA,299897.33,-,136.17,1.55%,5483790
+180,T179,"Company T179, Inc.",Technology,Software - Application,USA,556236.18,-,220.21,-0.22%,789618
+181,T180,"Company T180, Inc.",Technology,Banks - Regional,USA,735473.61,-,381.04,-0.56%,27518826
+182,T181,"Company T181, Inc.",Technology,Software - Application,USA,60448.63,-,356.61,1.75%,4234889
+183,T182,"""Quoted"" T182",Technology,Software - Application,USA,407327.99,-,315.26,0.37%,19443479
+184,T183,"Company T183, Inc.",Technology,Biotechnology,USA,219948.71,-,391.15,-0.44%,27625707
+185,T184,"Company T184, Inc.",Technology,Banks - Regional,USA,7648.91,-,203.55,-2.64%,21558941
+186,T185,"Company T185, Inc.",Technology,Biotechnology,USA,782006.71,-,202.52,-1.35%,26380729
+187,T186,"Company T186, Inc.",Technology,Software - Application,USA,453746.6,-,375.83,-1.04%,3575546
+188,T187,"Company T187, Inc.",,Banks - Regional,USA,49327.33,-,232.93,0.14%,19692342
+189,T188,"Company T188, Inc.",Technology,Software - Application,USA,853910.2,-,380.66,0.62%,7328018
+190,T189,"""Quoted"" T189",Technology,Biotechnology,USA,561490.21,-,334.11,-1.28%,28913720
+191,T190,"Company T190, Inc.",Technology,Biotechnology,USA,12914.68,-,327.65,-0.72%,13007691
+192,T191,"Company T191, Inc.",Technology,Software - Application,USA,485270.56,-,390.13,1.43%,7581068
+193,T192,"Company T192, Inc.",Technology,Software - Application,USA,227612.56,-,25.51,-0.98%,21843522
+194,T193,"Company T193, Inc.",Technology,Banks - Regional,USA,266464.38,-,202.96,2.23%,25700136
+195,T194,"Company T194, Inc.",Technology,Banks - Regional,USA,443846.39,-,384.15,4.54%,21866394
+196,T195,"Company T195, Inc.",Technology,Biotechnology,USA,258790.66,-,321.83,3.40%,22567423
+197,T196,"""Quoted"" T196",Technology,Biotechnology,USA,49176.01,-,370.57,1.47%,8145462
+198,T197,"Company T197, Inc.",Technology,Software - Application,USA,62750.0,-,142.06,2.05%,16034456
+199,T198,"Company T198, Inc.",,Biotechnology,USA,866039.33,-,268.75,-0.46%,13161812
+200,T199,"Company T199, Inc.",Technology,Software - Application,USA,873149.31,-,73.65,-3.13%,13007890
+201,T200,"Company T200, Inc.",Technology,Software - Application,USA,469319.67,-,249.9,-0.28%,18200427
+202,T201,"Company T201, Inc.",Technology,Biotechnology,USA,115633.6,-,52.97,2.12%,3418778
+203,T202,"Company T202, Inc.",Technology,Software - Application,USA,237490.34,-,8.26,-1.80%,22335009
+204,T203,"""Quoted"" T203",Technology,Software - Application,USA,386477.42,-,170.65,0.72%,20786185
+205,T204,"Company T204, Inc.",Technology,Biotechnology,USA,417233.61,-,161.46,3.55%,21026455
+206,T205,"Company T205, Inc.",Technology,Banks - Regional,USA,805015.35,-,125.82,0.12%,13981769
+207,T206,"Company T206, Inc.",Technology,Software - Application,USA,85194.65,-,270.09,-4.44%,25539979
+208,T207,"Company T207, Inc.",Technology,Software - Application,USA,863017.26,-,122.45,0.55%,17124064
+209,T208,"Company T208, Inc.",Technology,Banks - Regional,USA,424923.64,-,37.3,-1.93%,16578809
+210,T209,"Company T209, Inc.",,Banks - Regional,USA,724082.9,-,324.95,0.60%,12899821
+211,T210,"""Quoted"" T210",Technology,Biotechnology,USA,385634.61,-,252.92,0.39%,26927692
+212,T211,"Company T211, Inc.",Technology,Biotechnology,USA,507326.65,-,48.31,1.66%,6384122
+213,T212,"Company T212, Inc.",Technology,Banks - Regional,USA,648024.75,-,396.77,1.76%,23153606
+214,T213,"Company T213, Inc.",Technology,Biotechnology,USA,575772.78,-,72.75,0.24%,17160760
+215,T214,"Company T214, Inc.",Technology,Software - Application,USA,418564.01,-,189.05,-0.81%,28095260
+216,T215,"Company T215, Inc.",Technology,Biotechnology,USA,368594.84,-,279.02,1.73%,18582098
+217,T216,"Company T216, Inc.",Technology,Software - Application,USA,544561.01,-,397.83,-4.46%,12530510
+218,T217,"""Quoted"" T217",Technology,Banks - Regional,USA,167153.4,-,220.91,2.35%,15935168
+219,T218,"Company T218, Inc.",Technology,Software - Application,USA,842902.0,-,329.48,-1.91%,27683897
+220,T219,"Company T219, Inc.",Technology,Software - Application,USA,864645.23,-,150.75,-2.21%,12043959
+221,T220,"Company T220, Inc.",,Software - Application,USA,700411.4,-,119.68,-0.43%,24161980
+222,T221,"Company T221, Inc.",Technology,Banks - Regional,USA,675085.96,-,50.24,0.27%,17623151
+223,T222,"Company T222, Inc.",Technology,Biotechnology,USA,494518.96,-,120.9,0.70%,21885302
+224,T223,"Company T223, Inc.",Technology,Banks - Regional,USA,885304.15,-,238.16,0.60%,1057871
+225,T224,"""Quoted"" T224",Technology,Biotechnology,USA,523972.93,-,349.78,-0.42%,16347272
+226,T225,"Company T225, Inc.",Technology,Software - Application,USA,644057.04,-,25.75,-0.80%,26671214
+227,T226,"Company T226, Inc.",Technology,Biotechnology,USA,565186.47,-,237.75,-0.36%,6224707
+228,T227,"Company T227, Inc.",Technology,Banks - Regional,USA,736260.75,-,146.71,0.12%,8660133
+229,T228,"Company T228, Inc.",Technology,Software - Application,USA,261083.27,-,263.06,2.68%,22219472
+230,T229,"Company T229, Inc.",Technology,Banks - Regional,USA,48244.17,-,240.46,0.32%,5722077
+231,T230,"Company T230, Inc.",Technology,Banks - Regional,USA,856213.43,-,236.09,-1.46%,15573025
+232,T231,"""Quoted"" T231",,Banks - Regional,USA,635617.71,-,354.9,-2.68%,22637739
+233,T232,"Company T232, Inc.",Technology,Software - Application,USA,254464.75,-,385.52,-1.02%,1960591
+234,T233,"Company T233, Inc.",Technology,Banks - Regional,USA,548581.52,-,339.42,0.71%,18014882
+235,T234,"Company T234, Inc.",Technology,Biotechnology,USA,868646.48,-,29.17,-1.89%,23718169
+236,T235,"Company T235, Inc.",Technology,Software - Application,USA,432021.55,-,354.61,-2.95%,14159636
+237,T236,"Company T236, Inc.",Technology,Biotechnology,USA,576324.87,-,164.91,2.09%,18175292
+238,T237,"Company T237, Inc.",Technology,Biotechnology,USA,442887.62,-,192.5,1.07%,23895821
+239,T238,"""Quoted"" T238",Technology,Software - Application,USA,359144.67,-,366.0,1.01%,25000597
+240,T239,"Company T239, Inc.",Technology,Software - Application,USA,76593.45,-,371.05,3.24%,2296329
+241,T240,"Company T240, Inc.",Technology,Biotechnology,USA,810182.06,-,119.38,-1.62%,14896764
+242,T241,"Company T241, Inc.",Technology,Biotechnology,USA,349028.59,-,3.26,-0.29%,26688601
+243,T242,"Company T242, Inc.",,Biotechnology,USA,825382.06,-,281.92,1.79%,18855101
+244,T243,"Company T243, Inc.",Technology,Software - Application,USA,322696.51,-,337.16,2.78%,29791076
+245,T244,"Company T244, Inc.",Technology,Banks - Regional,USA,896163.64,-,155.53,0.42%,6107530
+246,T245,"""Quoted"" T245",Technology,Biotechnology,USA,899488.0,-,115.76,-3.48%,23737836
+247,T246,"Company T246, Inc.",Technology,Software - Application,USA,824101.41,-,53.25,-0.16%,9126624
+248,T247,"Company T247, Inc.",Technology,Biotechnology,USA,604762.23,-,240.45,-0.66%,21039331
+249,T248,"Company T248, Inc.",Technology,Banks - Regional,USA,45519.78,-,201.44,-2.99%,5061054
+250,T249,"Company T249, Inc.",Technology,Software - Application,USA,42051.22,-,247.81,0.45%,16385320
+251,T250,"Company T250, Inc.",Technology,Biotechnology,USA,45328.56,-,214.69,-1.35%,26518570
+252,T251,"Company T251, Inc.",Technology,Biotechnology,USA,646870.94,-,220.07,2.42%,7292302
+253,T252,"""Quoted"" T252",Technology,Biotechnology,USA,636752.37,-,32.91,-0.26%,22652227
+254,T253,"Company T253, Inc.",,Banks - Regional,USA,414120.31,-,72.93,-1.85%,13152685
+255,T254,"Company T254, Inc.",Technology,Biotechnology,USA,353330.96,-,275.9,2.13%,19242631
+256,T255,"Company T255, Inc.",Technology,Software - Application,USA,444217.46,-,148.16,-1.97%,27072541
+257,T256,"Company T256, Inc.",Technology,Biotechnology,USA,264147.2,-,177.77,4.06%,22902542
+258,T257,"Company T257, Inc.",Technology,Banks - Regional,USA,812091.06,-,248.8,-1.41%,26331512
+259,T258,"Company T258, Inc.",Technology,Software - Application,USA,863805.85,-,261.16,1.54%,22595257
+260,T259,"""Quoted"" T259",Technology,Biotechnology,USA,571719.09,-,318.96,-1.42%,11327198
+261,NA,"Company NA, Inc.",Technology,Biotechnology,USA,457938.91,-,107.85,1.79%,8338837
+262,BRK-B,"Company BRK-B, Inc.",Technology,Banks - Regional,USA,728108.98,-,317.01,1.02%,10006470
+263,bad$,"Company bad$, Inc.",Technology,Banks - Regional,USA,596359.91,-,36.3,3.03%,23955291
+264,T001,"Company T001, Inc.",Technology,Banks - Regional,USA,653371.71,-,92.39,3.18%,3332614
+265,SPYX,"Company SPYX, Inc.",,Exchange Traded Fund,USA,488349.1,-,37.85,2.01%,21780168
+266,LOWP,"Company LOWP, Inc.",Technology,Banks - Regional,USA,694724.8,-,4.5,-1.06%,18701702
+267,NOCAP,"""Quoted"" NOCAP",Technology,Software - Application,USA,,-,130.87,-1.81%,7877815
+268,NODV,"Company NODV, Inc.",Technology,Software - Application,USA,345853.92,-,272.27,-3.18%,15939408

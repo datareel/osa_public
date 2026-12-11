@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--sortby=perf_year",
+  "--columns=perf_year,rel_volume",
+  "--max=perf_year:-10%",
+  "finvizfinance_performance.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "SNDL, Perf Year = -45.6%, Rel Volume = 1.85\n",
+ "stderr": "Opening file finvizfinance_performance.csv\nINFO - Reading CSV file finvizfinance_performance.csv\nINFO - finvizfinance_performance.csv: performance table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

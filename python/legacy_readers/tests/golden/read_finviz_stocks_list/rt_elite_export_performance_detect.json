@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--list_columns",
+  "elite_export_performance.csv",
+  "--table=performance"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Tables: performance\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  perf_week, Perf Week, percent, 2\n  perf_month, Perf Month, percent, 2\n  perf_quart, Perf Quart, percent, 2\n  perf_half, Perf Half, percent, 2\n  perf_year, Perf Year, percent, 2\n  perf_ytd, Perf YTD, percent, 2\n  volatility_w, Volatility W, percent, 2\n  volatility_m, Volatility M, percent, 2\n  recom, Recom, number, 2\n  avg_volume, Avg Volume, shares, 2\n  rel_volume, Rel Volume, number, 2\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file elite_export_performance.csv\nINFO - Reading CSV file elite_export_performance.csv\nINFO - elite_export_performance.csv: performance table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

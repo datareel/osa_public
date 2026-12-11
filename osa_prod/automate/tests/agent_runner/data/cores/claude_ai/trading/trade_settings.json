@@ -1,0 +1,8 @@
+{
+ "goal_trades_pre": 2,
+ "goal_trades_regular": 5,
+ "goal_trades_post": 1,
+ "max_position_dollars": 500,
+ "max_open_positions": 3,
+ "max_daily_loss": 150.0
+}

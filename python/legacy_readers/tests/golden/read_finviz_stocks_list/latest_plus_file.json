@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--latest",
+  "--table=technical",
+  "--data_dir=in/latest",
+  "ex/finvizfinance_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Volume = 7.08M, Change = 0.64%, \"Price = $335.76\", Market Cap = 4.9T, P/E = 38.49, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics, Change from Open = 0.31%, Gap = 0.33%, ATR = 5.82, Beta = 1.21, RSI = 22.22, SMA20 = 2.1%, SMA50 = 4.3%, SMA200 = 12.5%, 52W High = -3.2%, 52W Low = 48.7%\nSNDL, Volume = 2.5M, Change = -3.47%, \"Price = $1.95\", Market Cap = 512.3M, P/E = -, Country = Canada, Company = SNDL Inc, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic, Change from Open = -2.1%, Gap = -1.4%, ATR = 0.14, Beta = 3.05, RSI = 34.80, SMA20 = -6.2%, SMA50 = -12.1%, SMA200 = -25.4%, 52W High = -58.3%, 52W Low = 4.1%\n",
+ "stderr": "Opening file ex/finvizfinance_overview.csv\nINFO - Reading CSV file ex/finvizfinance_overview.csv\nINFO - ex/finvizfinance_overview.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\nOpening file in/latest/finvizfinance_technical_stock_table_2026-11-01.csv\nINFO - Reading CSV file in/latest/finvizfinance_technical_stock_table_2026-11-01.csv\nINFO - in/latest/finvizfinance_technical_stock_table_2026-11-01.csv: technical table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/empty.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in/empty.csv\nINFO - Reading CSV file in/empty.csv\nERROR - No header row in in/empty.csv\n"
+}

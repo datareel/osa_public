@@ -1,0 +1,10 @@
+source here (HOST) [active] -> target peer (X/peer) [standby]
+SOURCE_NEWER   .drsecrets/drtrade_secrets.ehx                           source       2 27f237e6 11-19 10:00  target       2 c9512565 11-18 10:00
+SAME           .drsecrets/drtrade_secrets.ehd                           source       2 c6bdf6f6 11-19 10:00  target       2 c6bdf6f6 11-18 10:00
+SAME           .config/osa/webull.env                                   source       1 61e9c06e 11-19 09:00  target       1 61e9c06e 11-19 09:00
+MISSING_TARGET .config/osa/news_keys.env                                source       1 8d9c307c 11-19 01:00  target       - - -
+TARGET_NEWER   .config/osa/alerts.env                                   source       3 90f0f2af 11-19 01:00  target       5 c62122d1 11-20 01:00
+MISSING_SOURCE osa_data/var/osa_core_engine/personal/params.json           source       - - -  target       2 5890595e 11-19 11:00
+MISSING_TARGET osa_data/var/osa_core_engine/main/params.json            source       2 5f2b9323 11-19 09:00  target       - - -
+== 7 files: 2 same, 1 newer on the source, 1 newer on the target, 2 missing on the target, 1 only on the target
+rc=1

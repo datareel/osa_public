@@ -1,0 +1,4 @@
+usage: osa_news.sh hot [--hours N] [--json] [--refilter [--apply]] | facts [...] | calibrate [--days N] [--json] | calendar [fetch|set|show ...]
+       osa_news.sh fetch SYM .. [--api A,B] [--no-store] | show SYM [--days N] [--json] | feed [...] | status | apis [--init]
+       osa_news.sh check [--symbols S,S] [--api A,B] | rate "headline" | keys | rebuild | archive [--apply] | learn [...]
+rc=64

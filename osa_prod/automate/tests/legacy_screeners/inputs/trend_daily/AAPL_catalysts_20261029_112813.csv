@@ -1,0 +1,8 @@
+Number,Timestamp,Type,Tags,Detail,Source,URL
+1,2026-09-29 17:40:43,Analyst,Analyst,Morgan Stanley: reit Overweight -> Overweight,Morgan Stanley,
+2,2026-10-01 11:00:30,Analyst,Analyst,Needham: reit Hold -> Hold,Needham,
+3,2026-10-01 15:55:51,Analyst,Analyst,Morgan Stanley: main Overweight -> Overweight,Morgan Stanley,
+4,2026-10-12 18:47:46,Analyst,Analyst,JP Morgan: main Overweight -> Overweight,JP Morgan,
+5,2026-10-20 09:46:57,Analyst,Analyst,Loop Capital: down Buy -> Hold,Loop Capital,
+6,2026-10-20 18:00:28,Analyst,Analyst,MoffettNathanson: main Neutral -> Neutral,MoffettNathanson,
+7,2026-11-02 00:00:00,Earnings (upcoming),Earnings,Next earnings report 2026-11-02,yfinance calendar,

@@ -1,0 +1,7 @@
+DATA/journal/packets/2026-11-18/public_AAA_0941.json
+DATA/journal/packets/2026-11-18/public_BBB_1100.json
+DATA/journal/packets/2026-11-18/public_CCC_1500.json
+DATA/journal/packets/2026-11-18/public_DDD_1810.json
+DATA/journal/packets/2026-11-18/alpha_EEE_0952.json
+OUTPUT DATA/journal/packets/2026-11-18
+rc=0

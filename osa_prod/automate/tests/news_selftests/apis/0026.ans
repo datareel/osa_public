@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":0,"error":"ApiError: sec: every request failed, the last: ApiError: sec: no company_tickers.json","urls":["https://www.sec.gov/files/company_tickers.json"],"headers":[{}],"available":""}

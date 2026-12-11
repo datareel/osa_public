@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--columns=cap",
+  "elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Market Cap\nAAPL,4900140000000\nSNDL,512300000\n",
+ "stderr": "Opening file elite_export_overview.csv\nINFO - Reading CSV file elite_export_overview.csv\nINFO - elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

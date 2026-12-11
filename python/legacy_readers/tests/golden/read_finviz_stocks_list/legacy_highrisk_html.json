@@ -1,0 +1,17 @@
+{
+ "args": [
+  "--top10",
+  "--lower_price=10",
+  "--upper_volume=5M",
+  "--html",
+  "--html_title=OSA High Risk",
+  "--quote_link",
+  "--html_date= -- 2026-11-23 16:30",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "<p><table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<td bgcolor=\"A0CFF\"><font face=\"Arial,Helvetica,Sans-serif\"><b>&nbsp;OSA High Risk&nbsp;Top 10 Gainers&nbsp;-- 2026-11-23 16:30</b></font></td>\n</tr>\n<table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<th valign=\"middle\">\n<p align=\"center\">Ticker</th>\n<th valign=\"middle\">\n<p align=\"center\">Change</th>\n<th valign=\"middle\">\n<p align=\"center\">Volume</th>\n<th valign=\"middle\">\n<p align=\"center\">Price</th>\n<th valign=\"middle\">\n<p align=\"center\">Market Cap</th>\n<th valign=\"middle\">\n<p align=\"center\">P/E</th>\n<th valign=\"middle\">\n<p align=\"center\">Country</th>\n<th valign=\"middle\">\n<p align=\"center\">Company</th>\n<th valign=\"middle\">\n<p align=\"center\">Sector</th>\n<th valign=\"middle\">\n<p align=\"center\">Industry</th>\n</tr>\n</table>\n</table></p>\n<p><table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<td bgcolor=\"A0CFF\"><font face=\"Arial,Helvetica,Sans-serif\"><b>&nbsp;OSA High Risk&nbsp;Top 10 losers&nbsp;-- 2026-11-23 16:30</b></font></td>\n</tr>\n<table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<th valign=\"middle\">\n<p align=\"center\">Ticker</th>\n<th valign=\"middle\">\n<p align=\"center\">Change</th>\n<th valign=\"middle\">\n<p align=\"center\">Volume</th>\n<th valign=\"middle\">\n<p align=\"center\">Price</th>\n<th valign=\"middle\">\n<p align=\"center\">Market Cap</th>\n<th valign=\"middle\">\n<p align=\"center\">P/E</th>\n<th valign=\"middle\">\n<p align=\"center\">Country</th>\n<th valign=\"middle\">\n<p align=\"center\">Company</th>\n<th valign=\"middle\">\n<p align=\"center\">Sector</th>\n<th valign=\"middle\">\n<p align=\"center\">Industry</th>\n</tr>\n</table>\n</table></p>\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

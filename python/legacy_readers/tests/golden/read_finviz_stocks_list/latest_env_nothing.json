@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--latest",
+  "--table=overview"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - Cannot open data directory ./osa_data/var/stock_market_data\n"
+}

@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in/finvizelite_technical_extra.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Volume = 1, RSI = 70.50, SMA20 = 1%, 50D High = -2%, 52W Range = 10 - 20\nNEW, Volume = 2, RSI = 20.00, SMA20 = -3%, 50D High = -, 52W Range = 5 - 9\nZZZ, Volume = 3, RSI = 50.00, SMA20 = 0%, 50D High = 1%, 52W Range = -\n",
+ "stderr": "Opening file in/finvizelite_technical_extra.csv\nINFO - Reading CSV file in/finvizelite_technical_extra.csv\nINFO - in/finvizelite_technical_extra.csv: technical table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

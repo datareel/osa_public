@@ -1,0 +1,464 @@
+[
+ {
+  "name": "finviz",
+  "title": "Finviz Elite news export",
+  "implemented": true,
+  "kind": "batch",
+  "keys": [
+   "FINVIZ_AUTH_TOKEN"
+  ],
+  "available": "yes",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 60,
+   "slow_poll_sec": 1800,
+   "rate_per_min": 30,
+   "batch_size": 10,
+   "max_symbols": 400,
+   "timeout_sec": 30,
+   "lookback_hours": 72,
+   "sip_direct": true,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/finviz/api_settings.json"
+ },
+ {
+  "name": "benzinga",
+  "title": "Benzinga news API",
+  "implemented": true,
+  "kind": "batch",
+  "keys": [
+   "BENZINGA_API_KEY"
+  ],
+  "available": "no key (BENZINGA_API_KEY)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 60,
+   "slow_poll_sec": 900,
+   "rate_per_min": 30,
+   "batch_size": 50,
+   "max_symbols": 500,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": true,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/benzinga/api_settings.json"
+ },
+ {
+  "name": "alpaca",
+  "title": "Alpaca news API",
+  "implemented": true,
+  "kind": "batch",
+  "keys": [
+   "APCA_API_KEY_ID",
+   "APCA_API_SECRET_KEY"
+  ],
+  "available": "no key (APCA_API_KEY_ID, APCA_API_SECRET_KEY)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 60,
+   "slow_poll_sec": 900,
+   "rate_per_min": 60,
+   "batch_size": 30,
+   "max_symbols": 500,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": true,
+   "max_requests_per_day": 0,
+   "pages": 2
+  },
+  "settings_file": "SCRATCH/data/news/alpaca/api_settings.json"
+ },
+ {
+  "name": "massive",
+  "title": "Massive news (ticker news; Benzinga news with the add-on)",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [
+   "MASSIVE_API_KEY"
+  ],
+  "available": "no key (MASSIVE_API_KEY)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 600,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 5,
+   "batch_size": 1,
+   "max_symbols": 25,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "sources": [
+    "news"
+   ]
+  },
+  "settings_file": "SCRATCH/data/news/massive/api_settings.json"
+ },
+ {
+  "name": "finnhub",
+  "title": "Finnhub company news",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [
+   "FINNHUB_API_KEY"
+  ],
+  "available": "no key (FINNHUB_API_KEY)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 600,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 50,
+   "batch_size": 1,
+   "max_symbols": 150,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": true,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/finnhub/api_settings.json"
+ },
+ {
+  "name": "marketaux",
+  "title": "Marketaux news",
+  "implemented": true,
+  "kind": "batch",
+  "keys": [
+   "MARKETAUX_API_TOKEN"
+  ],
+  "available": "no key (MARKETAUX_API_TOKEN)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 900,
+   "slow_poll_sec": 7200,
+   "rate_per_min": 10,
+   "batch_size": 20,
+   "max_symbols": 40,
+   "timeout_sec": 20,
+   "lookback_hours": 48,
+   "sip_direct": false,
+   "max_requests_per_day": 90
+  },
+  "settings_file": "SCRATCH/data/news/marketaux/api_settings.json"
+ },
+ {
+  "name": "alphavantage",
+  "title": "Alpha Vantage news and sentiment",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [
+   "ALPHAVANTAGE_API_KEY"
+  ],
+  "available": "no key (ALPHAVANTAGE_API_KEY)",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 3600,
+   "slow_poll_sec": 21600,
+   "rate_per_min": 5,
+   "batch_size": 1,
+   "max_symbols": 3,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 20
+  },
+  "settings_file": "SCRATCH/data/news/alphavantage/api_settings.json"
+ },
+ {
+  "name": "yahoo",
+  "title": "Yahoo Finance news (removed 11/20: no yfinance news)",
+  "implemented": false,
+  "kind": "per_symbol",
+  "keys": [
+   "OSA_YAHOO_NEWS_REMOVED"
+  ],
+  "available": "not implemented (framework only)",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 300,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 40,
+   "batch_size": 1,
+   "max_symbols": 150,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/yahoo/api_settings.json"
+ },
+ {
+  "name": "nasdaq",
+  "title": "Nasdaq.com news",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [],
+  "available": "yes",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 600,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 20,
+   "batch_size": 1,
+   "max_symbols": 100,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "limit": 20
+  },
+  "settings_file": "SCRATCH/data/news/nasdaq/api_settings.json"
+ },
+ {
+  "name": "sec",
+  "title": "SEC EDGAR latest filings (market wide)",
+  "implemented": true,
+  "kind": "market_wide",
+  "keys": [],
+  "available": "no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 30,
+   "slow_poll_sec": 900,
+   "rate_per_min": 120,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 30,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "user_agent": "",
+   "forms": [
+    "8-K",
+    "6-K",
+    "S-1",
+    "S-3",
+    "424B",
+    "SC 13D",
+    "SC 13G"
+   ],
+   "count": 100
+  },
+  "settings_file": "SCRATCH/data/news/sec/api_settings.json"
+ },
+ {
+  "name": "sec_filings",
+  "title": "SEC EDGAR company filings (per symbol)",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [],
+  "available": "no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 1800,
+   "slow_poll_sec": 21600,
+   "rate_per_min": 300,
+   "batch_size": 1,
+   "max_symbols": 300,
+   "timeout_sec": 30,
+   "lookback_hours": 168,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "user_agent": ""
+  },
+  "settings_file": "SCRATCH/data/news/sec_filings/api_settings.json"
+ },
+ {
+  "name": "wires",
+  "title": "Press release wires (PR Newswire, Business Wire, GlobeNewswire, Accesswire)",
+  "implemented": true,
+  "kind": "market_wide",
+  "keys": [],
+  "available": "yes",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 30,
+   "slow_poll_sec": 900,
+   "rate_per_min": 30,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "blocked_feed_sec": 21600,
+   "feeds": {
+    "PR Newswire": "https://www.prnewswire.com/rss/news-releases-list.rss",
+    "Business Wire": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtRWA==",
+    "GlobeNewswire": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
+    "Accesswire": ""
+   }
+  },
+  "settings_file": "SCRATCH/data/news/wires/api_settings.json"
+ },
+ {
+  "name": "nasdaq_halts",
+  "title": "Nasdaq Trader trading halts",
+  "implemented": true,
+  "kind": "market_wide",
+  "keys": [],
+  "available": "yes",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 20,
+   "slow_poll_sec": 900,
+   "rate_per_min": 10,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "backoff_max_sec": 20,
+   "alert_after_failures": 2
+  },
+  "settings_file": "SCRATCH/data/news/nasdaq_halts/api_settings.json"
+ },
+ {
+  "name": "google",
+  "title": "Google News RSS search (symbols nothing else covered)",
+  "implemented": true,
+  "kind": "per_symbol",
+  "keys": [],
+  "available": "yes",
+  "settings": {
+   "enabled": true,
+   "poll_sec": 1800,
+   "slow_poll_sec": 21600,
+   "rate_per_min": 10,
+   "batch_size": 1,
+   "max_symbols": 40,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "only_uncovered_hours": 72,
+   "when_days": 7,
+   "require_symbol": true
+  },
+  "settings_file": "SCRATCH/data/news/google/api_settings.json"
+ },
+ {
+  "name": "polygon",
+  "title": "Polygon.io ticker news",
+  "implemented": false,
+  "kind": "per_symbol",
+  "keys": [
+   "POLYGON_API_KEY"
+  ],
+  "available": "not implemented (framework only)",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 120,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 5,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/polygon/api_settings.json"
+ },
+ {
+  "name": "tiingo",
+  "title": "Tiingo news",
+  "implemented": false,
+  "kind": "batch",
+  "keys": [
+   "TIINGO_API_KEY"
+  ],
+  "available": "not implemented (framework only)",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 300,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 30,
+   "batch_size": 50,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/tiingo/api_settings.json"
+ },
+ {
+  "name": "webull",
+  "title": "Webull news",
+  "implemented": false,
+  "kind": "per_symbol",
+  "keys": [],
+  "available": "not implemented (framework only)",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 600,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 10,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/webull/api_settings.json"
+ },
+ {
+  "name": "stocktwits",
+  "title": "Stocktwits symbol stream",
+  "implemented": false,
+  "kind": "per_symbol",
+  "keys": [],
+  "available": "not implemented (framework only)",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 600,
+   "slow_poll_sec": 3600,
+   "rate_per_min": 30,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 20,
+   "lookback_hours": 72,
+   "sip_direct": false,
+   "max_requests_per_day": 0
+  },
+  "settings_file": "SCRATCH/data/news/stocktwits/api_settings.json"
+ },
+ {
+  "name": "email",
+  "title": "E-mail (IMAP, Gmail by default): the messages of the from / subject rules",
+  "implemented": true,
+  "kind": "market_wide",
+  "keys": [
+   "OSA_GMAIL_USER",
+   "OSA_GMAIL_APP_PASSWORD"
+  ],
+  "available": "disabled in its api_settings.json",
+  "settings": {
+   "enabled": false,
+   "poll_sec": 120,
+   "slow_poll_sec": 900,
+   "rate_per_min": 30,
+   "batch_size": 1,
+   "max_symbols": 50,
+   "timeout_sec": 30,
+   "lookback_hours": 48,
+   "sip_direct": false,
+   "max_requests_per_day": 0,
+   "host": "imap.gmail.com",
+   "port": 993,
+   "mailbox": "INBOX",
+   "max_messages": 2000,
+   "keep_days": 30,
+   "screen_inbox": true,
+   "mark_seen": false,
+   "processed_mailbox": "",
+   "rules": []
+  },
+  "settings_file": "SCRATCH/data/news/email/api_settings.json"
+ }
+]
+rc=0

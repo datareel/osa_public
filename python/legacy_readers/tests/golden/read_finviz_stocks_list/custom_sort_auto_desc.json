@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--sortby=foo_bar",
+  "--descending",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "CCC, Foo Bar = 3, Baz% = -\nAAA, Foo Bar = 1, Baz% = x\nBBB, Foo Bar = -, Baz% = 2.5\n",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

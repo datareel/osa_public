@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: custom\nStocks: 3\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 3\n  foo_bar, Foo Bar, auto, 3\n  baz_, Baz%, auto, 2\n",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

@@ -1,0 +1,4 @@
+# Optional: only for osa_sip_trader.py in paper (sandbox) mode. The screener does not need it.
+#   python3 -m venv ~/osa_venv_trading && ~/osa_venv_trading/bin/pip install -r requirements.txt -r requirements-trading.txt
+# The SDK pins paho-mqtt<2 (built from source: needs setuptools/wheel in the venv) and protobuf<6.
+webull-openapi-python-sdk>=3.0.4,<4

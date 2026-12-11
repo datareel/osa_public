@@ -1,0 +1,4 @@
+Date,Time,Timezone,Open,High,Low,Close,Volume,PSAR,SAR_Trend,MACD,MACD_Signal,MACD_Hist,RSI_14,ADX_14,Score,Raw_Trend,Trend,Trend_Change,Trend_Age,Action
+2026-13-01,00:00:00,ET,5,5,5,5,10,4,-1,-1,1,-2,30,10,1,1,Bullish,0,1,HOLD
+garbage,00:00:00,ET,5,5,5,5,10,4,1,1,-1,2,30,10,1,1,Bullish,0,1,HOLD
+2026-11-06,12:00,ET,5,6,4,5.5,10,6,-1,-2,-1,-1,30,10,1,1,Bullish,0,1,HOLD

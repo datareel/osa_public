@@ -1,0 +1,6 @@
+rc: 2
+--- stdout
+
+--- stderr
+ERROR: core claude_ai has no agent (core.json agent.enabled)
+

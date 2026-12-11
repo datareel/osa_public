@@ -1,0 +1,15 @@
+{
+ "ticker": "CORD",
+ "bar": "2026-11-18T17:41:00-05:00",
+ "Analog_N": 50,
+ "Analog_Pair": "t5_s3",
+ "Analog_Win": 0.12,
+ "Analog_Loss": 0.56,
+ "Analog_Fade": 0.48,
+ "Analog_EV": -1.076,
+ "Analog_Ret15": -0.274,
+ "Analog_MAE": 4.641,
+ "Analog_Phase": "post",
+ "Analog_Dist": 4.599
+}
+rc=0

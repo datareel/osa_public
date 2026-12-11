@@ -1,0 +1,12 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 INFS       inf  SELL       Bearish   -inf        inf        inf       -inf        inf  Neutral     High        Moderate    y
+   2 lower   -1234567.9  BUY                     -123456789012345677877719597056.00          -          -          -                                      
+   3 LOWER     99.0  BUY                     -      99.00          -          -          -                                      
+   4 Lower     98.0  BUY                     -      98.00          -          -          -                                      
+   5 HEXA      64.0  BUY        Bullish     16      12.00      32.00       8.00       -inf  Bullish     Low         Low         x
+   6 NULS       5.0  HOLD       Neu
+   7 ZERO      50.0  BUY                     -       0.00      10.00       0.00          -                                      
+   8 neg0      -0.0  SHORT SELL Bullish     -0      -0.00      -0.00       0.00      -0.00  a           b           c           z
+   9            2.0                          -          -          -          -          -                                      
+  10 hexa       1.0                          -          -          -          -          -                                      
+  11              -  

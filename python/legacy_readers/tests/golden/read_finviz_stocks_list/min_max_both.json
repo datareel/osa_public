@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--min=price:5",
+  "--max=price:10",
+  "--sortby=price",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "BBB, \"Price = $5.00\", Volume = 5M, Change = 5%, Market Cap = 31.66M, P/E = 13.19, Country = USA, Company = Same Co, Sector = Tech, Industry = Soft, Notes = 3.5, Score = x\nMMM, \"Price = $5.00\", Volume = 1.2M, Change = -2.5%, Market Cap = 1.34B, P/E = 13.19, Country = USA, Company = Q Quoted Co, Sector = Tech, Industry = Soft, Notes = -, Score = 3\nNNN, \"Price = $6.66\", Volume = 5.1M, Change = -1%, Market Cap = 9B, P/E = -, Country = USA, Company = N, Sector = Tech, Industry = Soft, Notes = 5., Score = x\nSSS, \"Price = $7.00\", Volume = 2M, Change = 15%, Market Cap = 1B, P/E = -5.50, Country = USA, Company = S, Sector = Tech, Industry = Soft, Notes = 10, Score = 2\nGGG, \"Price = $7.77\", Volume = 1K, Change = -7.25%, Market Cap = 100M, P/E = -5.50, Country = USA, Company = G, Sector = Tech, Industry = Soft, Notes = zz, Score = 1\nIII, \"Price = $8.88\", Volume = 4.2M, Change = 0%, Market Cap = 45K, P/E = 13.19, Country = USA, Company = I, Sector = Tech, Industry = Soft, Notes = 1e3, Score = 3\nJJJ, \"Price = $9.10\", Volume = 12M, Change = 8.1%, Market Cap = 7.1B, P/E = -5.50, Country = USA, Company = J, Sector = Tech, Industry = Soft, Notes = nan, Score = -\nEEE, \"Price = $10.00\", Volume = 3T, Change = 1.5%, Market Cap = -, P/E = 13.19, Country = USA, Company = E, Sector = Tech, Industry = Soft, Notes = 4M, Score = 3\nTTT, \"Price = $10.00\", Volume = 3M, Change = 15%, Market Cap = 999B, P/E = 13.19, Country = USA, Company = T, Sector = Tech, Industry = Soft, Notes = 9, Score = 3\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, finviz format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

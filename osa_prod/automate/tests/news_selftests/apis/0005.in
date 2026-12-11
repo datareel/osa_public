@@ -1,0 +1,1 @@
+{"api": "finviz", "symbols": ["XRX"], "since": 0, "data": "@T9d@", "settings": {}, "responses": [{"match": "news_export.ashx", "body": "<html>login</html>"}], "fake_now": 1793390400.0}

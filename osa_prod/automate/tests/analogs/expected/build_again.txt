@@ -1,0 +1,9 @@
+2026-11-12: 881 rows (exists), T s
+2026-11-13: 928 rows (exists), T s
+2026-11-16: 1008 rows (exists), T s
+2026-11-17: 832 rows (exists), T s
+2026-11-18: 888 rows (exists), T s
+2026-11-19: 1106 rows (exists), T s
+2026-11-20: 1103 rows (exists), T s
+corpus: 6746 rows in 7 days
+rc=0

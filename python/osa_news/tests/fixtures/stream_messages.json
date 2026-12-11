@@ -1,0 +1,285 @@
+{
+ "messages": [
+  [
+   {
+    "T": "n",
+    "id": 24900001,
+    "headline": "Runco wins FDA approval for its lead drug",
+    "summary": "big",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/1",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900002,
+    "headline": "Acme &amp; Co. prices $25 million registered direct offering",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/2",
+    "content": "",
+    "symbols": [
+     "ACME",
+     "acme",
+     "ACM.W"
+    ],
+    "source": "globenewswire"
+   },
+   {
+    "T": "n",
+    "id": 24900003,
+    "headline": "  Zeta  Corp  <b>beats</b> estimates;  raises  FY guidance ",
+    "summary": "<p>Q3 EPS $0.41 vs $0.35</p>",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/3",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "Reuters"
+   },
+   {
+    "T": "n",
+    "id": 24900004,
+    "headline": "",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/4",
+    "content": "",
+    "symbols": [
+     "XYZ"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900005,
+    "headline": "No symbols here",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/5",
+    "content": "",
+    "symbols": [],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900006,
+    "headline": "Null symbols",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/6",
+    "content": "",
+    "symbols": null,
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900007,
+    "headline": "Millis time",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": 1793541598123,
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/7",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900008,
+    "headline": "Bad time",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "not a time",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/8",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900009,
+    "headline": "Café Holdings unveils new contract with NASA — shares jump 45%",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/9",
+    "content": "",
+    "symbols": [
+     "CAFE"
+    ],
+    "source": "  benzinga pro  "
+   },
+   {
+    "T": "n",
+    "id": 24900010,
+    "headline": "Fraud charges filed against Omega",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": null,
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": null
+   },
+   {
+    "T": "n",
+    "id": 24900011,
+    "headline": "Bankruptcy: Delta Ltd files for Chapter 11",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/11",
+    "content": "",
+    "symbols": [
+     "DLT",
+     "BRK/B"
+    ],
+    "source": "BENZINGA"
+   },
+   {
+    "T": "n",
+    "id": 24900012,
+    "headline": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "summary": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/12",
+    "content": "",
+    "symbols": [
+     "LONG"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900013,
+    "headline": "Seconds offset",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T09:59:58-04:00",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/13",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "subscription",
+    "news": [
+     "*"
+    ]
+   },
+   {
+    "T": "n",
+    "headline": "minimal item",
+    "created_at": "2026-10-30T14:00:00Z",
+    "symbols": [
+     "MIN"
+    ]
+   }
+  ],
+  {
+   "T": "n",
+   "id": 24900001,
+   "headline": "Runco wins FDA approval for its lead drug",
+   "summary": "big",
+   "author": "Benzinga Newsdesk",
+   "created_at": "2026-10-30T13:59:58Z",
+   "updated_at": "2026-10-30T13:59:59Z",
+   "url": "https://example.test/1",
+   "content": "",
+   "symbols": [
+    "RUNC"
+   ],
+   "source": "benzinga"
+  },
+  [
+   {
+    "T": "n",
+    "id": 24900003,
+    "headline": "  Zeta  Corp  <b>beats</b> estimates;  raises  FY guidance ",
+    "summary": "<p>Q3 EPS $0.41 vs $0.35</p>",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/3",
+    "content": "",
+    "symbols": [
+     "RUNC"
+    ],
+    "source": "Reuters"
+   },
+   {
+    "T": "n",
+    "id": 24900004,
+    "headline": "",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/4",
+    "content": "",
+    "symbols": [
+     "XYZ"
+    ],
+    "source": "benzinga"
+   },
+   {
+    "T": "n",
+    "id": 24900005,
+    "headline": "No symbols here",
+    "summary": "",
+    "author": "Benzinga Newsdesk",
+    "created_at": "2026-10-30T13:59:58Z",
+    "updated_at": "2026-10-30T13:59:59Z",
+    "url": "https://example.test/5",
+    "content": "",
+    "symbols": [],
+    "source": "benzinga"
+   }
+  ],
+  {
+   "T": "success"
+  },
+  {
+   "T": "n",
+   "headline": "minimal item",
+   "created_at": "2026-10-30T14:00:00Z",
+   "symbols": [
+    "MIN"
+   ]
+  }
+ ]
+}

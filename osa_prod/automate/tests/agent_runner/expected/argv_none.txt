@@ -1,0 +1,6 @@
+rc: 64
+--- stdout
+
+--- stderr
+usage: osa_core_agent [-h] {run} ...
+

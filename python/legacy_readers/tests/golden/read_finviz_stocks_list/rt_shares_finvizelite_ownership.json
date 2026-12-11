@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--columns=avg_volume,float,short_float",
+  "finvizelite_ownership.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Avg Volume,Float,Short Float\nAAPL,52340500,14580200000,0.75\nSNDL,3420100,255100000,6.4\n",
+ "stderr": "Opening file finvizelite_ownership.csv\nINFO - Reading CSV file finvizelite_ownership.csv\nINFO - finvizelite_ownership.csv: ownership table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

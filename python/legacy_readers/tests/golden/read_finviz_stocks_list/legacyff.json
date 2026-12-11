@@ -1,0 +1,10 @@
+{
+ "args": [
+  "finvizfinance_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAL, Volume = 9.88M, Change = -1.85%, \"Price = $11.47\", Market Cap = 9.53B, P/E = -, Country = USA, Company = American Airlines Group Inc, Sector = Industrials, Industry = Airlines\nAAOI, Volume = 3.18M, Change = -7.92%, \"Price = $108.23\", Market Cap = 10.27B, P/E = -, Country = USA, Company = Applied Optoelectronics Inc, Sector = Technology, Industry = Communication Equipment\nAAPD, Volume = 2.2M, Change = -0.49%, \"Price = $7.75\", Market Cap = -, P/E = -, Country = USA, Company = Direxion Daily AAPL Bear 1X ETF, Sector = Financial, Industry = Exchange Traded Fund\nAAPL, Volume = 5.63M, Change = 0.81%, \"Price = $298.97\", Market Cap = 5.33T, P/E = 39.15, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics\nABAT, Volume = 934.43K, Change = -1.74%, \"Price = $1.84\", Market Cap = 285.11M, P/E = -, Country = USA, Company = American Battery Technology Company, Sector = Industrials, Industry = Waste Management\nABNB, Volume = 405.08K, Change = -0.72%, \"Price = $122.06\", Market Cap = 85.39B, P/E = 43.27, Country = USA, Company = Airbnb Inc, Sector = Consumer Cyclical, Industry = Travel Services\n",
+ "stderr": "Opening file finvizfinance_stocks_list_example.csv\nINFO - Reading CSV file finvizfinance_stocks_list_example.csv\nINFO - finvizfinance_stocks_list_example.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 6 stocks\n"
+}

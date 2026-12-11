@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--html_title=",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The html_title switch requires an input argument\n",
+ "stderr": ""
+}

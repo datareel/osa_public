@@ -1,0 +1,32 @@
+{
+ "root": "@ROOT@",
+ "now": "2026-10-30T20:05:00",
+ "manifest": {
+  "agent": {
+   "enabled": true,
+   "deadlines": {
+    "session_plan": 30
+   },
+   "max_age_min": 90
+  }
+ },
+ "limits": {
+  "entries": {
+   "pre": 10,
+   "regular": 20,
+   "post": 1
+  },
+  "tickers": []
+ },
+ "phase": "",
+ "human": {
+  "pause_entries": [],
+  "pause_reason": "",
+  "tickers": {}
+ },
+ "settings": {
+  "goal_trades_pre": 10,
+  "goal_trades_regular": 20,
+  "goal_trades_post": 3
+ }
+}

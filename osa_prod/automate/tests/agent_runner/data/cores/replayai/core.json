@@ -1,0 +1,30 @@
+{
+  "agent": {
+    "enabled": true
+  },
+  "base": "public",
+  "broker_accounts": {},
+  "broker_profiles": [
+    "webull"
+  ],
+  "data_mode": "shadow",
+  "hotstart": {
+    "direct": true,
+    "enabled": true
+  },
+  "keys": [],
+  "lists": {},
+  "live_api": "",
+  "name": "replayai",
+  "node": "",
+  "owner": "",
+  "paper_api": "",
+  "role": "dev",
+  "run_mode": "replay",
+  "runner": "",
+  "sip_settings": [],
+  "stages": {},
+  "version": 1,
+  "web": {},
+  "weights": {}
+}

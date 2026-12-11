@@ -1,0 +1,2 @@
+no bar at or before 03:00
+rc=1

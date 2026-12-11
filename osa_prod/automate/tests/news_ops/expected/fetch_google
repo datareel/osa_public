@@ -1,0 +1,21 @@
+finviz           8 items    1 requests X.XXs  
+nasdaq           3 items    2 requests X.XXs  1 partial errors: HttpError: HTTP 404 Not Found from api.nasdaq.com/api/news/topic/articlebysymbol
+google           2 items    2 requests X.XXs  
+store: 2 new, 0 merged, 1 symbols
+
+ABCD: 7 items
+11/18 08:05  press_release ABCD Announces FDA Approval of Its Lead Drug [Regulatory]
+              GlobeNewswire via finviz  https://example.com/a1
+11/18 08:00  news          Is ABCD stock a buy after the approval? [Regulatory]
+              Example Fool via nasdaq  https://www.nasdaq.com/articles/abcd-buy
+11/18 04:00  news          ABCD Announces FDA Approval of Its Lead Drug [Regulatory]
+              GlobeNewswire via nasdaq  https://www.nasdaq.com/articles/abcd-fda
+
+XYZQ: 7 items
+11/18 07:30  press_release XYZQ Prices $5 Million Registered Direct Offering, Priced At-the-Market [Capital, Offering]
+              Accesswire via finviz  https://example.com/x1
+11/18 07:30  news          XYZQ Prices $5 Million Registered Direct Offering [Capital, Offering]
+              Accesswire via google  https://example.com/g1
+11/18 02:15  press_release XYZQ Announces 1-for-20 Reverse Stock Split [Capital]
+              GlobeNewswire via finviz  https://example.com/x3
+rc=0

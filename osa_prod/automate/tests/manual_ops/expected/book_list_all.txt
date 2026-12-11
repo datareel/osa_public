@@ -1,0 +1,4 @@
+b10003  2026-11-20 08:00  BUY      10 QRST   new       bought 0 sold 0 held 0 open 0  market buy
+b10002  2026-11-19 10:05  SELL     40 WXYZ   active    bought 0 sold 0 held 40 open 0  
+b10001  2026-11-18 09:31  BUY     200 ABCD   ended     bought 100 sold 0 held 100 open 0  the day is over
+rc=0

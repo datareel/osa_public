@@ -1,0 +1,23 @@
+# osa_data_archive.list - other osa_data paths that are archive data, not needed by the web or the trading models
+# (the owner, 2026-11-16: "anything we don't need for the web or trading models that is archive data should get moved to
+# osa_data_archive"). One path per line, relative to osa_data. automate/osa_data_archive.sh moves each one to
+# osa_data_archive/<same path> and leaves a link, so anything that still reads it keeps working.
+# Review before adding a path: nothing the website upload, the SIP run, the trader or the managers need live.
+
+research                        # internal research: Databento ITCH history (2.6 GB) + the 11/04 L2 studies
+news/store                      # the news tree before the 11/02 move to db/news (10/31-11/02): rebuild input only
+news/by_symbol                  #   "
+news/tox_flags                  #   "
+news/sec                        #   "
+news/archive                    #   "
+news/learn_cases                #   "
+cores/claude_ai                 # stopped dev core (last run 10/30, logs 11/11); still registered: the link keeps it valid
+cores/china_timing              # stopped dev core (last run 11/11); still registered
+cores/personal/proc/compare        # core replay compare work folders 10/26-10/31
+cores/personal/var/compare         #   "
+var/osa_analogs                 # analog prototype corpus + studies (11/10)
+var/osa_pattern_studies         # nightly pattern study reports (read by hand only)
+var/osa_sip_run_cpp/production  # the 11/04 first C++ production run compare files
+journal/exports                 # 11/02-11/03 Word exports of the journal
+journal/packets                 # 11/02-11/03 trade packets
+backups                         # 10/24-11/04 crontab and site file backups

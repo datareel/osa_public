@@ -1,0 +1,1 @@
+{"available":"","settings":{"enabled":true,"poll_sec":1800,"slow_poll_sec":21600,"rate_per_min":10,"batch_size":1,"max_symbols":40,"timeout_sec":20,"lookback_hours":72,"sip_direct":false,"max_requests_per_day":0,"only_uncovered_hours":72,"when_days":7,"require_symbol":true},"kind":"per_symbol","title":"Google News RSS search (symbols nothing else covered)","implemented":true}

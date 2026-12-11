@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--columns=avg_volume,float,short_float",
+  "elite_export_ownership.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Avg Volume,Float,Short Float\nAAPL,52340500,14580200000,0.75\nSNDL,3420100,255100000,6.4\n",
+ "stderr": "Opening file elite_export_ownership.csv\nINFO - Reading CSV file elite_export_ownership.csv\nINFO - elite_export_ownership.csv: ownership table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

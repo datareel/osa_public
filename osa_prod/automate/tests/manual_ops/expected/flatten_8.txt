@@ -1,0 +1,27 @@
+{"time": "T", "event": "start", "want": {"MTRI": 36}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"MTRI": 36.0}, "sell": {"MTRI": 36}, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "bid": null, "last": null, "close": 18.35, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "MTRI", "client_order_id": "osam261113MTRIfl1", "qty": 36, "bid": null, "limit": 17.8, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "MTRI", "bid": null, "old": 17.8, "new": 17.43, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"MTRI": {"qty": 36, "filled": 0.0, "status": "SUBMITTED", "limit": 17.43}}, "no_bid": [], "unfilled": {"MTRI": 36}, "dry_run": true}
+OSA manual paper flatten 2026-11-13 (done):
+  MTRI 0/36 filled, status SUBMITTED, last limit 17.43
+  JUNK BID refused, MTRI: no bid: priced from the anchor (max of last trade, prior close) 18.35
+  STILL UNFILLED: MTRI 36
+rc=1
+{"time": "T", "event": "start", "want": {"MTRI": 36}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"MTRI": 36.0}, "sell": {"MTRI": 36}, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "bid": null, "last": null, "close": 18.35, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "MTRI", "client_order_id": "osam261113MTRIfl1", "qty": 36, "bid": null, "limit": 17.8, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "MTRI", "bid": null, "old": 17.8, "new": 17.43, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "MTRI", "reason": "no bid: priced from the anchor (max of last trade, prior close) 18.35", "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "SUBMITTED", "filled": 0.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"MTRI": {"qty": 36, "filled": 0.0, "status": "SUBMITTED", "limit": 17.43}}, "no_bid": [], "unfilled": {"MTRI": 36}, "dry_run": true}

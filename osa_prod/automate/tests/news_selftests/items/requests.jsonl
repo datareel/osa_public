@@ -1,0 +1,1208 @@
+{"op": "set_now", "now": 1793390400.0}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap", "when": "2026-10-30 12:28:56", "symbols": ["XRX"], "url": "https://example.com/xrx-debt", "summary": "", "publisher": "Pitchbook", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging stock plunges 40.3% despite an earnings beat", "when": "2026-10-30 10:24:00", "symbols": ["XRX"], "url": "https://example.com/xrx-plunge", "summary": "", "publisher": "Zacks", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Zeta Pharma announces FDA approval", "when": "2026-10-29 16:05:00", "symbols": ["ZTPH"], "url": "https://example.com/zeta", "summary": "", "publisher": "Business Wire", "kind": "press_release"}
+{"op": "make_item", "api": "finviz", "title": "Not asked for", "when": "2026-10-29 09:00:00", "symbols": [], "url": "https://example.com/other", "summary": "", "publisher": "Reuters", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap", "when": "2026-10-30 12:28:56", "symbols": [], "url": "https://example.com/xrx-debt", "summary": "", "publisher": "Pitchbook", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging stock plunges 40.3% despite an earnings beat", "when": "2026-10-30 10:24:00", "symbols": [], "url": "https://example.com/xrx-plunge", "summary": "", "publisher": "Zacks", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Zeta Pharma announces FDA approval", "when": "2026-10-29 16:05:00", "symbols": [], "url": "https://example.com/zeta", "summary": "", "publisher": "Business Wire", "kind": "press_release"}
+{"op": "make_item", "api": "finviz", "title": "Not asked for", "when": "2026-10-29 09:00:00", "symbols": [], "url": "https://example.com/other", "summary": "", "publisher": "Reuters", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap", "when": "2026-10-30 12:28:56", "symbols": ["XRX"], "url": "https://example.com/xrx-debt", "summary": "", "publisher": "Pitchbook", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Xandar Imaging stock plunges 40.3% despite an earnings beat", "when": "2026-10-30 10:24:00", "symbols": ["XRX"], "url": "https://example.com/xrx-plunge", "summary": "", "publisher": "Zacks", "kind": "news"}
+{"op": "make_item", "api": "finviz", "title": "Zeta Pharma announces FDA approval", "when": "2026-10-29 16:05:00", "symbols": [], "url": "https://example.com/zeta", "summary": "", "publisher": "Business Wire", "kind": "press_release"}
+{"op": "make_item", "api": "finviz", "title": "Not asked for", "when": "2026-10-29 09:00:00", "symbols": [], "url": "https://example.com/other", "summary": "", "publisher": "Reuters", "kind": "news"}
+{"op": "make_item", "api": "benzinga", "title": "Globex Securities Downgrades Xandar Imaging to Underweight, Lowers Price Target to $3", "when": "Fri, 30 Oct 2026 08:01:00 -0400", "symbols": ["XRX"], "url": "https://example.com/bz1", "summary": "Analyst action.", "publisher": "Benzinga", "kind": "analyst"}
+{"op": "make_item", "api": "benzinga", "title": "Boom Holdings Prices $20 Million Registered Direct Offering", "when": "Fri, 30 Oct 2026 07:00:00 -0400", "symbols": ["BOOM"], "url": "https://example.com/bz2", "summary": "", "publisher": "Benzinga", "kind": "press_release"}
+{"op": "make_item", "api": "alpaca", "title": "Xandar Imaging bonds tumble after Q3 loss, outlook cut and debt swap", "when": "2026-10-30T16:28:56Z", "symbols": ["XRX"], "url": "https://example.com/al1", "summary": "Bonds fell.", "publisher": "Benzinga", "kind": "news"}
+{"op": "make_item", "api": "finnhub", "title": "Xandar Imaging shares slide after results", "when": 1793370240, "symbols": ["XRX"], "url": "https://example.com/fh1", "summary": "Shares fell.", "publisher": "Reuters", "kind": "news"}
+{"op": "make_item", "api": "alphavantage", "title": "Xandar Imaging to be acquired by Globex for $9 per share in cash", "when": "2026-10-30 08:30:00", "symbols": ["XRX"], "url": "https://example.com/av1", "summary": "Deal.", "publisher": "Benzinga", "kind": "news"}
+{"op": "make_item", "api": "marketaux", "title": "Boom Holdings wins contract", "when": "2026-10-30T12:00:00.000000Z", "symbols": ["BOOM"], "url": "https://example.com/mx1", "summary": "Contract.", "publisher": "globenewswire.com", "kind": "news"}
+{"op": "make_item", "api": "massive", "title": "Xandar Imaging stock plunges 40% on outlook cut", "when": "2026-10-30T15:00:00Z", "symbols": ["XRX"], "url": "https://example.com/ms1", "summary": "Shares fell.", "publisher": "Investing.com", "kind": "news"}
+{"op": "make_item", "api": "massive", "title": "Globex Securities Downgrades Xandar Imaging to Underweight", "when": "2026-10-30T12:01:00Z", "symbols": ["XRX"], "url": "https://example.com/benzinga/123", "summary": "Analyst.", "publisher": "Benzinga", "kind": "analyst"}
+{"op": "make_item", "api": "nasdaq", "title": "Xandar Imaging Shareholder Urges Strategic Review", "when": {"ts": 1793379600.0}, "symbols": ["XRX"], "url": "https://www.nasdaq.com/articles/xandar-shareholder-urges-review", "summary": "", "publisher": "RTTNews", "kind": "news"}
+{"op": "make_item", "api": "nasdaq", "title": "Older Xandar Imaging story", "when": {"ts": 1793073600.0}, "symbols": ["XRX"], "url": "https://example.com/nasdaq/older", "summary": "", "publisher": "Zacks", "kind": "news"}
+{"op": "make_item", "api": "sec", "title": "8-K Xandar Imaging Corp: results of operations", "when": "2026-10-30T07:01:12-04:00", "symbols": ["XRX"], "url": "https://www.sec.gov/Archives/edgar/data/9770450/x-index.htm", "summary": "Filed: 2026-10-30 AccNo: 0001-26 Size: 1 MB Item 2.02: Results of Operations Item 9.01: Exhibits", "publisher": "SEC EDGAR", "kind": "filing", "tags": ["Earnings"], "extra": {"form": "8-K", "role": "Filer"}}
+{"op": "make_item", "api": "sec", "title": "424B5 Boom Holdings Inc", "when": "2026-10-30T17:30:00-04:00", "symbols": ["BOOM"], "url": "https://www.sec.gov/b", "summary": "Filed: 2026-10-30", "publisher": "SEC EDGAR", "kind": "filing", "tags": ["Capital", "Offering"], "extra": {"form": "424B5", "role": "Filer"}}
+{"op": "make_item", "api": "sec_filings", "title": "8-K Xandar Imaging Corp: results of operations", "when": "2026-10-30T11:01:12.000Z", "symbols": ["XRX"], "url": "https://www.sec.gov/Archives/edgar/data/9770450/000977045026000101/xrx-8k.htm", "summary": "", "publisher": "SEC EDGAR", "kind": "filing", "tags": ["Earnings"], "extra": {"form": "8-K"}}
+{"op": "make_item", "api": "wires", "title": "Boom Holdings Announces Pricing of $20 Million Registered Direct Offering", "when": "Fri, 30 Oct 2026 08:00 -0400", "symbols": ["BOOM"], "url": "https://example.com/prnewswire/boom", "summary": "NEW YORK, Oct. 30, 2026 /PRNewswire/ -- Boom Holdings (NASDAQ: BOOM) today announced ...", "publisher": "PR Newswire", "kind": "press_release"}
+{"op": "make_item", "api": "wires", "title": "Two listed companies merge", "when": "Fri, 30 Oct 2026 09:00 -0400", "symbols": ["ALP", "BETA", "GAMMA"], "url": "https://example.com/prnewswire/merge", "summary": "Alpha Corp (NYSE: ALP) and Beta Inc. (Nasdaq: BETA) agree to merge; OTCQB: GAMMA also.", "publisher": "PR Newswire", "kind": "press_release"}
+{"op": "make_item", "api": "nasdaq_halts", "title": "QRTO trading halted (T1 news pending)", "when": "10/30/2026 19:50:00", "symbols": ["QRTO"], "url": "https://www.nasdaqtrader.com/trader.aspx?id=TradeHalts", "summary": "Quorto Eco Systems (NASDAQ)", "publisher": "Nasdaq Trader", "kind": "halt", "tags": ["Halt"], "extra": {"reason": "T1", "resumed": ""}}
+{"op": "make_item", "api": "nasdaq_halts", "title": "ZTPH trading halted (LUDP volatility pause (LULD)), resumed 10/30/2026 10:20:02 ET", "when": "10/30/2026 10:15:02", "symbols": ["ZTPH"], "url": "https://www.nasdaqtrader.com/trader.aspx?id=TradeHalts", "summary": "Zeta Pharma (NASDAQ)", "publisher": "Nasdaq Trader", "kind": "halt", "tags": ["Halt"], "extra": {"reason": "LUDP", "resumed": "10/30/2026 10:20:02"}}
+{"op": "make_item", "api": "google", "title": "Quasarion (QZSI) shares jump on new sequencer", "when": "Fri, 30 Oct 2026 14:00:00 GMT", "symbols": ["QZSI"], "url": "https://example.com/google/abc", "summary": "", "publisher": "Investing.com", "kind": "news"}
+{"op": "make_item", "api": "alpaca_stream", "title": "Boom Holdings soars 45% on buyout talk", "when": "2026-10-30T13:31:02Z", "symbols": ["BOOM", "brk/b"], "url": "u", "summary": "Shares &gt; up", "publisher": "Benzinga", "kind": "news"}
+{"op": "make_item", "api": "wires", "title": "stock: é", "when": "2026-10-30T13:31:02+05", "symbols": [""], "summary": "phase 3_Q3to buy. Σ_45% ß: haltFDA. soars jumps &nbsp;, <b> Fast Track, ı - , FDA. upgrade. ", "kind": "halt", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "stock: é"}
+{"op": "title", "s": "stock: é"}
+{"op": "islower", "s": "stock: é"}
+{"op": "lower", "s": "stock: é"}
+{"op": "upper", "s": "stock: é"}
+{"op": "make_item", "api": "wires", "title": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: ", "when": " 2026-10-30T13:31:02Z ", "symbols": ["boom", "C"], "summary": "Rosen Law \t—Kbeats ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: "}
+{"op": "title", "s": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: "}
+{"op": "islower", "s": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: "}
+{"op": "lower", "s": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: "}
+{"op": "upper", "s": "İ(NASDAQ: XRX)record, &eacute: Reuters. weakshort squeeze. lawsuit: "}
+{"op": "make_item", "api": "wires", "title": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order ", "when": "2026-10-25T21:27:00Z", "symbols": ["XRX"], "summary": "contract with the U.S. Army ", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order "}
+{"op": "title", "s": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order "}
+{"op": "islower", "s": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order "}
+{"op": "lower", "s": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order "}
+{"op": "upper", "s": "investors who lost, NYSE: ABCjumps. recordS-3. investors who lost &#8217;: CEO: 424B5. ſ phase 3multi-billion order "}
+{"op": "make_item", "api": "wires", "title": "ß.  : Fast Track_45%_IND: &amp;", "when": "2026-10-30T13:31:02.123456Z", "symbols": ["", "C", "brk/b"], "summary": "deficiencyİ -: growth guidance: upgrade. İ:  : é_45%, FDA é_halt_ - . Reuters: K. ı resigns, guidance. deficiency424B5upgradeoffering, CEO_shares Fast Track, CRLſbuyout, ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "ß.  : Fast Track_45%_IND: &amp;"}
+{"op": "title", "s": "ß.  : Fast Track_45%_IND: &amp;"}
+{"op": "islower", "s": "ß.  : Fast Track_45%_IND: &amp;"}
+{"op": "lower", "s": "ß.  : Fast Track_45%_IND: &amp;"}
+{"op": "upper", "s": "ß.  : Fast Track_45%_IND: &amp;"}
+{"op": "make_item", "api": "wires", "title": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 ", "when": "oct 30, 2026", "symbols": ["boom", "C", "TOOLONGSYMBOL1"], "summary": "stock_offering: jumps, ı plunges: é_K. approval_K ", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 "}
+{"op": "title", "s": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 "}
+{"op": "islower", "s": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 "}
+{"op": "lower", "s": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 "}
+{"op": "upper", "s": "lawsuit: tender offer for all, Fast Track Σreverse split Q3. S-3 "}
+{"op": "make_item", "api": "wires", "title": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: ", "when": "2026-10-30T1331", "symbols": ["XRX"], "summary": "CRL FDA clears, Reuters raises: FDA_weak. estimates, deficiencyloss IND_🚀, Reutersmulti-billion orderİı, soars İ_record, loss up 300%: İ, soars K_raisesNYSE: ABC: down 35% go private topline. Rosen LawIND: go private, soars_topline FDA clears resignsdeficiencyupgrade Q3: record_plunges: ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: "}
+{"op": "title", "s": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: "}
+{"op": "islower", "s": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: "}
+{"op": "lower", "s": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: "}
+{"op": "upper", "s": "beats, Nasdaq <b>İapproves: IND. topline_\n: </b>: "}
+{"op": "make_item", "api": "wires", "title": "plunges</b> soars: 45% per share in cash, <b>_stock: ", "when": "10/30/2026", "symbols": ["ZTPH", "XRX"], "summary": "stock: — S-3: ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "plunges</b> soars: 45% per share in cash, <b>_stock: "}
+{"op": "title", "s": "plunges</b> soars: 45% per share in cash, <b>_stock: "}
+{"op": "islower", "s": "plunges</b> soars: 45% per share in cash, <b>_stock: "}
+{"op": "lower", "s": "plunges</b> soars: 45% per share in cash, <b>_stock: "}
+{"op": "upper", "s": "plunges</b> soars: 45% per share in cash, <b>_stock: "}
+{"op": "make_item", "api": "wires", "title": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é", "when": "10/30/2026  09:31:00", "symbols": ["boom", "XRX", "ZTPH"], "summary": "İ. 45%: sharesıcontract with the U.S. Army: CRLrecordİ. -: weak_contract with the U.S. Army &amp;: reverse split: Rosen Law - guidance. price target, FDA clears. contract with the U.S. Army jumps &#8217;: go private_raises. NYSE: ABC_price target </b> Q3 ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é"}
+{"op": "title", "s": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é"}
+{"op": "islower", "s": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é"}
+{"op": "lower", "s": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é"}
+{"op": "upper", "s": "CRL FDA. approval, FDA_é lawsuit, topline. raises: S-3. NasdaqIND: é"}
+{"op": "make_item", "api": "wires", "title": "eps. Σ: plunges, ", "when": 100000000000.0, "symbols": ["brk/b", "XRX"], "summary": "&#8217;, short squeezeFDA clearsReuters. éé S-3, ß: CEO. 424B5 approval phase 3: İshares, ", "kind": "press_release", "publisher": ""}
+{"op": "normalize_title", "s": "eps. Σ: plunges, "}
+{"op": "title", "s": "eps. Σ: plunges, "}
+{"op": "islower", "s": "eps. Σ: plunges, "}
+{"op": "lower", "s": "eps. Σ: plunges, "}
+{"op": "upper", "s": "eps. Σ: plunges, "}
+{"op": "make_item", "api": "wires", "title": "&eacute: reverse split ", "when": "2026-03-08 03:30:00", "symbols": ["C", "XRX"], "summary": "S-3. é. growth. ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "&eacute: reverse split "}
+{"op": "title", "s": "&eacute: reverse split "}
+{"op": "islower", "s": "&eacute: reverse split "}
+{"op": "lower", "s": "&eacute: reverse split "}
+{"op": "upper", "s": "&eacute: reverse split "}
+{"op": "make_item", "api": "wires", "title": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; ", "when": "20261030T133102", "symbols": ["ZTPH"], "summary": "ſ: loss_down 35% &nbsp; phase 3 lawsuitto buy_to buy loss. &nbsp;. Σ, to buy_price target short squeeze. offeringCEO_&eacutejumps, multi-billion order_CEO<b>. multi-billion order jumps, investors who lost. &eacute, &amp;, stock: halt<b>, per share in cash. ſ. down 35% 45%to buy, per share in cash, ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; "}
+{"op": "title", "s": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; "}
+{"op": "islower", "s": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; "}
+{"op": "lower", "s": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; "}
+{"op": "upper", "s": "ıplunges, approvalshort squeeze. Nasdaq. ı, é: lossgo private&#8217; "}
+{"op": "make_item", "api": "wires", "title": "reverse split. topline\n, —: \n&amp;: shares: plunges. ", "when": "Sept 30, 2026", "symbols": ["C", "boom"], "summary": "  record_deficiency: per share in cash_</b> multi-billion order, (NASDAQ: XRX). é é 45%: (NASDAQ: XRX) &nbsp;: 🚀 price target: 45%: deficiency &amp;é_Q3: plunges, buyout İ topline growth_raises ß. \n to buy. halt_🚀_price target S-3 🚀 approves_raises. ", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "reverse split. topline\n, —: \n&amp;: shares: plunges. "}
+{"op": "title", "s": "reverse split. topline\n, —: \n&amp;: shares: plunges. "}
+{"op": "islower", "s": "reverse split. topline\n, —: \n&amp;: shares: plunges. "}
+{"op": "lower", "s": "reverse split. topline\n, —: \n&amp;: shares: plunges. "}
+{"op": "upper", "s": "reverse split. topline\n, —: \n&amp;: shares: plunges. "}
+{"op": "make_item", "api": "wires", "title": "stock &eacute, ß, per share in cash halt  : \t ", "when": "", "symbols": [""], "summary": "record: ſ&eacute_(NASDAQ: XRX) ı: weak_short squeeze. éestimates: tender offer for all: approves. tender offer for allS-3phase 3. phase 3: contract with the U.S. Army_up 300% price target CEO. contract with the U.S. Army. growth&nbsp;_ſ Reuters: INDresigns, </b>: phase 3_(NASDAQ: XRX)_multi-billion order ı weak. ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "stock &eacute, ß, per share in cash halt  : \t "}
+{"op": "title", "s": "stock &eacute, ß, per share in cash halt  : \t "}
+{"op": "islower", "s": "stock &eacute, ß, per share in cash halt  : \t "}
+{"op": "lower", "s": "stock &eacute, ß, per share in cash halt  : \t "}
+{"op": "upper", "s": "stock &eacute, ß, per share in cash halt  : \t "}
+{"op": "make_item", "api": "wires", "title": "é: ", "when": "2026-11-01T01:30:00-05:00", "symbols": ["brk/b"], "summary": "tender offer for all &eacute_&#8217; 🚀, <b> stock, ıplungesoffering_beats. -_—.  : CRL—&nbsp;. offering. halt: recordß buyout: <b>_deficiency. Nasdaq: 45%Σ - 45% : (NASDAQ: XRX)resigns (NASDAQ: XRX)_price target CRL weak, go private, &nbsp; soars. plunges, 🚀: ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "é: "}
+{"op": "title", "s": "é: "}
+{"op": "islower", "s": "é: "}
+{"op": "lower", "s": "é: "}
+{"op": "upper", "s": "é: "}
+{"op": "make_item", "api": "wires", "title": "jumps_é_", "when": "2026-11-01T01:30:00-05:00", "symbols": ["C", ""], "summary": "go private_stock \nhaltΣΣCRL_Rosen LawFast Track_", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "jumps_é_"}
+{"op": "title", "s": "jumps_é_"}
+{"op": "islower", "s": "jumps_é_"}
+{"op": "lower", "s": "jumps_é_"}
+{"op": "upper", "s": "jumps_é_"}
+{"op": "make_item", "api": "wires", "title": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı ", "when": "2026-10-18T00:35:00Z", "symbols": ["boom", "C", "ZTPH"], "summary": "(NASDAQ: XRX) beats: tender offer for all: phase 3: -lawsuit. FDA clears. \t estimates: CEO. contract with the U.S. Army Rosen Law, beats_plunges record deficiency, resigns plungesjumps: \n down 35%  - , up 300% down 35% upgrade_go private Σ 🚀Q3, jumps. multi-billion orderprice target ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı "}
+{"op": "title", "s": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı "}
+{"op": "islower", "s": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı "}
+{"op": "lower", "s": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı "}
+{"op": "upper", "s": "short squeeze soars growth Nasdaq&#8217;: price target: jumps, 45%, ı "}
+{"op": "make_item", "api": "wires", "title": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. ", "when": "2026-02-30", "symbols": ["brk/b", "boom", ""], "summary": "\n lawsuit</b> deficiency. CRL CRL, up 300%. record. Rosen Law, growth Q3. shares Q3 plunges, 424B5. price target, K. deficiency lawsuitinvestors who lost. 🚀_buyout S-3, resigns, price target beats. </b> guidanceNYSE: ABC &amp; upgrade: Nasdaq ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. "}
+{"op": "title", "s": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. "}
+{"op": "islower", "s": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. "}
+{"op": "lower", "s": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. "}
+{"op": "upper", "s": "resigns S-3_resigns: loss_tender offer for all (NASDAQ: XRX). deficiency. jumps: 424B5_topline: soars_to buy. "}
+{"op": "make_item", "api": "wires", "title": "FDA: ", "when": "10/30/2026  09:31:00", "symbols": ["", "boom", "C"], "summary": "&#8217;", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "FDA: "}
+{"op": "title", "s": "FDA: "}
+{"op": "islower", "s": "FDA: "}
+{"op": "lower", "s": "FDA: "}
+{"op": "upper", "s": "FDA: "}
+{"op": "make_item", "api": "wires", "title": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> ", "when": "Sept 30, 2026", "symbols": ["brk/b", "boom", "C"], "summary": "NYSE: ABC: growthhalt. Q3 Nasdaq guidance . </b>, approval. soars  beats—, tender offer for all_plunges to buy_estimates. 45%, stock: upgrade</b>: shares: &#8217;_Rosen Law: multi-billion order. IND, shares stock. ", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> "}
+{"op": "title", "s": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> "}
+{"op": "islower", "s": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> "}
+{"op": "lower", "s": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> "}
+{"op": "upper", "s": "</b>, to buy: contract with the U.S. Army, Reuters price target <b> "}
+{"op": "make_item", "api": "wires", "title": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. ", "when": "2026-11-01 01:30:00", "symbols": ["", "ZTPH", "XRX"], "summary": "&eacuteRosen Lawsoars approvalFDA éplunges. İ. deficiency Rosen Law ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. "}
+{"op": "title", "s": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. "}
+{"op": "islower", "s": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. "}
+{"op": "lower", "s": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. "}
+{"op": "upper", "s": "contract with the U.S. Army &nbsp; offering up 300%_<b>: 424B5. Rosen Law, K: jumps: \n_ß. "}
+{"op": "make_item", "api": "wires", "title": "é -  İ, \n  424B5Nasdaqé record, CRL: ", "when": 1793367060, "symbols": ["XRX", "boom", "brk/b"], "summary": "é: phase 3: shares: approval, eps, &eacuteß weak - tender offer for all, go private, phase 3: &amp;_&amp; upgrade_short squeeze: stock FDA: Σ, (NASDAQ: XRX) ı. — multi-billion order ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "é -  İ, \n  424B5Nasdaqé record, CRL: "}
+{"op": "title", "s": "é -  İ, \n  424B5Nasdaqé record, CRL: "}
+{"op": "islower", "s": "é -  İ, \n  424B5Nasdaqé record, CRL: "}
+{"op": "lower", "s": "é -  İ, \n  424B5Nasdaqé record, CRL: "}
+{"op": "upper", "s": "é -  İ, \n  424B5Nasdaqé record, CRL: "}
+{"op": "make_item", "api": "wires", "title": "\n,   &nbsp; 424B5 ", "when": "10/30/2026 09:31:00", "symbols": ["boom"], "summary": "CRL_up 300%_&nbsp;topline_— eps: Khalt_", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "\n,   &nbsp; 424B5 "}
+{"op": "title", "s": "\n,   &nbsp; 424B5 "}
+{"op": "islower", "s": "\n,   &nbsp; 424B5 "}
+{"op": "lower", "s": "\n,   &nbsp; 424B5 "}
+{"op": "upper", "s": "\n,   &nbsp; 424B5 "}
+{"op": "make_item", "api": "wires", "title": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_", "when": "Fri, 30 Oct 2026 16:05:00 GMT", "symbols": ["boom"], "summary": "(NASDAQ: XRX). lawsuit_weak<b>: ß. loss. IND. topline. S-3_eps. deficiency, soarsshort squeeze. S-3-: ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"}
+{"op": "title", "s": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"}
+{"op": "islower", "s": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"}
+{"op": "lower", "s": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"}
+{"op": "upper", "s": "S-3é growth estimates: investors who lost approves. upgrade &#8217;estimates. up 300%stock deficiency_"}
+{"op": "make_item", "api": "wires", "title": "contract with the U.S. Army: K, (NASDAQ: XRX) ", "when": 1793367060, "symbols": ["C"], "summary": "Nasdaq_", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "contract with the U.S. Army: K, (NASDAQ: XRX) "}
+{"op": "title", "s": "contract with the U.S. Army: K, (NASDAQ: XRX) "}
+{"op": "islower", "s": "contract with the U.S. Army: K, (NASDAQ: XRX) "}
+{"op": "lower", "s": "contract with the U.S. Army: K, (NASDAQ: XRX) "}
+{"op": "upper", "s": "contract with the U.S. Army: K, (NASDAQ: XRX) "}
+{"op": "make_item", "api": "wires", "title": "price target, upgrade, phase 3Σ guidance: &eacute</b>, ", "when": "30 October 2026 10:00", "symbols": ["ZTPH", "TOOLONGSYMBOL1"], "summary": "stock record: approves, upgrade CRL. NYSE: ABC, ſ:  - . \n, multi-billion order, down 35%. Fast Track, —: İ soars NYSE: ABC, NYSE: ABC down 35%. ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "price target, upgrade, phase 3Σ guidance: &eacute</b>, "}
+{"op": "title", "s": "price target, upgrade, phase 3Σ guidance: &eacute</b>, "}
+{"op": "islower", "s": "price target, upgrade, phase 3Σ guidance: &eacute</b>, "}
+{"op": "lower", "s": "price target, upgrade, phase 3Σ guidance: &eacute</b>, "}
+{"op": "upper", "s": "price target, upgrade, phase 3Σ guidance: &eacute</b>, "}
+{"op": "make_item", "api": "wires", "title": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, ", "when": "31 Feb 2026 10:00:00", "symbols": ["ZTPH", "TOOLONGSYMBOL1", "XRX"], "summary": "phase 3_Rosen Law_ - . (NASDAQ: XRX) contract with the U.S. ArmyFDA \t&eacute: contract with the U.S. Armyrecord S-3_phase 3, estimates phase 3, to buy topline ß: &eacuteshares_reverse split_Q3 Nasdaq halt_- jumps_offering  - ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, "}
+{"op": "title", "s": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, "}
+{"op": "islower", "s": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, "}
+{"op": "lower", "s": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, "}
+{"op": "upper", "s": "beats_short squeeze_short squeeze, CRL: Σ. plunges_</b> to buy. &amp; FDA go private: jumps, "}
+{"op": "make_item", "api": "wires", "title": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track ", "when": "2026-10-03T08:50:00Z", "symbols": ["", "brk/b"], "summary": "🚀offering go privateup 300%_🚀shares. offering: 424B5 FDA clears eps ß. tender offer for all_", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track "}
+{"op": "title", "s": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track "}
+{"op": "islower", "s": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track "}
+{"op": "lower", "s": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track "}
+{"op": "upper", "s": "lawsuit plunges, halt, lawsuit: estimates. estimates Fast Track "}
+{"op": "make_item", "api": "wires", "title": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: ", "when": "2026-10-30x13:31", "symbols": ["XRX", ""], "summary": "per share in cash. &nbsp;İ eps. deficiency: Reuters. ſ Fast Track: up 300% guidance_ - _&eacute: loss. FDA: 424B5: price target ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: "}
+{"op": "title", "s": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: "}
+{"op": "islower", "s": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: "}
+{"op": "lower", "s": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: "}
+{"op": "upper", "s": "424B5. loss: 🚀. plunges-, NYSE: ABC. sharesupgrade, ı. weak: "}
+{"op": "make_item", "api": "wires", "title": "upgrade_per share in cash: lawsuit, Nasdaq, ", "when": "Sept 30, 2026", "symbols": ["TOOLONGSYMBOL1"], "summary": "—: up 300%: NYSE: ABC, beats halt é: investors who lost_approval: up 300%: IND_estimates ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "upgrade_per share in cash: lawsuit, Nasdaq, "}
+{"op": "title", "s": "upgrade_per share in cash: lawsuit, Nasdaq, "}
+{"op": "islower", "s": "upgrade_per share in cash: lawsuit, Nasdaq, "}
+{"op": "lower", "s": "upgrade_per share in cash: lawsuit, Nasdaq, "}
+{"op": "upper", "s": "upgrade_per share in cash: lawsuit, Nasdaq, "}
+{"op": "make_item", "api": "wires", "title": "🚀. phase 3 CEO: ", "when": "Sun, 01 Nov 2026 01:30:00", "symbols": ["ZTPH"], "summary": "45%halt. soars_S-3_to buy &nbsp;. go private. reverse split 45%Nasdaq İ é_upgrade_ : upgrade_ß. investors who lost. halt FDA clearsupgrade per share in cash growth, &nbsp;_contract with the U.S. Army. halt_ reverse split 424B5. Fast Track. S-3 ı 🚀to buy. IND, shares. İ:  - : &amp;_", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "🚀. phase 3 CEO: "}
+{"op": "title", "s": "🚀. phase 3 CEO: "}
+{"op": "islower", "s": "🚀. phase 3 CEO: "}
+{"op": "lower", "s": "🚀. phase 3 CEO: "}
+{"op": "upper", "s": "🚀. phase 3 CEO: "}
+{"op": "make_item", "api": "wires", "title": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: ", "when": "Oct 30, 2026", "symbols": ["XRX"], "summary": "é resigns_price target offering approval_S-3. down 35%_weak ſ ß soars approval. ", "kind": "analyst", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: "}
+{"op": "title", "s": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: "}
+{"op": "islower", "s": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: "}
+{"op": "lower", "s": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: "}
+{"op": "upper", "s": "Σ: 45%. go private, ß Rosen Law, contract with the U.S. Army_&amp;CEO: "}
+{"op": "make_item", "api": "wires", "title": "shares. deficiency: IND: offering lawsuit_", "when": "2026-10-30x13:31", "symbols": ["boom"], "summary": "price target. approval: &amp;: \t_up 300%_Q3 lawsuit, stockIND ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "shares. deficiency: IND: offering lawsuit_"}
+{"op": "title", "s": "shares. deficiency: IND: offering lawsuit_"}
+{"op": "islower", "s": "shares. deficiency: IND: offering lawsuit_"}
+{"op": "lower", "s": "shares. deficiency: IND: offering lawsuit_"}
+{"op": "upper", "s": "shares. deficiency: IND: offering lawsuit_"}
+{"op": "make_item", "api": "wires", "title": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. ", "when": "2026-10-30T13:31:02+05", "symbols": ["XRX", "ZTPH"], "summary": "&eacute. beats. per share in cash, phase 3. upgrade, 🚀 beats, recordı é 🚀_raises🚀. weak (NASDAQ: XRX)é, estimates &eacuteto buy_&#8217; approvalphase 3, estimates, &eacute <b>. </b> plunges. approvalé, soars ß:   (NASDAQ: XRX) ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. "}
+{"op": "title", "s": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. "}
+{"op": "islower", "s": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. "}
+{"op": "lower", "s": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. "}
+{"op": "upper", "s": "ı_resigns FDA: CEO. 45%, 45%, resigns ı. "}
+{"op": "make_item", "api": "wires", "title": "soars, to buy stock_", "when": "1/5/2026 9:05:07", "symbols": ["boom", "brk/b"], "summary": "é \t Σ. deficiency: \t, raises. é: loss. FDAı, offering. ıbeats, tender offer for all: </b> ſ ſ. &amp; short squeeze éRosen Lawloss S-3: (NASDAQ: XRX) lawsuit </b> ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "soars, to buy stock_"}
+{"op": "title", "s": "soars, to buy stock_"}
+{"op": "islower", "s": "soars, to buy stock_"}
+{"op": "lower", "s": "soars, to buy stock_"}
+{"op": "upper", "s": "soars, to buy stock_"}
+{"op": "make_item", "api": "wires", "title": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_", "when": "2026-10-30 13:31:02", "symbols": ["C", "brk/b", "ZTPH"], "summary": "\n_price target, contract with the U.S. Army: IND: lossı: upgrade_guidance. Σ ", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_"}
+{"op": "title", "s": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_"}
+{"op": "islower", "s": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_"}
+{"op": "lower", "s": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_"}
+{"op": "upper", "s": "ı: go private. estimates_multi-billion order_plunges. &eacute NYSE: ABC. INDé up 300% jumps eps_"}
+{"op": "make_item", "api": "wires", "title": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt", "when": "Friday, 30 October 2026 4.05.07 +0100", "symbols": ["ZTPH", "brk/b", "XRX"], "summary": "424B5. é. 45%, &nbsp;. Reuters up 300% buyout CEO: 🚀_45% go private_</b>424B5 -, İ_weak, </b> raises.  . down 35% Rosen Law halt. short squeezesharesresigns. ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt"}
+{"op": "title", "s": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt"}
+{"op": "islower", "s": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt"}
+{"op": "lower", "s": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt"}
+{"op": "upper", "s": "buyout_stockhalt approves, - contract with the U.S. Army. <b>, halt"}
+{"op": "make_item", "api": "wires", "title": "offering: Reuters sharesS-3. per share in cashNYSE: ABC ", "when": "Mon, 2 Nov 2026 08:00:00 +23:00", "symbols": ["XRX"], "summary": "45%: approval. offering: K é  : shares FDA clears_<b>. soars</b>: Nasdaq. &eacute_NYSE: ABC_growthweak. beats. CRLresignsReuterssoars guidance. NYSE: ABC. resigns 45%   down 35%, ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "offering: Reuters sharesS-3. per share in cashNYSE: ABC "}
+{"op": "title", "s": "offering: Reuters sharesS-3. per share in cashNYSE: ABC "}
+{"op": "islower", "s": "offering: Reuters sharesS-3. per share in cashNYSE: ABC "}
+{"op": "lower", "s": "offering: Reuters sharesS-3. per share in cashNYSE: ABC "}
+{"op": "upper", "s": "offering: Reuters sharesS-3. per share in cashNYSE: ABC "}
+{"op": "make_item", "api": "wires", "title": "halt, Σ &#8217;. halt &amp;. weakRosen Law. ", "when": "Oct 30 2026 16:05:00", "symbols": ["brk/b", "ZTPH"], "summary": "phase 3 offering, <b>424B5_to buy_beats_approves_Fast Track: guidance_K \t_beats Rosen Lawbeats halt (NASDAQ: XRX) estimates, stock, ı. - approval \t —, approves  - : buyout, &nbsp;plunges_ - ", "kind": "press_release", "publisher": ""}
+{"op": "normalize_title", "s": "halt, Σ &#8217;. halt &amp;. weakRosen Law. "}
+{"op": "title", "s": "halt, Σ &#8217;. halt &amp;. weakRosen Law. "}
+{"op": "islower", "s": "halt, Σ &#8217;. halt &amp;. weakRosen Law. "}
+{"op": "lower", "s": "halt, Σ &#8217;. halt &amp;. weakRosen Law. "}
+{"op": "upper", "s": "halt, Σ &#8217;. halt &amp;. weakRosen Law. "}
+{"op": "make_item", "api": "wires", "title": "plunges ", "when": "2026-11-01T01:30:00-05:00", "symbols": ["XRX", "boom"], "summary": "NYSE: ABC. &#8217;_weak: FDA clears: &#8217; upgrade: CRL beats éReuters: per share in cash contract with the U.S. Army  go private_K_İ, é, S-3é_ . ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "plunges "}
+{"op": "title", "s": "plunges "}
+{"op": "islower", "s": "plunges "}
+{"op": "lower", "s": "plunges "}
+{"op": "upper", "s": "plunges "}
+{"op": "make_item", "api": "wires", "title": "&amp;CRL é, é", "when": " 2026-10-30T13:31:02Z ", "symbols": ["boom"], "summary": "ß &#8217;topline: up 300%_approval growth CRL K FDA clears: ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "&amp;CRL é, é"}
+{"op": "title", "s": "&amp;CRL é, é"}
+{"op": "islower", "s": "&amp;CRL é, é"}
+{"op": "lower", "s": "&amp;CRL é, é"}
+{"op": "upper", "s": "&amp;CRL é, é"}
+{"op": "make_item", "api": "wires", "title": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , ", "when": 1793367060123, "symbols": [""], "summary": "lawsuit. Q3. sharesraises. 424B5: guidanceloss. S-3: ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "}
+{"op": "title", "s": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "}
+{"op": "islower", "s": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "}
+{"op": "lower", "s": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "}
+{"op": "upper", "s": "🚀: jumps<b>, Q3 </b>, \t. tender offer for all, up 300% multi-billion order: <b>. topline , "}
+{"op": "make_item", "api": "wires", "title": "—  - ", "when": "", "symbols": ["ZTPH", "C", "boom"], "summary": "estimates Rosen Lawlawsuit upgrade", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "—  - "}
+{"op": "title", "s": "—  - "}
+{"op": "islower", "s": "—  - "}
+{"op": "lower", "s": "—  - "}
+{"op": "upper", "s": "—  - "}
+{"op": "make_item", "api": "wires", "title": " - _buyout, reverse split: FDA: ", "when": "30 Oct 2026 25:00:00", "symbols": ["ZTPH", "XRX", ""], "summary": "ſ_(NASDAQ: XRX) tender offer for all_soars_é price target guidance, Nasdaq. &#8217; &amp; phase 3&nbsp; S-3 jumps: price target beats é 🚀  , FDA clears, beats_Nasdaq. -. contract with the U.S. Army. estimates_tender offer for all tender offer for all Reuters. \n. <b>_&nbsp;_down 35%, go private, guidance: eps 🚀. investors who lost per share in cash. ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": " - _buyout, reverse split: FDA: "}
+{"op": "title", "s": " - _buyout, reverse split: FDA: "}
+{"op": "islower", "s": " - _buyout, reverse split: FDA: "}
+{"op": "lower", "s": " - _buyout, reverse split: FDA: "}
+{"op": "upper", "s": " - _buyout, reverse split: FDA: "}
+{"op": "make_item", "api": "wires", "title": "to buy—: ", "when": 1793367060.5, "symbols": ["ZTPH", "boom"], "summary": "halt. FDA_offeringIND &#8217;. \t ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "to buy—: "}
+{"op": "title", "s": "to buy—: "}
+{"op": "islower", "s": "to buy—: "}
+{"op": "lower", "s": "to buy—: "}
+{"op": "upper", "s": "to buy—: "}
+{"op": "make_item", "api": "wires", "title": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: ", "when": "2026-10-30T24:00:00", "symbols": ["brk/b", "boom", ""], "summary": "plunges. contract with the U.S. Army offering, &nbsp; deficiencyeps Σ, loss: guidance_to buy beats  -  Nasdaq: raises: to buy up 300% 45%: offering tender offer for all, (NASDAQ: XRX)_deficiency. é tender offer for allresigns_to buy eps, &amp;Σ. </b> short squeeze: é, raisesup 300%", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: "}
+{"op": "title", "s": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: "}
+{"op": "islower", "s": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: "}
+{"op": "lower", "s": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: "}
+{"op": "upper", "s": "offering. ı tender offer for allhalt tender offer for allto buy. lawsuit ı upgrade_— NYSE: ABC: "}
+{"op": "make_item", "api": "wires", "title": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze ", "when": "2026-11-01 01:30:00", "symbols": ["", "brk/b"], "summary": "record: reverse split: İ: 424B5émulti-billion order_Reuters. deficiency, CEO: jumps  -  🚀, Nasdaq Σ_approves CEO, jumps contract with the U.S. Army. to buy_🚀. multi-billion order per share in cash: raises Nasdaq ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze "}
+{"op": "title", "s": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze "}
+{"op": "islower", "s": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze "}
+{"op": "lower", "s": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze "}
+{"op": "upper", "s": "-: eps_beatslawsuit. per share in cash: S-3 CRL, 45% Nasdaq short squeeze "}
+{"op": "make_item", "api": "wires", "title": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 ", "when": "2026-10-29T00:27:00Z", "symbols": ["C"], "summary": "investors who lost, approvaloffering. beats. down 35%: CRL. 45%, CEO FDA up 300% CRL.   reverse splittopline_up 300%  _Q3eps.  - : ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 "}
+{"op": "title", "s": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 "}
+{"op": "islower", "s": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 "}
+{"op": "lower", "s": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 "}
+{"op": "upper", "s": "(NASDAQ: XRX): Rosen Law: &#8217;_short squeeze per share in cash, &#8217;_424B5 "}
+{"op": "make_item", "api": "wires", "title": "beats, &nbsp;Q3. K éoffering <b>: ", "when": "2026-10-12T09:42:00Z", "symbols": ["XRX", "TOOLONGSYMBOL1", "boom"], "summary": " . stock. Rosen Law, jumps: ", "kind": "press_release", "publisher": ""}
+{"op": "normalize_title", "s": "beats, &nbsp;Q3. K éoffering <b>: "}
+{"op": "title", "s": "beats, &nbsp;Q3. K éoffering <b>: "}
+{"op": "islower", "s": "beats, &nbsp;Q3. K éoffering <b>: "}
+{"op": "lower", "s": "beats, &nbsp;Q3. K éoffering <b>: "}
+{"op": "upper", "s": "beats, &nbsp;Q3. K éoffering <b>: "}
+{"op": "make_item", "api": "wires", "title": "Rosen Lawapproval, ", "when": "2026-10-30 13:31:02", "symbols": ["XRX", "C"], "summary": "NYSE: ABC. buyout: upgrade investors who lostphase 3_lawsuit_Nasdaq guidanceé_", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "Rosen Lawapproval, "}
+{"op": "title", "s": "Rosen Lawapproval, "}
+{"op": "islower", "s": "Rosen Lawapproval, "}
+{"op": "lower", "s": "Rosen Lawapproval, "}
+{"op": "upper", "s": "Rosen Lawapproval, "}
+{"op": "make_item", "api": "wires", "title": "-. S-3. é ", "when": "Fri,30 Oct 2026 16:05:00 +0530", "symbols": ["brk/b", "", "boom"], "summary": "shares: shares: CRL. &nbsp; stock guidanceresigns&#8217;: buyout&eacute, lawsuit \t: soars investors who lost buyoutdeficiency_S-3 short squeeze buyout </b> per share in cash_contract with the U.S. Army45% jumps phase 3_", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "-. S-3. é "}
+{"op": "title", "s": "-. S-3. é "}
+{"op": "islower", "s": "-. S-3. é "}
+{"op": "lower", "s": "-. S-3. é "}
+{"op": "upper", "s": "-. S-3. é "}
+{"op": "make_item", "api": "wires", "title": "multi-billion order ", "when": " 2026-10-30T13:31:02Z ", "symbols": ["C", "ZTPH"], "summary": "Nasdaq multi-billion order stockgo private Reuters, to buy, approval stock_short squeeze  _guidance Rosen Law, deficiency. -ı. contract with the U.S. Army stock_halt. —upgrade FDA clears_topline. reverse split: per share in cash, é: é resignsbuyout beats &nbsp;", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "multi-billion order "}
+{"op": "title", "s": "multi-billion order "}
+{"op": "islower", "s": "multi-billion order "}
+{"op": "lower", "s": "multi-billion order "}
+{"op": "upper", "s": "multi-billion order "}
+{"op": "make_item", "api": "wires", "title": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps ", "when": "2026-10-30T13", "symbols": ["", "ZTPH", "C"], "summary": "soars beatsbuyout plunges_S-3_to buy K. multi-billion order, record, 45%: multi-billion order FDA clears, stock&eacute &#8217; - S-3  - _ -  shares. 424B5,  -  éFDA. &amp; İ, Fast Track approval. tender offer for alllawsuit approves. loss ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps "}
+{"op": "title", "s": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps "}
+{"op": "islower", "s": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps "}
+{"op": "lower", "s": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps "}
+{"op": "upper", "s": "up 300%. to buy: 424B5 shares price target —_raisesapproves. phase 3 jumps eps "}
+{"op": "make_item", "api": "wires", "title": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% ", "when": "Fri,30 Oct 2026 16:05:00 +0530", "symbols": ["TOOLONGSYMBOL1", ""], "summary": "contract with the U.S. Army approval_Q3  : jumps loss \t, beats up 300%, &#8217;: Reuters. ſ. — reverse split resigns, CEO, Reuters to buy: Rosen Law. resignsmulti-billion order growth approval record_FDA clears424B5- Q3: FDA beats. go private, offering deficiency: ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% "}
+{"op": "title", "s": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% "}
+{"op": "islower", "s": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% "}
+{"op": "lower", "s": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% "}
+{"op": "upper", "s": "Σ: 45%_investors who lost. weak_(NASDAQ: XRX)_upgrade: resigns_growthcontract with the U.S. Army record up 300% "}
+{"op": "make_item", "api": "wires", "title": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_", "when": "2026-10-30T24:00:00", "symbols": ["TOOLONGSYMBOL1", "C"], "summary": "guidance_FDA clearsCEO. ß FDA: &#8217;, lossİ buyoutjumps, &amp; weakCRL. short squeeze ß approves, \t", "kind": "analyst", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_"}
+{"op": "title", "s": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_"}
+{"op": "islower", "s": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_"}
+{"op": "lower", "s": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_"}
+{"op": "upper", "s": "İ_Rosen Lawgo privatebeats approves_record. upgrade: Q3_"}
+{"op": "make_item", "api": "wires", "title": "deficiency_go private &amp; ", "when": "Oct 30, 2026", "symbols": ["TOOLONGSYMBOL1", "XRX", "C"], "summary": "-, soars. halt  - , go private. 424B5, &eacute: raises deficiency. beatsreverse split_loss. CRL approves_upgrade. ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "deficiency_go private &amp; "}
+{"op": "title", "s": "deficiency_go private &amp; "}
+{"op": "islower", "s": "deficiency_go private &amp; "}
+{"op": "lower", "s": "deficiency_go private &amp; "}
+{"op": "upper", "s": "deficiency_go private &amp; "}
+{"op": "make_item", "api": "wires", "title": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, ", "when": 100000000001, "symbols": ["XRX", "C", "boom"], "summary": "\t_phase 3: record, Fast Track_ı, eps: approval: short squeeze. plunges: &#8217;, jumps, eps_</b> raises: Σ(NASDAQ: XRX) short squeeze (NASDAQ: XRX). IND_short squeeze estimates go private, beats, IND: Σ_offering (NASDAQ: XRX) &nbsp;_growth. multi-billion order, &amp;_S-3: — 424B5_contract with the U.S. Army phase 3_multi-billion order: loss ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, "}
+{"op": "title", "s": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, "}
+{"op": "islower", "s": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, "}
+{"op": "lower", "s": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, "}
+{"op": "upper", "s": "</b>, ß_&#8217;, go private, price target: price target. &amp;_&#8217;go private: 424B5: contract with the U.S. Army \n, "}
+{"op": "make_item", "api": "wires", "title": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises ", "when": "2026-10-11T14:14:00Z", "symbols": ["XRX", "brk/b", ""], "summary": "-, S-3 shares, upgrade_growthſ_estimates_🚀beats: jumps_raises, guidance_-go privateΣ. -. jumps raises up 300%_eps go private: contract with the U.S. Armymulti-billion order_-. reverse split: raises upgrade: Σ &#8217;_weak CEO ß: (NASDAQ: XRX): estimates. FDA clears🚀 FDA ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises "}
+{"op": "title", "s": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises "}
+{"op": "islower", "s": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises "}
+{"op": "lower", "s": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises "}
+{"op": "upper", "s": "estimates, per share in cash Nasdaq Σ. ſweak: resigns_loss. <b> raises "}
+{"op": "make_item", "api": "wires", "title": "IND_approval CRL topline&#8217;: ", "when": "Fri, 30 Oct 2026 16:05:00 GMT", "symbols": ["XRX"], "summary": "—: \n: estimatesloss. to buy tender offer for all:  - : K_loss ſ_deficiency, price target, deficiency. go private. 424B5: record_S-3 Rosen Law_go private S-3 🚀_424B5 Rosen Law to buyß, investors who lost_per share in cash, S-3, CRL <b> upgrade_\n: approval ", "kind": "press_release", "publisher": ""}
+{"op": "normalize_title", "s": "IND_approval CRL topline&#8217;: "}
+{"op": "title", "s": "IND_approval CRL topline&#8217;: "}
+{"op": "islower", "s": "IND_approval CRL topline&#8217;: "}
+{"op": "lower", "s": "IND_approval CRL topline&#8217;: "}
+{"op": "upper", "s": "IND_approval CRL topline&#8217;: "}
+{"op": "make_item", "api": "wires", "title": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: ", "when": "2026-10-30T18:21:00Z", "symbols": ["XRX"], "summary": "", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "}
+{"op": "title", "s": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "}
+{"op": "islower", "s": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "}
+{"op": "lower", "s": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "}
+{"op": "upper", "s": "&amp;: resigns_soars soars, offering. phase 3. tender offer for all plungeseps, </b>, deficiency, ſ: "}
+{"op": "make_item", "api": "wires", "title": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. ", "when": "2026-10-30T24:00:00", "symbols": ["ZTPH", "C", "TOOLONGSYMBOL1"], "summary": "<b>, ß stock: &nbsp;: 424B5, ſ: ı: recordRosen Law FDA: Fast Track. ", "kind": "press_release", "publisher": ""}
+{"op": "normalize_title", "s": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. "}
+{"op": "title", "s": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. "}
+{"op": "islower", "s": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. "}
+{"op": "lower", "s": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. "}
+{"op": "upper", "s": "FDA. &eacuteFDA: tender offer for all: go private. stock FDA: jumpsé, investors who lost. "}
+{"op": "make_item", "api": "wires", "title": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, ", "when": 1793367060.9999995, "symbols": ["XRX", "C", "boom"], "summary": "S-3Nasdaq. 45%_Nasdaq. reverse split_ Fast Track halt \n_offeringgo private, İ, Nasdaq: per share in cash: beats_eps: Reuters, IND: price target, estimates. loss: price target  - _estimates —. IND contract with the U.S. ArmyQ3 ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, "}
+{"op": "title", "s": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, "}
+{"op": "islower", "s": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, "}
+{"op": "lower", "s": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, "}
+{"op": "upper", "s": "up 300%, INDmulti-billion order. sharesİ_plunges, record &eacute: &nbsp;, "}
+{"op": "make_item", "api": "wires", "title": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; ", "when": "2026-10-03T13:44:00Z", "symbols": ["brk/b", "ZTPH"], "summary": "investors who lost: price target CRL, reverse split, ß: CRL,  , <b> tender offer for all. 424B5_guidance. investors who lost per share in cash. approval phase 3 halt. per share in cashRosen Law\t soars, haltS-3 Rosen Law NYSE: ABC ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; "}
+{"op": "title", "s": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; "}
+{"op": "islower", "s": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; "}
+{"op": "lower", "s": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; "}
+{"op": "upper", "s": " - _soars, record: \tjumps, offering. weak, FDA clears weak. stock \n &nbsp; "}
+{"op": "make_item", "api": "wires", "title": "<b>reverse split. price targetdeficiency_Rosen Law ", "when": "2026-10-13T20:32:00Z", "symbols": ["ZTPH"], "summary": "multi-billion order: 424B5, </b> phase 3 CRL_Nasdaq, &nbsp;, ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "<b>reverse split. price targetdeficiency_Rosen Law "}
+{"op": "title", "s": "<b>reverse split. price targetdeficiency_Rosen Law "}
+{"op": "islower", "s": "<b>reverse split. price targetdeficiency_Rosen Law "}
+{"op": "lower", "s": "<b>reverse split. price targetdeficiency_Rosen Law "}
+{"op": "upper", "s": "<b>reverse split. price targetdeficiency_Rosen Law "}
+{"op": "make_item", "api": "wires", "title": "reverse split soars ", "when": "2026-10-03T08:50:00Z", "symbols": ["boom", "XRX"], "summary": "shares: -_upgrade_topline é: investors who lost— FDA clears CEO: Q3, eps🚀: &amp;investors who lost weak halt_stock. growth, ſ  . ſ_S-3: weakNasdaq é. -, \n investors who lost topline_🚀 İ_Q3, CRL, up 300% Reuters record: \n", "kind": "analyst", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "reverse split soars "}
+{"op": "title", "s": "reverse split soars "}
+{"op": "islower", "s": "reverse split soars "}
+{"op": "lower", "s": "reverse split soars "}
+{"op": "upper", "s": "reverse split soars "}
+{"op": "make_item", "api": "wires", "title": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, ", "when": "13/30/2026", "symbols": ["", "XRX"], "summary": "raises_45%45%, S-3: &#8217;. raises, &nbsp; investors who lost go private: </b> to buyFast Track, Q3: İ, raises — estimatesapproves ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, "}
+{"op": "title", "s": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, "}
+{"op": "islower", "s": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, "}
+{"op": "lower", "s": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, "}
+{"op": "upper", "s": "raises: guidance:   shares contract with the U.S. ArmyFDA clears: raises, down 35% K, Q3, "}
+{"op": "make_item", "api": "wires", "title": "İ per share in cash, ", "when": "31 Feb 2026 10:00:00", "symbols": ["C", "XRX", "ZTPH"], "summary": "tender offer for allshort squeeze: —: CRL_\né: beats, beats, S-3. record ß</b>_🚀 ", "kind": "halt", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "İ per share in cash, "}
+{"op": "title", "s": "İ per share in cash, "}
+{"op": "islower", "s": "İ per share in cash, "}
+{"op": "lower", "s": "İ per share in cash, "}
+{"op": "upper", "s": "İ per share in cash, "}
+{"op": "make_item", "api": "wires", "title": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: ", "when": "Friday, 30 October 2026 4.05.07 +0100", "symbols": ["TOOLONGSYMBOL1", "XRX", "boom"], "summary": "halt loss reverse split. stock, ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: "}
+{"op": "title", "s": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: "}
+{"op": "islower", "s": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: "}
+{"op": "lower", "s": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: "}
+{"op": "upper", "s": "guidance: <b>FDA_plunges plungesoffering raises K: jumps: "}
+{"op": "make_item", "api": "wires", "title": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, ", "when": "2026-03-08 02:30:00", "symbols": ["ZTPH"], "summary": "Reuters_-: eps. deficiency, phase 3. ", "kind": "x", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, "}
+{"op": "title", "s": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, "}
+{"op": "islower", "s": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, "}
+{"op": "lower", "s": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, "}
+{"op": "upper", "s": "🚀_approves approves. upgrade: upgrade. halt_shares 424B5 \n. price target \t, "}
+{"op": "make_item", "api": "wires", "title": "424B5 İ, estimates. go private offering, Σı, ", "when": "May  5,  2026", "symbols": ["XRX", "boom"], "summary": "beats. tender offer for all:  -  424B5Rosen Law_ß, é. é. (NASDAQ: XRX) plungesstock  ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "424B5 İ, estimates. go private offering, Σı, "}
+{"op": "title", "s": "424B5 İ, estimates. go private offering, Σı, "}
+{"op": "islower", "s": "424B5 İ, estimates. go private offering, Σı, "}
+{"op": "lower", "s": "424B5 İ, estimates. go private offering, Σı, "}
+{"op": "upper", "s": "424B5 İ, estimates. go private offering, Σı, "}
+{"op": "make_item", "api": "wires", "title": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: ", "when": "Fri, 30 Oct 26 16:05:00 PDT", "symbols": ["XRX", "boom"], "summary": "é. 45%: &nbsp;é. &amp;. upgrade, 🚀 soarsİ: loss, — K_", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: "}
+{"op": "title", "s": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: "}
+{"op": "islower", "s": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: "}
+{"op": "lower", "s": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: "}
+{"op": "upper", "s": "raises contract with the U.S. Army: &#8217;, FDAup 300%Rosen Law, approves soarsQ3: "}
+{"op": "make_item", "api": "wires", "title": "Nasdaq &eacute 424B5   </b>", "when": "2026-10-30T13:31:02+05", "symbols": ["TOOLONGSYMBOL1", "XRX"], "summary": "upgrade_reverse split multi-billion order. approves_Σ, soars: ßFDA_reverse split. &eacute_ſS-3_🚀  tender offer for all, price target, Σ_é: Fast Track ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "Nasdaq &eacute 424B5   </b>"}
+{"op": "title", "s": "Nasdaq &eacute 424B5   </b>"}
+{"op": "islower", "s": "Nasdaq &eacute 424B5   </b>"}
+{"op": "lower", "s": "Nasdaq &eacute 424B5   </b>"}
+{"op": "upper", "s": "Nasdaq &eacute 424B5   </b>"}
+{"op": "make_item", "api": "wires", "title": "CEO approves: ", "when": "2026-10-30T13:31:02 +02:00", "symbols": ["boom"], "summary": "S-3: Σ FDA clears. Σ, plunges approval, guidance ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "CEO approves: "}
+{"op": "title", "s": "CEO approves: "}
+{"op": "islower", "s": "CEO approves: "}
+{"op": "lower", "s": "CEO approves: "}
+{"op": "upper", "s": "CEO approves: "}
+{"op": "make_item", "api": "wires", "title": "weakdeficiency", "when": "2026-10-04T14:29:00Z", "symbols": ["C", "TOOLONGSYMBOL1", "ZTPH"], "summary": "resigns —. raises Nasdaq, short squeezeſ: shares. </b> resigns İgrowthhalt: guidance_halt_record_IND growthIND. contract with the U.S. Army: \t_ı. per share in cash_</b>   record stock: 🚀. &eacuteestimates, - to buy. down 35% ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "weakdeficiency"}
+{"op": "title", "s": "weakdeficiency"}
+{"op": "islower", "s": "weakdeficiency"}
+{"op": "lower", "s": "weakdeficiency"}
+{"op": "upper", "s": "weakdeficiency"}
+{"op": "make_item", "api": "wires", "title": "- approval topline, \n phase 3: soars per share in cash. ", "when": "2026-10-30", "symbols": ["C", "ZTPH"], "summary": "plunges, Q3. FDA clearsFDA\n approval up 300%, beats: stock, record 🚀: jumps down 35%, tender offer for allſ. shares per share in cash_— ", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": "- approval topline, \n phase 3: soars per share in cash. "}
+{"op": "title", "s": "- approval topline, \n phase 3: soars per share in cash. "}
+{"op": "islower", "s": "- approval topline, \n phase 3: soars per share in cash. "}
+{"op": "lower", "s": "- approval topline, \n phase 3: soars per share in cash. "}
+{"op": "upper", "s": "- approval topline, \n phase 3: soars per share in cash. "}
+{"op": "make_item", "api": "wires", "title": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_", "when": "2026-10-30T13:31:02Z", "symbols": [""], "summary": "offering_jumps 424B5. K_buyoutplunges per share in cash. resignsapproval. contract with the U.S. Army, loss offering, é FDA offering: \t: offering tender offer for all_(NASDAQ: XRX)Σ, growth. multi-billion order (NASDAQ: XRX): CEO, Fast Track record stockFDA clears growth Q3, loss, Fast Tracké_phase 3, approval guidance: go private jumps halt, ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_"}
+{"op": "title", "s": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_"}
+{"op": "islower", "s": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_"}
+{"op": "lower", "s": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_"}
+{"op": "upper", "s": "buyout. contract with the U.S. Army. phase 3, K: 🚀, 🚀 go private: S-3. 45%. Rosen Law: lawsuit_"}
+{"op": "make_item", "api": "wires", "title": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_", "when": "2026-10-11T14:14:00Z", "symbols": ["XRX", ""], "summary": "ßapproval, İup 300%, to buy. </b>: down 35%S-3, ß: down 35%, loss. growthReuters. &nbsp;, jumps. tender offer for all(NASDAQ: XRX). raises éS-3_45% investors who lost short squeeze - , upgrade ß. loss, IND: short squeeze, halt,  , short squeeze, ı_424B5 45% Fast Track ReutersNasdaq, tender offer for all. ", "kind": "analyst", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_"}
+{"op": "title", "s": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_"}
+{"op": "islower", "s": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_"}
+{"op": "lower", "s": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_"}
+{"op": "upper", "s": "per share in cash, 🚀: é, FDA clears investors who lost FDA clears_"}
+{"op": "make_item", "api": "wires", "title": "— phase 3, (NASDAQ: XRX)K to buy, ", "when": "2026-10-12T22:27:00Z", "symbols": ["ZTPH", "TOOLONGSYMBOL1"], "summary": "&#8217;.  - , &eacute: short squeeze. down 35%: record45% Rosen Law. S-3. İ FDA. 424B5_", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "— phase 3, (NASDAQ: XRX)K to buy, "}
+{"op": "title", "s": "— phase 3, (NASDAQ: XRX)K to buy, "}
+{"op": "islower", "s": "— phase 3, (NASDAQ: XRX)K to buy, "}
+{"op": "lower", "s": "— phase 3, (NASDAQ: XRX)K to buy, "}
+{"op": "upper", "s": "— phase 3, (NASDAQ: XRX)K to buy, "}
+{"op": "make_item", "api": "wires", "title": "shares_halt", "when": "May  5,  2026", "symbols": ["brk/b", "TOOLONGSYMBOL1", "C"], "summary": "Σ: IND&#8217;. \t raises é_raises buyout. ß&eacute. guidance. 424B5 to buyFDAstock. 🚀 approval short squeezeraises go private 🚀: shares_ß. up 300%_CEO, ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "shares_halt"}
+{"op": "title", "s": "shares_halt"}
+{"op": "islower", "s": "shares_halt"}
+{"op": "lower", "s": "shares_halt"}
+{"op": "upper", "s": "shares_halt"}
+{"op": "make_item", "api": "wires", "title": "IND&#8217;, short squeeze, Fast Track, approval loss ı ", "when": "2026-11-01T01:30:00-05:00", "symbols": ["TOOLONGSYMBOL1", "C", "ZTPH"], "summary": "price target. ", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "IND&#8217;, short squeeze, Fast Track, approval loss ı "}
+{"op": "title", "s": "IND&#8217;, short squeeze, Fast Track, approval loss ı "}
+{"op": "islower", "s": "IND&#8217;, short squeeze, Fast Track, approval loss ı "}
+{"op": "lower", "s": "IND&#8217;, short squeeze, Fast Track, approval loss ı "}
+{"op": "upper", "s": "IND&#8217;, short squeeze, Fast Track, approval loss ı "}
+{"op": "make_item", "api": "wires", "title": "Fast Track Σ  . -_", "when": "2026-11-01 01:30:00", "symbols": ["boom", "ZTPH", "XRX"], "summary": "offering K_weak Q3 short squeeze short squeeze go private: eps - soars: offering up 300%: contract with the U.S. Army  - ", "kind": "halt", "publisher": ""}
+{"op": "normalize_title", "s": "Fast Track Σ  . -_"}
+{"op": "title", "s": "Fast Track Σ  . -_"}
+{"op": "islower", "s": "Fast Track Σ  . -_"}
+{"op": "lower", "s": "Fast Track Σ  . -_"}
+{"op": "upper", "s": "Fast Track Σ  . -_"}
+{"op": "make_item", "api": "wires", "title": "lawsuit multi-billion order ", "when": "2026-10-25T21:27:00Z", "symbols": ["TOOLONGSYMBOL1", "XRX", "brk/b"], "summary": "NYSE: ABC_Σ_CEO&eacute. approvesFDA_multi-billion order. guidance: ı halt. Reuters stockjumpsFDA clearsı: stock_reverse splitdeficiency. buyout, ıCRL. approvesraises. K. &eacute short squeezeReuters contract with the U.S. Army: topline, offering_soars: Q3 ", "kind": "news", "publisher": ""}
+{"op": "normalize_title", "s": "lawsuit multi-billion order "}
+{"op": "title", "s": "lawsuit multi-billion order "}
+{"op": "islower", "s": "lawsuit multi-billion order "}
+{"op": "lower", "s": "lawsuit multi-billion order "}
+{"op": "upper", "s": "lawsuit multi-billion order "}
+{"op": "make_item", "api": "wires", "title": "K: to buy&eacute  eps, topline ", "when": "Mon, 2 Nov 2026 08:00:00 +23:00", "symbols": ["brk/b"], "summary": "loss_to buy &#8217;_Q3 ı45%_424B5 é 424B5. shares_soars contract with the U.S. Army 🚀: &eacute, ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "K: to buy&eacute  eps, topline "}
+{"op": "title", "s": "K: to buy&eacute  eps, topline "}
+{"op": "islower", "s": "K: to buy&eacute  eps, topline "}
+{"op": "lower", "s": "K: to buy&eacute  eps, topline "}
+{"op": "upper", "s": "K: to buy&eacute  eps, topline "}
+{"op": "make_item", "api": "wires", "title": "(NASDAQ: XRX): halt, é.  : ", "when": "2026-10-12T22:27:00Z", "symbols": ["ZTPH"], "summary": "&nbsp;_\t. (NASDAQ: XRX):  -  İ_phase 3İ. &#8217;. Nasdaqapproval: ", "kind": "press_release", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "(NASDAQ: XRX): halt, é.  : "}
+{"op": "title", "s": "(NASDAQ: XRX): halt, é.  : "}
+{"op": "islower", "s": "(NASDAQ: XRX): halt, é.  : "}
+{"op": "lower", "s": "(NASDAQ: XRX): halt, é.  : "}
+{"op": "upper", "s": "(NASDAQ: XRX): halt, é.  : "}
+{"op": "make_item", "api": "wires", "title": "ß, offering estimates — deficiency, ", "when": "2026-10-03T17:56:00Z", "symbols": ["brk/b"], "summary": "-: buyout investors who lostofferingReuters: CEOK, Q3 shares deficiency_halt weak: FDA ſ_phase 3K IND shares: reverse splitupgrade, \n: ß_beats Reuters (NASDAQ: XRX) —_&eacute, - investors who losteps: down 35% loss Kdown 35%. IND. ß: weak", "kind": "halt", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "ß, offering estimates — deficiency, "}
+{"op": "title", "s": "ß, offering estimates — deficiency, "}
+{"op": "islower", "s": "ß, offering estimates — deficiency, "}
+{"op": "lower", "s": "ß, offering estimates — deficiency, "}
+{"op": "upper", "s": "ß, offering estimates — deficiency, "}
+{"op": "make_item", "api": "wires", "title": "FDA clears, deficiency: investors who lost_Nasdaq—: ", "when": "Fri,30 Oct 2026 16:05:00 +0530", "symbols": ["TOOLONGSYMBOL1", ""], "summary": "FDA clears down 35%: topline: IND FDA", "kind": "news", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "FDA clears, deficiency: investors who lost_Nasdaq—: "}
+{"op": "title", "s": "FDA clears, deficiency: investors who lost_Nasdaq—: "}
+{"op": "islower", "s": "FDA clears, deficiency: investors who lost_Nasdaq—: "}
+{"op": "lower", "s": "FDA clears, deficiency: investors who lost_Nasdaq—: "}
+{"op": "upper", "s": "FDA clears, deficiency: investors who lost_Nasdaq—: "}
+{"op": "make_item", "api": "wires", "title": "CRL sharesé: approval: guidance. ", "when": "1/5/2026 9:05:07", "symbols": ["TOOLONGSYMBOL1"], "summary": "lawsuitupgrade, 45% FDA clears: lawsuit. &eacute  beats Fast Track: \ngrowth: to buy:  - , estimates. stock CEO loss ", "kind": "filing", "publisher": "PR Newswire"}
+{"op": "normalize_title", "s": "CRL sharesé: approval: guidance. "}
+{"op": "title", "s": "CRL sharesé: approval: guidance. "}
+{"op": "islower", "s": "CRL sharesé: approval: guidance. "}
+{"op": "lower", "s": "CRL sharesé: approval: guidance. "}
+{"op": "upper", "s": "CRL sharesé: approval: guidance. "}
+{"op": "make_item", "api": "wires", "title": "short squeeze: &amp;_growth sharesCEO CRL_", "when": "", "symbols": ["ZTPH", "brk/b", "C"], "summary": "raises, up 300%. topline. approval \t. up 300%. Reutersweak, plunges_NYSE: ABCdeficiency S-3 down 35%: offering S-3 soarsCEO, Nasdaq, halt\t \t, ı. shares. ", "kind": "analyst", "publisher": ""}
+{"op": "normalize_title", "s": "short squeeze: &amp;_growth sharesCEO CRL_"}
+{"op": "title", "s": "short squeeze: &amp;_growth sharesCEO CRL_"}
+{"op": "islower", "s": "short squeeze: &amp;_growth sharesCEO CRL_"}
+{"op": "lower", "s": "short squeeze: &amp;_growth sharesCEO CRL_"}
+{"op": "upper", "s": "short squeeze: &amp;_growth sharesCEO CRL_"}
+{"op": "make_item", "api": "wires", "title": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_", "when": "2026-10-30", "symbols": ["boom", "brk/b"], "summary": "stock. Fast Trackper share in cash:    _&#8217; 🚀upgrade plunges</b>: deficiency_ſdown 35%_\t_CEO_tender offer for all: Nasdaq approves, growth stock: \n. Kshort squeeze deficiency. İ éé, reverse splitup 300%, </b>_ - jumps ", "kind": "filing", "publisher": ""}
+{"op": "normalize_title", "s": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_"}
+{"op": "title", "s": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_"}
+{"op": "islower", "s": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_"}
+{"op": "lower", "s": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_"}
+{"op": "upper", "s": "estimates_down 35%_deficiency, to buy. buyout İ: NYSE: ABC, recordK: NYSE: ABC_"}
+{"op": "make_item", "api": "wires", "title": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_", "when": "2026-03-08 03:30:00", "symbols": ["TOOLONGSYMBOL1", "boom", "XRX"], "summary": "deficiency buyout investors who lost deficiencymulti-billion order_Q3 soars offering  -  jumps, ı: (NASDAQ: XRX), 🚀 45%_424B5 45% jumpsjumps, &amp;FDA", "kind": "x", "publisher": ""}
+{"op": "normalize_title", "s": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_"}
+{"op": "title", "s": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_"}
+{"op": "islower", "s": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_"}
+{"op": "lower", "s": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_"}
+{"op": "upper", "s": " - , tender offer for all. Rosen Law. lawsuithalt</b>ß_FDA_CRL, raises Nasdaq. Fast Track_"}
+{"op": "normalize_title", "s": "424B5, upgrade "}
+{"op": "title", "s": "424B5, upgrade "}
+{"op": "islower", "s": "424B5, upgrade "}
+{"op": "lower", "s": "424B5, upgrade "}
+{"op": "upper", "s": "424B5, upgrade "}
+{"op": "normalize_title", "s": "phase 3. S-3 upgradeFDA clears. 424B5_Q3: go private, Nasdaq: (NASDAQ: XRX). <b>_-: "}
+{"op": "title", "s": "phase 3. S-3 upgradeFDA clears. 424B5_Q3: go private, Nasdaq: (NASDAQ: XRX). <b>_-: "}
+{"op": "islower", "s": "phase 3. S-3 upgradeFDA clears. 424B5_Q3: go private, Nasdaq: (NASDAQ: XRX). <b>_-: "}
+{"op": "lower", "s": "phase 3. S-3 upgradeFDA clears. 424B5_Q3: go private, Nasdaq: (NASDAQ: XRX). <b>_-: "}
+{"op": "upper", "s": "phase 3. S-3 upgradeFDA clears. 424B5_Q3: go private, Nasdaq: (NASDAQ: XRX). <b>_-: "}
+{"op": "normalize_title", "s": "Fast Track: investors who lost. FDA clears&amp;. down 35%, "}
+{"op": "title", "s": "Fast Track: investors who lost. FDA clears&amp;. down 35%, "}
+{"op": "islower", "s": "Fast Track: investors who lost. FDA clears&amp;. down 35%, "}
+{"op": "lower", "s": "Fast Track: investors who lost. FDA clears&amp;. down 35%, "}
+{"op": "upper", "s": "Fast Track: investors who lost. FDA clears&amp;. down 35%, "}
+{"op": "normalize_title", "s": "contract with the U.S. Army.  -  ı Σ_ı45%. "}
+{"op": "title", "s": "contract with the U.S. Army.  -  ı Σ_ı45%. "}
+{"op": "islower", "s": "contract with the U.S. Army.  -  ı Σ_ı45%. "}
+{"op": "lower", "s": "contract with the U.S. Army.  -  ı Σ_ı45%. "}
+{"op": "upper", "s": "contract with the U.S. Army.  -  ı Σ_ı45%. "}
+{"op": "normalize_title", "s": "loss, CEO lawsuit </b>_halt: Reuters. go private   "}
+{"op": "title", "s": "loss, CEO lawsuit </b>_halt: Reuters. go private   "}
+{"op": "islower", "s": "loss, CEO lawsuit </b>_halt: Reuters. go private   "}
+{"op": "lower", "s": "loss, CEO lawsuit </b>_halt: Reuters. go private   "}
+{"op": "upper", "s": "loss, CEO lawsuit </b>_halt: Reuters. go private   "}
+{"op": "normalize_title", "s": "ß (NASDAQ: XRX). jumps_é S-3: up 300%: ßhalt. &eacute: K Rosen Law approves_"}
+{"op": "title", "s": "ß (NASDAQ: XRX). jumps_é S-3: up 300%: ßhalt. &eacute: K Rosen Law approves_"}
+{"op": "islower", "s": "ß (NASDAQ: XRX). jumps_é S-3: up 300%: ßhalt. &eacute: K Rosen Law approves_"}
+{"op": "lower", "s": "ß (NASDAQ: XRX). jumps_é S-3: up 300%: ßhalt. &eacute: K Rosen Law approves_"}
+{"op": "upper", "s": "ß (NASDAQ: XRX). jumps_é S-3: up 300%: ßhalt. &eacute: K Rosen Law approves_"}
+{"op": "normalize_title", "s": "S-3, \t:  - approves K İS-3, "}
+{"op": "title", "s": "S-3, \t:  - approves K İS-3, "}
+{"op": "islower", "s": "S-3, \t:  - approves K İS-3, "}
+{"op": "lower", "s": "S-3, \t:  - approves K İS-3, "}
+{"op": "upper", "s": "S-3, \t:  - approves K İS-3, "}
+{"op": "normalize_title", "s": "é_stock: go privatetopline  - : \n jumps: "}
+{"op": "title", "s": "é_stock: go privatetopline  - : \n jumps: "}
+{"op": "islower", "s": "é_stock: go privatetopline  - : \n jumps: "}
+{"op": "lower", "s": "é_stock: go privatetopline  - : \n jumps: "}
+{"op": "upper", "s": "é_stock: go privatetopline  - : \n jumps: "}
+{"op": "normalize_title", "s": "\t, jumps <b>&#8217;, "}
+{"op": "title", "s": "\t, jumps <b>&#8217;, "}
+{"op": "islower", "s": "\t, jumps <b>&#8217;, "}
+{"op": "lower", "s": "\t, jumps <b>&#8217;, "}
+{"op": "upper", "s": "\t, jumps <b>&#8217;, "}
+{"op": "normalize_title", "s": "buyout to buy: &nbsp; beats, Q3"}
+{"op": "title", "s": "buyout to buy: &nbsp; beats, Q3"}
+{"op": "islower", "s": "buyout to buy: &nbsp; beats, Q3"}
+{"op": "lower", "s": "buyout to buy: &nbsp; beats, Q3"}
+{"op": "upper", "s": "buyout to buy: &nbsp; beats, Q3"}
+{"op": "normalize_title", "s": "up 300%: ı: "}
+{"op": "title", "s": "up 300%: ı: "}
+{"op": "islower", "s": "up 300%: ı: "}
+{"op": "lower", "s": "up 300%: ı: "}
+{"op": "upper", "s": "up 300%: ı: "}
+{"op": "normalize_title", "s": "plungesjumpsFDA: &amp;: </b>. "}
+{"op": "title", "s": "plungesjumpsFDA: &amp;: </b>. "}
+{"op": "islower", "s": "plungesjumpsFDA: &amp;: </b>. "}
+{"op": "lower", "s": "plungesjumpsFDA: &amp;: </b>. "}
+{"op": "upper", "s": "plungesjumpsFDA: &amp;: </b>. "}
+{"op": "normalize_title", "s": "guidance. &#8217;. topline. up 300%, é_🚀 CRL. topline. "}
+{"op": "title", "s": "guidance. &#8217;. topline. up 300%, é_🚀 CRL. topline. "}
+{"op": "islower", "s": "guidance. &#8217;. topline. up 300%, é_🚀 CRL. topline. "}
+{"op": "lower", "s": "guidance. &#8217;. topline. up 300%, é_🚀 CRL. topline. "}
+{"op": "upper", "s": "guidance. &#8217;. topline. up 300%, é_🚀 CRL. topline. "}
+{"op": "normalize_title", "s": "CEO: reverse splitprice targetCRL, lawsuit_"}
+{"op": "title", "s": "CEO: reverse splitprice targetCRL, lawsuit_"}
+{"op": "islower", "s": "CEO: reverse splitprice targetCRL, lawsuit_"}
+{"op": "lower", "s": "CEO: reverse splitprice targetCRL, lawsuit_"}
+{"op": "upper", "s": "CEO: reverse splitprice targetCRL, lawsuit_"}
+{"op": "normalize_title", "s": "approval_İ: 45% price target: contract with the U.S. Army: upgrade. lawsuit go private, "}
+{"op": "title", "s": "approval_İ: 45% price target: contract with the U.S. Army: upgrade. lawsuit go private, "}
+{"op": "islower", "s": "approval_İ: 45% price target: contract with the U.S. Army: upgrade. lawsuit go private, "}
+{"op": "lower", "s": "approval_İ: 45% price target: contract with the U.S. Army: upgrade. lawsuit go private, "}
+{"op": "upper", "s": "approval_İ: 45% price target: contract with the U.S. Army: upgrade. lawsuit go private, "}
+{"op": "normalize_title", "s": "Fast Track é, "}
+{"op": "title", "s": "Fast Track é, "}
+{"op": "islower", "s": "Fast Track é, "}
+{"op": "lower", "s": "Fast Track é, "}
+{"op": "upper", "s": "Fast Track é, "}
+{"op": "normalize_title", "s": "tender offer for all 424B5. CEO: beats multi-billion order. <b>. Nasdaq "}
+{"op": "title", "s": "tender offer for all 424B5. CEO: beats multi-billion order. <b>. Nasdaq "}
+{"op": "islower", "s": "tender offer for all 424B5. CEO: beats multi-billion order. <b>. Nasdaq "}
+{"op": "lower", "s": "tender offer for all 424B5. CEO: beats multi-billion order. <b>. Nasdaq "}
+{"op": "upper", "s": "tender offer for all 424B5. CEO: beats multi-billion order. <b>. Nasdaq "}
+{"op": "normalize_title", "s": "record soars guidance, Nasdaq_multi-billion order reverse split: 45%_(NASDAQ: XRX)approves: CEO, "}
+{"op": "title", "s": "record soars guidance, Nasdaq_multi-billion order reverse split: 45%_(NASDAQ: XRX)approves: CEO, "}
+{"op": "islower", "s": "record soars guidance, Nasdaq_multi-billion order reverse split: 45%_(NASDAQ: XRX)approves: CEO, "}
+{"op": "lower", "s": "record soars guidance, Nasdaq_multi-billion order reverse split: 45%_(NASDAQ: XRX)approves: CEO, "}
+{"op": "upper", "s": "record soars guidance, Nasdaq_multi-billion order reverse split: 45%_(NASDAQ: XRX)approves: CEO, "}
+{"op": "normalize_title", "s": "  per share in cash, record "}
+{"op": "title", "s": "  per share in cash, record "}
+{"op": "islower", "s": "  per share in cash, record "}
+{"op": "lower", "s": "  per share in cash, record "}
+{"op": "upper", "s": "  per share in cash, record "}
+{"op": "normalize_title", "s": "ſ contract with the U.S. Army, raises buyout offering: "}
+{"op": "title", "s": "ſ contract with the U.S. Army, raises buyout offering: "}
+{"op": "islower", "s": "ſ contract with the U.S. Army, raises buyout offering: "}
+{"op": "lower", "s": "ſ contract with the U.S. Army, raises buyout offering: "}
+{"op": "upper", "s": "ſ contract with the U.S. Army, raises buyout offering: "}
+{"op": "normalize_title", "s": "IND, K &#8217; upgrade short squeeze IND CEO weak. FDA clears 424B5 "}
+{"op": "title", "s": "IND, K &#8217; upgrade short squeeze IND CEO weak. FDA clears 424B5 "}
+{"op": "islower", "s": "IND, K &#8217; upgrade short squeeze IND CEO weak. FDA clears 424B5 "}
+{"op": "lower", "s": "IND, K &#8217; upgrade short squeeze IND CEO weak. FDA clears 424B5 "}
+{"op": "upper", "s": "IND, K &#8217; upgrade short squeeze IND CEO weak. FDA clears 424B5 "}
+{"op": "normalize_title", "s": "deficiency: "}
+{"op": "title", "s": "deficiency: "}
+{"op": "islower", "s": "deficiency: "}
+{"op": "lower", "s": "deficiency: "}
+{"op": "upper", "s": "deficiency: "}
+{"op": "normalize_title", "s": "halt_Fast Track. jumps, "}
+{"op": "title", "s": "halt_Fast Track. jumps, "}
+{"op": "islower", "s": "halt_Fast Track. jumps, "}
+{"op": "lower", "s": "halt_Fast Track. jumps, "}
+{"op": "upper", "s": "halt_Fast Track. jumps, "}
+{"op": "normalize_title", "s": "NYSE: ABC_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "}
+{"op": "title", "s": "NYSE: ABC_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "}
+{"op": "islower", "s": "NYSE: ABC_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "}
+{"op": "lower", "s": "NYSE: ABC_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "}
+{"op": "upper", "s": "NYSE: ABC_lossdown 35%: weak_raises_soars: soars_45% beats. buyout. shares. record "}
+{"op": "normalize_title", "s": "short squeeze Q3: short squeeze. 45%_weak Σ, CEO. IND. ſ. "}
+{"op": "title", "s": "short squeeze Q3: short squeeze. 45%_weak Σ, CEO. IND. ſ. "}
+{"op": "islower", "s": "short squeeze Q3: short squeeze. 45%_weak Σ, CEO. IND. ſ. "}
+{"op": "lower", "s": "short squeeze Q3: short squeeze. 45%_weak Σ, CEO. IND. ſ. "}
+{"op": "upper", "s": "short squeeze Q3: short squeeze. 45%_weak Σ, CEO. IND. ſ. "}
+{"op": "normalize_title", "s": "short squeeze_CEO phase 3. "}
+{"op": "title", "s": "short squeeze_CEO phase 3. "}
+{"op": "islower", "s": "short squeeze_CEO phase 3. "}
+{"op": "lower", "s": "short squeeze_CEO phase 3. "}
+{"op": "upper", "s": "short squeeze_CEO phase 3. "}
+{"op": "normalize_title", "s": "Reuters.  (NASDAQ: XRX)_tender offer for all, CRL: "}
+{"op": "title", "s": "Reuters.  (NASDAQ: XRX)_tender offer for all, CRL: "}
+{"op": "islower", "s": "Reuters.  (NASDAQ: XRX)_tender offer for all, CRL: "}
+{"op": "lower", "s": "Reuters.  (NASDAQ: XRX)_tender offer for all, CRL: "}
+{"op": "upper", "s": "Reuters.  (NASDAQ: XRX)_tender offer for all, CRL: "}
+{"op": "normalize_title", "s": "shares "}
+{"op": "title", "s": "shares "}
+{"op": "islower", "s": "shares "}
+{"op": "lower", "s": "shares "}
+{"op": "upper", "s": "shares "}
+{"op": "normalize_title", "s": "upgrade CEO, contract with the U.S. Army: deficiency. reverse split, 45%: é: "}
+{"op": "title", "s": "upgrade CEO, contract with the U.S. Army: deficiency. reverse split, 45%: é: "}
+{"op": "islower", "s": "upgrade CEO, contract with the U.S. Army: deficiency. reverse split, 45%: é: "}
+{"op": "lower", "s": "upgrade CEO, contract with the U.S. Army: deficiency. reverse split, 45%: é: "}
+{"op": "upper", "s": "upgrade CEO, contract with the U.S. Army: deficiency. reverse split, 45%: é: "}
+{"op": "normalize_title", "s": "topline, </b>, Fast Track_45% \n. Fast Track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "}
+{"op": "title", "s": "topline, </b>, Fast Track_45% \n. Fast Track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "}
+{"op": "islower", "s": "topline, </b>, Fast Track_45% \n. Fast Track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "}
+{"op": "lower", "s": "topline, </b>, Fast Track_45% \n. Fast Track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "}
+{"op": "upper", "s": "topline, </b>, Fast Track_45% \n. Fast Track: lawsuit: lawsuit_&#8217;, beats. &nbsp; "}
+{"op": "normalize_title", "s": "go private: ſmulti-billion order_ : &nbsp; contract with the U.S. Army. beats approves_approval: FDA. FDA: "}
+{"op": "title", "s": "go private: ſmulti-billion order_ : &nbsp; contract with the U.S. Army. beats approves_approval: FDA. FDA: "}
+{"op": "islower", "s": "go private: ſmulti-billion order_ : &nbsp; contract with the U.S. Army. beats approves_approval: FDA. FDA: "}
+{"op": "lower", "s": "go private: ſmulti-billion order_ : &nbsp; contract with the U.S. Army. beats approves_approval: FDA. FDA: "}
+{"op": "upper", "s": "go private: ſmulti-billion order_ : &nbsp; contract with the U.S. Army. beats approves_approval: FDA. FDA: "}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM", "XRX"], "time": "2026-10-30T12:59:00Z", "title": "Boom Holdings soars", "summary": "more", "url": "https://u", "publisher": "Reuters", "publishers": ["Reuters"], "api": "alpaca", "apis": ["alpaca"], "kind": "press_release", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM", "XRX"], "time": "2026-10-30T12:59:00Z", "title": "Boom Holdings soars", "summary": "more", "url": "https://u", "publisher": "Reuters", "publishers": ["Reuters"], "api": "alpaca", "apis": ["alpaca"], "kind": "press_release", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T14:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "", "publishers": [], "api": "sec", "apis": ["sec"], "kind": "filing", "tags": ["13D"], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T14:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "", "publishers": [], "api": "sec", "apis": ["sec"], "kind": "filing", "tags": ["13D"], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "x"}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "x"}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": null, "url": "", "publisher": "Benzinga", "publishers": null, "api": "finviz", "apis": ["finviz"], "kind": "news", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM", "XRX"], "time": "2026-10-30T12:59:00Z", "title": "Boom Holdings soars", "summary": "more", "url": "https://u", "publisher": "Reuters", "publishers": ["Reuters"], "api": "alpaca", "apis": ["alpaca"], "kind": "press_release", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "merge", "old": {"id": "69730a0c191a0093", "symbols": ["BOOM"], "time": "2026-10-30T13:00:00Z", "title": "Boom Holdings soars", "summary": "", "url": "", "publisher": "Benzinga", "publishers": ["Benzinga"], "api": "finviz", "apis": ["finviz"], "kind": "weird", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}, "new": {"id": "69730a0c191a0093", "symbols": ["BOOM", "XRX"], "time": "2026-10-30T12:59:00Z", "title": "Boom Holdings soars", "summary": "more", "url": "https://u", "publisher": "Reuters", "publishers": ["Reuters"], "api": "alpaca", "apis": ["alpaca"], "kind": "other", "tags": [], "fetched": "2026-10-30T20:00:00Z", "rating": "up_lot", "rating_rule": "surge", "rating_conf": 0.5}}
+{"op": "rate", "item": {"title": "Rosen Law Firm reminds investors who lost money", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "Rosen Law Firm reminds investors who lost money", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "Rosen Law Firm reminds investors who lost money", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "SEC charges CEO with fraud", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "SEC charges CEO with fraud", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "SEC charges CEO with fraud", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "files for bankruptcy", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "files for bankruptcy", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "files for bankruptcy", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA rejects drug", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA rejects drug", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA rejects drug", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "auditor resigns", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "auditor resigns", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "auditor resigns", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "delays annual report", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "delays annual report", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "delays annual report", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "increase authorized shares", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "increase authorized shares", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "increase authorized shares", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "at-the-market offering", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "at-the-market offering", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "at-the-market offering", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "approves 1-for-10 reverse split", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "approves 1-for-10 reverse split", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "approves 1-for-10 reverse split", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "agrees to be acquired for $5 per share in cash", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "agrees to be acquired for $5 per share in cash", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "agrees to be acquired for $5 per share in cash", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "complete response letter", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "complete response letter", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "complete response letter", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "IND clearance", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "IND clearance", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "IND clearance", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approves Zeta drug", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approves Zeta drug", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approves Zeta drug", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "submits NDA to the FDA", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "submits NDA to the FDA", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "submits NDA to the FDA", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approval for Zeta", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approval for Zeta", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "FDA approval for Zeta", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze sends shares up", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze sends shares up", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze sends shares up", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze candidates list", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze candidates list", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "short squeeze candidates list", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "prices $20 million public offering", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "prices $20 million public offering", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "prices $20 million public offering", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "cuts full-year guidance", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "cuts full-year guidance", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "cuts full-year guidance", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "fails to meet primary endpoint", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "fails to meet primary endpoint", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "fails to meet primary endpoint", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "regains compliance", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "regains compliance", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "regains compliance", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "receives Nasdaq deficiency notice", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "receives Nasdaq deficiency notice", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "receives Nasdaq deficiency notice", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "shares plunge", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "shares plunge", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "shares plunge", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock sank 45%", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock sank 45%", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock sank 45%", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats estimates and raises guidance", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats estimates and raises guidance", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats estimates and raises guidance", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "positive topline phase 3 data", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "positive topline phase 3 data", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "positive topline phase 3 data", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "upgraded to buy", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "upgraded to buy", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "upgraded to buy", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "wins $2 billion contract", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "wins $2 billion contract", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "wins $2 billion contract", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "partnership with Nvidia", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "partnership with Nvidia", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "partnership with Nvidia", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock soars", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock soars", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "stock soars", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "jumps 50%", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "jumps 50%", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "jumps 50%", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "added to the S&P 500", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "added to the S&P 500", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "added to the S&P 500", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "downgrade", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "downgrade", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "downgrade", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "misses estimates", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "misses estimates", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "misses estimates", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "lawsuit filed", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "lawsuit filed", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "lawsuit filed", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "CEO resigns", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "CEO resigns", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "CEO resigns", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats consensus", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats consensus", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "beats consensus", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "raises price target", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "raises price target", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "raises price target", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "announces buyback", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "announces buyback", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "announces buyback", "summary": "loss", "kind": "news"}}
+{"op": "rate", "item": {"title": "new contract", "summary": "", "kind": "news"}}
+{"op": "rate", "item": {"title": "new contract", "summary": "a summary that says beats estimates", "kind": "news"}}
+{"op": "rate", "item": {"title": "new contract", "summary": "loss", "kind": "news"}}
+{"op": "subjects", "item": {"title": "Zdit stock plunges as a search giant cuts its traffic", "symbols": ["GOOG", "ZDIT"], "apis": ["google"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Alphabet beats estimates", "symbols": ["GOOG"], "apis": ["nasdaq"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "AST SpaceMobile launches", "symbols": ["AST"], "apis": ["yahoo"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Citi (C) shares rise", "symbols": ["C"], "apis": ["yahoo"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "C stock and more", "symbols": ["C"], "apis": ["yahoo"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Xandar Imaging news", "symbols": ["XRX"], "apis": ["yahoo"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Anything", "symbols": ["A", "B"], "apis": ["finviz"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Anything", "symbols": ["A", "B", "C"], "apis": ["finviz"], "kind": "news"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "Filing", "symbols": ["A", "B", "C"], "apis": ["sec"], "kind": "filing"}, "data": "@T4subj@"}
+{"op": "subjects", "item": {"title": "XRX: results (XRX)", "symbols": ["XRX", "GOOG"], "apis": ["wires"], "kind": "press_release"}, "data": "@T4subj@"}
+{"op": "unescape", "s": "Acme &amp; Co"}
+{"op": "clean_text", "s": "Acme &amp; Co", "limit": 0}
+{"op": "clean_text", "s": "Acme &amp; Co", "limit": 5}
+{"op": "clean_text", "s": "Acme &amp; Co", "limit": 60}
+{"op": "clean_text", "s": "Acme &amp; Co", "limit": 400}
+{"op": "clean_text", "s": "Acme &amp; Co", "limit": 600}
+{"op": "tag", "s": "Acme &amp; Co"}
+{"op": "strip", "s": "Acme &amp; Co"}
+{"op": "unescape", "s": "&ampx"}
+{"op": "clean_text", "s": "&ampx", "limit": 0}
+{"op": "clean_text", "s": "&ampx", "limit": 5}
+{"op": "clean_text", "s": "&ampx", "limit": 60}
+{"op": "clean_text", "s": "&ampx", "limit": 400}
+{"op": "clean_text", "s": "&ampx", "limit": 600}
+{"op": "tag", "s": "&ampx"}
+{"op": "strip", "s": "&ampx"}
+{"op": "unescape", "s": "&amp"}
+{"op": "clean_text", "s": "&amp", "limit": 0}
+{"op": "clean_text", "s": "&amp", "limit": 5}
+{"op": "clean_text", "s": "&amp", "limit": 60}
+{"op": "clean_text", "s": "&amp", "limit": 400}
+{"op": "clean_text", "s": "&amp", "limit": 600}
+{"op": "tag", "s": "&amp"}
+{"op": "strip", "s": "&amp"}
+{"op": "unescape", "s": "&AMP;"}
+{"op": "clean_text", "s": "&AMP;", "limit": 0}
+{"op": "clean_text", "s": "&AMP;", "limit": 5}
+{"op": "clean_text", "s": "&AMP;", "limit": 60}
+{"op": "clean_text", "s": "&AMP;", "limit": 400}
+{"op": "clean_text", "s": "&AMP;", "limit": 600}
+{"op": "tag", "s": "&AMP;"}
+{"op": "strip", "s": "&AMP;"}
+{"op": "unescape", "s": "&notit; &notin; &not"}
+{"op": "clean_text", "s": "&notit; &notin; &not", "limit": 0}
+{"op": "clean_text", "s": "&notit; &notin; &not", "limit": 5}
+{"op": "clean_text", "s": "&notit; &notin; &not", "limit": 60}
+{"op": "clean_text", "s": "&notit; &notin; &not", "limit": 400}
+{"op": "clean_text", "s": "&notit; &notin; &not", "limit": 600}
+{"op": "tag", "s": "&notit; &notin; &not"}
+{"op": "strip", "s": "&notit; &notin; &not"}
+{"op": "unescape", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;"}
+{"op": "clean_text", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;", "limit": 0}
+{"op": "clean_text", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;", "limit": 5}
+{"op": "clean_text", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;", "limit": 60}
+{"op": "clean_text", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;", "limit": 400}
+{"op": "clean_text", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;", "limit": 600}
+{"op": "tag", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;"}
+{"op": "strip", "s": "&#x80;&#128;&#150;&#0;&#13;&#xD800;&#1114112;"}
+{"op": "unescape", "s": "&#99999999999999999999;"}
+{"op": "clean_text", "s": "&#99999999999999999999;", "limit": 0}
+{"op": "clean_text", "s": "&#99999999999999999999;", "limit": 5}
+{"op": "clean_text", "s": "&#99999999999999999999;", "limit": 60}
+{"op": "clean_text", "s": "&#99999999999999999999;", "limit": 400}
+{"op": "clean_text", "s": "&#99999999999999999999;", "limit": 600}
+{"op": "tag", "s": "&#99999999999999999999;"}
+{"op": "strip", "s": "&#99999999999999999999;"}
+{"op": "unescape", "s": "&#x;&#;&#xZ"}
+{"op": "clean_text", "s": "&#x;&#;&#xZ", "limit": 0}
+{"op": "clean_text", "s": "&#x;&#;&#xZ", "limit": 5}
+{"op": "clean_text", "s": "&#x;&#;&#xZ", "limit": 60}
+{"op": "clean_text", "s": "&#x;&#;&#xZ", "limit": 400}
+{"op": "clean_text", "s": "&#x;&#;&#xZ", "limit": 600}
+{"op": "tag", "s": "&#x;&#;&#xZ"}
+{"op": "strip", "s": "&#x;&#;&#xZ"}
+{"op": "unescape", "s": "&#65&#x42z"}
+{"op": "clean_text", "s": "&#65&#x42z", "limit": 0}
+{"op": "clean_text", "s": "&#65&#x42z", "limit": 5}
+{"op": "clean_text", "s": "&#65&#x42z", "limit": 60}
+{"op": "clean_text", "s": "&#65&#x42z", "limit": 400}
+{"op": "clean_text", "s": "&#65&#x42z", "limit": 600}
+{"op": "tag", "s": "&#65&#x42z"}
+{"op": "strip", "s": "&#65&#x42z"}
+{"op": "unescape", "s": "&;&&&;"}
+{"op": "clean_text", "s": "&;&&&;", "limit": 0}
+{"op": "clean_text", "s": "&;&&&;", "limit": 5}
+{"op": "clean_text", "s": "&;&&&;", "limit": 60}
+{"op": "clean_text", "s": "&;&&&;", "limit": 400}
+{"op": "clean_text", "s": "&;&&&;", "limit": 600}
+{"op": "tag", "s": "&;&&&;"}
+{"op": "strip", "s": "&;&&&;"}
+{"op": "unescape", "s": "a &unknownentityname; b"}
+{"op": "clean_text", "s": "a &unknownentityname; b", "limit": 0}
+{"op": "clean_text", "s": "a &unknownentityname; b", "limit": 5}
+{"op": "clean_text", "s": "a &unknownentityname; b", "limit": 60}
+{"op": "clean_text", "s": "a &unknownentityname; b", "limit": 400}
+{"op": "clean_text", "s": "a &unknownentityname; b", "limit": 600}
+{"op": "tag", "s": "a &unknownentityname; b"}
+{"op": "strip", "s": "a &unknownentityname; b"}
+{"op": "unescape", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"}
+{"op": "clean_text", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;", "limit": 0}
+{"op": "clean_text", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;", "limit": 5}
+{"op": "clean_text", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;", "limit": 60}
+{"op": "clean_text", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;", "limit": 400}
+{"op": "clean_text", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;", "limit": 600}
+{"op": "tag", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"}
+{"op": "strip", "s": "&aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa;"}
+{"op": "unescape", "s": "&nbsp;&nbsp x"}
+{"op": "clean_text", "s": "&nbsp;&nbsp x", "limit": 0}
+{"op": "clean_text", "s": "&nbsp;&nbsp x", "limit": 5}
+{"op": "clean_text", "s": "&nbsp;&nbsp x", "limit": 60}
+{"op": "clean_text", "s": "&nbsp;&nbsp x", "limit": 400}
+{"op": "clean_text", "s": "&nbsp;&nbsp x", "limit": 600}
+{"op": "tag", "s": "&nbsp;&nbsp x"}
+{"op": "strip", "s": "&nbsp;&nbsp x"}
+{"op": "unescape", "s": "&lt;b&gt;bold&lt;/b&gt;"}
+{"op": "clean_text", "s": "&lt;b&gt;bold&lt;/b&gt;", "limit": 0}
+{"op": "clean_text", "s": "&lt;b&gt;bold&lt;/b&gt;", "limit": 5}
+{"op": "clean_text", "s": "&lt;b&gt;bold&lt;/b&gt;", "limit": 60}
+{"op": "clean_text", "s": "&lt;b&gt;bold&lt;/b&gt;", "limit": 400}
+{"op": "clean_text", "s": "&lt;b&gt;bold&lt;/b&gt;", "limit": 600}
+{"op": "tag", "s": "&lt;b&gt;bold&lt;/b&gt;"}
+{"op": "strip", "s": "&lt;b&gt;bold&lt;/b&gt;"}
+{"op": "unescape", "s": "Café “quoted” — dash"}
+{"op": "clean_text", "s": "Café “quoted” — dash", "limit": 0}
+{"op": "clean_text", "s": "Café “quoted” — dash", "limit": 5}
+{"op": "clean_text", "s": "Café “quoted” — dash", "limit": 60}
+{"op": "clean_text", "s": "Café “quoted” — dash", "limit": 400}
+{"op": "clean_text", "s": "Café “quoted” — dash", "limit": 600}
+{"op": "tag", "s": "Café “quoted” — dash"}
+{"op": "strip", "s": "Café “quoted” — dash"}
+{"op": "unescape", "s": "İstanbul Biotech K"}
+{"op": "clean_text", "s": "İstanbul Biotech K", "limit": 0}
+{"op": "clean_text", "s": "İstanbul Biotech K", "limit": 5}
+{"op": "clean_text", "s": "İstanbul Biotech K", "limit": 60}
+{"op": "clean_text", "s": "İstanbul Biotech K", "limit": 400}
+{"op": "clean_text", "s": "İstanbul Biotech K", "limit": 600}
+{"op": "tag", "s": "İstanbul Biotech K"}
+{"op": "strip", "s": "İstanbul Biotech K"}
+{"op": "unescape", "s": "Emoji 🚀 rockets"}
+{"op": "clean_text", "s": "Emoji 🚀 rockets", "limit": 0}
+{"op": "clean_text", "s": "Emoji 🚀 rockets", "limit": 5}
+{"op": "clean_text", "s": "Emoji 🚀 rockets", "limit": 60}
+{"op": "clean_text", "s": "Emoji 🚀 rockets", "limit": 400}
+{"op": "clean_text", "s": "Emoji 🚀 rockets", "limit": 600}
+{"op": "tag", "s": "Emoji 🚀 rockets"}
+{"op": "strip", "s": "Emoji 🚀 rockets"}
+{"op": "unescape", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end"}
+{"op": "clean_text", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end", "limit": 0}
+{"op": "clean_text", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end", "limit": 5}
+{"op": "clean_text", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end", "limit": 60}
+{"op": "clean_text", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end", "limit": 400}
+{"op": "clean_text", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end", "limit": 600}
+{"op": "tag", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end"}
+{"op": "strip", "s": "tabs\tand\nnew\r\nlines\u000b\f\u001c\u001f  end"}
+{"op": "unescape", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c"}
+{"op": "clean_text", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c", "limit": 0}
+{"op": "clean_text", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c", "limit": 5}
+{"op": "clean_text", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c", "limit": 60}
+{"op": "clean_text", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c", "limit": 400}
+{"op": "clean_text", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c", "limit": 600}
+{"op": "tag", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c"}
+{"op": "strip", "s": "<p>Para <a href=\"x\">link</a></p> <<double>> <> a < b > c"}
+{"op": "unescape", "s": "<unclosed tag text"}
+{"op": "clean_text", "s": "<unclosed tag text", "limit": 0}
+{"op": "clean_text", "s": "<unclosed tag text", "limit": 5}
+{"op": "clean_text", "s": "<unclosed tag text", "limit": 60}
+{"op": "clean_text", "s": "<unclosed tag text", "limit": 400}
+{"op": "clean_text", "s": "<unclosed tag text", "limit": 600}
+{"op": "tag", "s": "<unclosed tag text"}
+{"op": "strip", "s": "<unclosed tag text"}
+{"op": "unescape", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"op": "clean_text", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "limit": 0}
+{"op": "clean_text", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "limit": 5}
+{"op": "clean_text", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "limit": 60}
+{"op": "clean_text", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "limit": 400}
+{"op": "clean_text", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "limit": 600}
+{"op": "tag", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"op": "strip", "s": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"op": "unescape", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"op": "clean_text", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "limit": 0}
+{"op": "clean_text", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "limit": 5}
+{"op": "clean_text", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "limit": 60}
+{"op": "clean_text", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "limit": 400}
+{"op": "clean_text", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé", "limit": 600}
+{"op": "tag", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"op": "strip", "s": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"}
+{"op": "unescape", "s": " lead and trail           "}
+{"op": "clean_text", "s": " lead and trail           ", "limit": 0}
+{"op": "clean_text", "s": " lead and trail           ", "limit": 5}
+{"op": "clean_text", "s": " lead and trail           ", "limit": 60}
+{"op": "clean_text", "s": " lead and trail           ", "limit": 400}
+{"op": "clean_text", "s": " lead and trail           ", "limit": 600}
+{"op": "tag", "s": " lead and trail           "}
+{"op": "strip", "s": " lead and trail           "}
+{"op": "unescape", "s": "Q3 results: EPS $1.20 beats; revenue up 12%"}
+{"op": "clean_text", "s": "Q3 results: EPS $1.20 beats; revenue up 12%", "limit": 0}
+{"op": "clean_text", "s": "Q3 results: EPS $1.20 beats; revenue up 12%", "limit": 5}
+{"op": "clean_text", "s": "Q3 results: EPS $1.20 beats; revenue up 12%", "limit": 60}
+{"op": "clean_text", "s": "Q3 results: EPS $1.20 beats; revenue up 12%", "limit": 400}
+{"op": "clean_text", "s": "Q3 results: EPS $1.20 beats; revenue up 12%", "limit": 600}
+{"op": "tag", "s": "Q3 results: EPS $1.20 beats; revenue up 12%"}
+{"op": "strip", "s": "Q3 results: EPS $1.20 beats; revenue up 12%"}
+{"op": "unescape", "s": "  "}
+{"op": "tag", "s": "  "}
+{"op": "strip", "s": "  "}
+{"op": "unescape", "s": ""}
+{"op": "tag", "s": ""}
+{"op": "strip", "s": ""}
+{"op": "unescape", "s": "ßŉǰ ẞ title"}
+{"op": "tag", "s": "ßŉǰ ẞ title"}
+{"op": "strip", "s": "ßŉǰ ẞ title"}
+{"op": "unescape", "s": "O'Reilly's 3rd-quarter vs. o'neil"}
+{"op": "tag", "s": "O'Reilly's 3rd-quarter vs. o'neil"}
+{"op": "strip", "s": "O'Reilly's 3rd-quarter vs. o'neil"}
+{"op": "unescape", "s": "hello WORLD Hello-World x1b2"}
+{"op": "tag", "s": "hello WORLD Hello-World x1b2"}
+{"op": "strip", "s": "hello WORLD Hello-World x1b2"}
+{"op": "unescape", "s": "ǅungla ǈ ǋ"}
+{"op": "tag", "s": "ǅungla ǈ ǋ"}
+{"op": "strip", "s": "ǅungla ǈ ǋ"}
+{"op": "unescape", "s": "ΣΑΣ σ"}
+{"op": "tag", "s": "ΣΑΣ σ"}
+{"op": "strip", "s": "ΣΑΣ σ"}
+{"op": "unescape", "s": "ＡＢＣ fullwidth"}
+{"op": "tag", "s": "ＡＢＣ fullwidth"}
+{"op": "strip", "s": "ＡＢＣ fullwidth"}
+{"op": "unescape", "s": "DŽ dž ﬃ ﬁ"}
+{"op": "tag", "s": "DŽ dž ﬃ ﬁ"}
+{"op": "strip", "s": "DŽ dž ﬃ ﬁ"}
+{"op": "item_id", "title": "Acme beats - Reuters", "ts": 1793390400.0}
+{"op": "item_id", "title": "Acme - beats - Yahoo Finance", "ts": 1793390400.0}
+{"op": "item_id", "title": "A - B", "ts": 1793390400.0}
+{"op": "item_id", "title": "x - yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy", "ts": 1793390400.0}
+{"op": "item_id", "title": "Headline - Pub\n", "ts": 1793390400.0}
+{"op": "item_id", "title": "Headline -  Publisher Name Here", "ts": 1793390400.0}
+{"op": "clean_symbols", "symbols": ["xrx", " brk/b ", "BRK.B", "^GSPC", "TOOLONGSYMBOL1", "1ABC", "A", "ab-c", "x.y.z", "", null, "é", "ß", "xrx"]}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05:00 -0400", "eastern": true}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05:00 -0400", "eastern": false}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05:00 GMT", "eastern": true}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05:00 GMT", "eastern": false}
+{"op": "parse_time", "when": "30 Oct 2026 16:05:00 +0000", "eastern": true}
+{"op": "parse_time", "when": "30 Oct 2026 16:05:00 +0000", "eastern": false}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05 EST", "eastern": true}
+{"op": "parse_time", "when": "Fri, 30 Oct 2026 16:05 EST", "eastern": false}
+{"op": "parse_time", "when": "Fri, 30 Oct 26 16:05:00 PDT", "eastern": true}
+{"op": "parse_time", "when": "Fri, 30 Oct 26 16:05:00 PDT", "eastern": false}
+{"op": "parse_time", "when": "30-Oct-2026 16:05:00 -0000", "eastern": true}
+{"op": "parse_time", "when": "30-Oct-2026 16:05:00 -0000", "eastern": false}
+{"op": "parse_time", "when": "Oct 30 2026 16:05:00", "eastern": true}
+{"op": "parse_time", "when": "Oct 30 2026 16:05:00", "eastern": false}
+{"op": "parse_time", "when": "Fri,30 Oct 2026 16:05:00 +0530", "eastern": true}
+{"op": "parse_time", "when": "Fri,30 Oct 2026 16:05:00 +0530", "eastern": false}
+{"op": "parse_time", "when": "Friday, 30 October 2026 4.05.07 +0100", "eastern": true}
+{"op": "parse_time", "when": "Friday, 30 October 2026 4.05.07 +0100", "eastern": false}
+{"op": "parse_time", "when": "Sun, 01 Nov 2026 01:30:00", "eastern": true}
+{"op": "parse_time", "when": "Sun, 01 Nov 2026 01:30:00", "eastern": false}
+{"op": "parse_time", "when": "Sun, 08 Mar 2026 02:30:00", "eastern": true}
+{"op": "parse_time", "when": "Sun, 08 Mar 2026 02:30:00", "eastern": false}
+{"op": "parse_time", "when": "Sun, 01 Nov 2026 01:59:59 EDT", "eastern": true}
+{"op": "parse_time", "when": "Sun, 01 Nov 2026 01:59:59 EDT", "eastern": false}
+{"op": "parse_time", "when": "30 Oct 2026 25:00:00", "eastern": true}
+{"op": "parse_time", "when": "30 Oct 2026 25:00:00", "eastern": false}
+{"op": "parse_time", "when": "31 Feb 2026 10:00:00", "eastern": true}
+{"op": "parse_time", "when": "31 Feb 2026 10:00:00", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02Z", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02Z", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.123456Z", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.123456Z", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.1234567+00:00", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.1234567+00:00", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30 13:31:02", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30 13:31:02", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T1331", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T1331", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30 09:31:00.500", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30 09:31:00.500", "eastern": false}
+{"op": "parse_time", "when": "2026-11-01 01:30:00", "eastern": true}
+{"op": "parse_time", "when": "2026-11-01 01:30:00", "eastern": false}
+{"op": "parse_time", "when": "2026-03-08 02:30:00", "eastern": true}
+{"op": "parse_time", "when": "2026-03-08 02:30:00", "eastern": false}
+{"op": "parse_time", "when": "2026-03-08 03:30:00", "eastern": true}
+{"op": "parse_time", "when": "2026-03-08 03:30:00", "eastern": false}
+{"op": "parse_time", "when": "2026-11-01T01:30:00-05:00", "eastern": true}
+{"op": "parse_time", "when": "2026-11-01T01:30:00-05:00", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02 +02:00", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02 +02:00", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02+05", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02+05", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T24:00:00", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T24:00:00", "eastern": false}
+{"op": "parse_time", "when": "2026-02-30", "eastern": true}
+{"op": "parse_time", "when": "2026-02-30", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30T13:31:02.", "eastern": false}
+{"op": "parse_time", "when": "2026-10-30x13:31", "eastern": true}
+{"op": "parse_time", "when": "2026-10-30x13:31", "eastern": false}
+{"op": "parse_time", "when": "10/30/2026 09:31:00", "eastern": true}
+{"op": "parse_time", "when": "10/30/2026 09:31:00", "eastern": false}
+{"op": "parse_time", "when": "1/5/2026 9:05:07", "eastern": true}
+{"op": "parse_time", "when": "1/5/2026 9:05:07", "eastern": false}
+{"op": "parse_time", "when": "10/30/2026", "eastern": true}
+{"op": "parse_time", "when": "10/30/2026", "eastern": false}
+{"op": "parse_time", "when": "10/30/2026  09:31:00", "eastern": true}
+{"op": "parse_time", "when": "10/30/2026  09:31:00", "eastern": false}
+{"op": "parse_time", "when": "13/30/2026", "eastern": true}
+{"op": "parse_time", "when": "13/30/2026", "eastern": false}
+{"op": "parse_time", "when": "Oct 30, 2026", "eastern": true}
+{"op": "parse_time", "when": "Oct 30, 2026", "eastern": false}
+{"op": "parse_time", "when": "oct 30, 2026", "eastern": true}
+{"op": "parse_time", "when": "oct 30, 2026", "eastern": false}
+{"op": "parse_time", "when": "October 30, 2026", "eastern": true}
+{"op": "parse_time", "when": "October 30, 2026", "eastern": false}
+{"op": "parse_time", "when": "Sept 30, 2026", "eastern": true}
+{"op": "parse_time", "when": "Sept 30, 2026", "eastern": false}
+{"op": "parse_time", "when": "May  5,  2026", "eastern": true}
+{"op": "parse_time", "when": "May  5,  2026", "eastern": false}
+{"op": "parse_time", "when": "30 October 2026 10:00", "eastern": true}
+{"op": "parse_time", "when": "30 October 2026 10:00", "eastern": false}
+{"op": "parse_time", "when": "garbage", "eastern": true}
+{"op": "parse_time", "when": "garbage", "eastern": false}
+{"op": "parse_time", "when": "20261030T133102", "eastern": true}
+{"op": "parse_time", "when": "20261030T133102", "eastern": false}
+{"op": "parse_time", "when": " 2026-10-30T13:31:02Z ", "eastern": true}
+{"op": "parse_time", "when": " 2026-10-30T13:31:02Z ", "eastern": false}
+{"op": "parse_time", "when": "Mon, 2 Nov 2026 08:00:00 +9999", "eastern": true}
+{"op": "parse_time", "when": "Mon, 2 Nov 2026 08:00:00 +9999", "eastern": false}
+{"op": "parse_time", "when": "Mon, 2 Nov 2026 08:00:00 +23:00", "eastern": true}
+{"op": "parse_time", "when": "Mon, 2 Nov 2026 08:00:00 +23:00", "eastern": false}
+{"op": "parse_time", "when": 1793367060, "eastern": true}
+{"op": "parse_time", "when": 1793367060, "eastern": false}
+{"op": "parse_time", "when": 1793367060123, "eastern": true}
+{"op": "parse_time", "when": 1793367060123, "eastern": false}
+{"op": "parse_time", "when": 1793367060.5, "eastern": true}
+{"op": "parse_time", "when": 1793367060.5, "eastern": false}
+{"op": "parse_time", "when": 1793367060.9999995, "eastern": true}
+{"op": "parse_time", "when": 1793367060.9999995, "eastern": false}
+{"op": "parse_time", "when": 0, "eastern": true}
+{"op": "parse_time", "when": 0, "eastern": false}
+{"op": "parse_time", "when": 100000000000.0, "eastern": true}
+{"op": "parse_time", "when": 100000000000.0, "eastern": false}
+{"op": "parse_time", "when": 100000000001, "eastern": true}
+{"op": "parse_time", "when": 100000000001, "eastern": false}
+{"op": "parse_time", "when": null, "eastern": true}
+{"op": "parse_time", "when": null, "eastern": false}
+{"op": "parse_time", "when": "", "eastern": true}
+{"op": "parse_time", "when": "", "eastern": false}
+{"op": "et_day", "ts": 1793390400.0}
+{"op": "et_day", "ts": 1772953200}
+{"op": "et_day", "ts": 1772956800}
+{"op": "et_day", "ts": 1793516400}
+{"op": "et_day", "ts": 1793512800}
+{"op": "et_day", "ts": 1793520000}
+{"op": "et_day", "ts": 0}
+{"op": "et_day", "ts": 1.5}

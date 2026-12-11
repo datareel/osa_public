@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--latest",
+  "--table=technical",
+  "--data_dir=in/latest",
+  "--columns=rsi"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, RSI = 22.22\nSNDL, RSI = 34.80\n",
+ "stderr": "Opening file in/latest/finvizfinance_technical_stock_table_2026-11-01.csv\nINFO - Reading CSV file in/latest/finvizfinance_technical_stock_table_2026-11-01.csv\nINFO - in/latest/finvizfinance_technical_stock_table_2026-11-01.csv: technical table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

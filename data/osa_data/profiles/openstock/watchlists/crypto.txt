@@ -1,0 +1,12 @@
+# NAME:Crypto Mining Stocks
+# PROC:YES
+ABTC
+BTBT
+BTCT
+COIN
+CRCL
+HUT
+KEEL
+MARA
+RIOT
+WULF

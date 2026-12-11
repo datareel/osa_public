@@ -1,0 +1,36 @@
+{
+ "root": "@ROOT@",
+ "now": "2026-10-30T10:02:00",
+ "manifest": {
+  "agent": {
+   "enabled": true,
+   "backend": "claude_code",
+   "model": ""
+  }
+ },
+ "limits": {
+  "entries": {
+   "pre": 10,
+   "regular": 20,
+   "post": 5
+  },
+  "tickers": [
+   "AAA",
+   "BBB",
+   "CCC",
+   "DDD",
+   "FFF"
+  ]
+ },
+ "phase": "regular",
+ "human": {
+  "pause_entries": [],
+  "pause_reason": "",
+  "tickers": {}
+ },
+ "settings": {
+  "goal_trades_pre": 10,
+  "goal_trades_regular": 20,
+  "goal_trades_post": 5
+ }
+}

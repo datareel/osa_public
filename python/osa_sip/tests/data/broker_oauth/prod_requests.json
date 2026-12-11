@@ -1,0 +1,421 @@
+{
+ "oauth": [
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/v1/oauth/token",
+   "headers": [
+    "Content-Type: application/x-www-form-urlencoded",
+    "Accept: application/json",
+    "Authorization: Basic QVBQS0VZMTIzOkFQUFNFQ1JFVDQ1Ng=="
+   ],
+   "body": "grant_type=authorization_code&code=C0DE%40x&redirect_uri=https%3A%2F%2F127.0.0.1"
+  },
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/v1/oauth/token",
+   "headers": [
+    "Content-Type: application/x-www-form-urlencoded",
+    "Accept: application/json",
+    "Authorization: Basic QVBQS0VZMTIzOkFQUFNFQ1JFVDQ1Ng=="
+   ],
+   "body": "grant_type=refresh_token&refresh_token=REF1TOKEN"
+  }
+ ],
+ "schwab": [
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/v1/oauth/token",
+   "headers": [
+    "Content-Type: application/x-www-form-urlencoded",
+    "Accept: application/json",
+    "Authorization: Basic QVBQS0VZMTIzOkFQUFNFQ1JFVDQ1Ng=="
+   ],
+   "body": "grant_type=authorization_code&code=SCODE&redirect_uri=https%3A%2F%2F127.0.0.1"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/accountNumbers",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX?fields=positions",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"2.50\", \"orderLegCollection\": [{\"instruction\": \"BUY\", \"quantity\": 100, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}"
+  },
+  {
+   "method": "PUT",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/1001",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"2.56\", \"orderLegCollection\": [{\"instruction\": \"BUY\", \"quantity\": 100, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/1001",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/1002",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "DELETE",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/1002",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"orderStrategyType\": \"OCO\", \"childOrderStrategies\": [{\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"3.10\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}, {\"orderType\": \"STOP\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"stopPrice\": \"2.40\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}]}"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/2000",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/2002",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/2002",
+   "headers": [
+    "Authorization: Bearer SACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/v1/oauth/token",
+   "headers": [
+    "Content-Type: application/x-www-form-urlencoded",
+    "Accept: application/json",
+    "Authorization: Basic QVBQS0VZMTIzOkFQUFNFQ1JFVDQ1Ng=="
+   ],
+   "body": "grant_type=refresh_token&refresh_token=SREF"
+  },
+  {
+   "method": "GET",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders/2002",
+   "headers": [
+    "Authorization: Bearer SACC2",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://api.schwabapi.com/trader/v1/accounts/HASHX/orders",
+   "headers": [
+    "Authorization: Bearer SACC2",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"1.00\", \"orderLegCollection\": [{\"instruction\": \"BUY\", \"quantity\": 1, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}"
+  }
+ ],
+ "tradestation": [
+  {
+   "method": "POST",
+   "url": "https://signin.tradestation.com/oauth/token",
+   "headers": [
+    "Content-Type: application/x-www-form-urlencoded",
+    "Accept: application/json"
+   ],
+   "body": "grant_type=authorization_code&code=TCODE&redirect_uri=http%3A%2F%2Flocalhost&client_id=TSID&client_secret=TSSECRET"
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/balances",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/positions",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/marketdata/quotes/ABC%2CXYZ",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://sim-api.tradestation.com/v3/orderexecution/orders",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"AccountID\": \"SIM111M\", \"Symbol\": \"ABC\", \"Quantity\": \"100\", \"OrderType\": \"Limit\", \"TradeAction\": \"BUY\", \"TimeInForce\": {\"Duration\": \"DYP\"}, \"Route\": \"Intelligent\", \"LimitPrice\": \"2.50\"}"
+  },
+  {
+   "method": "PUT",
+   "url": "https://sim-api.tradestation.com/v3/orderexecution/orders/777",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"LimitPrice\": \"2.60\"}"
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/orders/777",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://sim-api.tradestation.com/v3/orderexecution/ordergroups",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"Type\": \"OCO\", \"Orders\": [{\"AccountID\": \"SIM111M\", \"Symbol\": \"ABC\", \"Quantity\": \"50\", \"OrderType\": \"Limit\", \"TradeAction\": \"SELL\", \"TimeInForce\": {\"Duration\": \"DAY\"}, \"Route\": \"Intelligent\", \"LimitPrice\": \"3.10\"}, {\"AccountID\": \"SIM111M\", \"Symbol\": \"ABC\", \"Quantity\": \"50\", \"OrderType\": \"StopMarket\", \"TradeAction\": \"SELL\", \"TimeInForce\": {\"Duration\": \"DAY\"}, \"Route\": \"Intelligent\", \"StopPrice\": \"2.40\"}]}"
+  },
+  {
+   "method": "DELETE",
+   "url": "https://sim-api.tradestation.com/v3/orderexecution/orders/802",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "POST",
+   "url": "https://sim-api.tradestation.com/v3/orderexecution/orders",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json",
+    "Content-Type: application/json"
+   ],
+   "body": "{\"AccountID\": \"SIM111M\", \"Symbol\": \"ABC\", \"Quantity\": \"1\", \"OrderType\": \"Limit\", \"TradeAction\": \"BUY\", \"TimeInForce\": {\"Duration\": \"DAY\"}, \"Route\": \"Intelligent\", \"LimitPrice\": \"1.00\"}"
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/orders/801",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/orders/801",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "url": "https://sim-api.tradestation.com/v3/brokerage/accounts/SIM111M/orders/801",
+   "headers": [
+    "Authorization: Bearer TACC",
+    "Accept: application/json"
+   ],
+   "body": ""
+  }
+ ],
+ "values": {
+  "no_token": "Schwab login needed (no token yet): run osa_broker_login --api schwab and sign in",
+  "login_url": "https://api.schwabapi.com/v1/oauth/authorize?response_type=code&client_id=APPKEY123&redirect_uri=https%3A%2F%2F127.0.0.1&state=st8",
+  "token_after_login": "{\"access_token\": \"ACC1TOKEN\", \"expires_at\": 1800001800.0, \"refresh_token\": \"REF1TOKEN\", \"refresh_expires_at\": 1800604800.0, \"login_time\": 1800000000.0}",
+  "fresh_access": "ACC1TOKEN",
+  "refresh_days": 7.0,
+  "refreshed_access": "ACC2TOKEN",
+  "token_after_refresh": "{\"access_token\": \"ACC2TOKEN\", \"expires_at\": 1800003500.0, \"refresh_token\": \"REF1TOKEN\", \"refresh_expires_at\": 1800604800.0, \"login_time\": 1800000000.0}",
+  "refresh_expired": "Schwab login needed (the refresh token expired): run osa_broker_login --api schwab and sign in",
+  "schwab_paper": "Schwab has no paper account: the Schwab API runs mode live (read-only until the owner's go), not paper",
+  "schwab_type": "CASH",
+  "schwab_settled": 900.5,
+  "schwab_cash": {
+   "settled": 900.5,
+   "unsettled": 99.5,
+   "cash_balance": 1000.0
+  },
+  "schwab_positions": {
+   "ABC": 10.0
+  },
+  "schwab_account_id": "12345678",
+  "schwab_check_lines": [
+   "  broker API schwab: account type CASH (cashAvailableForTrading=900.5, cashBalance=1000.0, unsettledCash=99.5)",
+   "  host https://api.schwabapi.com (live), read-only",
+   "  login: 7.0 days left on the refresh token"
+  ],
+  "schwab_live_place": "place refused: Schwab live trading is refused: the account is read-only until the owner's go",
+  "schwab_live_preview": "preview refused: Schwab live trading is refused: the account is read-only until the owner's go",
+  "to_schwab_all": "{\"orderType\": \"LIMIT\", \"session\": \"SEAMLESS\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"2.50\", \"orderLegCollection\": [{\"instruction\": \"BUY\", \"quantity\": 100, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}",
+  "to_schwab_oco": "{\"orderStrategyType\": \"OCO\", \"childOrderStrategies\": [{\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"3.10\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}, {\"orderType\": \"STOP\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"stopPrice\": \"2.40\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}]}",
+  "to_schwab_night": "place: the overnight session is not traded through the Schwab API",
+  "to_schwab_stop_all": "place: outside 9:30-16:00 Schwab takes limit orders only (the trader watches the stop)",
+  "to_schwab_bad_oco": "place: a Schwab OCO pair is a SELL limit target and a SELL stop of the same size",
+  "schwab_place": {
+   "client_order_id": "e1",
+   "order_id": "1001"
+  },
+  "schwab_replace": {
+   "client_order_id": "e1",
+   "order_id": "1002"
+  },
+  "schwab_order": {
+   "status": "PARTIAL_FILLED",
+   "filled_qty": 60.0,
+   "filled_price": 2.52,
+   "order_id": "1002"
+  },
+  "schwab_cancel": {
+   "client_order_id": "e1"
+  },
+  "schwab_oco_place": {
+   "client_order_id": "t1",
+   "order_id": "2000"
+  },
+  "schwab_oco_stop": {
+   "status": "SUBMITTED",
+   "filled_qty": 0.0,
+   "filled_price": null,
+   "order_id": "2002"
+  },
+  "schwab_after_401": {
+   "status": "FILLED",
+   "filled_qty": 50.0,
+   "filled_price": 2.4,
+   "order_id": "2002"
+  },
+  "schwab_redacted": "place: HTTP 400 bad <redacted> token",
+  "schwab_order_map": "{\"e1\": [\"1001\", \"1002\"], \"t1\": [\"2001\"], \"s1\": [\"2002\"]}",
+  "schwab_order_specs": "{\"e1\": {\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"2.56\", \"orderLegCollection\": [{\"instruction\": \"BUY\", \"quantity\": 100, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}, \"t1\": {\"orderType\": \"LIMIT\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"price\": \"3.10\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}, \"s1\": {\"orderType\": \"STOP\", \"session\": \"NORMAL\", \"duration\": \"DAY\", \"orderStrategyType\": \"SINGLE\", \"stopPrice\": \"2.40\", \"orderLegCollection\": [{\"instruction\": \"SELL\", \"quantity\": 50, \"instrument\": {\"symbol\": \"ABC\", \"assetType\": \"EQUITY\"}}]}}",
+  "schwab_token": "{\"access_token\": \"SACC2\", \"expires_at\": 1800001800.0, \"refresh_token\": \"SREF\", \"refresh_expires_at\": 1800604800.0, \"login_time\": 1800000000.0}",
+  "ts_login_url": "https://signin.tradestation.com/authorize?response_type=code&client_id=TSID&redirect_uri=http%3A%2F%2Flocalhost&scope=openid%20offline_access%20profile%20MarketData%20ReadAccount%20Trade&audience=https%3A%2F%2Fapi.tradestation.com&state=s",
+  "ts_token": "{\"access_token\": \"TACC\", \"expires_at\": 1800001200.0, \"refresh_token\": \"TREF\", \"login_time\": 1800000000.0}",
+  "ts_host": "https://sim-api.tradestation.com",
+  "ts_account_id": "SIM111M",
+  "ts_type": "CASH",
+  "ts_settled": 4000.0,
+  "ts_cash": {
+   "settled": 4000.0,
+   "unsettled": 1000.0,
+   "cash_balance": 5000.0
+  },
+  "ts_check_lines": [
+   "  broker API tradestation: account type CASH (CashBalance=5000, BuyingPower=4000, Equity=5100)",
+   "  host https://sim-api.tradestation.com (simulator), trading enabled"
+  ],
+  "ts_positions": {
+   "ABC": 30.0
+  },
+  "ts_quotes": {
+   "ABC": {
+    "price": 2.61,
+    "time": 1795190398.0
+   }
+  },
+  "ts_place": {
+   "client_order_id": "e1",
+   "order_id": "777"
+  },
+  "ts_replace": {
+   "client_order_id": "e1",
+   "order_id": "777"
+  },
+  "ts_order": {
+   "status": "PARTIAL_FILLED",
+   "filled_qty": 30.0,
+   "filled_price": 2.6,
+   "order_id": "777"
+  },
+  "ts_oco_place": {
+   "client_order_id": "t1",
+   "order_id": "801"
+  },
+  "ts_cancel": {
+   "client_order_id": "s1"
+  },
+  "ts_refused": "place: TradeStation refused: Insufficient buying power",
+  "ts_503": "order detail: HTTP 503 still busy",
+  "ts_live_host": "https://api.tradestation.com",
+  "ts_live_place": "place refused: TradeStation live trading is refused: the live account is read-only until the owner's go",
+  "ts_bad_mode": "TradeStation runs paper (its simulator) or live (read-only), not dry_run",
+  "ts_order_map": "{\"e1\": [\"777\"], \"t1\": [\"801\"], \"s1\": [\"802\"]}"
+ }
+}

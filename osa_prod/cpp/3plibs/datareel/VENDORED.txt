@@ -1,0 +1,10 @@
+DataReel 7.5.2, vendored for osa_prod.
+Source: git@git-server:datareel/datareel tag 7.5.2 -> 1de75470f6d563549fb83871c84eea5e9ed367e7
+Copied 2026-12-10: CMakeLists.txt, LICENSE, READMEs, RELEASE_NOTES_7.5.txt, RELEASE_NOTES_7.5.1.txt, RELEASE_NOTES_7.5.2.txt, version.txt, AGENTS.md, include/, src/, utils/, docs/ai/.
+Not copied: examples/, tests/, build/, env/, python/, the older release notes.
+One OSA-local change (12/10/2026): utils/objrepl/run_fuzz_objrepl.sh and run_prop_objrepl.sh default their output
+folders to /home/user/... where the release has the author's home path (2 lines each); every other copied file is
+byte-identical to tag 7.5.2 (the 7.5.1 tree was identical to tag 7.5.1). The published copy also has the publish
+name list applied (3 header comment lines then say "the author's").
+Previously: tag 7.5.1 (676e83e5, 12/05/2026); before that tag 7.5.1-beta1 (6c1ba90f, the author's beta exception) and tag 7.5 (c2d44919).
+Update only to a newer DataReel release tag, never to a branch or beta.

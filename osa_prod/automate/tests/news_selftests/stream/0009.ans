@@ -1,0 +1,46 @@
+{"connect":1793541600.25}
+{"sent":"{\"action\": \"auth\", \"key\": \"KEYID\", \"secret\": \"SECRETX\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"ping":1793541632.25}
+{"ping":1793541665.25}
+{"log":["warning","alpaca news stream: stream error: 406 connection limit exceeded (reconnect in 5s)"]}
+{"close":1793541667.25}
+{"wait":5.0}
+{"connect":1793541672.25}
+{"log":["warning","alpaca news stream: no answer from stream.example.test/v1beta1/news: [Errno 111] Connection refused *** (reconnect in 10s)"]}
+{"wait":10.0}
+{"connect":1793541682.25}
+{"sent":"{\"action\": \"auth\", \"key\": \"KEYID\", \"secret\": \"SECRETX\"}"}
+{"log":["warning","alpaca news stream: expected 'authenticated', got [{\"T\":\"error\",\"code\":402,\"msg\":\"auth failed for ***\"}] (reconnect in 20s)"]}
+{"close":1793541682.25}
+{"wait":20.0}
+{"connect":1793541702.25}
+{"sent":"{\"action\": \"auth\", \"key\": \"KEYID\", \"secret\": \"SECRETX\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["warning","alpaca news stream: subscribe not confirmed: [{\"T\":\"success\",\"msg\":\"nothing\"}] (reconnect in 40s)"]}
+{"close":1793541702.25}
+{"wait":40.0}
+{"connect":1793541742.25}
+{"log":["warning","alpaca news stream: expected 'connected', got None (reconnect in 80s)"]}
+{"close":1793541742.25}
+{"wait":80.0}
+{"connect":1793541822.25}
+{"sent":"{\"action\": \"auth\", \"key\": \"KEYID\", \"secret\": \"SECRETX\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: closed by the server (1000) bye (reconnect in 120s)"]}
+{"close":1793541827.25}
+{"wait":120.0}
+{"connect":1793541947.25}
+{"wait":120.0}
+{"state":{"connected":false,"since":1793541822.25,"last_message":1793541825.25,"messages":4,"items":9,"connects":5,"last_error":"no more sessions","last_error_time":1793541947.25}}
+{"item":"{\"id\":\"0ff78f5dbca53fcb\",\"symbols\":[\"RUNC\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Runco wins FDA approval for its lead drug\",\"summary\":\"big\",\"url\":\"https://example.test/1\",\"publisher\":\"Benzinga\",\"publishers\":[\"Benzinga\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[\"Regulatory\"],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"explode\",\"rating_rule\":\"FDA approval\",\"rating_conf\":0.8}"}
+{"item":"{\"id\":\"69008b47c85ff377\",\"symbols\":[\"ACME\",\"ACM.W\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Acme & Co. prices $25 million registered direct offering\",\"summary\":\"\",\"url\":\"https://example.test/2\",\"publisher\":\"Globenewswire\",\"publishers\":[\"Globenewswire\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[\"Capital\",\"Offering\"],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"down_lot\",\"rating_rule\":\"offering\",\"rating_conf\":0.7}"}
+{"item":"{\"id\":\"86df206234c1d474\",\"symbols\":[\"RUNC\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Zeta Corp beats estimates; raises FY guidance\",\"summary\":\"Q3 EPS $0.41 vs $0.35\",\"url\":\"https://example.test/3\",\"publisher\":\"Reuters\",\"publishers\":[\"Reuters\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[\"Earnings\",\"Guidance\"],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"up_lot\",\"rating_rule\":\"beat and raise\",\"rating_conf\":0.7}"}
+{"item":"{\"id\":\"0de692fe8c2a3b33\",\"symbols\":[\"CAFE\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Café Holdings unveils new contract with NASA — shares jump 45%\",\"summary\":\"\",\"url\":\"https://example.test/9\",\"publisher\":\"Benzinga Pro\",\"publishers\":[\"Benzinga Pro\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[\"Product\"],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"up_lot\",\"rating_rule\":\"big deal\",\"rating_conf\":0.6}"}
+{"item":"{\"id\":\"103eb3f59f12b990\",\"symbols\":[\"RUNC\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Fraud charges filed against Omega\",\"summary\":\"\",\"url\":\"\",\"publisher\":\"Alpaca\",\"publishers\":[\"Alpaca\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"dumped\",\"rating_rule\":\"fraud / charges\",\"rating_conf\":0.8}"}
+{"item":"{\"id\":\"629fd6d56e650438\",\"symbols\":[\"DLT\",\"BRK.B\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Bankruptcy: Delta Ltd files for Chapter 11\",\"summary\":\"\",\"url\":\"https://example.test/11\",\"publisher\":\"BENZINGA\",\"publishers\":[\"BENZINGA\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"dumped\",\"rating_rule\":\"bankruptcy\",\"rating_conf\":0.9}"}
+{"item":"{\"id\":\"b8d28179e7b53c47\",\"symbols\":[\"LONG\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...\",\"summary\":\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy...\",\"url\":\"https://example.test/12\",\"publisher\":\"Benzinga\",\"publishers\":[\"Benzinga\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"up_little\",\"rating_rule\":\"no rule (neutral)\",\"rating_conf\":0.1}"}
+{"item":"{\"id\":\"e2cf687cfde6f6ee\",\"symbols\":[\"RUNC\"],\"time\":\"2026-10-30T13:59:58Z\",\"title\":\"Seconds offset\",\"summary\":\"\",\"url\":\"https://example.test/13\",\"publisher\":\"Benzinga\",\"publishers\":[\"Benzinga\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"up_little\",\"rating_rule\":\"no rule (neutral)\",\"rating_conf\":0.1}"}
+{"item":"{\"id\":\"a9893a536da1db26\",\"symbols\":[\"MIN\"],\"time\":\"2026-10-30T14:00:00Z\",\"title\":\"minimal item\",\"summary\":\"\",\"url\":\"\",\"publisher\":\"Alpaca\",\"publishers\":[\"Alpaca\"],\"api\":\"alpaca_stream\",\"apis\":[\"alpaca_stream\"],\"kind\":\"news\",\"tags\":[],\"fetched\":\"2026-11-01T14:00:00Z\",\"rating\":\"up_little\",\"rating_rule\":\"no rule (neutral)\",\"rating_conf\":0.1}"}

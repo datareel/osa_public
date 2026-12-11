@@ -1,0 +1,13 @@
+- catalog
+- show --day 2026-11-19
+- show --day 2026-11-19 --ticker syna --tf 5m --limit 500
+- show --day 2026-11-19 --pattern hammer --json --limit 20
+- show --day 2026-11-20
+- signal --ticker SYNA --day 2026-11-19
+- signal --ticker SYNA --day 2026-11-19 --at 09:45
+- signal --ticker SYNB --day 2026-11-19 --at 11:30 --tf 5m --bars 20
+- signal --ticker SYNB --day 2026-11-19 --at 04:01
+- signal --ticker SYNA --day 2026-11-19 --at 12:59
+- signal --ticker SYNA --day 2026-11-19 --at 15:42 --bars 6
+OSA_PATTERN_SIGNAL=on signal --ticker SYNB --day 2026-11-19 --at 10:05
+- signal --ticker NONE --day 2026-11-19

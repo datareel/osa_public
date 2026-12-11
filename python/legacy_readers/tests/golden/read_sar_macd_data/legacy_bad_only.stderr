@@ -1,0 +1,5 @@
+INFO - Reading SAR/MACD report legacy/legacy_bad_only.txt
+ERROR - SAR parse error on line 1
+ERROR - MACD parse error on line 2
+ERROR - No trend bars or sar_csv1/macd_csv1 lines in legacy/legacy_bad_only.txt
+ERROR - No SAR and MACD data found

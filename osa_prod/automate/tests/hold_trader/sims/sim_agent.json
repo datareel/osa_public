@@ -1,0 +1,95 @@
+{
+ "model": "tam",
+ "config": {
+  "trader_mode": "virtual",
+  "cores": [
+   "main",
+   "claude_ai"
+  ],
+  "trader_cycle": [],
+  "trader_stops": [],
+  "follow": [
+   "10:35"
+  ],
+  "after_close_follow": [],
+  "full": [
+   "20:30"
+  ],
+  "upload_min": 0
+ },
+ "files": {
+  "cores/hold/tam/claude_ai/trading/hold_settings_tam.json": {
+   "agent": {
+    "enabled": true
+   }
+  },
+  "cores/hold/tam/claude_ai/trading/webull/virtual/hold_tam/book.json": {
+   "positions": {
+    "p1": {
+     "plan_id": "p1",
+     "shares": 5
+    }
+   }
+  },
+  "cores/hold/tam/claude_ai/screeners/tam/reports/tam_plans.json": {
+   "active": {
+    "p1": {
+     "id": "p1",
+     "warnings": {
+      "TRIM": {
+       "level": "TRIM"
+      }
+     }
+    }
+   },
+   "closed": []
+  }
+ },
+ "steps": [
+  {
+   "at": "2026-11-24 10:36:00"
+  },
+  {
+   "at": "2026-11-24 10:36:30",
+   "finish": {
+    "child": 0
+   }
+  },
+  {
+   "at": "2026-11-24 10:37:00",
+   "finish": {
+    "child": 0
+   }
+  },
+  {
+   "at": "2026-11-24 10:38:00",
+   "finish": {
+    "child": 1
+   }
+  },
+  {
+   "at": "2026-11-24 20:31:00"
+  },
+  {
+   "at": "2026-11-24 20:32:00",
+   "finish": {
+    "child": 0
+   }
+  },
+  {
+   "at": "2026-11-24 20:33:00",
+   "finish": {
+    "child": 2
+   }
+  },
+  {
+   "at": "2026-11-24 20:34:00",
+   "finish": {
+    "child": 0
+   }
+  },
+  {
+   "at": "2026-11-24 20:35:00"
+  }
+ ]
+}

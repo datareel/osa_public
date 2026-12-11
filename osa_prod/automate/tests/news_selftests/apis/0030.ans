@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":0,"error":"ApiError: wires: every request failed, the last: ParseError: mismatched tag: line 1, column 30","urls":["https://www.prnewswire.com/rss/x.rss"],"headers":[{"Accept":"application/rss+xml, application/xml, text/xml"}],"available":""}

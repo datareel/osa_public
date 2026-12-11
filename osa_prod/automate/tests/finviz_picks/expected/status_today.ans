@@ -1,0 +1,4 @@
+INFO  Finviz hot picks feed: on (finviz_picks.on)  last run wrote CCCC, DDDD
+INFO  Finviz check 10:15 (regular): gainers listed 3, analyzed-not-listed 2, missed 5; losers analyzed-not-listed 1, screened-not-analyzed 4, missed 5  errors: FetchError: HTTP 429 Too Many Requests
+WARN  Finviz check: tradable top-10 gainer(s) not on our lists 2+ runs in a row: AAAA (3)  see screeners/sip/validation/finviz_check/@STAMP@.jsonl
+rc 1

@@ -1,0 +1,3 @@
+{"schema": "sizing/1", "day": "@DAY@", "side": "long",
+ "tickers": {"TK00": {"size_factor": 1.5, "reason": "never above 1"}, "TK03": {"size_factor": 0.05}, "BBB": {"size_factor": 0.5, "reason": "wide stop"}},
+ "reason": "Smaller where risky.", "context": "@CONTEXT@"}

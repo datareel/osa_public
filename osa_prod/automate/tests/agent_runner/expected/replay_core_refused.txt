@@ -1,0 +1,6 @@
+rc: 2
+--- stdout
+
+--- stderr
+ERROR: core replayai runs replay: the agent runs only on a dev core in virtual mode
+

@@ -1,0 +1,1 @@
+DTA --no-charts --log-level ERROR --interval 1d --period 2y --adx-threshold 25.0 --score-threshold 4 --confirm-bars 4 --fresh-bars 6 --horizon 7 --option-days 30 --max-expirations 3 --unusual-volume 800 --bullish-pc 0.6 --bearish-pc 1.2 --near-days 10 --rate 0.05 --news-days 5 --analyst-days 20

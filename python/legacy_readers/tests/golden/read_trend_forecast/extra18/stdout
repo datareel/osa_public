@@ -1,0 +1,4 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 SPY       41.9  HOLD       Sideways    47     770.13     781.62     758.68          -  Bearish     High        Unavailable 2026-10-29 00:00:00
+   2 AMD       44.1  SELL       Bearish     10     571.30     562.97     502.60     623.29  Neutral     High        Low         2026-10-29 00:00:00
+   3 MSFT      66.6  HOLD       Bullish     42     523.27     551.15     526.23     500.16  Bullish     High        Low         2026-10-29 00:00:00

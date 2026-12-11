@@ -1,0 +1,23 @@
+{
+ "sessions": {
+  "pre": {
+   "today": {
+    "score": 71.5,
+    "n": 3
+   },
+   "week": {
+    "score": null
+   },
+   "all": {}
+  },
+  "regular": {
+   "today": {
+    "score": 88.25
+   },
+   "month": {
+    "score": 90
+   }
+  },
+  "post": {}
+ }
+}

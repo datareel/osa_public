@@ -1,0 +1,179 @@
+{
+ "key": "k1234",
+ "secret": "s5678",
+ "start": 1793541600.0,
+ "ping_sec": 30,
+ "backoff_sec": 5,
+ "backoff_max_sec": 40,
+ "stable_sec": 60,
+ "sessions": [
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  {
+   "connect_error": "timed out"
+  },
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 1,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 90,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 61,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 59,
+    "drop": "connection closed"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 0,
+    "drop": "connection closed"
+   }
+  ]
+ ]
+}

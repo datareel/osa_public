@@ -1,0 +1,11 @@
+#osa-learn-export 2 day=2026-11-12 objects=9
+TradingDay	1	event_id="learn:2026-11-12" date="2026-11-12" spy_change_pct=-0.3 regime="flat_day"	parent=-	the day
+Trade	2	event_id="learn:2026-11-12:trade:paper:QRY:1" account="paper" ticker="QRY" pnl=-50.0 pnl_pct=-5.0	parent=1	QRY trade
+SetupSnapshot	3	event_id="learn:2026-11-12:post:decision:QRY:paper:taken:160800:setup" ticker="QRY" at="entry" price=0.88 vwap_dist_pct=-2.0 rsi14=89.0 pct_from_hod=-9.0 pct_from_prior_close=10.0 spy_vs_vwap_pct=0.0 news_rating="up_little" news_age_min=5.0 source="bars" minute_of_day=968 missing=[]	parent=1	QRY at entry
+Decision	4	event_id="learn:2026-11-12:post:decision:QRY:paper:taken:160800" account="paper" ticker="QRY" outcome="taken" toxicity=55 toxicity_reasons="low price" after_max_up_pct=0.0 after_last_pct=0.0 verdict="" list_outcome="" list_net_pct=0.0 snapshot=3 trade=2	parent=1	16:08 paper: taken QRY
+Trade	5	event_id="learn:2026-11-12:trade:paper:LATE:1" account="paper" ticker="LATE" pnl=-300.0 pnl_pct=-30.0	parent=1	LATE trade
+SetupSnapshot	6	event_id="learn:2026-11-12:post:decision:LATE:paper:taken:163000:setup" ticker="LATE" at="entry" price=0.88 vwap_dist_pct=-2.0 rsi14=89.0 pct_from_hod=-9.0 pct_from_prior_close=10.0 spy_vs_vwap_pct=0.0 news_rating="up_little" news_age_min=5.0 source="bars" minute_of_day=990 missing=[]	parent=1	LATE at entry
+Decision	7	event_id="learn:2026-11-12:post:decision:LATE:paper:taken:163000" account="paper" ticker="LATE" outcome="taken" toxicity=55 toxicity_reasons="low price" after_max_up_pct=0.0 after_last_pct=0.0 verdict="" list_outcome="" list_net_pct=0.0 snapshot=6 trade=5	parent=1	16:30 paper: taken LATE
+SetupSnapshot	8	event_id="learn:2026-11-12:regular:decision:EARLY:paper:refused:093500:setup" ticker="EARLY" at="entry" price=12.0 vwap_dist_pct=4.0 rsi14=77.0 pct_from_hod=-0.5 pct_from_prior_close=10.0 spy_vs_vwap_pct=0.0 news_rating="up_little" news_age_min=90.0 source="bars" minute_of_day=575 missing=[]	parent=1	EARLY at entry
+Decision	9	event_id="learn:2026-11-12:regular:decision:EARLY:paper:refused:093500" account="paper" ticker="EARLY" outcome="refused" toxicity=5 toxicity_reasons="low price" after_max_up_pct=6.5 after_last_pct=6.0 verdict="saved" list_outcome="" list_net_pct=0.0 snapshot=8 trade=-	parent=1	09:35 paper: refused EARLY
+#checksum sha256=0 objects=0

@@ -1,0 +1,1 @@
+{"available":"no key (APCA_API_KEY_ID, APCA_API_SECRET_KEY)","settings":{"enabled":true,"poll_sec":60,"slow_poll_sec":900,"rate_per_min":60,"batch_size":30,"max_symbols":500,"timeout_sec":20,"lookback_hours":72,"sip_direct":true,"max_requests_per_day":0,"pages":2},"kind":"batch","title":"Alpaca news API","implemented":true}

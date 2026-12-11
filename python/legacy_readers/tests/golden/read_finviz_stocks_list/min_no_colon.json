@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--min=rsi",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The min switch needs column:value, e.g. --min=rsi:70\n",
+ "stderr": ""
+}

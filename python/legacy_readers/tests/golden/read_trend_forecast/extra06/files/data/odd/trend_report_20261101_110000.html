@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Forecast Report</title>
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f5f1; --surface: #fcfcfb; --surface-2: #f0efea; --border: #e2e0d8;
+  --text: #0b0b0b; --text-2: #52514e; --muted: #8a8880;
+  --accent: #2a78d6; --up: #0b7a0b; --down: #c0392b;
+  --buy-bg: #e3f4e3; --buy-fg: #0b6b0b; --sell-bg: #fbe5e3; --sell-fg: #b03228;
+  --short-bg: #f6d7d3; --short-fg: #8e1f16; --hold-bg: #ecebe6; --hold-fg: #4a4945;
+  --warn-bg: #fdf0d5; --warn-fg: #8a5a00; --bar: #2a78d6; --bar-track: #e6e4dd;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --border: #33322f;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86;
+    --accent: #3987e5; --up: #4cc04c; --down: #ef6b5e;
+    --buy-bg: #163a16; --buy-fg: #7fdc7f; --sell-bg: #42201c; --sell-fg: #f19a90;
+    --short-bg: #52221c; --short-fg: #ffb3a8; --hold-bg: #2b2b29; --hold-fg: #c3c2b7;
+    --warn-bg: #3f3115; --warn-fg: #f0c060; --bar: #3987e5; --bar-track: #33322f;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color: var(--accent); }
+header.page { padding: 28px 16px 8px; max-width: 1200px; margin: 0 auto; }
+header.page h1 { margin: 0 0 4px; font-size: 26px; }
+header.page p { margin: 0; color: var(--text-2); }
+main { max-width: 1200px; margin: 0 auto; padding: 8px 16px 40px; }
+section.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+               padding: 20px; margin: 18px 0; }
+h2 { margin: 0; font-size: 22px; }
+h3 { margin: 18px 0 8px; font-size: 15px; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; }
+.card-head { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; }
+.card-head .left { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; }
+.price { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.asof { color: var(--muted); font-size: 13px; }
+.badge { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.badge.buy { background: var(--buy-bg); color: var(--buy-fg); }
+.badge.sell { background: var(--sell-bg); color: var(--sell-fg); }
+.badge.short { background: var(--short-bg); color: var(--short-fg); }
+.badge.hold { background: var(--hold-bg); color: var(--hold-fg); }
+.badge.warn { background: var(--warn-bg); color: var(--warn-fg); }
+.badge.big { font-size: 16px; padding: 4px 14px; }
+.score { display: flex; align-items: center; gap: 8px; min-width: 180px; }
+.score .track { flex: 1; height: 8px; background: var(--bar-track); border-radius: 4px; overflow: hidden; }
+.score .fill { height: 100%; background: var(--bar); border-radius: 4px; }
+.score b { font-variant-numeric: tabular-nums; min-width: 36px; text-align: right; }
+.reason { margin: 12px 0 0; color: var(--text-2); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--surface-2); border-radius: 8px; padding: 10px 12px; }
+.stat .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.stat .value { font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.stat .sub { color: var(--text-2); font-size: 13px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 10px; text-align: left; border-bottom: 1px solid var(--border); }
+th { color: var(--text-2); font-weight: 600; font-size: 13px; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.up { color: var(--up); } .down { color: var(--down); }
+.tbl-wrap { overflow-x: auto; }
+ul.catalysts { margin: 0; padding-left: 18px; }
+ul.catalysts li { margin: 3px 0; }
+ul.catalysts .when { color: var(--muted); font-size: 13px; }
+figure { margin: 0; }
+figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; background: #fff; }
+figcaption { color: var(--muted); font-size: 13px; margin-top: 4px; }
+.charts { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 8px; }
+.toplinks { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 16px; }
+footer { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) { section.card { padding: 14px; } .price { font-size: 19px; } }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Trend forecast report</h1>
+  <p>Generated 2026-11-02 &middot; 2 tickers, ranked from most to least bullish</p>
+  <div class="toplinks"><a href="trend_table.html">Open the sortable table of all runs</a></div>
+</header>
+<main>
+  <section class="card"><h2>Ranking</h2><div class="tbl-wrap"><table><thead><tr><th class="num">#</th><th>Ticker</th><th>Bullish score</th><th>Action</th><th>Trend</th><th class="num">Close</th><th class="num">Sell T1</th><th class="num">Buy T1</th><th>Options</th><th>Gamma squeeze</th><th>Short squeeze</th></tr></thead><tbody><tr><td class="num">1</td><td><a href="#"><b></b></a></td><td><div class="score" title="Bullish score 2 of 100"><div class="track"><div class="fill" style="width:2%"></div></div><b>2</b></div></td><td><span class="badge hold"></span></td><td><span class="badge hold"></span></td><td class="num">&ndash;</td><td class="num">&ndash; </td><td class="num">&ndash; </td><td></td><td></td><td></td></tr><tr><td class="num">2</td><td><a href="#hexa"><b>hexa</b></a></td><td><div class="score" title="Bullish score 1 of 100"><div class="track"><div class="fill" style="width:1%"></div></div><b>1</b></div></td><td><span class="badge hold"></span></td><td><span class="badge hold"></span></td><td class="num">&ndash;</td><td class="num">&ndash; </td><td class="num">&ndash; </td><td></td><td></td><td></td></tr></tbody></table></div></section>
+  
+<section class="card" id="">
+  <div class="card-head">
+    <div class="left"><h2></h2><span class="price">&ndash;</span>
+      <span class="asof">as of  &middot;  bars &middot; </span></div>
+    <div class="left"><span class="badge big hold"></span><div class="score" title="Bullish score 2 of 100"><div class="track"><div class="fill" style="width:2%"></div></div><b>2</b></div></div>
+  </div>
+  <p class="reason"></p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold"></span></div><div class="sub">for &ndash; bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">not enough history</div><div class="sub">&ndash; comparable past runs</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">&ndash; of 7</div><div class="sub">ADX 0.0, RSI 0.0</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value"></div><div class="sub">options: </div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value"></div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&ndash;</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge hold"></span></div><div class="sub">score &ndash; of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold"></span></div><div class="sub">score &ndash; of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">&ndash;</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">&ndash;</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">&ndash;</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">&ndash;</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">&ndash;</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">&ndash;</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">&ndash;</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li>None found</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"></div>
+</section>
+<section class="card" id="hexa">
+  <div class="card-head">
+    <div class="left"><h2>hexa</h2><span class="price">&ndash;</span>
+      <span class="asof">as of  &middot;  bars &middot; </span></div>
+    <div class="left"><span class="badge big hold"></span><div class="score" title="Bullish score 1 of 100"><div class="track"><div class="fill" style="width:1%"></div></div><b>1</b></div></div>
+  </div>
+  <p class="reason"></p>
+
+  <h3>Trend</h3>
+  <div class="stats">
+    <div class="stat"><div class="label">Trend</div><div class="value"><span class="badge hold"></span></div><div class="sub">for &ndash; bars</div></div>
+    <div class="stat"><div class="label">Expected to last</div><div class="value">not enough history</div><div class="sub">&ndash; comparable past runs</div></div>
+    <div class="stat"><div class="label">Indicator score</div><div class="value">&ndash; of 7</div><div class="sub">ADX 0.0, RSI 0.0</div></div>
+    <div class="stat"><div class="label">Technical action</div><div class="value"></div><div class="sub">options: </div></div>
+  </div>
+
+  <div class="grid">
+    <div><h3>Price targets</h3><table><thead><tr><th>Level</th><th class="num">Price</th><th class="num">From close</th></tr></thead><tbody></tbody></table></div>
+    <div>
+      <h3>Options, gamma and short interest</h3>
+      <div class="stats">
+        <div class="stat"><div class="label">Options bias</div><div class="value"></div></div>
+        <div class="stat"><div class="label">Implied move</div><div class="value">&ndash;</div></div>
+        <div class="stat"><div class="label">Gamma squeeze</div><div class="value"><span class="badge hold"></span></div><div class="sub">score &ndash; of 5</div></div>
+        <div class="stat"><div class="label">Short squeeze</div><div class="value"><span class="badge hold"></span></div><div class="sub">score &ndash; of 6</div></div>
+        <div class="stat"><div class="label">Short % of float</div><div class="value">&ndash;</div></div>
+        <div class="stat"><div class="label">Next earnings</div><div class="value">&ndash;</div></div>
+      </div>
+      <h3>Bullish score parts</h3>
+      <table><thead><tr><th>Part</th><th class="num">Points</th><th class="num">Max</th></tr></thead><tbody><tr><td>Indicator votes</td><td class="num">&ndash;</td><td class="num">50</td></tr><tr><td>Confirmed trend</td><td class="num">&ndash;</td><td class="num">15</td></tr><tr><td>Options flow</td><td class="num">&ndash;</td><td class="num">15</td></tr><tr><td>Gamma squeeze</td><td class="num">&ndash;</td><td class="num">10</td></tr><tr><td>Short squeeze</td><td class="num">&ndash;</td><td class="num">10</td></tr></tbody></table>
+    </div>
+  </div>
+
+  <h3>Recent catalysts</h3>
+  <ul class="catalysts"><li>None found</li></ul>
+
+  <h3>Charts</h3>
+  <div class="charts"></div>
+</section>
+</main>
+<footer>
+  <p><b>Bullish score</b> (0&ndash;100): indicator votes up to 50, confirmed trend up to 15, options flow up to 15,
+  gamma squeeze up to 10, short squeeze up to 10. Trend durations are estimated from this ticker's own past trends.
+  Options, catalysts and short interest are snapshots taken when the report was generated; short interest is reported
+  twice a month and can be weeks old.</p>
+  <p>This report is a rules based estimate from public market data. It is not financial advice.</p>
+</footer>
+</body>
+</html>

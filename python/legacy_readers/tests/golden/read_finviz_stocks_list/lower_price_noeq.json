@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--lower_price",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The lower_price switch requires an input argument\n",
+ "stderr": ""
+}

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--change=-0.05",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "FFF, Volume = 900, Change = -7.25%, \"Price = $10.01\", Market Cap = 100M, P/E = 0.00, Country = USA, Company = F, Sector = Tech, Industry = Soft, Notes = 0, Score = 1\nGGG, Volume = 1K, Change = -7.25%, \"Price = $7.77\", Market Cap = 100M, P/E = -5.50, Country = USA, Company = G, Sector = Tech, Industry = Soft, Notes = zz, Score = 1\nLLL, Volume = 4.9M, Change = -1%, \"Price = $4.44\", Market Cap = 8B, P/E = 13.19, Country = USA, Company = L, Sector = Tech, Industry = Soft, Notes = 0x10, Score = 3\nMMM, Volume = 1.2M, Change = -2.5%, \"Price = $5.00\", Market Cap = 1.34B, P/E = 13.19, Country = USA, Company = Q Quoted Co, Sector = Tech, Industry = Soft, Notes = -, Score = 3\nNNN, Volume = 5.1M, Change = -1%, \"Price = $6.66\", Market Cap = 9B, P/E = -, Country = USA, Company = N, Sector = Tech, Industry = Soft, Notes = 5., Score = x\nRRR, Volume = 1M, Change = -9.99%, \"Price = -$1.25\", Market Cap = 12B, P/E = -5.50, Country = USA, Company = R, Sector = Tech, Industry = Soft, Notes = 10, Score = x\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, finviz format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

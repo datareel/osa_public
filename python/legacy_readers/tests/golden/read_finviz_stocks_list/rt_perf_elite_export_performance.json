@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--sortby=perf_year",
+  "--columns=perf_year,rel_volume",
+  "--max=perf_year:-10%",
+  "elite_export_performance.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "SNDL, Perf Year = -45.6%, Rel Volume = 1.85\n",
+ "stderr": "Opening file elite_export_performance.csv\nINFO - Reading CSV file elite_export_performance.csv\nINFO - elite_export_performance.csv: performance table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

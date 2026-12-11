@@ -1,0 +1,24 @@
+bull: S&P 500 1.6% under its high (779.09 on 2026-10-06), since 2025-06-27
+{
+ "bear_drawdown_pct": 20.0,
+ "computed_state": "bull",
+ "correction_drawdown_pct": 10.0,
+ "drawdown_pct": 1.6123,
+ "generated": "2026-11-19T20:25:03-05:00",
+ "high_close": 779.09,
+ "high_date": "2026-10-06",
+ "high_sessions": 504,
+ "last_close": 766.53,
+ "last_date": "2026-11-19",
+ "last_source": "daily close",
+ "override": "auto",
+ "sessions": 502,
+ "since": "2025-06-27",
+ "since_exact": true,
+ "sma200": 701.5,
+ "sma50": 760.1234567,
+ "state": "bull",
+ "symbol": "SPY",
+ "version": 1
+}
+rc 0

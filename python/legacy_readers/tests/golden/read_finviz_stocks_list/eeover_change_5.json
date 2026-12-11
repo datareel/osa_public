@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--change=5",
+  "ex/elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "",
+ "stderr": "Opening file ex/elite_export_overview.csv\nINFO - Reading CSV file ex/elite_export_overview.csv\nINFO - ex/elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

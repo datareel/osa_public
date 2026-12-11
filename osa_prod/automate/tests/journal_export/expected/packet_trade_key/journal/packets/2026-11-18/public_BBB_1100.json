@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "id": "public_BBB_1100",
+ "day": "2026-11-18",
+ "account": "paper",
+ "core": "public",
+ "entry_type": "runner_pullback",
+ "ticker": "BBB",
+ "result": "Loss",
+ "net": -12.5,
+ "net_pct": -0.05,
+ "shares": 50,
+ "avg_buy": 5.0,
+ "avg_sell": 4.75,
+ "plan": {
+  "Buy_Start": 5.0,
+  "Add_Price": 5.0,
+  "Stop_Exit": 4.8,
+  "Sell_Target_1": 5.6,
+  "Sell_Target_2": 5.6,
+  "Reward_Risk": 2.5
+ },
+ "fills": [
+  {
+   "time": "2026-11-18T11:00:30",
+   "client_order_id": "osa261118BBBb1",
+   "leg": "b1",
+   "side": "BUY",
+   "order_type": "LIMIT",
+   "qty": 50.0,
+   "price": 5.0
+  },
+  {
+   "time": "2026-11-18T11:30:02",
+   "client_order_id": "osa261118BBBs1",
+   "leg": "s1",
+   "side": "SELL",
+   "order_type": "STOP",
+   "qty": 50.0,
+   "price": 4.75
+  }
+ ],
+ "exits": [
+  {
+   "time": "2026-11-18T11:29:50",
+   "event": "ext_stop",
+   "reason": "",
+   "stop": 4.8
+  }
+ ],
+ "events": [
+  {
+   "time": "2026-11-18T10:59:40",
+   "event": "entry_mode",
+   "ticker": "BBB",
+   "mode": "full",
+   "reads": {
+    "Entry_State": "Runner pullback"
+   }
+  },
+  {
+   "time": "2026-11-18T10:59:41",
+   "event": "entry_levels",
+   "ticker": "BBB",
+   "levels": {
+    "Buy_Start": 5.0,
+    "Add_Price": 5.0,
+    "Stop_Exit": 4.8,
+    "Sell_Target_1": 5.6,
+    "Sell_Target_2": 5.6,
+    "Reward_Risk": 2.5,
+    "Direction": "Bullish",
+    "Exit_Plan": null
+   },
+   "mtf": {
+    "t": "2026-11-18T10:59",
+    "v": 1,
+    "1m": {
+     "s": 6,
+     "n": 9,
+     "l": "bull",
+     "c": "011111001"
+    },
+    "5m": {
+     "s": 4,
+     "n": 9,
+     "l": "neutral",
+     "c": "110100001"
+    },
+    "15m": {
+     "s": 2,
+     "n": 8,
+     "l": "bear",
+     "c": "100-10000"
+    },
+    "4h": {
+     "s": 7,
+     "n": 9,
+     "l": "bull",
+     "c": "111111001"
+    },
+    "D": {
+     "s": 2,
+     "n": 9,
+     "l": "bear",
+     "c": "000000011"
+    },
+    "daily_bearish": true,
+    "align": 2,
+    "bear": 1,
+    "ms": 10
+   },
+   "shadow": {
+    "vwap_ext_gt8": true
+   },
+   "toxicity": 40,
+   "toxicity_reasons": "price under $10"
+  },
+  {
+   "time": "2026-11-18T10:59:41",
+   "event": "placed",
+   "intent": {
+    "ticker": "BBB",
+    "leg": "b1",
+    "side": "BUY",
+    "order_type": "LIMIT",
+    "quantity": 50,
+    "client_order_id": "osa261118BBBb1",
+    "limit_price": 5.0,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "entry",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118BBBb1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T11:00:12",
+   "event": "status",
+   "client_order_id": "osa261118BBBb1",
+   "ticker": "BBB",
+   "status": "PARTIAL_FILLED",
+   "filled_qty": 20.0,
+   "filled_price": 5.0,
+   "order_id": "VIRT-osa261118BBBb1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T11:00:30",
+   "event": "status",
+   "client_order_id": "osa261118BBBb1",
+   "ticker": "BBB",
+   "status": "FILLED",
+   "filled_qty": 50.0,
+   "filled_price": 5.0,
+   "order_id": "VIRT-osa261118BBBb1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T11:29:50",
+   "event": "ext_stop",
+   "ticker": "BBB",
+   "last": 4.79,
+   "stop": 4.8,
+   "session": "regular"
+  },
+  {
+   "time": "2026-11-18T11:29:51",
+   "event": "placed",
+   "intent": {
+    "ticker": "BBB",
+    "leg": "s1",
+    "side": "SELL",
+    "order_type": "STOP",
+    "quantity": 50,
+    "client_order_id": "osa261118BBBs1",
+    "limit_price": null,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "exit",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118BBBs1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T11:30:02",
+   "event": "status",
+   "client_order_id": "osa261118BBBs1",
+   "ticker": "BBB",
+   "status": "FILLED",
+   "filled_qty": 50.0,
+   "filled_price": 4.75,
+   "order_id": "VIRT-osa261118BBBs1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T11:31:00",
+   "event": "human",
+   "ticker": "BBB",
+   "note": "checked the chart: \"stop was tight\""
+  }
+ ],
+ "settings": {
+  "source": "current",
+  "path": "DATA/trading/trade_settings_paper.json",
+  "settings": {
+   "max_open_positions": 5,
+   "extended_hours": false,
+   "stop_pct": 3.5
+  }
+ },
+ "git_commit": "",
+ "bars_1m": [
+  {
+   "t": "2026-11-18T16:00:00Z",
+   "o": 5.0,
+   "h": 5.02,
+   "l": 4.98,
+   "c": 5.01,
+   "v": 900
+  }
+ ],
+ "review": {
+  "id": "2026-11-18|paper|BBB",
+  "day": "2026-11-18",
+  "account": "paper",
+  "ticker": "BBB",
+  "entry_type": "runner_pullback",
+  "pnl": -12.5,
+  "likely_cause": [
+   "entry into a fading 15m",
+   "stop under 1 ATR"
+  ],
+  "exit_reason": "watched stop",
+  "toxicity": 40,
+  "toxicity_reasons": "price under $10",
+  "technicals": {
+   "entry": {
+    "rsi14": 61.2,
+    "vwap": 4.9
+   },
+   "exit_rsi": 38.0,
+   "note": null
+  },
+  "news": [
+   {
+    "time": "2026-11-18T10:30:00",
+    "headline": "BBB <prices> offering & warrants",
+    "source": "x"
+   },
+   {
+    "time": "2026-11-18T08:00:00",
+    "headline": "BBB up premarket",
+    "extra": 1
+   }
+  ],
+  "flags": [
+   "a",
+   "b"
+  ],
+  "empty": "",
+  "zero": 0,
+  "mtf_entry": {
+   "t": "2026-11-18T10:59",
+   "v": 1,
+   "1m": {
+    "s": 6,
+    "n": 9,
+    "l": "bull",
+    "c": "011111001"
+   },
+   "5m": {
+    "s": 4,
+    "n": 9,
+    "l": "neutral",
+    "c": "110100001"
+   },
+   "15m": {
+    "s": 2,
+    "n": 8,
+    "l": "bear",
+    "c": "100-10000"
+   },
+   "4h": {
+    "s": 7,
+    "n": 9,
+    "l": "bull",
+    "c": "111111001"
+   },
+   "D": {
+    "s": 2,
+    "n": 9,
+    "l": "bear",
+    "c": "000000011"
+   },
+   "daily_bearish": true,
+   "align": 2,
+   "bear": 1,
+   "ms": 10
+  },
+  "htf_entry": {
+   "daily": "down"
+  }
+ },
+ "htf": {
+  "daily": "down"
+ },
+ "mtf": {
+  "t": "2026-11-18T10:59",
+  "v": 1,
+  "1m": {
+   "s": 6,
+   "n": 9,
+   "l": "bull",
+   "c": "011111001"
+  },
+  "5m": {
+   "s": 4,
+   "n": 9,
+   "l": "neutral",
+   "c": "110100001"
+  },
+  "15m": {
+   "s": 2,
+   "n": 8,
+   "l": "bear",
+   "c": "100-10000"
+  },
+  "4h": {
+   "s": 7,
+   "n": 9,
+   "l": "bull",
+   "c": "111111001"
+  },
+  "D": {
+   "s": 2,
+   "n": 9,
+   "l": "bear",
+   "c": "000000011"
+  },
+  "daily_bearish": true,
+  "align": 2,
+  "bear": 1,
+  "ms": 10
+ },
+ "likely_cause": [
+  "entry into a fading 15m",
+  "stop under 1 ATR"
+ ],
+ "notes": "watch the 15m",
+ "internal": "news headlines and trade data: never publish"
+}

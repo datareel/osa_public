@@ -1,0 +1,1 @@
+{"api": "massive", "symbols": ["XRX"], "since": 0, "data": "@T25d@", "settings": {"sources": ["benzinga"]}, "responses": [{"match": "/benzinga/v2/news", "error": "HTTP 403 Forbidden"}], "fake_now": 1793390400.0}

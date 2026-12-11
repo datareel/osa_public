@@ -1,0 +1,106 @@
+{
+  "_about": "OSA SIP process manager settings. Copy this file to ~/osa_data/var/osa_sip_manager/config.json (or $OSA_SIP_MANAGER_DIR/config.json), keep only the settings you change (the rest keep these defaults), then run: osa_sip_manager.sh reload. Keys starting with \"_\" are comments. Times are US Eastern. Check a change with: osa_sip_manager.sh plan",
+
+  "_days": "Weekdays SIP runs (0 = Monday ... 4 = Friday).",
+  "days": [0, 1, 2, 3, 4],
+
+  "_holidays": "Dates with no runs (market holidays), e.g. [\"2026-11-26\", \"2026-12-25\"].",
+  "holidays": [],
+
+  "_early_closes": "Early closes (half days), merged over the built-in NYSE list in python/osa_sip/osa_sip/market_calendar.py (2026-11-27, 2026-12-24, 2027-11-26, 2028-07-03, 2028-11-24 at 13:00; null = a normal day). On such a day every time keyed to the 16:00 close or the 20:00 after-hours end moves (15:00-20:00 back by 16:00 - close; 12:00-15:00 becomes 12:00): anchors 13:00 / 17:00, the trader manager's flattens 12:55 / 16:55, the trader's settings, the session phase, and the close-keyed cron lines (automate/osa_early_close.sh). Check with: automate/osa_early_close.sh list",
+  "early_closes": {},
+
+  "_windows": "Cadence windows [from, to, every N minutes], US Eastern. Runs start at from, from+N, ... before to; back to back when a run is longer than N.",
+  "windows": [
+    ["04:00", "07:00", 30],
+    ["07:00", "09:30", 15],
+    ["09:30", "10:30", 5],
+    ["10:30", "15:00", 15],
+    ["15:00", "16:00", 5],
+    ["16:00", "16:30", 5],
+    ["16:30", "20:00", 30]
+  ],
+
+  "_anchors": "Runs that START exactly at \"at\". finish_before: earlier runs end finish_margin_sec before it and a pre-anchor run is timed to finish then. preempt: a run still going preempt_lead_sec before is stopped. publish_within_min: the anchor run uses the richest profile expected to finish within N min (null = the richest).",
+  "anchors": [
+    {"name": "open", "at": "09:30", "finish_before": true, "preempt": true, "publish_within_min": 6},
+    {"name": "close", "at": "16:00", "finish_before": true, "preempt": true, "publish_within_min": null},
+    {"name": "after-hours close", "at": "20:00", "finish_before": false, "preempt": false, "publish_within_min": null}
+  ],
+
+  "_profiles": "Extra osa_sip_analyzer.py options per profile, added after run_osa_sip_model.sh's defaults.",
+  "profiles": {
+    "full": [],
+    "fast": ["--candidates", "30", "--daytrade-candidates", "15", "--daytrade-mover-bars", "5"],
+    "slim": ["--candidates", "15", "--daytrade-candidates", "10", "--daytrade-mover-bars", "3", "--daytrade-gainers", "5"]
+  },
+
+  "_profile_order": "Profiles from richest to fastest; each run uses the first one that fits before the next deadline.",
+  "profile_order": ["full", "fast", "slim"],
+
+  "_default_minutes": "Run time assumed for a profile until the history has estimate_min_samples runs of it.",
+  "default_minutes": {"full": 8.0, "fast": 5.0, "slim": 3.0},
+
+  "_estimate_runs": "Recent successful runs a profile's expected run time is computed from ...",
+  "estimate_runs": 8,
+
+  "_estimate_percentile": "... and the percentile of them used (80: one slow outlier in 8 is ignored).",
+  "estimate_percentile": 80,
+
+  "_estimate_min_samples": "Runs needed before the history replaces default_minutes.",
+  "estimate_min_samples": 3,
+
+  "_estimate_sec_per_gainer": "Seconds a run takes per analyzed gainer more than its history run had (the gainer cut, --daytrade-gainers, changed): history run times are scaled to today's cut, so the first pre-open / pre-close runs after a cut change are not timed short.",
+  "estimate_sec_per_gainer": 1.24,
+
+  "_finish_margin_sec": "A run must be done this many seconds before a finish_before anchor.",
+  "finish_margin_sec": 30,
+
+  "_preempt_lead_sec": "A run still going this many seconds before a preempt anchor is stopped.",
+  "preempt_lead_sec": 30,
+
+  "_late_minutes": "An anchor run blocked at its time still starts up to this many minutes late.",
+  "late_minutes": 15,
+
+  "_min_gap_sec": "Pause between two runs.",
+  "min_gap_sec": 10,
+
+  "_max_run_minutes": "A run going longer is stopped.",
+  "max_run_minutes": 45,
+
+  "_stop_grace_sec": "Stopping a run: SIGINT, SIGTERM after this many seconds, SIGKILL 5 s later.",
+  "stop_grace_sec": 10,
+
+  "_fail_retry_sec": "Wait after a failed or stopped run before its slot is retried.",
+  "fail_retry_sec": 120,
+
+  "_busy_retry_sec": "Wait after a run found the run lock busy (exit 3).",
+  "busy_retry_sec": 30,
+
+  "_stop_external": "At a preempt anchor, also stop a SIP run the manager did not start (by hand, old cron line).",
+  "stop_external": true,
+
+  "_tick_sec": "How often the manager decides (seconds).",
+  "tick_sec": 2,
+
+  "_hang_sec": "A manager whose heartbeat is older than this (seconds) is hung: the supervisor kills and restarts it.",
+  "hang_sec": 120,
+
+  "_supervisor_grace_sec": "The built-in supervisor restarts a crashed manager within seconds and a hung one after hang_sec; if it has not within this many more seconds (the supervisor itself is stuck), ensure kills both and starts them again.",
+  "supervisor_grace_sec": 90,
+
+  "_run_script": "The command of one run ({repo} = OSA_PUBLIC_REPO).",
+  "run_script": "{repo}/automate/run_osa_sip_model.sh",
+
+  "_extra_args": "Analyzer options added to every run, e.g. [\"--chase-mode\", \"atr\"].",
+  "extra_args": [],
+
+  "_fast_gainers": "The 5 minute gainer pickup (docs/automation/osa_sip_manager.md): a light Alpaca gainers pass every fast_gainers_every_min minutes between runs; a new top gainer not analyzed by the last run starts a full run now (kind gainer-wake) unless a slot is due within fast_gainers_quiet_min minutes. fast_gainers_args go to osa_sip_fast_gainers.py (--top N, --min-move F, default 0.10). At most fast_gainers_max_wakes_per_hour wake runs an hour, fast_gainers_min_wake_gap_min apart; held wakes go to fast_gainers/held.jsonl.",
+  "fast_gainers_enabled": true,
+  "fast_gainers_every_min": 5,
+  "fast_gainers_timeout_sec": 120,
+  "fast_gainers_quiet_min": 4,
+  "fast_gainers_max_wakes_per_hour": 4,
+  "fast_gainers_min_wake_gap_min": 8,
+  "fast_gainers_args": []
+}

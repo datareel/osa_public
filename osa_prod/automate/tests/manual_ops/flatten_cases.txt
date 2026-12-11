@@ -1,0 +1,12 @@
+X=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36
+OSA_FAKE_FILL=NTHI -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36
+OSA_FAKE_FILL=NTHI,MTRI -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:100 MTRI:36
+OSA_FAKE_JUNKBID=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36
+OSA_FAKE_THIN=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36
+OSA_FAKE_THIN=1 OSA_FAKE_SIP=NTHI:1.97:10 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36
+OSA_FAKE_THIN=1 OSA_FAKE_SIP=NTHI:1.97:900 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177
+OSA_FAKE_NOBID=1 OSA_FAKE_JUNKBID=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker MTRI:36
+OSA_FAKE_NOBID=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:177 MTRI:36 ABC:10
+X=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker --dry-run NTHI:177 MTRI:36
+X=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker --reprices 0 --first-pct 1 --min-cents 2 NTHI:500 nthi:20
+X=1 -- --day 2026-11-13 --stale-prefix osa261112 --fake-broker NTHI:x

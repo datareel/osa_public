@@ -1,0 +1,11 @@
+{
+ "args": [
+  "finviz_stocks_list_example.csv",
+  "in/nope.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\nOpening file in/nope.csv\nERROR - Cannot open file in/nope.csv\n"
+}

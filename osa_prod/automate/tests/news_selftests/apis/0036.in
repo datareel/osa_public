@@ -1,0 +1,1 @@
+{"api": "wires", "symbols": [], "since": 0, "data": "@T40d@", "settings": {}, "responses": [{"match": "prnewswire.com", "body_file": "@FX@/live_prnewswire_20261108.xml"}, {"match": "businesswire", "body_file": "@FX@/live_businesswire_20261108.xml"}, {"match": "globenewswire", "error": "HTTP 403 Forbidden"}], "fake_now": 1793390400.0}

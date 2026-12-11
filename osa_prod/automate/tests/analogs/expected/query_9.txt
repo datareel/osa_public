@@ -1,0 +1,15 @@
+{
+ "ticker": "SES",
+ "bar": "2026-11-20T19:57:00-05:00",
+ "Analog_N": 50,
+ "Analog_Pair": "t5_s3",
+ "Analog_Win": 0.22,
+ "Analog_Loss": 0.5,
+ "Analog_Fade": 0.38,
+ "Analog_EV": -0.778,
+ "Analog_Ret15": -0.881,
+ "Analog_MAE": 7.095,
+ "Analog_Phase": "post",
+ "Analog_Dist": 5.9706
+}
+rc=0

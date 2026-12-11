@@ -1,0 +1,13 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# A made-up stand-in for a cloud CLI in the osa_keystore kms tests (test_keys_cli.sh): no network, no account.
+# Each call appends its arguments to $FAKE_LOG (the tests check the password never appears there); values live
+# in $FAKE_STORE.
+# aws kms encrypt --key-id K --plaintext fileb://F ... -> base64("FAKE" + F); decrypt --ciphertext-blob fileb://F -> base64(F minus "FAKE")
+echo "aws $*" >> "$FAKE_LOG"
+f=""; for a in "$@"; do case "$a" in fileb://*) f=${a#fileb://} ;; esac; done
+case "$2" in
+  encrypt) { printf 'FAKE'; cat "$f"; } | base64 -w0; echo ;;
+  decrypt) tail -c +5 "$f" | base64 -w0; echo ;;
+  *) exit 2 ;;
+esac

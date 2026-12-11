@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAM model - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/fam.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html" class="here" aria-current="page">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>FAM model</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#the-model-in-one-picture">The model in one picture</a></li><li><a href="#when-it-runs">When it runs</a></li><li><a href="#data-sources">Data sources</a></li><li><a href="#the-long-hold-score-and-rating">The long hold score and rating</a></li><li><a href="#the-plan">The plan</a></li><li><a href="#the-fam-fundamentals-score-0-100">The FAM fundamentals score (0-100)</a></li><li><a href="#watch-lists">Watch lists</a></li><li><a href="#outputs">Outputs</a></li><li><a href="#how-to-run">How to run</a></li><li><a href="#the-original-swing-trade-analysis">The original swing trade analysis</a></li><li><a href="#manual-testing">Manual testing</a></li><li><a href="#validate-that-a-production-run-was-right">Validate that a production run was right</a></li><li><a href="#troubleshooting">Troubleshooting</a></li><li><a href="#all-start-up-options">All start-up options of the fundamentals reports</a></li></ol></details>
+<p class="lead">OSA FAM (Fundamental Analysis Model) lists the <b>best 10 long holds</b>: stocks to buy and hold for
+months or years among the largest US companies. Each stock is scored on its company fundamentals (the 0-100 FAM
+fundamentals score: profitability, valuation, financial health, growth and the analyst view), its value and its
+long-term health. Each pick has a dated plan (an accumulation zone with a buy-by time, two average-down levels, three
+sell points with expected dates, a weekly-close stop, quarterly reviews and a max hold) that is followed hour by hour
+through the session, with sell warnings. Every watch list gets the same plans under its profile, and every stock shown
+gets a fundamentals report.</p>
+
+<div class="note"><b>Code</b>: the long holds are <code>python/osa_fam/osa_fam/longhold.py</code> (script
+<code>osa_fam_long_holds.py</code>) on the shared plan engine <code>python/osa_hold</code>; the fundamentals score and
+company reports are <code>python/osa_fam/osa_fam/</code> (<code>scoring.py</code>, <code>pipeline.py</code>, script
+<code>osa_fam_analyzer.py</code>). Cron wrapper <code>automate/run_osa_fam_model.sh</code> (worker
+<code>automate/osa_fam_long_holds.sh</code>). Package notes: <code>python/osa_fam/README.md</code>,
+<code>docs/osa_fam/README.md</code>. Not financial advice: a rules based estimate from public market and company data.</div>
+
+<h2 id="the-model-in-one-picture">The model in one picture<a class="anchor" href="#the-model-in-one-picture" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 604" role="img" aria-label="One full FAM run (after the close)" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M410.0,46 V61.0 H410.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,124 V139.0"/><path class="fl-line" d="M145.3,139.0 H674.7"/><path class="fl-line" d="M145.3,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M674.7,139.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M145.3,202 V217.0"/><path class="fl-line" d="M410.0,202 V217.0"/><path class="fl-line" d="M674.7,202 V217.0"/><path class="fl-line" d="M145.3,217.0 H674.7"/><path class="fl-line" d="M410.0,217.0 V230" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,264 V279.0 H410.0 V292" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,326 V341.0 H410.0 V354" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,388 V403.0 H410.0 V416" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,450 V465.0 H410.0 V478" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,512 V527.0"/><path class="fl-line" d="M145.3,527.0 H674.7"/><path class="fl-line" d="M145.3,527.0 V540" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,527.0 V540" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M674.7,527.0 V540" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="780.0" height="32" rx="16.0"/><text class="fl-t" x="410.0" y="34.0" text-anchor="middle">run_osa_fam_model.sh (cron 21:30, weekdays) -&gt; osa_fam_long_holds.sh</text><rect class="fl-box" x="20.0" y="76" width="780.0" height="48" rx="6"/><text class="fl-t" x="410.0" y="96.0" text-anchor="middle">osa_fam_long_holds.py: the stock pool, the 120 largest US companies ($5+, $10B+ market cap, $10M+ a day, no</text><text class="fl-t" x="410.0" y="112.0" text-anchor="middle">ETFs)</text><rect class="fl-src" x="20.0" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="145.3" y="174.0" text-anchor="middle">daily bars (1900 days, one batch</text><text class="fl-t" x="145.3" y="190.0" text-anchor="middle">download)</text><rect class="fl-src" x="284.7" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="410.0" y="182.0" text-anchor="middle">company profiles (cached 3 days)</text><rect class="fl-src" x="549.3" y="154" width="250.7" height="48" rx="4"/><text class="fl-t" x="674.7" y="174.0" text-anchor="middle">subscription export, when its</text><text class="fl-t" x="674.7" y="190.0" text-anchor="middle">token is set</text><rect class="fl-box" x="20.0" y="232" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="252.0" text-anchor="middle">scoring.py: the FAM fundamentals score 0-100 and the toxic asset checks, per company</text><rect class="fl-box" x="20.0" y="294" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="314.0" text-anchor="middle">longhold.py: fundamentals 50 + value 20 + health 30 = long hold score; BUY / ACCUMULATE / WATCH / AVOID</text><rect class="fl-box" x="20.0" y="356" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="376.0" text-anchor="middle">plans.py: the plan book; active plans followed on hourly bars and weekly closes; new plans for the top 10</text><rect class="fl-box" x="20.0" y="418" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="438.0" text-anchor="middle">the same for every watch list under profiles/&lt;user&gt;, each with its own plan book</text><rect class="fl-box" x="20.0" y="480" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="500.0" text-anchor="middle">pipeline.py: the fundamentals report of every stock the pages show</text><path class="fl-out" d="M20.0,542 H260.7 L270.7,552 V590 H20.0 Z"/><text class="fl-t" x="145.3" y="562.0" text-anchor="middle">screeners/fam/reports (top 10</text><text class="fl-t" x="145.3" y="578.0" text-anchor="middle">page, CSV, plan book)</text><path class="fl-out" d="M284.7,542 H525.3 L535.3,552 V590 H284.7 Z"/><text class="fl-t" x="410.0" y="570.0" text-anchor="middle">profiles/&lt;user&gt;/reports/fam</text><path class="fl-out" d="M549.3,542 H790.0 L800.0,552 V590 H549.3 Z"/><text class="fl-t" x="674.7" y="570.0" text-anchor="middle">fam/&lt;TICKER&gt;</text></svg><figcaption>One full FAM run (after the close)</figcaption></figure>
+
+<h2 id="when-it-runs">When it runs<a class="anchor" href="#when-it-runs" aria-label="Link to this section">#</a></h2>
+<p>Cron runs <code>run_osa_fam_model.sh</code> at <b>21:30</b> Monday to Friday, after the evening TAM run: the full run
+scores the pool, picks the top 10, issues new plans and writes the fundamentals reports. The crontab line sources the
+token file first, so the screener subscription token is in the environment. <code>run_osa_fam_model.sh --follow</code>
+runs at :50 from 10:50 to 15:50 and at 16:20: it moves the active plans on the latest hourly bars and uploads the pages;
+the scores and warnings stay those of the last full run. Company fundamentals are cached in
+<code>~/osa_data/proc/osa_fam/fundamentals/&lt;TICKER&gt;.json</code> for 72 hours, since they change with the quarterly
+reports: most nights only a third of the profiles are read again.</p>
+
+<h2 id="data-sources">Data sources<a class="anchor" href="#data-sources" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Source</th><th>Fields</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Screener subscription export (<code>elite.py</code>)</td><td>EPS, forward P/E, PEG, P/B, ROE, margins, debt/equity, current ratio, growth, short interest, float, average volume, ...</td><td>Primary when its token is in the environment. Four views (overview, valuation, financial, ownership) for NASDAQ, NYSE and AMEX with average volume over 50K, downloaded once per run.</td></tr>
+<tr><td>Company profile (<code>fundamentals.py</code>, the market data provider in <code>python/get_market_data</code>)</td><td>EV/EBITDA, free and operating cash flow, analyst price targets and recommendation, 52 week range, beta, employees; everything when there is no token</td><td>Free but less reliable. One request per company, spaced by <code>--request-delay</code>.</td></tr>
+<tr><td>Daily and hourly bars (the same provider)</td><td>Price history for the value and health parts and for following the plans</td><td>One batch download per 40 stocks.</td></tr>
+<tr><td>Nasdaq split calendar (<code>toxic.py</code>)</td><td>Upcoming reverse splits</td><td>For the toxic asset check.</td></tr>
+</tbody>
+</table>
+<p>Without the token FAM still runs on the company profiles alone; a thin or failed profile leaves most checks without
+data and the company shows <b>Limited data</b> (no long hold plan). Give the token through the environment, never on the
+command line. <b>Debt to equity</b>: the profile gives it as a percentage (20.088 means 0.20); FAM converts it to the
+ratio.</p>
+
+<h2 id="the-long-hold-score-and-rating">The long hold score and rating<a class="anchor" href="#the-long-hold-score-and-rating" aria-label="Link to this section">#</a></h2>
+<table class="sortable">
+<thead><tr><th>Part</th><th class="num">Points</th><th>How</th></tr></thead>
+<tbody>
+<tr><td>Fundamentals</td><td class="num">50</td><td>the FAM fundamentals score (below) halved</td></tr>
+<tr><td>Value</td><td class="num">20</td><td>under the 5 year high: 10-35% 10, within 10% 6, 35-55% 6, more 2; price / 200 day average: 0.95 or less 10, 1.05 8, 1.15 6, 1.3 3, more 0</td></tr>
+<tr><td>Health</td><td class="num">30</td><td>close over the SMA 200 (8), the 50 week average rising (6), weekly RSI 40-65 (6; 35-75: 3), a year vs SPY (even or better 6, within -15% 3), a rising 3 year log trend line (4)</td></tr>
+</tbody>
+</table>
+<p>Rating (in order): <span class="badge bad">AVOID</span> a toxic asset, fundamentals under 40, or a score under 45;
+<b>WATCH</b> limited fundamentals data, overheated (1.5x the 200 day average or a weekly RSI of 80+), still under a falling
+50 week average, or a score under 60 (<code>--min-score</code>); <span class="badge ok">BUY</span> within 1.15x the 200 day
+average; <b>ACCUMULATE</b> otherwise (the zone waits near the 200 day average). The top 10 are the best BUY and
+ACCUMULATE scores not cooling down after a stop or sell signal (14 days).</p>
+
+<h2 id="the-plan">The plan<a class="anchor" href="#the-plan" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Part</th><th>Level</th><th>Size / rule</th></tr></thead>
+<tbody>
+<tr><td>Accumulation zone</td><td>7% under the price up to the price (BUY, by the 10th daily close) or 0.97-1.1x the SMA 200 (ACCUMULATE, by the 40th)</td><td>half the full size</td></tr>
+<tr><td>Average down 1 / 2</td><td>12% under the entry (or just over the 1 year low when 8-25% under) / 24% under (or just over the 2 year low when 20-40% under)</td><td>a quarter each, only before Sell 1</td></tr>
+<tr><td>Stop</td><td>15% under Average down 2</td><td>on a <b>weekly close</b> (the week's last trading day, 16:00 ET): the thesis is broken</td></tr>
+<tr><td>Sell 1 / 2 / 3</td><td>the 52 week high or the mean analyst target, whichever is higher (1.2-1.6x the entry) / 1.3x Sell 1 (at least 1.8x the entry) / 1.35x Sell 2 (at least 2.5x)</td><td>a quarter / a third of the rest / half the rest; the last quarter rides until a SELL warning or the max hold</td></tr>
+<tr><td>Dates</td><td>from the 3 year trend pace (8-40% a year), in trading days: Sell 1 40-504, Sell 2 up to 756</td><td></td></tr>
+<tr><td>Reviews</td><td>every 63 trading days (a quarter), four of them</td><td>check the fundamentals report after each quarterly report</td></tr>
+<tr><td>Max hold</td><td>1260 trading days (5 years)</td><td>the plan closes</td></tr>
+</tbody>
+</table>
+<p>Sell warnings (daily and weekly closes): two weekly closes under the 50 week average (TRIM; SELL once Sell 1 is done),
+1.45x the 200 day average (TRIM) or 1.8x (SELL), weekly RSI 85+ (TRIM), a death cross in the last 10 days (WATCH), the
+fundamentals score down 15 points since the plan (WATCH), 25 points (TRIM) or under 40 (SELL), a toxic asset (SELL),
+SPY under its 200 day average (WATCH). Plans are followed hour by hour the same way as the TAM swing trades: see
+<a href="tam.html#following-the-plans-hour-by-hour">Following the plans hour by hour</a>.</p>
+
+<h2 id="the-fam-fundamentals-score-0-100">The FAM fundamentals score (0-100)<a class="anchor" href="#the-fam-fundamentals-score-0-100" aria-label="Link to this section">#</a></h2>
+<p>Each check gives full points at the best level and fewer at lower levels (<code>scoring.py</code>):</p>
+<table>
+<thead><tr><th>Category</th><th>Check</th><th class="num">Max</th><th>Points by level</th></tr></thead>
+<tbody>
+<tr><td rowspan="4">Profitability (25)</td><td>EPS (ttm) positive</td><td class="num">5</td><td>&gt; 0: 5</td></tr>
+<tr><td>Forward EPS vs trailing</td><td class="num">5</td><td>forward above trailing 5; profitable but not growing 2</td></tr>
+<tr><td>Return on equity</td><td class="num">8</td><td>15%+ 8; 8%+ 5; above 0 2</td></tr>
+<tr><td>Net profit margin</td><td class="num">7</td><td>15%+ 7; 5%+ 4; above 0 2</td></tr>
+<tr><td rowspan="4">Valuation (25)</td><td>Forward P/E</td><td class="num">8</td><td>&le; 15: 8; &le; 25: 5; &le; 40: 2</td></tr>
+<tr><td>PEG</td><td class="num">7</td><td>&le; 1: 7; &le; 2: 4; &le; 3: 1</td></tr>
+<tr><td>Price / book</td><td class="num">5</td><td>&le; 3: 5; &le; 6: 2</td></tr>
+<tr><td>EV / EBITDA</td><td class="num">5</td><td>&le; 10: 5; &le; 20: 2</td></tr>
+<tr><td rowspan="3">Financial health (25)</td><td>Debt / equity</td><td class="num">10</td><td>&lt; 0.5: 10; &lt; 1: 7; &lt; 2: 3</td></tr>
+<tr><td>Current ratio</td><td class="num">7</td><td>&ge; 1.5: 7; &ge; 1: 4</td></tr>
+<tr><td>Free cash flow</td><td class="num">8</td><td>positive 8</td></tr>
+<tr><td rowspan="2">Growth (15)</td><td>Revenue growth</td><td class="num">8</td><td>15%+ 8; 5%+ 5; above 0 2</td></tr>
+<tr><td>Earnings growth</td><td class="num">7</td><td>15%+ 7; above 0 3</td></tr>
+<tr><td rowspan="2">Analyst view (10)</td><td>Upside to the mean price target</td><td class="num">6</td><td>20%+ 6; 5%+ 3; above 0 1</td></tr>
+<tr><td>Recommendation (1 strong buy - 5 sell)</td><td class="num">4</td><td>&le; 2: 4; &le; 3: 2</td></tr>
+</tbody>
+</table>
+
+<h3 id="missing-data-and-the-rating">Missing data and the rating<a class="anchor" href="#missing-data-and-the-rating" aria-label="Link to this section">#</a></h3>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 308" role="img" aria-label="From checks to a rating" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M410.0,46 V61.0 H410.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,108 V123.0 H410.0 V136" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,170 V185.0 H410.0 V198" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,232 V247.0"/><path class="fl-line" d="M92.4,247.0 H727.6"/><path class="fl-line" d="M92.4,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M251.2,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M410.0,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M568.8,247.0 V260" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M727.6,247.0 V260" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="780.0" height="32" rx="16.0"/><text class="fl-t" x="410.0" y="34.0" text-anchor="middle">Every check: points earned, or no data</text><rect class="fl-box" x="20.0" y="76" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="96.0" text-anchor="middle">Leave out the checks without data; Score = earned / possible x 100</text><rect class="fl-box" x="20.0" y="138" width="780.0" height="32" rx="6"/><text class="fl-t" x="410.0" y="158.0" text-anchor="middle">Coverage = possible points with data / 100</text><polygon class="fl-dec" points="32.0,200 788.0,200 800.0,216.0 788.0,232 32.0,232 20.0,216.0"/><text class="fl-t" x="410.0" y="220.0" text-anchor="middle">Coverage &gt;= 0.5?</text><rect class="fl-box" x="20.0" y="262" width="144.8" height="32" rx="6"/><text class="fl-t" x="92.4" y="282.0" text-anchor="middle">Strong 70+</text><rect class="fl-box" x="178.8" y="262" width="144.8" height="32" rx="6"/><text class="fl-t" x="251.2" y="282.0" text-anchor="middle">Fair 50+</text><rect class="fl-box" x="337.6" y="262" width="144.8" height="32" rx="6"/><text class="fl-t" x="410.0" y="282.0" text-anchor="middle">Weak 30+</text><rect class="fl-box" x="496.4" y="262" width="144.8" height="32" rx="6"/><text class="fl-t" x="568.8" y="282.0" text-anchor="middle">Poor under 30</text><rect class="fl-box" x="655.2" y="262" width="144.8" height="32" rx="6"/><text class="fl-t" x="727.6" y="282.0" text-anchor="middle">Limited data</text></svg><figcaption>From checks to a rating</figcaption></figure>
+<p>A missing number never counts as a bad one. A company scored on only a few checks says Limited data, however high
+its scaled score, and gets no long hold plan.</p>
+<p><b>Worked example.</b> A company earns 52 points from checks worth 80 (EV/EBITDA, free cash flow and the price
+target are missing, 20 points): score = 52 / 80 x 100 = 65, coverage 0.8, rating <b>Fair</b>; it adds 32.5 of the 50
+fundamentals points to the long hold score.</p>
+
+<h2 id="watch-lists">Watch lists<a class="anchor" href="#watch-lists" aria-label="Link to this section">#</a></h2>
+<p>The same files as TAM, with the same rules: <code>~/osa_data/profiles/&lt;user&gt;/watchlists</code>,
+<code>archive</code> folders skipped, <code>#</code> starts a comment, a file with <code># PROC:NO</code> is skipped and
+several tickers may share a line. Each list gets its own long hold plan book in
+<code>profiles/&lt;user&gt;/reports/fam</code>; a stock gets a plan when FAM rates it BUY or ACCUMULATE, and its sell
+warnings either way. Watch list stocks get a fundamentals report, but stay out of the public FAM summary. See
+<a href="tam.html#watch-lists">TAM watch lists</a>.</p>
+
+<h2 id="outputs">Outputs<a class="anchor" href="#outputs" aria-label="Link to this section">#</a></h2>
+<pre class="tree"><code>~/osa_data/screeners/fam/
+  reports/fam_top10.html, fam_top10.inc.html   the page: top 10 cards, plans still open, closed plans, all stocks
+  reports/fam_top10.csv, fam_candidates.csv, fam_plans.json, fam_rows.json, fam_summary.json
+  reports/archive/                             each run's page and CSV files
+~/osa_data/profiles/&lt;user&gt;/reports/fam/
+  &lt;list&gt;.html, &lt;list&gt;.inc.html, &lt;list&gt;.csv, &lt;list&gt;_plans.json, watchlists.json
+~/osa_data/fam/
+  AAPL/AAPL.html, AAPL.inc.html                      fundamentals report: score, every check, key numbers, toxic checks
+  AAPL/AAPL_fundamentals_&lt;stamp&gt;.csv, AAPL_checks_&lt;stamp&gt;.csv, AAPL_toxic_&lt;stamp&gt;.csv
+  summary_reports/fam_summary.html / .inc.html / .csv   the top 10 and open plan stocks of the last full run
+  css/osa_fam.css
+~/osa_data/proc/osa_fam/fundamentals/AAPL.json       the cached fundamentals (72 hours)
+~/osa_data/all_stocks/osa_fam_last_update.txt        finish time of the last full run, for the site's data status page
+~/osa_data/logs/osa_fam_longhold.log, osa_fam_long_holds_&lt;stamp&gt;.log, osa_fam_follow_&lt;stamp&gt;.log</code></pre>
+<p>The worker uploads <code>screeners/fam</code> and the profiles (archives excluded), and after a full run
+<code>fam/</code> and then the update time file, only after the data upload worked, so the site never claims data it does
+not have. <code>OSA_UPLOAD=0</code> skips the upload. Pages: <code>/stocks/fam/</code> (the top 10),
+<code>/stocks/profiles/?p=&lt;user&gt;</code> and <code>fam/ticker.php?t=AAPL</code>.</p>
+
+<h2 id="how-to-run">How to run<a class="anchor" href="#how-to-run" aria-label="Link to this section">#</a></h2>
+<pre><code>cd ~/git/osa_public/python/osa_fam
+./osa_fam_long_holds.py                        # a full run: the top 10, every watch list, the fundamentals reports
+./osa_fam_long_holds.py --follow               # move the active plans on the latest hourly bars
+./osa_fam_long_holds.py --user personal           # only that profile's watch lists
+./osa_fam_analyzer.py AAPL MSFT NVDA           # fundamentals reports of a few companies only
+./osa_fam_swing_trade.py AAPL MSFT             # the original swing trade analysis (a command line tool only)
+OSA_UPLOAD=0 ~/git/osa_public/automate/run_osa_fam_model.sh   # what cron runs, without the upload</code></pre>
+<p>Exit codes of <code>osa_fam_long_holds.py</code>: 0 done, 2 some stocks failed, 1 nothing analyzed, 3 another run
+holds <code>~/osa_data/screeners/fam/.osa_fam_plans.lock</code>, 64 bad options.</p>
+<h4>Arguments</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>tickers</code></td><td>Tickers added to the pool, e.g. AAPL MSFT</td></tr></tbody></table><h4>General</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>--top TOP</code></td><td>Stocks on the list (default 10)</td></tr><tr><td><code>--min-score MIN_SCORE</code></td><td>Score a stock needs for a plan (default 60)</td></tr><tr><td><code>--pool POOL</code></td><td>Stocks considered, most traded (TAM) or largest (FAM) first (default 120)</td></tr><tr><td><code>--pool-source POOL_SOURCE</code></td><td>Where the stock pool comes from (default auto: the saved screener tables, the screener subscription, the Nasdaq screener, then the seed list) <span class="badge">auto, tables, elite, nasdaq, seed</span></td></tr><tr><td><code>--follow</code></td><td>Only move the active plans on the latest hourly bars and write the pages again (the scores and the top 10 stay those of the last full run)</td></tr><tr><td><code>--no-watchlists</code></td><td>Skip the watch lists of the profiles</td></tr><tr><td><code>--user USER</code></td><td>Only this profile&#x27;s watch lists (default: every profile)</td></tr><tr><td><code>--watchlists-only</code></td><td>Only the watch lists (the top 10 page and plan book are left as they are)</td></tr><tr><td><code>--request-delay SECONDS</code></td><td>Seconds between data downloads (default 2)</td></tr><tr><td><code>--keep-runs KEEP_RUNS</code></td><td>Archived runs kept</td></tr><tr><td><code>--data-dir DATA_DIR</code></td><td>Data folder (default $OSA_DATA, $OSAdata or ~/osa_data)</td></tr><tr><td><code>--log-level LOG_LEVEL</code></td><td> <span class="badge">DEBUG, INFO, WARNING, ERROR</span></td></tr><tr><td><code>--version</code></td><td>show program&#x27;s version number and exit</td></tr></tbody></table>
+
+<h2 id="the-original-swing-trade-analysis">The original swing trade analysis<a class="anchor" href="#the-original-swing-trade-analysis" aria-label="Link to this section">#</a></h2>
+<p><code>legacy.py</code> is generated from the original <code>python/post_analysis/make_stock_profile.py</code> without
+changes: 12 categories of up to 5 points (employees, float, short interest, forward P/E, ROE, EBITDA, enterprise value
+vs market cap, average volume, average volume vs its 10 day average, price against the analyst high and low targets and
+the 52 week high and low), including its quirks (a missing value counts as 0; it prints debt to equity as the raw
+percentage). It is no longer part of the web pages: <code>osa_fam_swing_trade.py TICKER ...</code> prints it,
+<code>-q</code> only the score lines, and <code>-o DIR</code> also writes
+<code>&lt;TICKER&gt;_swing_trade_analysis_&lt;stamp&gt;.txt</code> with the <code>sts_csv1</code> / <code>sts_csv2</code> lines,
+so the old searches keep working. A unit test checks the ACB example from November 13, 2021: 20 of 60 points, 33%.</p>
+<h4>Arguments</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>tickers</code></td><td>Ticker symbols, for example AAPL MSFT NVDA</td></tr></tbody></table><h4>General</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>-o, --output-dir OUTPUT_DIR</code></td><td>Also write &lt;TICKER&gt;_swing_trade_analysis_&lt;stamp&gt;.txt into this folder</td></tr><tr><td><code>-q, --quiet</code></td><td>Print only the score line of each ticker</td></tr><tr><td><code>--retries RETRIES</code></td><td>Retries per download (default: 3)</td></tr><tr><td><code>--request-delay SECONDS</code></td><td>Seconds between data downloads (default: 2)</td></tr><tr><td><code>--version</code></td><td>show program&#x27;s version number and exit</td></tr></tbody></table>
+
+<h2 id="manual-testing">Manual testing<a class="anchor" href="#manual-testing" aria-label="Link to this section">#</a></h2>
+<ol>
+<li><b>Unit tests</b> (offline): <code>cd python/osa_fam &amp;&amp; python3 -m unittest discover -s tests</code>. The long
+holds are <code>tests/test_longhold.py</code> (top 10, plan levels in order, the weekly-close stop, the fundamentals cache,
+watch lists kept out of the summary); the rest covers the fundamentals score and the ACB 20 / 60 swing trade check.</li>
+<li><b>A long hold run into a scratch folder</b>: <code>./osa_fam_long_holds.py --data-dir /tmp/fam_test --pool-source seed --pool 30</code>
+and open <code>/tmp/fam_test/screeners/fam/reports/fam_top10.html</code>.</li>
+<li><b>One company</b>: <code>./osa_fam_analyzer.py --data-dir /tmp/fam_test AAPL</code> and open
+<code>/tmp/fam_test/fam/AAPL/AAPL.html</code>; <code>AAPL_checks_&lt;stamp&gt;.csv</code> lists each check's value and
+points to sum by hand.</li>
+</ol>
+
+<h2 id="validate-that-a-production-run-was-right">Validate that a production run was right<a class="anchor" href="#validate-that-a-production-run-was-right" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>~/osa_data/logs/osa_fam_long_holds_&lt;stamp&gt;.log</code> ends with "Finished at ..., run time ...s" and no
+"upload(s) failed" line; it says how many fundamentals came from the cache and whether the subscription export was used.</li>
+<li><code>screeners/fam/reports/fam_summary.json</code>: <code>kind</code> <code>full</code> after 21:30,
+<code>follow</code> during the session; <code>top10</code> the tickers.</li>
+<li>The FAM update time on the site's data status page is after 21:30.</li>
+<li>Spot check a company's fundamentals report against its quote page: forward P/E, debt/equity (as a ratio), margins.</li>
+</ul>
+
+<h2 id="troubleshooting">Troubleshooting<a class="anchor" href="#troubleshooting" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Symptom</th><th>Cause and fix</th></tr></thead>
+<tbody>
+<tr><td>Many companies "Limited data", few plans</td><td>No subscription token (company profiles only) or the profiles are throttled. Check that the cron line sources the token file.</td></tr>
+<tr><td>Exit 3</td><td>Another long hold run holds the plan lock (a full run still going at a follow run's time).</td></tr>
+<tr><td>Exit 2</td><td>Some stocks failed (the log lists them: too few bars, an ETF, no profile); the others were written and uploaded.</td></tr>
+<tr><td>Fundamentals look a few days old</td><td>Expected: the cache keeps them 72 hours. Delete <code>proc/osa_fam/fundamentals/&lt;TICKER&gt;.json</code> to read one again.</td></tr>
+<tr><td>Site shows old FAM data</td><td>Upload failed (rsync exit codes in the log). Rerun <code>run_osa_fam_model.sh --follow</code> or upload by hand; see <a href="automation.html">Automation</a>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="all-start-up-options">All start-up options of the fundamentals reports<a class="anchor" href="#all-start-up-options" aria-label="Link to this section">#</a></h2>
+<p><code>osa_fam_analyzer.py --help</code> prints the same list.</p>
+<h4>Arguments</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>tickers</code></td><td>Ticker symbols, for example AAPL MSFT NVDA</td></tr></tbody></table><h4>General</h4><table class="opts"><thead><tr><th>Option</th><th>Meaning (default)</th></tr></thead><tbody><tr><td><code>-f, --tickers-file TICKERS_FILE</code></td><td>Watch list or ticker file (# starts a comment); may be repeated</td></tr><tr><td><code>--watchlists</code></td><td>Add every ticker of the watch lists under &lt;data dir&gt;/profiles/*/watchlists</td></tr><tr><td><code>--data-dir DATA_DIR</code></td><td>Data directory (default: $OSA_DATA or ~/osa_data)</td></tr><tr><td><code>--min-coverage MIN_COVERAGE</code></td><td>Share of the score that needs data for a rating (default: 0.5)</td></tr><tr><td><code>--replace-summary</code></td><td>Summary lists only the tickers of this run (default: merge with earlier runs)</td></tr><tr><td><code>--retries RETRIES</code></td><td>Retries per download (default: 3)</td></tr><tr><td><code>--retry-wait RETRY_WAIT</code></td><td>Seconds before the first retry, doubled each time (default: 2)</td></tr><tr><td><code>--request-delay SECONDS</code></td><td>Seconds between data downloads (default: 2)</td></tr><tr><td><code>--keep-runs KEEP_RUNS</code></td><td>Runs of files kept per ticker (default: 10)</td></tr><tr><td><code>--log-level LOG_LEVEL</code></td><td>Console log level; the log files always get DEBUG (default: INFO) <span class="badge">DEBUG, INFO, WARNING, ERROR</span></td></tr><tr><td><code>--include-etfs</code></td><td>Analyze ETFs and funds too (default: skipped and left out of the output, since a company fundamentals score does not apply to a fund)</td></tr><tr><td><code>--no-split-calendar</code></td><td>Do not read the Nasdaq split calendar (upcoming reverse splits for the toxic assets check); the split history from the company profile is still used</td></tr><tr><td><code>--version</code></td><td>show program&#x27;s version number and exit</td></tr></tbody></table>
+<p>Exit codes: 0 done, 2 some tickers failed, 1 every ticker failed, 3 another run active, 64 bad options.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="tam.html">&larr; TAM model</a><span></span></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

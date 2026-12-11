@@ -1,0 +1,171 @@
+{
+  "overall": {
+    "picks": 60,
+    "taken": 43,
+    "wins": 26,
+    "win_rate": 0.6047,
+    "avg_win": 0.023,
+    "avg_loss": -0.0182,
+    "expectancy": 0.0067,
+    "avg_dollars": 67.07
+  },
+  "confidence": {
+    "score": 73.4,
+    "label": "High",
+    "sample": 43,
+    "provisional": false,
+    "basis": "26 wins in 43 trades"
+  },
+  "calibration": [
+    {
+      "band": "0-40",
+      "picks": 12,
+      "taken": 7,
+      "wins": 4,
+      "win_rate": 0.5714,
+      "avg_win": 0.0157,
+      "avg_loss": -0.0109,
+      "expectancy": 0.0043,
+      "avg_dollars": 42.67
+    },
+    {
+      "band": "40-55",
+      "picks": 12,
+      "taken": 8,
+      "wins": 5,
+      "win_rate": 0.625,
+      "avg_win": 0.0225,
+      "avg_loss": -0.0257,
+      "expectancy": 0.0044,
+      "avg_dollars": 44.21
+    },
+    {
+      "band": "55-70",
+      "picks": 12,
+      "taken": 8,
+      "wins": 6,
+      "win_rate": 0.75,
+      "avg_win": 0.0258,
+      "avg_loss": -0.0093,
+      "expectancy": 0.017,
+      "avg_dollars": 170.01
+    },
+    {
+      "band": "70+",
+      "picks": 24,
+      "taken": 20,
+      "wins": 11,
+      "win_rate": 0.55,
+      "avg_win": 0.0243,
+      "avg_loss": -0.0201,
+      "expectancy": 0.0044,
+      "avg_dollars": 43.56
+    }
+  ],
+  "patterns": {
+    "collapse_risk": [
+      {
+        "group": "high",
+        "picks": 18,
+        "taken": 15,
+        "wins": 9,
+        "win_rate": 0.6,
+        "avg_win": 0.0197,
+        "avg_loss": -0.0195,
+        "expectancy": 0.004,
+        "avg_dollars": 40.47
+      },
+      {
+        "group": "medium",
+        "picks": 21,
+        "taken": 14,
+        "wins": 7,
+        "win_rate": 0.5,
+        "avg_win": 0.0185,
+        "avg_loss": -0.0159,
+        "expectancy": 0.0013,
+        "avg_dollars": 13.35
+      },
+      {
+        "group": "low",
+        "picks": 21,
+        "taken": 14,
+        "wins": 10,
+        "win_rate": 0.7143,
+        "avg_win": 0.029,
+        "avg_loss": -0.0203,
+        "expectancy": 0.0149,
+        "avg_dollars": 149.28
+      }
+    ],
+    "warning": [
+      {
+        "group": "had a warning",
+        "picks": 31,
+        "taken": 24,
+        "wins": 13,
+        "win_rate": 0.5417,
+        "avg_win": 0.0264,
+        "avg_loss": -0.0207,
+        "expectancy": 0.0048,
+        "avg_dollars": 48.14
+      },
+      {
+        "group": "no warning",
+        "picks": 29,
+        "taken": 19,
+        "wins": 13,
+        "win_rate": 0.6842,
+        "avg_win": 0.0195,
+        "avg_loss": -0.0135,
+        "expectancy": 0.0091,
+        "avg_dollars": 90.96
+      }
+    ],
+    "session": [
+      {
+        "group": "market hours",
+        "picks": 60,
+        "taken": 43,
+        "wins": 26,
+        "win_rate": 0.6047,
+        "avg_win": 0.023,
+        "avg_loss": -0.0182,
+        "expectancy": 0.0067,
+        "avg_dollars": 67.07
+      }
+    ],
+    "earnings": [
+      {
+        "group": "no earnings",
+        "picks": 36,
+        "taken": 25,
+        "wins": 13,
+        "win_rate": 0.52,
+        "avg_win": 0.0217,
+        "avg_loss": -0.017,
+        "expectancy": 0.0031,
+        "avg_dollars": 31.2
+      },
+      {
+        "group": "earnings in play",
+        "picks": 24,
+        "taken": 18,
+        "wins": 13,
+        "win_rate": 0.7222,
+        "avg_win": 0.0243,
+        "avg_loss": -0.0211,
+        "expectancy": 0.0117,
+        "avg_dollars": 116.87
+      }
+    ]
+  },
+  "plans": [
+    "Market hours trades are the strongest at 60% (43 trades): weight the list toward them.",
+    "A higher day trade score did not win more often yet: the score needs re-weighting once there are more results."
+  ],
+  "days": 12,
+  "first_day": "2026-10-26",
+  "last_day": "2026-11-06",
+  "records": 60
+}

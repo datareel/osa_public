@@ -1,0 +1,7 @@
+rc: 2
+--- stdout
+
+--- stderr
+usage: osa_core_agent [-h] {run} ...
+osa_core_agent: error: argument command: invalid choice: 'foo' (choose from run)
+

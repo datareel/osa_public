@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--min=fwd_pe:1",
+  "--columns=fwd_pe,eps_this_y",
+  "elite_export_valuation.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "AAPL, Fwd P/E = 33.10, EPS this Y = 10.25%\n",
+ "stderr": "Opening file elite_export_valuation.csv\nINFO - Reading CSV file elite_export_valuation.csv\nINFO - elite_export_valuation.csv: valuation table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

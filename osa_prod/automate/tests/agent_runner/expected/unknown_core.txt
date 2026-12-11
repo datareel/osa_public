@@ -1,0 +1,6 @@
+rc: 2
+--- stdout
+
+--- stderr
+ERROR: unknown core 'nosuch' (cores: claude_ai, public, replayai)
+

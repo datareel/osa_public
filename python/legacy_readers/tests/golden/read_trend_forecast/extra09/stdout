@@ -1,0 +1,12 @@
+Rank,Ticker,Generated,Close,Bullish_Score,Squeeze_Final_Action,Trend,Trend_Age_Bars,Sell_Target_1,Buy_Target_1,Stop,Call_Wall,Put_Wall,Options_Bias,Gamma_Squeeze_Risk,Short_Squeeze_Risk,As_Of,Expected_Remaining_Bars,Short_Percent_Of_Float,Days_To_Cover,Implied_Move,Put_Call_Volume_Ratio,ADX_14,RSI_14,Score_Votes,Reason,Summary_File
+1,HEXA,2026-11-01 12:00,0x1.8p3,0x40,BUY,Bullish,0x10,0x20,0x8,-0x1p99999,7,1e999,Bullish,Low,Low,x,inf,0x1p-1074,  12 , 5,-0,nan,NAN(123),INFINITY,r1,squeeze_trend_forecast_summary_20261101_120000.csv
+2,hexa,2026-11-02,,1,,,,,,,,,,,,,,,,,,,,,,squeeze_trend_forecast_summary_20261101_110000.csv
+3,INFS,2026-11-01 12:00,inf,inf,SELL,Bearish,-inf,inf,-inf,1e400,-1e400,nan,Neutral,High,Moderate,y,-inf,-INF,+inf,1e-400,4e-320,1.5e,1e+,.5,r2,squeeze_trend_forecast_summary_20261101_120000.csv
+4,LOWER,2026-11-01 11:00,99,99,BUY,,,,,,,,,,,,,,,,,,,,,squeeze_trend_forecast_summary_20261101_120000.csv
+5,Lower,2026-11-01 12:00,98,98,BUY,,,,,,,,,,,,,,,,,,,,,squeeze_trend_forecast_summary_20261101_120000.csv
+6,lower,2026-11-01 12:00,123456789012345678901234567890,-1234567.891,BUY,,,,,,,,,,,,,,,,,,,,éÿ,squeeze_trend_forecast_summary_20261101_120000.csv
+7,neg0,2026-11-01 12:00,-0.0,-0.0004,SHORT SELL,Bullish,-0.5,-0.004,0.004,-0.0,1e308,-1e308,a,b,c,z,2.5,3.5,0.125,1e22,1e-7,2.675,1.005,0.05,r4,squeeze_trend_forecast_summary_20261101_120000.csv
+8,NULS,2026-11-01 12:00,1
+9,ZERO,2026-11-01 12:00,0,50,BUY,,,10,0,,,,,,,,,,,,,,,,r6,squeeze_trend_forecast_summary_20261101_120000.csv
+10,,x,,2,,,,,,,,,,,,,,,,,,,,,,squeeze_trend_forecast_summary_20261101_110000.csv
+11,,,,,

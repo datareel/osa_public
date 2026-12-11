@@ -1,0 +1,2 @@
+{"items": "2", "feed": [{"title": "Xandar Imaging to be acquired by Globex for $9 per share in cash", "url": "https://example.com/av1", "time_published": "20261030T083000", "summary": "Deal.", "source": "Benzinga", "ticker_sentiment": [{"ticker": "XRX", "relevance_score": "0.9"}]},
+ {"title": "Other company news", "url": "https://example.com/av2", "time_published": "20261030T090000", "summary": "", "source": "Zacks", "ticker_sentiment": [{"ticker": "AAPL"}]}]}

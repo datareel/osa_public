@@ -1,0 +1,937 @@
+{
+ "_about": "Scheduled US macro events for the SIP trader macro rule and the SIP list tag (python/osa_macro, docs/automation/osa_macro.md). Runtime copy: $OSA_DATA/etc/macro_calendar.json (automate/osa_macro.sh install). Times are US Eastern wall clock (DST-safe: compared as ET local times). Check with: automate/osa_macro.sh check",
+ "version": 1,
+ "timezone": "America/New_York",
+ "fetched": {
+  "cpi": "https://www.bls.gov/schedule/news_release/cpi.htm (2026-11-10: lists Oct 2026 - Nov 2027 only)",
+  "ppi": "https://www.bls.gov/schedule/news_release/ppi.htm (2026-11-10: Oct 2026 - Nov 2027)",
+  "nfp": "https://www.bls.gov/schedule/news_release/empsit.htm (2026-11-10: Oct 2026 - Nov 2027)",
+  "fomc": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (2026-11-10, page last update 2026-10-28; 2027 tentative; times 14:00 statement / 14:30 press conference are the Fed standard, not on the page)"
+ },
+ "missing": "CPI, PPI and NFP dates before Oct 2026 are not on the BLS schedule pages: not filled (the owner to add from the BLS archive if wanted). FOMC 2025 minutes past Dec 2025 and 2026 Oct/Dec minutes are not yet scheduled on the page. The Aug 22 2025 notation vote is not an event. PCE (BEA) dates are not filled: the BEA schedule was not fetched (only the BLS and Fed pages were allowed).",
+ "types": {
+  "CPI": {
+   "label": "CPI",
+   "enabled": true,
+   "group": "CPI",
+   "kind": "cpi",
+   "session": "pre"
+  },
+  "FOMC": {
+   "label": "FOMC decision",
+   "enabled": true,
+   "group": "FOMC",
+   "kind": "fomc",
+   "session": "regular"
+  },
+  "FOMC_PRESS": {
+   "label": "FOMC press conference",
+   "enabled": true,
+   "group": "FOMC",
+   "kind": "fomc",
+   "session": "regular"
+  },
+  "PPI": {
+   "label": "PPI",
+   "enabled": false,
+   "group": "PPI",
+   "kind": "ppi",
+   "session": "pre"
+  },
+  "NFP": {
+   "label": "Jobs report",
+   "enabled": false,
+   "group": "NFP",
+   "kind": "jobs",
+   "session": "pre"
+  },
+  "FOMC_MINUTES": {
+   "label": "FOMC minutes",
+   "enabled": false,
+   "group": "FOMC_MINUTES",
+   "kind": "fomc",
+   "session": "regular"
+  },
+  "PCE": {
+   "label": "PCE",
+   "enabled": false,
+   "group": "PCE",
+   "kind": "pce",
+   "session": "pre"
+  }
+ },
+ "events": [
+  {
+   "date": "2025-01-29",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-01-29",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-02-19",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jan 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-03-19",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-03-19",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-04-09",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Mar 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-05-07",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-05-07",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-05-28",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "May 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-06-18",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-06-18",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-07-09",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jun 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-07-30",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-07-30",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-08-20",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jul 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-09-17",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-09-17",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-10-08",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Sep 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-10-29",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-10-29",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-11-19",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Oct 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2025-12-10",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-12-10",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2025-12-30",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Dec 2025 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-01-28",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-01-28",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-02-18",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jan 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-03-18",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-03-18",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-04-08",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Mar 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-04-29",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-04-29",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-05-20",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Apr 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-06-17",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-06-17",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-07-08",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jun 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-07-29",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-07-29",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-08-19",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Jul 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-09-16",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-09-16",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-10-07",
+   "event": "FOMC_MINUTES",
+   "time": "14:00",
+   "ref": "Sep 2026 meeting minutes",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-10-28",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-10-28",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-11-06",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Oct 2026",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-11-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Oct 2026",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-11-13",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Oct 2026",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-12-04",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Nov 2026",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-12-09",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-12-09",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": true,
+   "sep": true
+  },
+  {
+   "date": "2026-12-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Nov 2026",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2026-12-15",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Nov 2026",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-08",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Dec 2026",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-13",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Dec 2026",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-14",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Dec 2026",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-01-27",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-02-05",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Jan 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-02-11",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Jan 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-02-12",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Jan 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-03-05",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Feb 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-03-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Feb 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-03-12",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Feb 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-03-17",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-03-17",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-04-02",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Mar 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-04-13",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Mar 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-04-14",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Mar 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-04-28",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-04-28",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-05-07",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Apr 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-05-12",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Apr 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-05-13",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Apr 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-06-04",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "May 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-06-09",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-06-09",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-06-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "May 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-06-11",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "May 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-07-02",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Jun 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-07-14",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Jun 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-07-15",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Jun 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-07-28",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-07-28",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-08-06",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Jul 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-08-10",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Jul 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-08-11",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Jul 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-09-03",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Aug 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-09-10",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Aug 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-09-14",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Aug 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-09-15",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-09-15",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-10-08",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Sep 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-10-14",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Sep 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-10-15",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Sep 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-10-27",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-10-27",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)"
+  },
+  {
+   "date": "2027-11-05",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Oct 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-11-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Oct 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-11-12",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Oct 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-12-03",
+   "event": "NFP",
+   "time": "08:30",
+   "ref": "Nov 2027",
+   "source": "https://www.bls.gov/schedule/news_release/empsit.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-12-08",
+   "event": "FOMC",
+   "time": "14:00",
+   "ref": "meeting decision",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-12-08",
+   "event": "FOMC_PRESS",
+   "time": "14:30",
+   "ref": "press conference",
+   "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "confirmed": false,
+   "note": "tentative until confirmed at the meeting before it (Fed page)",
+   "sep": true
+  },
+  {
+   "date": "2027-12-10",
+   "event": "CPI",
+   "time": "08:30",
+   "ref": "Nov 2027",
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "confirmed": true
+  },
+  {
+   "date": "2027-12-15",
+   "event": "PPI",
+   "time": "08:30",
+   "ref": "Nov 2027",
+   "source": "https://www.bls.gov/schedule/news_release/ppi.htm",
+   "confirmed": true
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/finvizelite_technical_extra.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Volume,RSI,SMA20,50D High,52W Range\nAAPL,1,70.5,1,-2,10 - 20\nNEW,2,20,-3,,5 - 9\nZZZ,3,50,0,1,\n",
+ "stderr": "Opening file in/finvizelite_technical_extra.csv\nINFO - Reading CSV file in/finvizelite_technical_extra.csv\nINFO - in/finvizelite_technical_extra.csv: technical table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

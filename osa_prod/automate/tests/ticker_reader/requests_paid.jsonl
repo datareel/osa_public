@@ -1,0 +1,15 @@
+{"retries": 0, "wait": 0.1, "request_delay": 0.0}
+{"op":"history","symbol":"AAPL","period":"5y","interval":"1d"}
+{"op":"options","symbol":"AAPL"}
+{"op":"chain","symbol":"AAPL","expiration":"2026-11-27"}
+{"op":"news","symbol":"AAPL"}
+{"op":"upgrades","symbol":"AAPL"}
+{"op":"calendar","symbol":"AAPL"}
+{"op":"info","symbol":"AAPL"}
+{"op":"profile","symbol":"AAPL"}
+{"op":"splits","symbol":"AAPL"}
+{"op":"balance","symbol":"AAPL"}
+{"op":"income","symbol":"AAPL"}
+{"op":"history","symbol":"^GSPC","period":"1y","interval":"1d"}
+{"op":"nosuchop","symbol":"AAPL"}
+{"quit":true}

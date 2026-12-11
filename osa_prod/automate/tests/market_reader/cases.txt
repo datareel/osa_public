@@ -1,0 +1,32 @@
+# The osa_market_reader cases of run_osa_market_reader_tests.sh: NAME ;; FEEDS ;; EXIT ;; ARGS ;; JQ CHECK
+# @TODAY@ @DAY@ (the last weekday before today) @WEEK_AGO@ @MONTH_AGO@ @SLOT_START@ @SLOT_END@ (DAY 14:30-15:30 UTC) are
+# the recording's dates (dates.env next to the fixtures) or, live, today's.
+yahoo_info ;; paid ;; 0 ;; yahoo_info AAPL ;; .ok == true and .fund.Market_Cap > 1e12 and .fund.Float_Shares > 1e9 and .fund.Shares_Outstanding > 1e9 and .fund.High_52W > 0 and (.fund.EPS_TTM|type) == "number" and .fund.Country == "USA" and .fund.Avg_Volume_3M > 0 and .fund.Price_Now > 0 and .fund.Last_Split_Factor == "4:1" and .fund.Last_Split_Date == "2020-08-31"
+news_info ;; paid ;; 0 ;; news_info AAPL ;; .info.marketCap > 0 and .info.totalCash > 0 and .info.sector == "Technology" and .info.fullTimeEmployees > 0 and .info.shortPercentOfFloat < 1 and (.info | has("operatingCashflow") | not)
+engine_info ;; paid ;; 0 ;; engine_info AAPL ;; (.info | keys) == ["floatShares","industry","longName","marketCap","sector","sharesShort","shortName","shortPercentOfFloat","shortRatio"] and (.info.floatShares | type) == "number"
+engine_info_etf ;; paid ;; 0 ;; engine_info SPY ;; .info.longName == "SPDR S&P 500 ETF Trust" and (.info | has("marketCap") | not)
+bars_5m ;; paid ;; 0 ;; bars AAPL 5d 5m ;; (.bars | length) > 300 and all(.bars[]; length == 6) and all(.bars[]; (.[0] | floor) % 300 == 0) and (.bars | map(.[0]) | . == (sort | unique))
+bars_1d ;; paid ;; 0 ;; bars AAPL 1mo 1d ;; (.bars | length) >= 18 and all(.bars[]; (.[0] | floor) % 3600 == 0)
+bars_1h ;; paid ;; 0 ;; bars SPY 5d 1h ;; (.bars | length) >= 20 and any(.bars[]; (.[0] | floor) % 3600 == 1800)
+slot ;; paid ;; 0 ;; slot AAPL 5d @SLOT_START@ @SLOT_END@ ;; (.rows | length) == 12 and (.rows[0][0] | test("T09:30:00-05:00$")) and all(.rows[]; .[1] > 0)
+news_bars ;; paid ;; 0 ;; news_bars AAPL 8 ;; (.bars | length) > 30 and (.bars[0] | keys) == ["c","h","l","o","t","v"] and (.bars[0].t | test("Z$"))
+news_options ;; paid ;; 0 ;; news_options AAPL @TODAY@ 7 1 ;; (.contracts | length) > 20 and ([.contracts[].expiry] | unique | length) == 1 and any(.contracts[]; .oi > 0) and any(.contracts[]; .volume > 0) and (.contracts[0] | keys) == ["expiry","oi","strike","type","volume"] and .contracts[0].type == "C"
+news_runner_bars ;; paid ;; 0 ;; news_runner_bars AAPL ZZZZZQ ;; (.bars | keys) == ["AAPL"] and .missing == ["ZZZZZQ"] and .source == "alpaca_sip" and (.bars.AAPL | length) > 500 and all(.bars.AAPL[]; length == 6)
+news_daily ;; paid ;; 0 ;; news_daily @MONTH_AGO@ @TODAY@ 20 AAPL SPY ;; (.bars | keys) == ["AAPL","SPY"] and (.bars.AAPL | length) >= 18 and all(.bars.AAPL[]; length == 5) and (.bars.AAPL[0][0] | test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")) and (.bars.AAPL | map(.[0]) | max) < "@TODAY@"
+hold_history_1d ;; paid ;; 0 ;; hold_history 1d @MONTH_AGO@ 0 AAPL SPY AAPL ;; (.bars | keys) == ["AAPL","SPY"] and .failed == [] and (.bars.SPY[0][0] | type) == "string"
+hold_history_60m ;; paid ;; 0 ;; hold_history 60m @WEEK_AGO@ 0 AAPL ;; (.bars.AAPL | length) >= 20 and (.bars.AAPL[0][0] | type) == "number" and (.bars.AAPL[0][0] % 3600) == 1800
+day ;; paid ;; 0 ;; day AAPL @DAY@ 5m ;; (.bars | length) > 150 and .source == "alpaca_sip"
+no_bars ;; paid ;; 1 ;; bars ZZZZZQ 5d 5m ;; .error | test("^DataError: no price history returned for ZZZZZQ")
+usage ;; paid ;; 1 ;; bars AAPL ;; .error | test("^ValueError: usage")
+free_bars ;; free ;; 0 ;; bars AAPL 5d 5m ;; .source == "alpaca_iex" and (.bars | length) > 100 and all(.bars[]; length == 6)
+free_info ;; free ;; 1 ;; yahoo_info AAPL ;; .error | test("^NoSourceError")
+free_options ;; free ;; 0 ;; news_options AAPL @TODAY@ 7 1 ;; (.contracts | length) > 20 and .source == "alpaca_indicative"
+day_empty ;; paid ;; 1 ;; day ZZZZZQ @DAY@ 5m ;; .error | test("^DataError: no price history returned for ZZZZZQ")
+slot_empty ;; paid ;; 1 ;; slot ZZZZZQ 5d @SLOT_START@ @SLOT_END@ ;; .error | test("^DataError")
+news_bars_empty ;; paid ;; 1 ;; news_bars ZZZZZQ 8 ;; .error | test("^DataError")
+news_daily_empty ;; paid ;; 1 ;; news_daily @MONTH_AGO@ @TODAY@ 20 ZZZZZQ ;; .error | test("^DataError")
+options_empty ;; paid ;; 1 ;; news_options ZZZZZQ @TODAY@ 7 1 ;; .error | test("^DataError: no option contracts")
+info_source ;; paid ;; 0 ;; news_info SPY ;; .source == "finviz" and .source_age == 0
+free_slot ;; free ;; 1 ;; slot AAPL 5d @SLOT_START@ @SLOT_END@ ;; .error | test("^FreeFeedError")
+free_news_bars ;; free ;; 1 ;; news_bars AAPL 8 ;; .error | test("^FreeFeedError")
+free_runner_bars ;; free ;; 1 ;; news_runner_bars AAPL ;; .error | test("^FreeFeedError")

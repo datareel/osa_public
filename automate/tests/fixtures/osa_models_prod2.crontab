@@ -1,0 +1,166 @@
+# >>> OSA crontab (managed block: keep these marker lines)
+# Datareel openstock automation crontab
+# Last Modified: 11/13/2026 (readiness preflight 22:00 / 02:30 / 03:30 as permanent lines)
+# Full notes on every job: automate/osa_models_prod2.crontab.notes (kept out of the crontab: cronie refuses a crontab with
+# more than 32 KB of comments, which the update pause step would exceed)
+
+CRON_TZ=America/New_York
+DRTRADE_GATE=/home/user/git/osa_public/automate/drtrade_node_gate.sh
+OSA_UPLOAD_KEY=/home/user/.ssh/osa_upload_key
+
+32 5  * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_sip_validate.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/osa_sip_validate.sh &> /home/user/osa_data/logs/osa_sip_validate_cron.log
+35 16 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} osa_sip_validate.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/osa_sip_validate.sh --validate $(date +\%F) &> /home/user/osa_data/logs/osa_sip_validate_close_cron.log
+30 20 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_sip_etf_list.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_etf_list.sh &> /home/user/osa_data/logs/osa_sip_etf_list_cron.log
+35 20 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_sip_premium_list.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_premium_list.sh &> /home/user/osa_data/logs/osa_sip_premium_list_cron.log
+# 20:35 premium list; the trader names an unnamed row's ticker from it (11/05 BEZ, a 2x fund with no name, was bought).
+40 20 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_sip_asset_names.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_asset_names.sh &> /home/user/osa_data/logs/osa_sip_asset_names_cron.log
+# Shared market regime (market_regime.py, branch market-regime): the S&P 500 drawdown state, after the 20:00 run.
+# NOT INSTALLED: un-comment only on the author's words.
+#25 20 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_market_regime.sh || exit 0; /home/user/git/osa_public/automate/osa_market_regime.sh &> /home/user/osa_data/logs/osa_market_regime_cron.log
+
+12 5-20 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_sip_session_scores.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_session_scores.sh &> /home/user/osa_data/logs/osa_sip_session_scores_cron.log
+
+*/5 4-23 * * *  ${DRTRADE_GATE:-true} osa_sip_journal.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_journal.sh &> /home/user/osa_data/logs/osa_sip_journal_cron.log
+
+@reboot                                 ${DRTRADE_GATE:-true} osa_sip_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_manager.sh ensure &> /home/user/osa_data/logs/osa_sip_manager_cron.log
+* * * * *                               ${DRTRADE_GATE:-true} osa_sip_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_manager.sh ensure &> /home/user/osa_data/logs/osa_sip_manager_cron.log
+
+# 16:00 so the picks and the charts flip to the new session phase (pre -> regular -> post) on time.
+#0,30 4-6 * * mon,tue,wed,thu,fri        ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,15,30,45 7-8 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,15,20 9 * * mon,tue,wed,thu,fri       ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#30,35,40,45,50,55 9 * * mon,tue,wed,thu,fri    ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,5,10,15,20,25,30 10 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#35,50 10 * * mon,tue,wed,thu,fri        ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,15,30,45 11-14 * * mon,tue,wed,thu,fri ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+# 15:55 run: it would still hold the run lock at 16:00 and the 16:00 run (the first after-hours one,
+#0,5,10,15,20,25,30,35,40,45,50 15 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,5,10,15,20,25,30 16 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0,30 17-19 * * mon,tue,wed,thu,fri      ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+#0 20 * * mon,tue,wed,thu,fri            ${DRTRADE_GATE:-true} run_osa_sip_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_sip_model.sh &> /home/user/osa_data/logs/run_osa_sip_model_cron.log
+
+#*/5 7-18 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_sip_quote_poller.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/osa_sip_quote_poller.sh &> /home/user/osa_data/logs/osa_sip_quote_poller_cron.log
+
+*/5 4-20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_sip_quote_poller.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/osa_sip_quote_poller.sh &> /home/user/osa_data/logs/osa_sip_quote_poller_cron.log
+
+# 30 16 * * mon,tue,wed,thu,fri   . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_tam_model.sh &> /home/user/osa_data/logs/run_osa_tam_model_cron.log
+
+00 03 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} run_osa_tam_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_tam_model.sh &> /home/user/osa_data/logs/run_osa_tam_model_cron.log
+30 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} run_osa_tam_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_tam_model.sh &> /home/user/osa_data/logs/run_osa_tam_model_cron.log
+
+35 10-15 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} run_osa_tam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_tam_model.sh --follow &> /home/user/osa_data/logs/run_osa_tam_follow_cron.log
+10 16 * * mon,tue,wed,thu,fri      /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} run_osa_tam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_tam_model.sh --follow &> /home/user/osa_data/logs/run_osa_tam_follow_cron.log
+
+#17 17 * * sat                   ${DRTRADE_GATE:-true} run_osa_fam_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_fam_model.sh &> /home/user/osa_data/logs/run_osa_fam_model_cron.log
+
+30 21 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} run_osa_fam_model.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/run_osa_fam_model.sh &> /home/user/osa_data/logs/run_osa_fam_model_cron.log
+50 10-15 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} run_osa_fam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_fam_model.sh --follow &> /home/user/osa_data/logs/run_osa_fam_follow_cron.log
+20 16 * * mon,tue,wed,thu,fri      /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} run_osa_fam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_fam_model.sh --follow &> /home/user/osa_data/logs/run_osa_fam_follow_cron.log
+
+30 20 * * *                     ${DRTRADE_GATE:-true} osa_archive.sh || exit 0; /home/user/git/osa_public/automate/osa_archive.sh &> /home/user/osa_data/logs/osa_archive_cron.log
+
+# 20:25 collect today's bars, detections and labels (and the Finviz Elite daily screens); 20:40 the pattern OODB
+# 4 days ago, test the last 3 days: no overlap) and rewrites patterns/edge_patterns.json for the traders' pattern_mode edge.
+25 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_patterns.sh || exit 0; /home/user/git/osa_public/automate/osa_patterns.sh &> /home/user/osa_data/logs/osa_patterns_cron.log
+40 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_pattern_ingest.sh || exit 0; /home/user/git/osa_public/automate/osa_pattern_ingest.sh &> /home/user/osa_data/logs/osa_pattern_ingest_cron.log
+55 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_patterns.sh || exit 0; /home/user/git/osa_public/automate/osa_patterns.sh study --fit 2026-10-19:$(date -d '-4 days' +\%F) --test $(date -d '-3 days' +\%F):$(date +\%F) &> /home/user/osa_data/logs/osa_patterns_study_cron.log
+
+12 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_outcome_labels.sh || exit 0; /home/user/git/osa_public/automate/osa_outcome_labels.sh &> /home/user/osa_data/logs/osa_outcome_labels_cron.log
+
+*/5 4-19 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_list_alarm.sh || exit 0; /home/user/git/osa_public/automate/osa_list_alarm.sh --quiet >> /home/user/osa_data/logs/osa_list_alarm.log 2>&1
+
+# 03:00 TAM and the SIP manager's first run (04:00), and clear of the trader and quote poller.
+10 1 * * *                      ${DRTRADE_GATE:-true} osa_log_rotate.sh || exit 0; /home/user/git/osa_public/automate/osa_log_rotate.sh rotate &> /home/user/osa_data/logs/osa_log_rotate_cron.log
+40 1 * * *                      ${DRTRADE_GATE:-true} osa_log_rotate.sh || exit 0; /home/user/git/osa_public/automate/osa_log_rotate.sh purge &> /home/user/osa_data/logs/osa_log_purge_cron.log
+
+# an active env line mid-block: a paused crontab never has one comment run near cronie's 32 KB limit
+OSA_BLOCK_SPLIT=1
+
+@reboot                                 ${DRTRADE_GATE:-true} osa_trader_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_trader_manager.sh --mode paper ensure &> /home/user/osa_data/logs/osa_sip_trader_manager_paper_cron.log
+* * * * *                               ${DRTRADE_GATE:-true} osa_trader_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_trader_manager.sh --mode paper ensure &> /home/user/osa_data/logs/osa_sip_trader_manager_paper_cron.log
+#*/5 4-14,16-18 * * mon,tue,wed,thu,fri               ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode paper &> /home/user/osa_data/logs/osa_sip_trader_cycle_cron.log
+#0,5,10,15,20,25,30,35,40,45,50 15 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode paper &> /home/user/osa_data/logs/osa_sip_trader_cycle_cron.log
+#0,5,10,15,20,25,30,35,40,45 19    * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode paper &> /home/user/osa_data/logs/osa_sip_trader_cycle_cron.log
+#55 15    * * mon,tue,wed,thu,fri                     ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh flatten --scheduled --mode paper &> /home/user/osa_data/logs/osa_sip_trader_flatten_cron.log
+#50 19    * * mon,tue,wed,thu,fri                     ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh flatten --scheduled --mode paper &> /home/user/osa_data/logs/osa_sip_trader_flatten_cron.log
+58 7 * * mon,tue,wed,thu,fri                       ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh check --mode paper &> /home/user/osa_data/logs/osa_sip_trader_check_cron.log
+#        15 minutes, 2 minutes after a cycle; the 15:55 / 19:50 flatten lines rebuild it too. Reads only.
+2,17,32,47 4-20 * * mon,tue,wed,thu,fri           ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh report --mode paper &> /home/user/osa_data/logs/osa_sip_trader_report_cron.log
+#58 7 * * mon,tue,wed,thu,fri                      ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh check --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_check_cron.log
+#@reboot                                ${DRTRADE_GATE:-true} osa_trader_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_trader_manager.sh --mode live ensure &> /home/user/osa_data/logs/osa_sip_trader_manager_live_cron.log
+#* * * * *                              ${DRTRADE_GATE:-true} osa_trader_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_trader_manager.sh --mode live ensure &> /home/user/osa_data/logs/osa_sip_trader_manager_live_cron.log
+#*/5 4-14,16-18 * * mon,tue,wed,thu,fri               ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_cycle_cron.log
+#0,5,10,15,20,25,30,35,40,45,50 15 * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_cycle_cron.log
+#0,5,10,15,20,25,30,35,40,45 19    * * mon,tue,wed,thu,fri  ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh cycle --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_cycle_cron.log
+#55 15    * * mon,tue,wed,thu,fri                     ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh flatten --scheduled --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_flatten_cron.log
+#50 19    * * mon,tue,wed,thu,fri                     ${DRTRADE_GATE:-true} osa_trader.sh || exit 0; /home/user/git/osa_public/automate/osa_trader.sh flatten --scheduled --mode live &> /home/user/osa_data/logs/osa_sip_trader_live_flatten_cron.log
+
+@reboot                                 /home/user/git/osa_public/automate/osa_sip_regression_manager.sh --model sip ensure &> /home/user/osa_data/logs/osa_sip_regression_manager_sip_cron.log
+* * * * *                               /home/user/git/osa_public/automate/osa_sip_regression_manager.sh --model sip ensure &> /home/user/osa_data/logs/osa_sip_regression_manager_sip_cron.log
+@reboot                                 /home/user/git/osa_public/automate/osa_sip_regression_manager.sh --model sip_trader ensure &> /home/user/osa_data/logs/osa_sip_regression_manager_sip_trader_cron.log
+* * * * *                               /home/user/git/osa_public/automate/osa_sip_regression_manager.sh --model sip_trader ensure &> /home/user/osa_data/logs/osa_sip_regression_manager_sip_trader_cron.log
+
+@reboot                                 ${DRTRADE_GATE:-true} osa_news_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_news_manager.sh ensure &> /home/user/osa_data/logs/osa_news_manager_cron.log
+* * * * *                               ${DRTRADE_GATE:-true} osa_news_manager.sh || exit 0; /home/user/git/osa_public/automate/osa_news_manager.sh ensure &> /home/user/osa_data/logs/osa_news_manager_cron.log
+# The news object database writer's outage alert (one per outage + recovered; automate/osa_news_db_alert.py):
+*/5 * * * *                             ${DRTRADE_GATE:-true} osa_news.sh || exit 0; flock -n /home/user/osa_data/var/osa_news_db/alert.lock /home/user/git/osa_public/automate/osa_news_db_alert.py --alert &> /home/user/osa_data/logs/osa_news_db_alert_cron.log
+# The news calendar branch's input (economic + earnings calendar), 3 times a day; off until the news-branches install:
+#45 5,12,18 * * *                       ${DRTRADE_GATE:-true} osa_news.sh || exit 0; /home/user/git/osa_public/automate/osa_news.sh calendar fetch &> /home/user/osa_data/logs/osa_news_calendar_cron.log
+30 4 * * tue,wed,thu,fri,sat            ${DRTRADE_GATE:-true} osa_news_learn.sh || exit 0; /home/user/git/osa_public/automate/osa_news_learn.sh &> /home/user/osa_data/logs/osa_news_learn_cron.log
+
+@reboot                                 ${DRTRADE_GATE:-true} osa_core_engine.sh || exit 0; /home/user/git/osa_public/automate/osa_core_engine.sh ensure &> /home/user/osa_data/logs/osa_core_engine_cron.log
+* * * * *                               ${DRTRADE_GATE:-true} osa_core_engine.sh || exit 0; /home/user/git/osa_public/automate/osa_core_engine.sh ensure &> /home/user/osa_data/logs/osa_core_engine_cron.log
+
+# One-shot operations steps (osa_scheduled_steps.sh add/list/cancel; docs/automation/osa_scheduled_steps.md): each queued
+# step runs once from here, never from a session's own scheduler; queue $OSAetc/osa_steps/steps.json (empty by default).
+* * * * *                               ${DRTRADE_GATE:-true} osa_scheduled_steps.sh || exit 0; /home/user/git/osa_public/automate/osa_scheduled_steps.sh run &> /home/user/osa_data/logs/osa_scheduled_steps_cron.log
+
+# Readiness preflight, read-only (docs/automation/osa_premarket_ready.md): Sun-Thu 22:00, Mon-Fri 02:30 + 03:30
+0 22 * * sun,mon,tue,wed,thu   ${DRTRADE_GATE:-true} osa_premarket_ready.sh || exit 0; /home/user/git/osa_public/automate/osa_premarket_ready_cron.sh &> /home/user/osa_data/logs/osa_premarket_ready_2200_cron.log
+30 2,3 * * mon,tue,wed,thu,fri ${DRTRADE_GATE:-true} osa_premarket_ready.sh || exit 0; /home/user/git/osa_public/automate/osa_premarket_ready_cron.sh &> /home/user/osa_data/logs/osa_premarket_ready_$(date +\%H)30_cron.log
+
+7 4-23 * * *                    ${DRTRADE_GATE:-true} osa_sip_process_check.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_process_check.sh --quiet --upload &> /home/user/osa_data/logs/osa_sip_process_check_cron.log
+7 2 * * *                       ${DRTRADE_GATE:-true} osa_sip_process_check.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_process_check.sh --days 2 --quiet --upload &> /home/user/osa_data/logs/osa_sip_process_check_cron.log
+
+1-56/5 4-19 * * mon,tue,wed,thu,fri    ${DRTRADE_GATE:-true} osa_sip_quick_charts.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_quick_charts.sh &>> /home/user/osa_data/logs/osa_sip_quick_charts_cron.log
+
+35 0 * * *                     ${DRTRADE_GATE:-true} osa_news_db || exit 0; nice -n 10 /home/user/git/osa_public/cpp/bin/osa_news_db --nightly &> /home/user/osa_data/logs/osa_news_db_nightly_cron.log
+30 5 * * tue,wed,thu,fri,sat           ${DRTRADE_GATE:-true} osa_news_learn_db || exit 0; nice -n 10 /home/user/git/osa_public/cpp/bin/osa_news_learn_db --nightly &> /home/user/osa_data/logs/osa_news_learn_db_nightly_cron.log
+# the learning object database's 20:00 review (cpp/osa_learn_db; not enabled until the author's OK)
+0 20 * * mon,tue,wed,thu,fri   ${DRTRADE_GATE:-true} osa_learn_db_review.sh || exit 0; /home/user/git/osa_public/automate/osa_learn_db_review.sh &> /home/user/osa_data/logs/osa_learn_db_review_cron.log
+# Next-day runner scan (sip-nextday-scan, WATCH ONLY: its own list + learning records, no orders, nothing to the lists or trader; personal 11/07)
+05 16 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh scan --phase close &> /home/user/osa_data/logs/osa_sip_nextday_scan_cron.log
+00 20 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh scan --phase after &> /home/user/osa_data/logs/osa_sip_nextday_scan_cron.log
+10 20 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh normal || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh review &> /home/user/osa_data/logs/osa_sip_nextday_review_cron.log
+
+# --- OSA forecast cone (docs/automation/osa_sip_cone.md): cpp/bin/osa_sip_cone is started by osa_sip_run after
+# each run's lists are published (off until var/osa_sip_run_cpp/cone.on or OSA_SIP_CONE=on). These lines score
+# the cones every 5 minutes 4:00-20:55 (proc/osa_forecast/<day>/scores.jsonl, the band factors in
+# var/osa_forecast/calibration.json, forecast_scores.json, the DataReel forecast database) and refit
+# forecast_model.json at 20:35 on weekdays. Commented out until the author's OK to install. ---
+*/5 4-20 * * 1-5               ${DRTRADE_GATE:-true} osa_forecast.sh || exit 0; /home/user/git/osa_public/automate/osa_forecast.sh score &> /home/user/osa_data/logs/osa_forecast_score_cron.log
+35 20 * * 1-5                  ${DRTRADE_GATE:-true} osa_forecast.sh || exit 0; /home/user/git/osa_public/automate/osa_forecast.sh fit &> /home/user/osa_data/logs/osa_forecast_fit_cron.log
+
+# --- gxrepl (docs/automation/gxrepl_install.md): DataReel database replication of db/realtime, db/patterns and
+# db/news_learn to AWS on 2073 (flat files stay with DRCM's rsync). No DRTRADE_GATE: it runs on both nodes, the role
+# comes from ~/.config/gxrepl/gxrepl.conf; with no config, ensure does nothing. ---
+@reboot                                 /home/user/git/osa_public/automate/gxrepl.sh ensure &> /home/user/osa_data/logs/gxrepl_cron.log
+* * * * *                               /home/user/git/osa_public/automate/gxrepl.sh ensure &> /home/user/osa_data/logs/gxrepl_cron.log
+# gxrepl stall alert (11/12 incident: copies to AWS stopped for hours, unseen): email + text + push when a set is not
+# ok or has no good pass for 15 min, again every 60 min, "recovered" once (gxrepl_stall_check.py); AWS's
+# promote-check every 15 min. Not gated: it watches replication whatever this node's role is. Read-only. Both under one
+# flock -n (a slow promote-check run never overlaps the next). Planned stop: touch ~/osa_data/var/gxrepl/stall_alert.mute
+# (first line optionally an end time "YYYY-MM-DD HH:MM"), remove it after.
+2-57/5 * * * *                          flock -n /home/user/osa_data/var/gxrepl/stall_check.lock /home/user/git/osa_public/automate/gxrepl_stall_check.py --alert &> /home/user/osa_data/logs/gxrepl_stall_check_cron.log
+4-59/15 * * * *                         flock -n /home/user/osa_data/var/gxrepl/stall_check.lock /home/user/git/osa_public/automate/gxrepl_stall_check.py --alert --promote-check &> /home/user/osa_data/logs/gxrepl_stall_check_pc_cron.log
+
+
+# Early closes (half days, 13:00 close / 17:00 after-hours end: osa_early_close.sh, market_calendar.py): the
+# six close-keyed lines above skip those days ("normal"); these twins run them 3 hours earlier ("early").
+35 13 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} osa_sip_validate.sh || exit 0; . /home/user/git/osa_public/automate/osa_keys.sh; /home/user/git/osa_public/automate/osa_sip_validate.sh --validate $(date +\%F) &> /home/user/osa_data/logs/osa_sip_validate_close_cron.log
+10 13 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} run_osa_tam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_tam_model.sh --follow &> /home/user/osa_data/logs/run_osa_tam_follow_cron.log
+20 13 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} run_osa_fam_model.sh || exit 0; /home/user/git/osa_public/automate/run_osa_fam_model.sh --follow &> /home/user/osa_data/logs/run_osa_fam_follow_cron.log
+05 13 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh scan --phase close &> /home/user/osa_data/logs/osa_sip_nextday_scan_cron.log
+00 17 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh scan --phase after &> /home/user/osa_data/logs/osa_sip_nextday_scan_cron.log
+10 17 * * mon,tue,wed,thu,fri  /home/user/git/osa_public/automate/osa_early_close.sh early || exit 0; ${DRTRADE_GATE:-true} osa_sip_nextday_scan.sh || exit 0; /home/user/git/osa_public/automate/osa_sip_nextday_scan.sh review &> /home/user/osa_data/logs/osa_sip_nextday_review_cron.log
+# <<< OSA crontab

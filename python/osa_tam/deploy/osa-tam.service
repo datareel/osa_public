@@ -1,0 +1,14 @@
+# ~/.config/systemd/user/osa-tam.service   (systemctl --user enable --now osa-tam.timer)
+[Unit]
+Description=OSA TAM (Open Stock Analysis Technical Analysis Model)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/osa_public/python/osa_tam
+ExecStart=/usr/bin/python3 %h/osa_public/python/osa_tam/osa_tam_analyzer.py --tickers-file tickers.txt --log-level WARNING
+# Exit status 2 = some tickers failed; the run still wrote everything else
+SuccessExitStatus=2
+Nice=10
+TimeoutStartSec=2h

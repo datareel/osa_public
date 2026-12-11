@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--sortby=notes",
+  "ex/finvizelite_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file ex/finvizelite_overview.csv\nINFO - Reading CSV file ex/finvizelite_overview.csv\nINFO - ex/finvizelite_overview.csv: overview table, elite format\nINFO - CSV file read complete, 2 stocks\nERROR - Cannot sort by notes: no such column in the input table\n"
+}

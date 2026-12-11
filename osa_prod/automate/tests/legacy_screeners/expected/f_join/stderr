@@ -1,0 +1,12 @@
+Opening file elite_export_overview.csv
+INFO - Reading CSV file elite_export_overview.csv
+INFO - elite_export_overview.csv: overview table, elite_export format
+INFO - CSV file read complete, 2 stocks
+Opening file finvizelite_technical.csv
+INFO - Reading CSV file finvizelite_technical.csv
+INFO - finvizelite_technical.csv: technical table, elite format
+INFO - CSV file read complete, 2 stocks
+Opening file finvizfinance_ownership.csv
+INFO - Reading CSV file finvizfinance_ownership.csv
+INFO - finvizfinance_ownership.csv: ownership table, finvizfinance format
+INFO - CSV file read complete, 2 stocks

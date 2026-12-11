@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "id": "alpha_EEE_0952",
+ "day": "2026-11-18",
+ "account": "core:alpha",
+ "core": "alpha",
+ "entry_type": "news_pick",
+ "ticker": "EEE",
+ "result": "Loss",
+ "net": -3.5,
+ "net_pct": -0.035,
+ "shares": 10,
+ "avg_buy": 10.0,
+ "avg_sell": 9.65,
+ "plan": {
+  "Buy_Start": 10.0,
+  "Add_Price": 10.0,
+  "Stop_Exit": 9.7,
+  "Sell_Target_1": 10.8,
+  "Sell_Target_2": 10.8,
+  "Reward_Risk": 2.5
+ },
+ "fills": [
+  {
+   "time": "2026-11-18T09:52:00",
+   "client_order_id": "osa261118EEEb1",
+   "leg": "b1",
+   "side": "BUY",
+   "order_type": "LIMIT",
+   "qty": 10.0,
+   "price": 10.0
+  },
+  {
+   "time": "2026-11-18T10:31:05",
+   "client_order_id": "osa261118EEEs1",
+   "leg": "s1",
+   "side": "SELL",
+   "order_type": "STOP",
+   "qty": 10.0,
+   "price": 9.65
+  }
+ ],
+ "exits": [
+  {
+   "time": "2026-11-18T10:31:00",
+   "event": "exit_protect",
+   "reason": "",
+   "stop": 9.7
+  }
+ ],
+ "events": [
+  {
+   "time": "2026-11-18T09:50:00",
+   "event": "entry_levels",
+   "ticker": "EEE",
+   "levels": {
+    "Buy_Start": 10.0,
+    "Add_Price": 10.0,
+    "Stop_Exit": 9.7,
+    "Sell_Target_1": 10.8,
+    "Sell_Target_2": 10.8,
+    "Reward_Risk": 2.5,
+    "Direction": "Bullish",
+    "Exit_Plan": null
+   },
+   "entry_type": "news_pick"
+  },
+  {
+   "time": "2026-11-18T09:50:00",
+   "event": "placed",
+   "intent": {
+    "ticker": "EEE",
+    "leg": "b1",
+    "side": "BUY",
+    "order_type": "LIMIT",
+    "quantity": 10,
+    "client_order_id": "osa261118EEEb1",
+    "limit_price": 10.0,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "entry",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118EEEb1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T09:52:00",
+   "event": "status",
+   "client_order_id": "osa261118EEEb1",
+   "ticker": "EEE",
+   "status": "FILLED",
+   "filled_qty": 10.0,
+   "filled_price": 10.0,
+   "order_id": "VIRT-osa261118EEEb1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T10:30:00",
+   "event": "placed",
+   "intent": {
+    "ticker": "EEE",
+    "leg": "s1",
+    "side": "SELL",
+    "order_type": "STOP",
+    "quantity": 10,
+    "client_order_id": "osa261118EEEs1",
+    "limit_price": null,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "exit",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118EEEs1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T10:31:00",
+   "event": "exit_protect",
+   "ticker": "EEE",
+   "stop_price": 9.7
+  },
+  {
+   "time": "2026-11-18T10:31:05",
+   "event": "status",
+   "client_order_id": "osa261118EEEs1",
+   "ticker": "EEE",
+   "status": "FILLED",
+   "filled_qty": 10.0,
+   "filled_price": 9.65,
+   "order_id": "VIRT-osa261118EEEs1",
+   "slot": "regular"
+  }
+ ],
+ "settings": {
+  "source": "current",
+  "path": "DATA/cores/alpha/trading/trade_settings_paper.json",
+  "settings": {
+   "max_open_positions": 2
+  }
+ },
+ "git_commit": "",
+ "bars_1m": [],
+ "review": {},
+ "htf": {},
+ "mtf": {},
+ "likely_cause": null,
+ "notes": null,
+ "internal": "news headlines and trade data: never publish"
+}

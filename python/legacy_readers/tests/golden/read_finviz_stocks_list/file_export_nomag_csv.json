@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/export_nomag.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume\nAAA,10,1,100\nBBB,20,-1,300\n",
+ "stderr": "Opening file in/export_nomag.csv\nINFO - Reading CSV file in/export_nomag.csv\nINFO - in/export_nomag.csv: custom table, finviz format\nINFO - CSV file read complete, 2 stocks\n"
+}

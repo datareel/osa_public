@@ -1,0 +1,9 @@
+{"event": "placed", "intent": {"purpose": "entry"}, "ticker": "TK00"}
+{"event": "placed", "intent": {"purpose": "exit"}}
+{"event": "placed", "intent": null}
+{"event": "status", "status": "FILLED"}
+{"event": "status", "status": "CANCELLED"}
+not json
+
+{"event": "status", "status": "FILLED", "intent": 5}
+{"event": "placed", "intent": {"purpose": "entry"}} {"event": "x"}

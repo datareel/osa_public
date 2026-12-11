@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--min=fwd_pe:1",
+  "--columns=fwd_pe,eps_this_y",
+  "finvizfinance_valuation.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "AAPL, Fwd P/E = 33.10, EPS this Y = 10.25%\n",
+ "stderr": "Opening file finvizfinance_valuation.csv\nINFO - Reading CSV file finvizfinance_valuation.csv\nINFO - finvizfinance_valuation.csv: valuation table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

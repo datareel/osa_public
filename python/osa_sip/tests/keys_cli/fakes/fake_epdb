@@ -1,0 +1,11 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# A made-up stand-in for a cloud CLI in the osa_keystore kms tests (test_keys_cli.sh): no network, no account.
+# Each call appends its arguments to $FAKE_LOG (the tests check the password never appears there); values live
+# in $FAKE_STORE.
+# epdb_auth_tool for the smart card wiring: logs its arguments and whether the first line of standard input (the
+# PIN) is the made-up one; prints no records
+echo "epdb $*" >> "$FAKE_LOG"
+IFS= read -r pin
+[ "$pin" = "$FAKE_PIN" ] && echo "epdb pin-on-stdin" >> "$FAKE_LOG"
+exit 0

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Foo Bar,Baz%\nAAA,1,x\nBBB,-,2.5\nCCC,3,\n",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

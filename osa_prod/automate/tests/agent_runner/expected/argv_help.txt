@@ -1,0 +1,14 @@
+rc: 0
+--- stdout
+usage: osa_core_agent [-h] {run} ...
+
+Run the Claude_AI core agent at a decision point
+
+positional arguments:
+  {run}
+
+options:
+  -h, --help  show this help message and exit
+
+--- stderr
+

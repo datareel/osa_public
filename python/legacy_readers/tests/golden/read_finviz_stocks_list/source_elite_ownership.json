@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--source=elite",
+  "ex/elite_export_ownership.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume,Avg Volume,Market Cap,Outstanding,Float,Insider Own,Insider Trans,Inst Own,Inst Trans,Short Float,Short Ratio\nAAPL,335.76,0.64,7081848,52340.5,4900140,14600.5,14580.2,0.1,-1.2,62.3,0.4,0.75,2.1\nSNDL,1.95,-3.47,2500100,3420.1,512.3,262.7,255.1,2.5,0,8.9,-3.1,6.4,4.8\n",
+ "stderr": "Opening file ex/elite_export_ownership.csv\nINFO - Reading CSV file ex/elite_export_ownership.csv\nINFO - ex/elite_export_ownership.csv: ownership table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

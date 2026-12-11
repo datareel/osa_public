@@ -1,0 +1,3 @@
+{"schema": "pick_review/1", "day": "@DAY@", "phase": "pre", "side": "long", "keep": ["tk01", "AAA", "ZZZZ"],
+ "drop": [{"ticker": "TK02", "reason": "spent move"}, {"ticker": "NOPE", "reason": "not listed"}, {"ticker": "tk02", "reason": "again"}],
+ "reason": "Review.", "context": "@CONTEXT@"}

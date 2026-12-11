@@ -1,0 +1,24 @@
+Core Finvizfinance Table Types
+
+When initializing a screener object via finvizfinance.screener, you
+call individual classes or select specific layouts to retrieve
+distinct sets of datasets. The primary structured table formats
+include:
+
+Table Type / Class
+Name	        Primary Data Focus                                        Key Metrics Included
+-----------------------------------------------------------------------------------------------
+Overview	High-level descriptive, fundamental, and price details.	  Market Cap, P/E, Price, Change %, Volume.
+-----------------------------------------------------------------------------------------------
+Valuation	Deep fundamental pricing multiples.	                  Forward P/E, PEG, P/S, P/B, P/C, P/FCF, EV/EBITDA.
+-----------------------------------------------------------------------------------------------
+Financial	Corporate health, margin, and balance sheet metrics.	  Dividend Yield, ROA, ROE, Profit Margins, Debt/Equity.
+-----------------------------------------------------------------------------------------------
+Ownership	Insider and institutional equity configurations.	  Outstanding Shares, Float, Short Float, Insider Ownership.
+-----------------------------------------------------------------------------------------------
+Performance	Multi-frame return and timing metrics.	                  Perf Week, Perf Month, Quarter, Half-Year, Year, YTD.
+-----------------------------------------------------------------------------------------------
+Technical	Trend confluences, volatility, and indicators.	          Beta, ATR, RSI (14), SMA20/50/200, High/Low ranges.
+-----------------------------------------------------------------------------------------------
+Ticker	        Simple, compact list view.	                          Extracts just individual stock tickers as clean lists/rows
+-----------------------------------------------------------------------------------------------

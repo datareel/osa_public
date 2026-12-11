@@ -1,0 +1,2 @@
+{"schema": "session_plan/1", "day": "@DAY@", "phase": "pre", "side": "long", "trade": false, "max_entries": 9,
+ "reason": "Thin pre-market lists; sit it out.", "context": "@CONTEXT@"}

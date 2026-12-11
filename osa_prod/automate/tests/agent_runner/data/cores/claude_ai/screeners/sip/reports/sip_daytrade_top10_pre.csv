@@ -1,0 +1,4 @@
+Ticker,Day_Trade_Score,Warnings,Warnings
+AAA,80.5,w1,w2
+BBB,70,,
+"CC.C",60,"a ""b""",

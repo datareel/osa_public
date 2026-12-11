@@ -1,0 +1,1 @@
+{"api": "nasdaq", "symbols": ["XRX", "BOOM"], "since": 0, "data": "@T27d@", "settings": {"limit": 5}, "responses": [{"match": "api.nasdaq.com", "body_file": "@FX@/nasdaq.json"}], "fake_now": 1793390400.0}

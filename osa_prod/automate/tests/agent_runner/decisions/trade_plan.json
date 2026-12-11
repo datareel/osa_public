@@ -1,0 +1,4 @@
+{"schema": "trade_plan/1", "day": "@DAY@", "phase": "regular", "side": "long",
+ "entries": [{"ticker": "TK00", "buy": 2.05, "stop": 1.85, "target": 2.6, "reason": "break of the pullback high over VWAP"},
+             {"ticker": "NEW1", "buy": 10, "stop": 10.5, "target": 12}],
+ "reason": "Own trades.", "context": "@CONTEXT@"}

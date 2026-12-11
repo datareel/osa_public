@@ -1,0 +1,2 @@
+sar_csv1:AAA,1,2
+macd_csv1:AAA,1

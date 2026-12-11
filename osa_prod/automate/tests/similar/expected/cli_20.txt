@@ -1,0 +1,6 @@
+query: - 2026-11-12 23:59 (flags): session=post
+days read: 2026-11-10, 2026-11-11; not available: sector ETF trend, price, vs_vwap_pct, rsi, from_high_pct, day_change_pct, toxicity, market_cap, float_pct, news_rating, news_age_min, spy_vs_vwap_pct, spy_day_pct, employees_band, tiny_staff, tiny_lab
+
+
+0 similar (post, 4 past setups searched): taken 0: no result recorded; refused/missed 0: no result recorded; top labels: none
+rc=0

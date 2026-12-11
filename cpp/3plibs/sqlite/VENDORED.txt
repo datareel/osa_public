@@ -1,0 +1,9 @@
+SQLite 3.54.1 amalgamation (sqlite3.c, sqlite3.h, sqlite3ext.h), vendored like DataReel so an OSA build never
+depends on the node's sqlite-devel version (RHEL 9 ships 3.34, RHEL 10 3.46).
+
+Source:   https://www.sqlite.org/2026/sqlite-amalgamation-3540100.zip
+SHA3-256: 92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30 (of the zip; matches sqlite.org/download.html)
+Licence:  public domain (https://www.sqlite.org/copyright.html)
+Used by:  cpp/osa_ingest (the news database's SQLite backend, osa_db_sqlite.h) and the osa_news window.
+Built as the static library osa_sqlite (cpp/CMakeLists.txt) with SQLITE_THREADSAFE=1, SQLITE_DEFAULT_WAL_SYNCHRONOUS=1,
+SQLITE_OMIT_LOAD_EXTENSION. Update: replace the three files, the version and the checksum here.

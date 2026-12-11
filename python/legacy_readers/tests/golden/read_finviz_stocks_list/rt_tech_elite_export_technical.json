@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--min=rsi:50",
+  "--columns=rsi,sma50,atr",
+  "elite_export_technical.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "AAPL, RSI = 61.25, SMA50 = 4.3%, ATR = 5.82\n",
+ "stderr": "Opening file elite_export_technical.csv\nINFO - Reading CSV file elite_export_technical.csv\nINFO - elite_export_technical.csv: technical table, finviz format\nINFO - CSV file read complete, 2 stocks\n"
+}

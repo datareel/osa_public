@@ -1,0 +1,2 @@
+bad position 'NTHI:x' (TICKER:SHARES)
+rc=64

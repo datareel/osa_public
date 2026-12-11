@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "ex/finvizfinance_technical.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume,Change from Open,Gap,ATR,Beta,RSI,SMA20,SMA50,SMA200,52W High,52W Low\nAAPL,335.76,0.64,7081848,0.31,0.33,5.82,1.21,61.25,2.1,4.3,12.5,-3.2,48.7\nSNDL,1.95,-3.47,2500100,-2.1,-1.4,0.14,3.05,34.8,-6.2,-12.1,-25.4,-58.3,4.1\n",
+ "stderr": "Opening file ex/finvizfinance_technical.csv\nINFO - Reading CSV file ex/finvizfinance_technical.csv\nINFO - ex/finvizfinance_technical.csv: technical table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

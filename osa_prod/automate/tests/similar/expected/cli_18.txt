@@ -1,0 +1,27 @@
+query: - 2026-11-12 23:59 (flags): session=regular
+days read: 2026-11-10, 2026-11-11; not available: sector ETF trend, price, vs_vwap_pct, rsi, from_high_pct, day_change_pct, toxicity, market_cap, float_pct, news_rating, news_age_min, spy_vs_vwap_pct, spy_day_pct, employees_band, tiny_staff, tiny_lab
+
+ 1. d=0.00 (1 shared) WIN 2026-11-10 10:00 paper taken: took it: +$80 (+8.0%)
+    10:00 paper: taken WIN
+    features: session=regular, price=25, vs_vwap_pct=0.5, rsi=55, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating='', news_age_min=None, spy_day_pct=-0.3
+ 2. d=0.00 (1 shared) BIO 2026-11-10 10:30 paper refused: refused; afterwards +9.2% at best, ended +4.5%
+    10:30 paper: refused BIO
+    features: session=regular, price=2.4, vs_vwap_pct=3.3, rsi=71, from_high_pct=-2, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_lot, news_age_min=12, spy_day_pct=-0.3, market_cap=8e+07, float_pct=75, employees_band=under 10, tiny_staff=True, tiny_lab=True
+    labels: biotech_pop, tiny_staff, tiny_lab; lessons: -
+ 3. d=0.00 (1 shared) BIO 2026-11-10 10:45 paper taken: took it: +$32 (+3.2%)
+    10:45 paper: taken BIO
+    features: session=regular, price=2.5, vs_vwap_pct=3.9, rsi=73, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_lot, news_age_min=27, spy_day_pct=-0.3, market_cap=8e+07, float_pct=75, employees_band=under 10, tiny_staff=True, tiny_lab=True
+    labels: biotech_pop, tiny_staff, tiny_lab; lessons: -
+ 4. d=0.00 (1 shared) NONE 2026-11-11 11:00 paper refused: refused; afterwards +0.0% at best, ended +0.0%
+    11:00 paper: refused NONE
+    features: session=regular, news_rating=up_little, news_age_min=5, spy_day_pct=0.42
+ 5. d=0.00 (1 shared) RUN2 2026-11-11 11:30 live taken: took it: -$15 (-1.5%)
+    11:30 live: taken RUN2
+    features: session=regular, price=7.7, vs_vwap_pct=0.8, rsi=62, from_high_pct=-4, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_little, news_age_min=5, toxicity=10, spy_day_pct=0.42, market_cap=2.1e+09, float_pct=90, employees_band=1000+, tiny_staff=False, tiny_lab=False
+    labels: live_only; lessons: the live account lesson
+ 6. d=0.00 (1 shared) RUN2 2026-11-11 11:30 paper taken: took it: +$25 (+2.5%)
+    11:30 paper: taken RUN2
+    features: session=regular, price=7.7, vs_vwap_pct=0.8, rsi=62, from_high_pct=-4, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_little, news_age_min=5, toxicity=10, spy_day_pct=0.42, market_cap=2.1e+09, float_pct=90, employees_band=1000+, tiny_staff=False, tiny_lab=False
+
+6 similar (regular, 6 past setups searched): taken 4: win rate 3/4 (75%), avg +3.1% P&L; refused/missed 2: win rate 1/2 (50%), avg +2.2% afterwards; top labels: biotech_pop x2 (BIO 11/10, BIO 11/10); tiny_staff x2 (BIO 11/10, BIO 11/10); tiny_lab x2 (BIO 11/10, BIO 11/10)
+rc=0

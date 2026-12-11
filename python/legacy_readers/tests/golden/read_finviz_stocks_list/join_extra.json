@@ -1,0 +1,11 @@
+{
+ "args": [
+  "ex/finvizfinance_overview.csv",
+  "in/finvizelite_technical_extra.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Volume = 7.08M, Change = 0.64%, \"Price = $335.76\", Market Cap = 4.9T, P/E = 38.49, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics, RSI = 70.50, SMA20 = 1%, 50D High = -2%, 52W Range = 10 - 20\nNEW, Volume = 2, Change = -, \"Price = -\", Market Cap = -, P/E = -, Country = -, Company = -, Sector = -, Industry = -, RSI = 20.00, SMA20 = -3%, 50D High = -, 52W Range = 5 - 9\nSNDL, Volume = 2.5M, Change = -3.47%, \"Price = $1.95\", Market Cap = 512.3M, P/E = -, Country = Canada, Company = SNDL Inc, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic, RSI = -, SMA20 = -, 50D High = -, 52W Range = -\nZZZ, Volume = 3, Change = -, \"Price = -\", Market Cap = -, P/E = -, Country = -, Company = -, Sector = -, Industry = -, RSI = 50.00, SMA20 = 0%, 50D High = 1%, 52W Range = -\n",
+ "stderr": "Opening file ex/finvizfinance_overview.csv\nINFO - Reading CSV file ex/finvizfinance_overview.csv\nINFO - ex/finvizfinance_overview.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\nOpening file in/finvizelite_technical_extra.csv\nINFO - Reading CSV file in/finvizelite_technical_extra.csv\nINFO - in/finvizelite_technical_extra.csv: technical table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

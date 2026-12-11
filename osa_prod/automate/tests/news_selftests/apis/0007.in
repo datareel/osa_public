@@ -1,0 +1,1 @@
+{"api": "benzinga", "symbols": ["XRX", "BOOM"], "since": 1793304000.0, "data": "@T11d@", "settings": {}, "responses": [{"match": "api.benzinga.com", "body_file": "@FX@/benzinga.json"}], "fake_now": 1793390400.0}

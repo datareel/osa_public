@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "ex/finvizelite_financial.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume,Market Cap,Dividend,ROA,ROE,ROI,Curr R,Quick R,LTDebt/Eq,Debt/Eq,Gross M,Oper M,Profit M,Earnings\nAAPL,335.76,0.64,7081848,4900140000000,0.45,28.5,150.2,60.1,0.87,0.83,1.21,1.45,46.2,31.5,24.3,Oct 30/a\nSNDL,1.95,-3.47,2500100,512300000,,-12.4,-15.2,-14.8,6.1,4.2,0.02,0.05,22.1,-18.3,-25.6,Nov 06/b\n",
+ "stderr": "Opening file ex/finvizelite_financial.csv\nINFO - Reading CSV file ex/finvizelite_financial.csv\nINFO - ex/finvizelite_financial.csv: financial table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

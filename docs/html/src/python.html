@@ -1,0 +1,126 @@
+<p class="lead">The Python code: the three model packages, the market data layer they share, and the older example
+and prototype scripts. Each model is a package (<code>python/osa_*/osa_*</code>) with a thin executable script next to
+it and offline unit tests.</p>
+
+<h2>Package structure</h2>
+<p>SIP, TAM and FAM share one shape, so a change in one is easy to find in the others:</p>
+<pre class="flow" title="The common shape of an OSA model package">
+[s] osa_&lt;model&gt;_analyzer.py (executable)
+cli.py: argparse options, Settings, logging setup, run lock, exit code
+pipeline.py: one run: build the ticker list, analyze each ticker, write every output
+marketdata.py (re-exports get_market_data/yfinance/provider.py) | indicators / signals / scoring modules | catalysts.py
+report*.py + htmlkit.py: HTML fragments and stand-alone pages | storage.py: atomic writes, run lock, pruning | logsetup.py
+[o] CSV, HTML, PNG files under ~/osa_data
+</pre>
+<ul>
+<li><b>One yfinance provider.</b> <code>python/get_market_data/yfinance/provider.py</code> is the only code that imports
+yfinance (retries with back-off, request spacing). Each package's <code>marketdata.py</code> re-exports it, and tests
+hand the pipeline a fake provider.</li>
+<li><b>Shared copies.</b> <code>indicators</code>, <code>catalysts</code>, <code>logsetup</code>, <code>storage</code>,
+<code>htmlkit</code> and the stylesheets began as OSA TAM modules and are copied into SIP and FAM, so each package
+stands on its own. Fix a bug in all copies.</li>
+<li><b>No secrets in argv.</b> The Finviz token travels to child processes in the environment only.</li>
+</ul>
+
+<h2>Major programs</h2>
+<table class="sortable">
+<thead><tr><th>Program</th><th>Purpose</th><th>Started by</th><th>Docs</th></tr></thead>
+<tbody>
+<tr><td><code>osa_sip/osa_sip_analyzer.py</code></td><td>SIP run, validation (<code>--validate</code>), confidence (<code>--confidence</code>)</td><td><code>osa_sip_screener.sh</code>, <code>osa_sip_validate.sh</code></td><td><a href="sip.html">SIP model</a></td></tr>
+<tr><td><code>osa_sip/osa_sip_manager.py</code></td><td>SIP process manager and supervisor (stdlib only)</td><td><code>osa_sip_manager.sh</code></td><td><a href="automation.html#the-sip-process-manager">Automation</a></td></tr>
+<tr><td><code>osa_sip/osa_sip_quote_poller.py</code></td><td>Finviz price ticks for the day trade top 10</td><td><code>osa_sip_quote_poller.sh</code></td><td><a href="sip.html#intraday-bars-and-the-quote-poller">SIP model</a></td></tr>
+<tr><td><code>osa_sip/osa_sip/proc_check.py</code></td><td>SIP process checker: schedule, runs, logs, jobs</td><td><code>osa_sip_process_check.sh</code></td><td><a href="process_check.html">SIP process checker</a></td></tr>
+<tr><td><code>osa_sip/osa_sip_trader.py</code></td><td>SIP trader: check, cycle, flatten, status, goal, kill, unkill</td><td><code>osa_trader.sh</code></td><td><a href="sip_trader.html">SIP trader</a></td></tr>
+<tr><td><code>osa_tam/osa_tam_analyzer.py</code></td><td>TAM run for a list of tickers</td><td><code>osa_tam_watchlists.sh</code></td><td><a href="tam.html">TAM model</a></td></tr>
+<tr><td><code>osa_tam/osa_tam_watchlist_report.py</code></td><td>Watch list reports and profile index pages</td><td><code>osa_tam_watchlists.sh</code></td><td><a href="tam.html">TAM model</a></td></tr>
+<tr><td><code>osa_fam/osa_fam_analyzer.py</code></td><td>FAM run for tickers or every watch list</td><td><code>osa_fam_watchlists.sh</code></td><td><a href="fam.html">FAM model</a></td></tr>
+<tr><td><code>get_market_data/finvizelite/get_finvizelite_stock_table.py</code></td><td>Finviz Elite CSV export download, one exchange per request</td><td>SIP universe</td><td>below</td></tr>
+<tr><td><code>get_market_data/finvizfinance/get_finvizfinance_stock_table.py</code></td><td>Free finvizfinance scraper (quarantined fallback)</td><td>SIP fallback, <code>download_finvizfinance_table.sh</code></td><td>below</td></tr>
+</tbody>
+</table>
+
+<h2>Market data layer (get_market_data)</h2>
+<table>
+<thead><tr><th>Folder</th><th>Source</th><th>Access</th><th>Reliability</th><th>Used by</th></tr></thead>
+<tbody>
+<tr><td><code>finvizelite/</code></td><td>Finviz Elite CSV export (<code>export.ashx</code>)</td><td>subscription</td><td><span class="badge ok">good</span> authenticated, not rate limited, past the Cloudflare wall</td><td>SIP universe, movers, gainers, quote poller; FAM fundamentals</td></tr>
+<tr><td><code>yfinance/</code></td><td>Yahoo Finance via yfinance</td><td>free</td><td><span class="badge warn">unreliable</span> unofficial, rate limited</td><td>price history, options, profiles, news for all models</td></tr>
+<tr><td><code>finvizfinance/</code></td><td>finvizfinance scraper</td><td>free</td><td><span class="badge bad">quarantine</span> often blocked</td><td>SIP fallback</td></tr>
+<tr><td><code>finviz/</code></td><td>old finviz package</td><td>free</td><td><span class="badge bad">deprecated</span></td><td>legacy top 10 lists</td></tr>
+<tr><td><code>alphavantage/</code></td><td>Alpha Vantage REST</td><td>free tier / paid</td><td>scaffold only</td><td>(future)</td></tr>
+</tbody>
+</table>
+<p><code>filters/</code> holds saved Finviz filter definitions and <code>tables/</code> the column lists of each Finviz
+view. See <code>python/get_market_data/README.md</code> and <code>docs/quick_commands/finviz_screens.md</code> (browser
+URLs that reproduce each OSA screen).</p>
+<h3>get_finvizelite_stock_table.py</h3>
+<pre><code>source ~/.finviz_auth
+./get_finvizelite_stock_table.py --path ~/osa_data/proc/stock_market_data --tables overview,technical
+./get_finvizelite_stock_table.py --table financial --avg-volume "Over 500K" --exchanges NASDAQ</code></pre>
+<p>Options: <code>--path</code>, <code>--table</code> / <code>--tables</code> (overview, valuation, ownership, performance,
+financial, technical), <code>--avg-volume</code> (default <code>Over 2M</code>), <code>--exchanges</code> (default
+<code>NASDAQ,NYSE,AMEX</code>), <code>--auth</code> (prefer the env var), <code>--sleep</code> (2),
+<code>--retries</code> (3), <code>--retry-wait</code> (60, doubled), <code>--timeout</code> (60).</p>
+<h3>get_finvizfinance_stock_table.py</h3>
+<p>Same table names and file names, plus <code>--page-sleep</code> (1) and <code>--verbose</code>. It only writes a
+table when every exchange downloaded.</p>
+
+<h2>Module reference</h2>
+<h3>osa_sip</h3>
+<table>
+<thead><tr><th>Module</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>universe.py</code></td><td>Candidate list: Finviz tables (or Nasdaq, Yahoo, seed), movers and gainers screens, pre-screen score.</td></tr>
+<tr><td><code>signals.py</code></td><td>Per stock measures, SIP score, direction, swing plan, reasons.</td></tr>
+<tr><td><code>daytrade.py</code></td><td>Day trade top 10: run-up / dip profile, levels, day trade score, collapse warnings, entry style, gainer slots.</td></tr>
+<tr><td><code>intraday.py</code></td><td>Entry / peak / bounce time windows, live entry state, chase line, intraday trend cycle.</td></tr>
+<tr><td><code>quotes.py</code></td><td>Finviz tick store and home-grown 5 minute bars (<code>--bars-source</code>).</td></tr>
+<tr><td><code>validate.py</code>, <code>confidence.py</code></td><td>Backtest of a past day's list; learning database and confidence model.</td></tr>
+<tr><td><code>report.py</code>, <code>report_movers.py</code>, <code>report_validation.py</code>, <code>charts.py</code></td><td>Pages, gainers lists, validation pages, intraday charts.</td></tr>
+<tr><td><code>manager.py</code>, <code>progress.py</code></td><td>Process manager; run stage reporting.</td></tr>
+<tr><td><code>proc_check.py</code></td><td>SIP process checker (stdlib; matplotlib only for the PNG). See <a href="process_check.html">SIP process checker</a>.</td></tr>
+<tr><td><code>broker/</code></td><td>SIP trader: settings, risk, strategy, planner, ledger, agbrf, trader, webull_client, cli.</td></tr>
+<tr><td><code>indicators.py</code>, <code>catalysts.py</code>, <code>config.py</code>, <code>storage.py</code>, <code>logsetup.py</code>, <code>htmlkit.py</code>, <code>cli.py</code>, <code>pipeline.py</code></td><td>Shared shape (see above).</td></tr>
+</tbody>
+</table>
+<h3>osa_tam</h3>
+<table>
+<thead><tr><th>Module</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>indicators.py</code></td><td>ADX, SAR, MACD, SMA 50/200, EMA 9/20, VWAP, RSI, ATR; trend votes and confirmation.</td></tr>
+<tr><td><code>forecast.py</code></td><td>Trend age and duration projection, action, price targets.</td></tr>
+<tr><td><code>options.py</code></td><td>Call / put confirmation and the gamma squeeze check.</td></tr>
+<tr><td><code>catalysts.py</code>, <code>squeeze.py</code></td><td>News, analyst actions, earnings; short interest and the final squeeze-adjusted action.</td></tr>
+<tr><td><code>scoring.py</code></td><td>0-100 bullish score.</td></tr>
+<tr><td><code>charts.py</code>, <code>report_ticker.py</code>, <code>report_summary.py</code>, <code>watchlist.py</code></td><td>Charts, per ticker page, summary, watch list reports.</td></tr>
+</tbody>
+</table>
+<h3>osa_fam</h3>
+<table>
+<thead><tr><th>Module</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>fundamentals.py</code>, <code>elite.py</code></td><td>Fundamentals from the Yahoo profile and the Finviz Elite export.</td></tr>
+<tr><td><code>scoring.py</code></td><td>FAM score checks, coverage and rating.</td></tr>
+<tr><td><code>legacy.py</code></td><td>The original swing trade analysis, unchanged.</td></tr>
+<tr><td><code>watchlists.py</code></td><td>Watch list reading with the TAM rules.</td></tr>
+<tr><td><code>report.py</code>, <code>pipeline.py</code>, <code>cli.py</code></td><td>Pages, run, command line.</td></tr>
+</tbody>
+</table>
+
+<h2>Other Python folders</h2>
+<table>
+<thead><tr><th>Folder</th><th>Contents</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><code>technical_analysis/examples/</code></td><td>One folder per indicator (ADX, EMA, MACD, RSI, SAR, SMA, VWAP) with detection examples, and <code>TREND/</code> with multi-indicator, squeeze and options catalyst forecast prototypes for yfinance, Finviz, Alpaca and Alpha Vantage.</td><td>examples and prototypes; TAM grew out of <code>TREND/</code></td></tr>
+<tr><td><code>post_analysis/</code></td><td><code>make_stock_profile.py</code> (the original swing trade profile, now kept in FAM's <code>legacy.py</code>), <code>get_stock_data.py</code>, <code>quick_screen_stock.py</code>.</td><td>legacy</td></tr>
+<tr><td><code>plot_charts/examples</code>, <code>get_charts/examples</code></td><td>MACD and SAR year-to-date plots, daily chart download.</td><td>examples</td></tr>
+<tr><td><code>new_readers/</code></td><td><code>get_stock_news_headlines.py</code>.</td><td>legacy</td></tr>
+</tbody>
+</table>
+
+<h2>Tests and style</h2>
+<pre><code>cd python/osa_sip &amp;&amp; python3 -m unittest discover -s tests     # also osa_tam, osa_fam
+python3 -m py_compile osa_sip/osa_sip/*.py                    # quick syntax check</code></pre>
+<p>Tests run offline: <code>tests/fakes.py</code> provides fake market data and <code>tests/fake_finviz</code> a fake
+finvizfinance package. Code follows the existing modules: type hints, dataclass settings, module docstrings that
+explain the model in plain words, no network in tests.</p>

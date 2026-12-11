@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "in/header_only.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: custom\nStocks: 0\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 0\n  price, Price, price, 0\n  change, Change, percent, 0\n",
+ "stderr": "Opening file in/header_only.csv\nINFO - Reading CSV file in/header_only.csv\nINFO - in/header_only.csv: custom table, elite format\nINFO - CSV file read complete, 0 stocks\n"
+}

@@ -1,0 +1,6 @@
+# the seed watch list
+AAPL, msft  nvda # comment
+
+bad/one SPY
+AAPL
+brk.b

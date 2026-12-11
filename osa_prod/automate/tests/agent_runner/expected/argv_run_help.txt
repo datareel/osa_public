@@ -1,0 +1,14 @@
+rc: 0
+--- stdout
+usage: osa_core_agent run [-h] --core CORE --point
+                          {session_plan,pick_review,sizing,exits,nightly_tune,trade_plan}
+                          [--key KEY]
+
+options:
+  -h, --help            show this help message and exit
+  --core CORE
+  --point {session_plan,pick_review,sizing,exits,nightly_tune,trade_plan}
+  --key KEY             session_plan: pre | regular | post
+
+--- stderr
+

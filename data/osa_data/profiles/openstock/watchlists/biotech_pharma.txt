@@ -1,0 +1,7 @@
+# NAME:Biotech Pharma Stocks
+# PROC:YES
+AIFF
+CODX
+COSM
+MRNA
+SMMT

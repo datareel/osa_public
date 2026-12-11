@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "in/no_newline.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: custom\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file in/no_newline.csv\nINFO - Reading CSV file in/no_newline.csv\nINFO - in/no_newline.csv: custom table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

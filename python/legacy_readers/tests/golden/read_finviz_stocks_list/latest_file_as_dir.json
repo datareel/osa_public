@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--latest",
+  "--table=overview",
+  "--data_dir=finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - Cannot open data directory finviz_stocks_list_example.csv\n"
+}

@@ -1,0 +1,6 @@
+71bc0073700ab9e9 https://elite.finviz.com/export?v=111&f=exch_nasd%2Csh_avgvol_o2000%2Cgeo_usa&auth=X
+fabf149481011794 https://elite.finviz.com/export?v=111&f=exch_nyse%2Csh_avgvol_o2000%2Cgeo_usa&auth=X
+77fcfde68453a78e https://elite.finviz.com/export?v=111&f=exch_amex%2Csh_avgvol_o2000%2Cgeo_usa&auth=X
+310eeaf8d33c2a1f https://elite.finviz.com/export?v=171&f=exch_nasd%2Csh_avgvol_o2000%2Cgeo_usa&auth=X
+f5a55944e2b8e6ba https://elite.finviz.com/export?v=171&f=exch_nyse%2Csh_avgvol_o2000%2Cgeo_usa&auth=X
+8df048bbdddd2ddc https://elite.finviz.com/export?v=171&f=exch_amex%2Csh_avgvol_o2000%2Cgeo_usa&auth=X

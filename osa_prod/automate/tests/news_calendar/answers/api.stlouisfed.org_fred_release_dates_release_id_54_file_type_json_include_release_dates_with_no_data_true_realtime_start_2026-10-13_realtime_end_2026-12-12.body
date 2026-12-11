@@ -1,0 +1,12 @@
+{
+ "release_dates": [
+  {
+   "release_id": 54,
+   "date": "2026-11-25"
+  },
+  {
+   "release_id": 54,
+   "date": "not a date"
+  }
+ ]
+}

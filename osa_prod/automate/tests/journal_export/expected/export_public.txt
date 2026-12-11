@@ -1,0 +1,2 @@
+OUTPUT DATA/journal/exports/journal_2026-11-18_public.docx
+rc=0

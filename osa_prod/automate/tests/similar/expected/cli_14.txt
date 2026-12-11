@@ -1,0 +1,10 @@
+query: - 2026-11-12 23:59 (flags): rsi=70
+days read: 2026-11-10, 2026-11-11; not available: sector ETF trend, session, price, vs_vwap_pct, from_high_pct, day_change_pct, toxicity, market_cap, float_pct, news_rating, news_age_min, spy_vs_vwap_pct, spy_day_pct, employees_band, tiny_staff, tiny_lab
+
+ 1. d=0.20 (1 shared) BIO 2026-11-10 10:45 paper taken: took it: +$32 (+3.2%)
+    10:45 paper: taken BIO
+    features: session=regular, price=2.5, vs_vwap_pct=3.9, rsi=73, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_lot, news_age_min=27, spy_day_pct=-0.3, market_cap=8e+07, float_pct=75, employees_band=under 10, tiny_staff=True, tiny_lab=True
+    labels: biotech_pop, tiny_staff, tiny_lab; lessons: -
+
+1 similar labelled biotech_pop (1 past setups searched): taken 1: win rate 1/1 (100%), avg +3.2% P&L; refused/missed 0: no result recorded; top labels: biotech_pop x1 (BIO 11/10); tiny_staff x1 (BIO 11/10); tiny_lab x1 (BIO 11/10)
+rc=0

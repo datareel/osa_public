@@ -1,0 +1,8 @@
+{
+ "args": [],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "\nRead Finviz Data File version 3.00\nProduced by: DataReel Software Development\n\nStarting program using default arguments.\nRun with the --help argument for list of switches.\n\n",
+ "stderr": "ERROR - You must input a CSV file name or use --table with --latest\n"
+}

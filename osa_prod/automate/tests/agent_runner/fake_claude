@@ -1,0 +1,24 @@
+#!/bin/bash
+# fake_claude: the `claude` of run_osa_agent_runner_tests.sh (first on PATH there). Never a model call: it records its
+# argv (NUL separated, FAKE_CLAUDE_LOG), copies the decision fixture FAKE_CLAUDE_DECISION (@DAY@ / @CONTEXT@ filled
+# in from the context file) to the decision file named in the prompt with its modification time FAKE_CLAUDE_DELAY
+# seconds after the context's "created", prints FAKE_CLAUDE_STDOUT (@TODAY@ = today) / FAKE_CLAUDE_STDERR (printf %b), sleeps
+# FAKE_CLAUDE_SLEEP and exits FAKE_CLAUDE_RC.
+[ -n "${FAKE_CLAUDE_LOG}" ] && printf '%s\0' "$@" > "${FAKE_CLAUDE_LOG}"
+# FAKE_CLAUDE_KEY_PROBE=1: an API key this CLI inherited is written next to the argv log, where the runner test's
+# leak scan finds it (review 12/10 PI2-3: a CLI backend must never see the API key)
+if [ "${FAKE_CLAUDE_KEY_PROBE:-0}" == 1 ] && [ -n "${ANTHROPIC_API_KEY:-}${GEMINI_API_KEY:-}" ]; then
+    printf '%s\n' "${ANTHROPIC_API_KEY:-}${GEMINI_API_KEY:-}" > "${FAKE_CLAUDE_LOG}.inherited_key"
+fi
+prompt=$2
+ctx=$(printf '%s\n' "${prompt}" | sed -n 's/^The context file is \(.*\)\. Write your decision as JSON to .* and nothing else\.$/\1/p')
+dec=$(printf '%s\n' "${prompt}" | sed -n 's/^The context file is .*\. Write your decision as JSON to \(.*\) and nothing else\.$/\1/p')
+if [ -n "${FAKE_CLAUDE_DECISION}" ] && [ -f "${ctx}" ]; then
+    created=$(sed -n 's/^ "created": "\(.*\)",$/\1/p' "${ctx}")
+    sed -e "s#@DAY@#${created:0:10}#g" -e "s#@CONTEXT@#$(basename "${ctx}")#g" "${FAKE_CLAUDE_DECISION}" > "${dec}"
+    touch -d "$(date -d "${created/T/ } ${FAKE_CLAUDE_DELAY:-20} seconds" '+%F %T')" "${dec}"
+fi
+[ -n "${FAKE_CLAUDE_STDOUT}" ] && printf '%b' "${FAKE_CLAUDE_STDOUT//@TODAY@/$(date +%F)}"
+[ -n "${FAKE_CLAUDE_STDERR}" ] && printf '%b' "${FAKE_CLAUDE_STDERR}" >&2
+[ -n "${FAKE_CLAUDE_SLEEP}" ] && sleep "${FAKE_CLAUDE_SLEEP}"
+exit "${FAKE_CLAUDE_RC:-0}"

@@ -1,0 +1,33 @@
+{"responses": {
+ "GET /openapi/config": [[200, {"token_check_enabled": true}]],
+ "POST /auth/tokens/create": [[200, {"token": "TOKEN9", "expires": 1795000000000, "status": "NORMAL"}]],
+ "GET /trading/accounts/list": [[200, [{"account_id": "ACC1", "account_number": "5MX", "account_type": "CASH", "account_label": "Individual"}, {"account_id": "ACC2", "account_type": "MARGIN"}]]],
+ "GET /trading/assets/balances/get": [[429, {"error_code": "TOO_MANY_REQUESTS", "message": "slow down"}], [200, {"total_asset": "10000.5", "account_currency_assets": [{"currency": "USD", "settled_cash": "991.25", "cash_balance": "1000.00", "unsettled_cash": "10.5", "buying_power": "990"}]}]],
+ "GET /trading/assets/positions/list": [[200, [{"symbol": "abc", "quantity": "10", "instrument_type": "EQUITY"}, {"symbol": "ABC", "quantity": "5"}, {"symbol": "OPT1", "quantity": "1", "instrument_type": "OPTION"}, {"symbol": "ZER", "quantity": "0"}]]],
+ "GET /trading/orders/open-orders/list": [[200, {"orders": [{"client_order_id": "c1", "status": "SUBMITTED", "symbol": "ABC", "side": "BUY", "order_type": "LIMIT", "total_quantity": "10", "limit_price": "1.23", "support_trading_session": "ALL"}, {"combo_order_id": "k1", "orders": [{"client_order_id": "c2", "status": "SUBMITTED", "instrument": {"symbol": "XYZ"}, "quantity": "3", "stop_price": "2.5", "filled_quantity": "1", "filled_price": "2.6", "combo_type": "OCO"}]}], "pagination_key": "PK2"}], [200, {"orders": [{"client_order_id": "c3", "status": "PARTIAL_FILLED", "filled_qty": "0"}]}]],
+ "GET /trading/orders/get": [[200, {"orders": [{"client_order_id": "c1", "status": "FILLED", "filled_quantity": "10", "avg_filled_price": "1.22", "order_id": "O1"}]}], [200, {"client_order_id": "c9", "status": "FILLED", "filled_quantity": "4"}]],
+ "POST /trading/orders/preview": [[200, {"estimated_cost": "12.3"}]],
+ "POST /trading/orders/place": [[200, {"client_order_id": "osa1x", "order_id": "O77"}], [417, {"error_code": "OPENAPI_ORDER_RISK_RULE_PRICE_AGGRESSIVE", "message": "The order price is too deviated."}]],
+ "POST /trading/orders/replace": [[200, {"client_order_id": "c1"}]],
+ "POST /trading/orders/cancel": [[200, {"client_order_id": "c1"}], [417, {"error_code": "OPENAPI_ORDER_CAN_NOT_BE_CANCEL", "message": "can not cancel"}]],
+ "GET /market-data/stocks/snapshots/list": [[200, [{"symbol": "aaa", "price": "1.5", "last_trade_time": "1795000000000", "bid": "1.49", "ask": "1.51", "close": "1.4", "pre_close": "1.3"}, {"symbol": "BBB", "price": "0", "extend_hour_last_price": "2.25", "extend_hour_last_trade_time": "1795000100000", "last_trade_time": "1795000000000"}, {"symbol": "CCC"}]]],
+ "GET /trading/instruments/stocks/profiles/list": [[200, [{"symbol": "aaa", "status": "OC", "overnight_trading_supported": true, "shortable": true, "easy_to_borrow": false}, {"symbol": "BBB", "status": "co", "overnight_trading_supported": "yes", "shortable": false}]]],
+ "GET /market-data/stocks/depths/list": [[200, {"asks": [{"price": "1.51", "size": "100"}], "bids": [{"price": "1.49", "size": "200"}]}]],
+ "GET /market-data/stocks/ticks/list": [[200, [{"time": 1795000000000, "price": "1.5", "volume": "10", "side": "B"}]]]
+},
+"calls": [
+ ["account_id", {}], ["account_type", {}], ["settled_cash", {}], ["cash_balances", {}], ["positions", {}],
+ ["open_order_map", {}], ["open_order_details", {}], ["order", {"client_order_id": "c1"}],
+ ["preview", {"orders": [{"combo_type": "NORMAL", "client_order_id": "osa1x", "symbol": "ABC", "instrument_type": "EQUITY", "market": "US", "order_type": "LIMIT", "limit_price": "1.23", "quantity": "10", "side": "BUY", "time_in_force": "DAY", "entrust_type": "QTY", "support_trading_session": "ALL"}], "combo_id": null}],
+ ["place", {"orders": [{"combo_type": "NORMAL", "client_order_id": "osa1x", "symbol": "ABC", "instrument_type": "EQUITY", "market": "US", "order_type": "LIMIT", "limit_price": "1.23", "quantity": "10", "side": "BUY", "time_in_force": "DAY", "entrust_type": "QTY", "support_trading_session": "ALL"}], "combo_id": "k9"}],
+ ["place", {"orders": [{"combo_type": "NORMAL", "client_order_id": "osa2x", "symbol": "ABC", "instrument_type": "EQUITY", "market": "US", "order_type": "LIMIT", "limit_price": "9.99", "quantity": "1", "side": "BUY", "time_in_force": "DAY", "entrust_type": "QTY", "support_trading_session": "CORE"}], "combo_id": null}],
+ ["replace", {"client_order_id": "c1", "quantity": 7, "limit_price": 0.5, "stop_price": null}],
+ ["cancel", {"client_order_id": "c1"}],
+ ["cancel", {"client_order_id": "c9"}],
+ ["quotes", {"symbols": ["bbb", "AAA", "CCC"]}], ["quote_details", {"symbols": ["AAA", "BBB"]}],
+ ["overnight_supported", {"symbols": ["aaa", "bbb"]}], ["borrow_status", {"symbols": ["AAA", "BBB"]}], ["tradability", {"symbols": ["aaa", "bbb"]}],
+ ["depth_quote", {"symbol": "aaa", "depth": 20, "overnight": true}], ["ticks", {"symbol": "aaa", "count": 200}],
+ ["check_lines", {"mode": "paper"}],
+ ["has", {"name": "tradability"}], ["has", {"name": "update_prices"}], ["attr", {"name": "depth_options"}], ["attr", {"name": "prices"}],
+ ["set_priority", {"priority": "flatten"}], ["attr", {"name": "priority"}], ["invalidate_cache", {}], ["nope", {}]
+]}

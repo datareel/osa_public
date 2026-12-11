@@ -1,0 +1,12 @@
+Number,Timestamp,Type,Tags,Detail,Source,URL
+1,2026-10-20 10:00:00,News,"earnings, guidance","Item 0 says ""up"" <b>0</b>",Wire,https://example.com/a?b=1&c=2
+2,2026-10-21 10:01:00,News,"earnings, guidance","Item 1 says ""up"" <b>1</b>",Wire,http://example.com/x
+3,2026-10-22 10:02:00,News,"earnings, guidance","Item 2 says ""up"" <b>2</b>",Wire,ftp://example.com/y
+4,2026-10-23 10:03:00,News,"earnings, guidance","Item 3 says ""up"" <b>3</b>",Wire,
+5,2026-10-24 10:04:00,News,"earnings, guidance","Item 4 says ""up"" <b>4</b>",Wire,javascript:alert(1)
+6,2026-10-25 10:05:00,News,"earnings, guidance","Item 5 says ""up"" <b>5</b>",Wire,https://example.com/a?b=1&c=2
+7,2026-10-26 10:06:00,News,"earnings, guidance","Item 6 says ""up"" <b>6</b>",Wire,http://example.com/x
+8,2026-10-27 10:07:00,News,"earnings, guidance","Item 7 says ""up"" <b>7</b>",Wire,ftp://example.com/y
+9,2026-10-20 10:08:00,News,"earnings, guidance","Item 8 says ""up"" <b>8</b>",Wire,
+10,2026-10-21 10:09:00,News,"earnings, guidance","Item 9 says ""up"" <b>9</b>",Wire,javascript:alert(1)
+11,2026-10-22 10:00:00,News,"earnings, guidance","Item 10 says ""up"" <b>10</b>",Wire,https://example.com/a?b=1&c=2

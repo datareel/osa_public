@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in/no_newline.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAA, \"Price = $1.50\", Change = 2%, Volume = 100\nBBB, \"Price = $2.50\", Change = -1%, Volume = 200\n",
+ "stderr": "Opening file in/no_newline.csv\nINFO - Reading CSV file in/no_newline.csv\nINFO - in/no_newline.csv: custom table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

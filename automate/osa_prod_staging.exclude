@@ -1,0 +1,4 @@
+# osa_prod files that never go into the osa_prod/ staging copy (automate/osa_prod_staging_sync.sh): internal-only
+# notes of the live nodes. One path a line, relative to the osa_prod root; # comments.
+docs/standby_nodes.md
+docs/RELEASE_CHECKLIST.md

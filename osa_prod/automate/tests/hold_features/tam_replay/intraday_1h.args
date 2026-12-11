@@ -1,0 +1,1 @@
+HRA HRB --no-charts --log-level ERROR --interval 1h --period 60d --adx-threshold 18.0 --score-threshold 2 --confirm-bars 2 --fresh-bars 4 --horizon 3

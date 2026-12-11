@@ -1,0 +1,3 @@
+#osa-learn-export 2 day=2026-11-11 objects=1
+TradingDay	1	event_id="learn:2026-11-11" date="2026-11-11" spy_change_pct=-0.3 regime="flat_day"	parent=-	the day
+#checksum sha256=0 objects=0

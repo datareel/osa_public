@@ -1,0 +1,2 @@
+Date,Time,Timezone,Open,High,Low,Close,Volume,PSAR,SAR_Trend,MACD,MACD_Signal,MACD_Hist,RSI_14,ADX_14,Score,Raw_Trend,Trend,Trend_Change,Trend_Age,Action
+2026-11-06,,ET,1000,1500,900,1234567.891,123456789012,1100000,1,12.3456,1.5,10.8456,100,100,7,1,Bullish,1,100,BUY

@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--latest",
+  "--table=overview"
+ ],
+ "env": {
+  "HOME": "home"
+ },
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Volume = 7.08M, Change = 0.64%, \"Price = $111.11\", Market Cap = 4.9T, P/E = 38.49, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics\nSNDL, Volume = 2.5M, Change = -3.47%, \"Price = $1.95\", Market Cap = 512.3M, P/E = -, Country = Canada, Company = SNDL Inc, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic\n",
+ "stderr": "Opening file home/osa_data/proc/stock_market_data/finvizfinance_overview_stock_table_2026-11-02.csv\nINFO - Reading CSV file home/osa_data/proc/stock_market_data/finvizfinance_overview_stock_table_2026-11-02.csv\nINFO - home/osa_data/proc/stock_market_data/finvizfinance_overview_stock_table_2026-11-02.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

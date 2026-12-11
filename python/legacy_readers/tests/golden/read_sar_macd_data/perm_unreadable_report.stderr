@@ -1,0 +1,4 @@
+INFO - Reading SAR/MACD report locked.txt
+ERROR - Cannot open file locked.txt
+ERROR - No trend bars or sar_csv1/macd_csv1 lines in locked.txt
+ERROR - No SAR and MACD data found

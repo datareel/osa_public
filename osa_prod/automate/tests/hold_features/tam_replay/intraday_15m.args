@@ -1,0 +1,1 @@
+QMA --no-charts --log-level ERROR --interval 15m

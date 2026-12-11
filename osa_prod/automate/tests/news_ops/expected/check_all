@@ -1,0 +1,35 @@
+Key                    record             store  dev file  loaded
+OSA_SEC_USER_AGENT     news/sec           ?      no        no    
+APCA_API_KEY_ID        news/alpaca        ?      no        no    
+APCA_API_SECRET_KEY    news/alpaca        ?      no        no    
+MASSIVE_API_KEY        news/massive       ?      no        no    
+FINNHUB_API_KEY        news/finnhub       ?      no        no    
+ALPHAVANTAGE_API_KEY   news/alphavantage  ?      no        no    
+MARKETAUX_API_TOKEN    news/marketaux     ?      no        no    
+BENZINGA_API_KEY       news/benzinga      ?      no        no    
+POLYGON_API_KEY        news/polygon       ?      no        no    
+TIINGO_API_KEY         news/tiingo        ?      no        no    
+FRED_API_KEY           news/fred          ?      no        no    
+(the encrypted store could not be read here: no SCRATCH/norepo/automate/drsecrets.sh)
+
+API           status   items   secs  detail
+finviz        ok           8   X.XX  newest 11/18 08:05 ABCD: ABCD Announces FDA Approval of Its Lead Drug
+benzinga      off                    no key (BENZINGA_API_KEY)
+alpaca        off                    no key (APCA_API_KEY_ID, APCA_API_SECRET_KEY)
+massive       off                    no key (MASSIVE_API_KEY)
+finnhub       off                    no key (FINNHUB_API_KEY)
+marketaux     off                    no key (MARKETAUX_API_TOKEN)
+alphavantage  off                    no key (ALPHAVANTAGE_API_KEY)
+yahoo         off                    not implemented (framework only)
+nasdaq        ok           3   X.XX  newest 11/18 08:00 ABCD: Is ABCD stock a buy after the approval? (1 partial errors, first: HttpError: HTTP 404 Not Found from api.nasdaq.com/api/news/t)
+sec           off                    no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json
+sec_filings   off                    no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json
+wires         FAIL             X.XX  wires: every request failed, the last: HttpError: no answer from www.globenewswire.com/RssFeed/orgclass/1/feedTitle/Glob
+nasdaq_halts  FAIL             X.XX  nasdaq_halts: every request failed, the last: HttpError: no answer from www.nasdaqtrader.com/rss.aspx: no fixture
+google        ok           2   X.XX  newest 11/18 07:30 XYZQ: XYZQ Prices $5 Million Registered Direct Offering
+polygon       off                    not implemented (framework only)
+tiingo        off                    not implemented (framework only)
+webull        off                    not implemented (framework only)
+stocktwits    off                    not implemented (framework only)
+email         off                    disabled in its api_settings.json
+rc=1

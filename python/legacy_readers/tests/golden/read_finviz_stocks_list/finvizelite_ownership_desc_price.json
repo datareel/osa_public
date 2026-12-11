@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--sortby=price",
+  "--descending",
+  "ex/finvizelite_ownership.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, \"Price = $335.76\", Change = 0.64%, Volume = 7.08M, Avg Volume = 52.34M, Market Cap = 4.9T, Outstanding = 14.6B, Float = 14.58B, Insider Own = 0.1%, Insider Trans = -1.2%, Inst Own = 62.3%, Inst Trans = 0.4%, Short Float = 0.75%, Short Ratio = 2.10\nSNDL, \"Price = $1.95\", Change = -3.47%, Volume = 2.5M, Avg Volume = 3.42M, Market Cap = 512.3M, Outstanding = 262.7M, Float = 255.1M, Insider Own = 2.5%, Insider Trans = 0%, Inst Own = 8.9%, Inst Trans = -3.1%, Short Float = 6.4%, Short Ratio = 4.80\n",
+ "stderr": "Opening file ex/finvizelite_ownership.csv\nINFO - Reading CSV file ex/finvizelite_ownership.csv\nINFO - ex/finvizelite_ownership.csv: ownership table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

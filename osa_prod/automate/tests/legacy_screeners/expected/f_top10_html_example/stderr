@@ -1,0 +1,4 @@
+Opening file finviz_stocks_list_example.csv
+INFO - Reading CSV file finviz_stocks_list_example.csv
+INFO - finviz_stocks_list_example.csv: overview table, finviz format
+INFO - CSV file read complete, 4 stocks

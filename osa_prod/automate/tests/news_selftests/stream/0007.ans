@@ -1,0 +1,83 @@
+{"connect":1793541600.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 5s)"]}
+{"close":1793541600.0}
+{"wait":5.0}
+{"connect":1793541605.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 10s)"]}
+{"close":1793541605.0}
+{"wait":10.0}
+{"connect":1793541615.0}
+{"log":["warning","alpaca news stream: timed out (reconnect in 20s)"]}
+{"wait":20.0}
+{"connect":1793541635.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 40s)"]}
+{"close":1793541636.0}
+{"wait":40.0}
+{"connect":1793541676.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 40s)"]}
+{"close":1793541676.0}
+{"wait":40.0}
+{"connect":1793541716.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 40s)"]}
+{"close":1793541716.0}
+{"wait":40.0}
+{"connect":1793541756.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 40s)"]}
+{"close":1793541756.0}
+{"wait":40.0}
+{"connect":1793541796.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 40s)"]}
+{"close":1793541886.0}
+{"wait":5.0}
+{"connect":1793541891.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 10s)"]}
+{"close":1793541891.0}
+{"wait":10.0}
+{"connect":1793541901.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 20s)"]}
+{"close":1793541962.0}
+{"wait":5.0}
+{"connect":1793541967.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 10s)"]}
+{"close":1793542026.0}
+{"wait":10.0}
+{"connect":1793542036.0}
+{"sent":"{\"action\": \"auth\", \"key\": \"k1234\", \"secret\": \"s5678\"}"}
+{"sent":"{\"action\": \"subscribe\", \"news\": [\"*\"]}"}
+{"log":["info","alpaca news stream connected (subscribed to all news)"]}
+{"log":["warning","alpaca news stream: connection closed (reconnect in 20s)"]}
+{"close":1793542036.0}
+{"wait":20.0}
+{"connect":1793542056.0}
+{"wait":40.0}
+{"state":{"connected":false,"since":1793542036.0,"last_message":null,"messages":0,"items":0,"connects":11,"last_error":"no more sessions","last_error_time":1793542056.0}}

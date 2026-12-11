@@ -1,0 +1,7 @@
+priors: 200 closed-market items; trends: 5 days; phrases: 0 items
+queue 2026-11-18: 3 items ranked -> SCRATCH/learn/priors/queue_2026-11-18.json
+  0.350 XYZQ   up_little/good words Is XYZQ stock a buy? Here's why
+  0.340 XYZQ   down_lot/delisting / going concern XYZQ Announces 1-for-20 Reverse Stock Split
+  0.303 ABCD   up_little/contract / launch ABCD Wins $40 Million Government Contract
+runners.csv 15, news_volume.csv 5, closed_market_items.csv 200 rows in SCRATCH/csv
+rc=0

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trend Forecast Table</title>
+<!--
+  Sortable table of the latest trend forecast for every ticker.
+  Data comes from trend_data.php, which reads the *squeeze_trend_forecast_summary_*.csv files
+  written by squeeze_forecast.py / alpaca_squeeze_forecast.py in the same folder.
+  Serve the folder with PHP, for example:  php -S localhost:8000 -t /path/to/outdir
+  then open http://localhost:8000/trend_table.html
+  Optional: ?data=other.json loads rows from another URL with the same JSON shape.
+-->
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f6f5f1; --surface: #fcfcfb; --surface-2: #f0efea; --border: #e2e0d8; --row-hover: #f3f2ed;
+  --text: #0b0b0b; --text-2: #52514e; --muted: #8a8880; --accent: #2a78d6;
+  --up: #0b7a0b; --down: #c0392b; --bar: #2a78d6; --bar-track: #e6e4dd;
+  --buy-bg: #e3f4e3; --buy-fg: #0b6b0b; --sell-bg: #fbe5e3; --sell-fg: #b03228;
+  --short-bg: #f6d7d3; --short-fg: #8e1f16; --hold-bg: #ecebe6; --hold-fg: #4a4945;
+  --warn-bg: #fdf0d5; --warn-fg: #8a5a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --border: #33322f; --row-hover: #222220;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86; --accent: #3987e5;
+    --up: #4cc04c; --down: #ef6b5e; --bar: #3987e5; --bar-track: #33322f;
+    --buy-bg: #163a16; --buy-fg: #7fdc7f; --sell-bg: #42201c; --sell-fg: #f19a90;
+    --short-bg: #52221c; --short-fg: #ffb3a8; --hold-bg: #2b2b29; --hold-fg: #c3c2b7;
+    --warn-bg: #3f3115; --warn-fg: #f0c060;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+a { color: var(--accent); }
+header { max-width: 1400px; margin: 0 auto; padding: 24px 16px 4px; }
+h1 { margin: 0 0 4px; font-size: 24px; }
+.sub { color: var(--text-2); margin: 0; }
+main { max-width: 1400px; margin: 0 auto; padding: 8px 16px 32px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 14px 0; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; }
+.tile .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.tile .value { font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 6px 0 12px; }
+.controls input[type=search], .controls select, .controls button {
+  font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 10px; }
+.controls input[type=search] { min-width: 220px; flex: 1 1 220px; max-width: 360px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+        border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; }
+.chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.tbl-wrap { overflow-x: auto; max-height: calc(100vh - 220px); }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 7px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; text-align: left; }
+th { position: sticky; top: 0; z-index: 2; background: var(--surface-2); color: var(--text-2);
+     font-size: 12px; font-weight: 650; text-transform: uppercase; letter-spacing: .03em; }
+th button { all: unset; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; }
+th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+th .arrow { opacity: .35; font-size: 10px; }
+th[aria-sort] .arrow { opacity: 1; color: var(--accent); }
+td.num, th.num { text-align: right; }
+th.num button { flex-direction: row-reverse; }
+td.sticky, th.sticky { position: sticky; left: 0; background: var(--surface); z-index: 1; }
+th.sticky { z-index: 3; background: var(--surface-2); }
+tbody tr:hover td { background: var(--row-hover); }
+.badge { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 650; }
+.badge.buy { background: var(--buy-bg); color: var(--buy-fg); }
+.badge.sell { background: var(--sell-bg); color: var(--sell-fg); }
+.badge.short { background: var(--short-bg); color: var(--short-fg); }
+.badge.hold { background: var(--hold-bg); color: var(--hold-fg); }
+.badge.warn { background: var(--warn-bg); color: var(--warn-fg); }
+.score { display: flex; align-items: center; gap: 8px; min-width: 130px; }
+.score .track { flex: 1; height: 7px; background: var(--bar-track); border-radius: 4px; overflow: hidden; }
+.score .fill { height: 100%; background: var(--bar); }
+.score b { min-width: 26px; text-align: right; }
+.pct { font-size: 12px; margin-left: 4px; }
+.up { color: var(--up); } .down { color: var(--down); } .muted { color: var(--muted); }
+.ticker { font-weight: 700; }
+.message { padding: 24px; color: var(--text-2); }
+footer { max-width: 1400px; margin: 0 auto; padding: 0 16px 32px; color: var(--muted); font-size: 12px; }
+@media (max-width: 640px) { h1 { font-size: 20px; } .tbl-wrap { max-height: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Trend forecast table</h1>
+  <p class="sub" id="status">Loading&hellip;</p>
+</header>
+<main>
+  <div class="tiles" id="tiles"></div>
+  <div class="controls">
+    <input type="search" id="search" placeholder="Filter by ticker, action, trend or source" aria-label="Filter rows">
+    <div class="chips" id="chips" role="group" aria-label="Filter by action"></div>
+    <label>Sort by <select id="sortSelect"></select></label>
+    <button type="button" id="sortDir" aria-label="Toggle sort direction">Descending</button>
+  </div>
+  <div class="panel">
+    <div class="tbl-wrap">
+      <table id="table">
+        <thead><tr id="headRow"></tr></thead>
+        <tbody id="body"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+<footer>
+  <p>Default order is the bullish score (0&ndash;100), most bullish first: indicator votes up to 50, confirmed trend up to 15,
+  options flow up to 15, gamma squeeze up to 10, short squeeze up to 10. Click any column heading to sort by it; click again to reverse.</p>
+  <p>Rules based estimates from public market data &mdash; not financial advice.</p>
+</footer>
+
+<script>
+(() => {
+  const ACTION_ORDER = { 'BUY': 4, 'HOLD': 3, 'SELL': 2, 'SHORT SELL': 1 };
+  const TREND_ORDER = { 'Bullish': 3, 'Sideways': 2, 'Bearish': 1 };
+  const RISK_ORDER = { 'High': 3, 'Moderate': 2, 'Low': 1, 'Unavailable': 0 };
+  const BIAS_ORDER = { 'Bullish': 3, 'Neutral': 2, 'Bearish': 1, 'Unavailable': 0 };
+  const ACTION_CLASS = { 'BUY': 'buy', 'SELL': 'sell', 'SHORT SELL': 'short', 'HOLD': 'hold' };
+  const TREND_CLASS = { 'Bullish': 'buy', 'Bearish': 'sell', 'Sideways': 'hold' };
+  const RISK_CLASS = { 'High': 'sell', 'Moderate': 'warn', 'Low': 'hold' };
+
+  // key: CSV column; type: num | text | rank (text with a meaningful order); render: cell builder
+  const COLUMNS = [
+    { key: '_rank', label: '#', type: 'num', digits: 0 },
+    { key: 'Ticker', label: 'Ticker', type: 'text', sticky: true, render: tickerCell },
+    { key: 'Bullish_Score', label: 'Bullish score', type: 'num', render: scoreCell },
+    { key: 'Squeeze_Final_Action', label: 'Action', type: 'rank', order: ACTION_ORDER, render: r => badge(r.Squeeze_Final_Action, ACTION_CLASS) },
+    { key: 'Trend', label: 'Trend', type: 'rank', order: TREND_ORDER, render: r => badge(r.Trend, TREND_CLASS) },
+    { key: 'Trend_Age_Bars', label: 'Trend age', type: 'num', digits: 0 },
+    { key: 'Expected_Remaining_Bars', label: 'Bars left', type: 'num', digits: 0 },
+    { key: 'Confidence', label: 'Confidence', type: 'rank', order: { 'High': 3, 'Medium': 2, 'Low': 1 } },
+    { key: 'Close', label: 'Close', type: 'num', digits: 2 },
+    { key: 'Sell_Target_1', label: 'Sell T1', type: 'num', digits: 2, pctOf: 'Close' },
+    { key: 'Buy_Target_1', label: 'Buy T1', type: 'num', digits: 2, pctOf: 'Close' },
+    { key: 'Stop', label: 'Stop', type: 'num', digits: 2, pctOf: 'Close' },
+    { key: 'Squeeze_Target_1', label: 'Squeeze T1', type: 'num', digits: 2, pctOf: 'Close' },
+    { key: 'Projected_Price_At_End', label: 'Projected', type: 'num', digits: 2, pctOf: 'Close' },
+    { key: 'Options_Bias', label: 'Options', type: 'rank', order: BIAS_ORDER },
+    { key: 'Put_Call_Volume_Ratio', label: 'P/C vol', type: 'num', digits: 2 },
+    { key: 'Gamma_Squeeze_Score', label: 'Gamma sqz', type: 'num', digits: 0, render: r => riskCell(r.Gamma_Squeeze_Risk, r.Gamma_Squeeze_Score, 5) },
+    { key: 'Short_Squeeze_Score', label: 'Short sqz', type: 'num', digits: 0, render: r => riskCell(r.Short_Squeeze_Risk, r.Short_Squeeze_Score, 6) },
+    { key: 'Short_Percent_Of_Float', label: 'Short % float', type: 'num', percent: true },
+    { key: 'Days_To_Cover', label: 'Days to cover', type: 'num', digits: 1 },
+    { key: 'RSI_14', label: 'RSI', type: 'num', digits: 1 },
+    { key: 'ADX_14', label: 'ADX', type: 'num', digits: 1 },
+    { key: 'Next_Earnings', label: 'Earnings', type: 'text' },
+    { key: 'As_Of', label: 'As of', type: 'text' },
+    { key: 'Interval', label: 'Bars', type: 'text' },
+    { key: 'Source', label: 'Source', type: 'text' },
+  ];
+
+  const state = { rows: [], sortKey: 'Bullish_Score', dir: -1, query: '', action: 'All' };
+  const el = id => document.getElementById(id);
+
+  function num(v) {
+    if (v === null || v === undefined || v === '') return null;
+    const n = Number(v);
+    return Number.isFinite(n) ? n : null;
+  }
+  function make(tag, cls, text) {
+    const node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text !== undefined && text !== null) node.textContent = text;
+    return node;
+  }
+  function badge(text, classes) {
+    return text ? make('span', 'badge ' + (classes[text] || 'hold'), text) : make('span', 'muted', '–');
+  }
+  function tickerCell(r) {
+    if (r._report) {
+      const a = make('a', 'ticker', r.Ticker);
+      a.href = r._report;              // file name produced by trend_data.php
+      a.title = 'Open the HTML report';
+      return a;
+    }
+    return make('span', 'ticker', r.Ticker);
+  }
+  function scoreCell(r) {
+    const v = num(r.Bullish_Score);
+    const wrap = make('div', 'score');
+    const track = make('div', 'track');
+    const fill = make('div', 'fill');
+    fill.style.width = Math.max(0, Math.min(100, v || 0)) + '%';
+    track.append(fill);
+    wrap.append(track, make('b', null, v === null ? '–' : v.toFixed(0)));
+    wrap.title = v === null ? '' : `Bullish score ${v.toFixed(1)} of 100`;
+    return wrap;
+  }
+  function riskCell(risk, score, max) {
+    const wrap = make('span');
+    wrap.append(badge(risk, RISK_CLASS));
+    const s = num(score);
+    if (s !== null) wrap.append(make('span', 'pct muted', `${s.toFixed(0)}/${max}`));
+    return wrap;
+  }
+  function formatNum(col, r) {
+    const v = num(r[col.key]);
+    if (v === null) return make('span', 'muted', '–');
+    const wrap = make('span', null, col.percent ? (v * 100).toFixed(1) + '%' : v.toLocaleString(undefined,
+      { minimumFractionDigits: col.digits ?? 2, maximumFractionDigits: col.digits ?? 2 }));
+    const base = col.pctOf ? num(r[col.pctOf]) : null;
+    if (base) {
+      const change = v / base - 1;
+      wrap.append(make('span', 'pct ' + (change > 0 ? 'up' : change < 0 ? 'down' : 'muted'),
+                       (change >= 0 ? '+' : '') + (change * 100).toFixed(1) + '%'));
+    }
+    return wrap;
+  }
+
+  function sortValue(col, r) {
+    if (col.type === 'num') return num(r[col.key]);
+    const v = r[col.key];
+    if (v === undefined || v === null || v === '') return null;
+    return col.type === 'rank' ? (col.order[v] ?? 0) : String(v).toLowerCase();
+  }
+  function compare(a, b) {
+    const col = COLUMNS.find(c => c.key === state.sortKey);
+    const va = sortValue(col, a), vb = sortValue(col, b);
+    if (va === null && vb === null) return a._rank - b._rank;
+    if (va === null) return 1;                      // blanks always last
+    if (vb === null) return -1;
+    if (va < vb) return -state.dir;
+    if (va > vb) return state.dir;
+    return a._rank - b._rank;                      // ties keep the bullish order
+  }
+
+  function renderHead() {
+    const row = el('headRow');
+    row.textContent = '';
+    for (const col of COLUMNS) {
+      const th = make('th', (col.type === 'num' ? 'num' : '') + (col.sticky ? ' sticky' : ''));
+      th.scope = 'col';
+      const button = make('button');
+      button.type = 'button';
+      button.append(make('span', null, col.label));
+      const active = state.sortKey === col.key;
+      button.append(make('span', 'arrow', active ? (state.dir < 0 ? '▼' : '▲') : '▴▾'));
+      button.addEventListener('click', () => setSort(col.key, active ? -state.dir : (col.type === 'text' ? 1 : -1)));
+      if (active) th.setAttribute('aria-sort', state.dir < 0 ? 'descending' : 'ascending');
+      th.append(button);
+      row.append(th);
+    }
+  }
+  function renderBody() {
+    const q = state.query.trim().toLowerCase();
+    const rows = state.rows.filter(r =>
+      (state.action === 'All' || r.Squeeze_Final_Action === state.action) &&
+      (!q || [r.Ticker, r.Squeeze_Final_Action, r.Trend, r.Source, r.Options_Bias].join(' ').toLowerCase().includes(q)));
+    rows.sort(compare);
+    const body = el('body');
+    body.textContent = '';
+    if (!rows.length) {
+      const tr = make('tr');
+      const td = make('td', 'message', state.rows.length ? 'No rows match the filter.' : 'No summary CSV files found.');
+      td.colSpan = COLUMNS.length;
+      tr.append(td);
+      body.append(tr);
+      return;
+    }
+    for (const r of rows) {
+      const tr = make('tr');
+      for (const col of COLUMNS) {
+        const td = make('td', (col.type === 'num' ? 'num' : '') + (col.sticky ? ' sticky' : ''));
+        td.append(col.render ? col.render(r) : col.type === 'num' ? formatNum(col, r)
+                                 : (r[col.key] ? document.createTextNode(r[col.key]) : make('span', 'muted', '–')));
+        tr.append(td);
+      }
+      body.append(tr);
+    }
+  }
+  function renderTiles() {
+    const rows = state.rows;
+    const count = t => rows.filter(r => r.Trend === t).length;
+    const top = rows[0];
+    const tiles = [
+      ['Tickers', rows.length],
+      ['Bullish trends', count('Bullish')],
+      ['Sideways', count('Sideways')],
+      ['Bearish trends', count('Bearish')],
+      ['Most bullish', top ? `${top.Ticker} (${Number(top.Bullish_Score).toFixed(0)})` : '–'],
+      ['Squeeze watch', rows.filter(r => r.Gamma_Squeeze_Risk === 'High' || r.Short_Squeeze_Risk === 'High').length],
+    ];
+    const box = el('tiles');
+    box.textContent = '';
+    for (const [label, value] of tiles) {
+      const tile = make('div', 'tile');
+      tile.append(make('div', 'label', label), make('div', 'value', String(value)));
+      box.append(tile);
+    }
+  }
+  function renderControls() {
+    const select = el('sortSelect');
+    select.textContent = '';
+    for (const col of COLUMNS) {
+      const opt = make('option', null, col.label);
+      opt.value = col.key;
+      opt.selected = col.key === state.sortKey;
+      select.append(opt);
+    }
+    el('sortDir').textContent = state.dir < 0 ? 'Descending' : 'Ascending';
+    const chips = el('chips');
+    chips.textContent = '';
+    for (const action of ['All', 'BUY', 'HOLD', 'SELL', 'SHORT SELL']) {
+      const chip = make('button', 'chip', action);
+      chip.type = 'button';
+      chip.setAttribute('aria-pressed', String(state.action === action));
+      chip.addEventListener('click', () => { state.action = action; render(); });
+      chips.append(chip);
+    }
+  }
+  function render() { renderHead(); renderControls(); renderBody(); }
+  function setSort(key, dir) { state.sortKey = key; state.dir = dir; render(); }
+
+  el('search').addEventListener('input', e => { state.query = e.target.value; renderBody(); });
+  el('sortSelect').addEventListener('change', e => {
+    const col = COLUMNS.find(c => c.key === e.target.value);
+    setSort(col.key, col.type === 'text' ? 1 : -1);
+  });
+  el('sortDir').addEventListener('click', () => setSort(state.sortKey, -state.dir));
+
+  const dataUrl = new URLSearchParams(location.search).get('data') || 'trend_data.php';
+  fetch(dataUrl, { cache: 'no-store' })
+    .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
+    .then(data => {
+      const rows = (data.rows || []).slice();
+      // Fixed rank: most bullish first
+      rows.sort((a, b) => (num(b.Bullish_Score) ?? -1) - (num(a.Bullish_Score) ?? -1));
+      rows.forEach((r, i) => { r._rank = i + 1; });
+      state.rows = rows;
+      const files = (data.files || []).length;
+      el('status').textContent = `${rows.length} ticker${rows.length === 1 ? '' : 's'} from ${files} summary file${files === 1 ? '' : 's'}` +
+        (data.generated ? ` · loaded ${data.generated}` : '') + ' · sorted most bullish first';
+      renderTiles();
+      render();
+    })
+    .catch(error => {
+      el('status').textContent = `Could not load ${dataUrl}: ${error.message}. Serve this folder with PHP (php -S localhost:8000) and open it through that server.`;
+      render();
+    });
+})();
+</script>
+</body>
+</html>

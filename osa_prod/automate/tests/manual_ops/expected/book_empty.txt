@@ -1,0 +1,2 @@
+paper: no open manual tickets
+rc=0

@@ -1,0 +1,53 @@
+== 1 fetch 2026-11-12 15:00 ET, every source
+rc=0
+{"entries": 38, "days_written": {"2026-10-28": 1, "2026-11-04": 1, "2026-11-06": 1, "2026-11-10": 1, "2026-11-12": 2, "2026-11-13": 2, "2026-11-14": 1, "2026-11-16": 1, "2026-11-17": 3, "2026-11-18": 3, "2026-11-19": 1, "2026-11-20": 1, "2026-11-25": 2, "2026-12-02": 1, "2026-12-04": 1, "2026-12-08": 1, "2026-12-09": 2, "2026-12-10": 3, "2026-12-11": 2}, "failed": [], "not_on_plan": [], "fred": true}
+== 2 fetch 2026-11-13 10:00 ET (CPI out, FRED dates fail)
+rc=0
+{"entries": 21, "days_written": {"2026-11-12": 2, "2026-11-13": 2, "2026-11-16": 1, "2026-11-17": 1}, "failed": ["fred"], "not_on_plan": [], "fred": true}
+== 3 set CPI actual
+rc=0
+{"set": {"at": "2026-11-13T15:30:00Z", "name": "CPI", "day": "2026-11-13", "kind": "macro_release", "symbol": "", "action": "actual", "to_day": "", "to_time": "", "actual": 0.4, "note": "a person's number"}, "days_written": {"2026-11-13": 1}}
+== 4 set jobs moved
+rc=0
+{"set": {"at": "2026-11-13T15:40:00Z", "name": "Employment Situation", "day": "2026-12-04", "kind": "macro_release", "symbol": "", "action": "moved", "to_day": "2026-12-11", "to_time": "10:00", "actual": null, "note": ""}, "days_written": {"2026-12-04": 1, "2026-12-11": 1}}
+== 5 set FOMC postponed
+rc=0
+{"set": {"at": "2026-11-13T15:41:00Z", "name": "FOMC rate decision", "day": "2026-12-09", "kind": "central_bank", "symbol": "", "action": "postponed", "to_day": "", "to_time": "", "actual": null, "note": ""}, "days_written": {"2026-12-09": 1}}
+== 6 set earnings cancelled
+rc=0
+{"set": {"at": "2026-11-13T15:42:00Z", "name": "ACMR earnings", "day": "2026-11-12", "kind": "earnings", "symbol": "ACMR", "action": "cancelled", "to_day": "", "to_time": "", "actual": null, "note": ""}, "days_written": {"2026-11-12": 1}}
+== 7 set FOMC clear
+rc=0
+{"set": {"at": "2026-11-13T15:43:00Z", "name": "FOMC rate decision", "day": "2026-12-09", "kind": "central_bank", "symbol": "", "action": "clear", "to_day": "", "to_time": "", "actual": null, "note": ""}, "days_written": {"2026-12-09": 1}}
+== 8 set new entry, no keys
+rc=0
+{"set": {"at": "2026-11-13T15:44:00Z", "name": "Quarterly Services Survey", "day": "2026-11-30", "kind": "macro_release", "symbol": "", "action": "cancelled", "to_day": "", "to_time": "", "actual": null, "note": ""}, "days_written": {"2026-11-30": 1}}
+== 9 fetch 2026-11-20 12:00 ET (economic not on plan, earnings / dates no answer)
+rc=0
+{"entries": 17, "days_written": {"2026-11-12": 1, "2026-11-18": 3, "2026-11-20": 1, "2026-12-18": 1}, "failed": ["finnhub", "fred"], "not_on_plan": ["finnhub_economic"], "fred": true}
+== 10 fetch 2026-12-10 15:00 ET, 10 days
+rc=0
+{"entries": 10, "days_written": {"2026-12-02": 1, "2026-12-08": 1, "2026-12-09": 3, "2026-12-10": 3}, "failed": ["finnhub", "finnhub_economic", "fred"], "not_on_plan": [], "fred": true}
+== 11 fetch with no keys
+rc=0
+{"entries": 9, "days_written": {"2026-10-28": 1, "2026-12-09": 2, "2026-12-10": 3}, "failed": ["nosuch"], "not_on_plan": [], "fred": false}
+== 12 show 2026-11-13
+rc=0
+{"actual": 0.4, "actual_source": "manual", "agency": "BLS", "consensus": 0.3, "consensus_source": "finnhub", "country": "US", "cross_checked": "fred:CPIAUCSL", "day": "2026-11-13", "id": "cal:2026-11-13:macro_release:consumer-price-index", "importance": "high", "indicator": false, "kind": "macro_release", "manual": {"actual": 0.4}, "name": "Consumer Price Index", "notation_vote": false, "period": "October 2026", "prior": 0.4, "revenue_actual": null, "revenue_estimate": null, "revisions": [{"at": "2026-11-13T15:00:00Z", "field": "prior", "new": 0.2973, "new_source": "fred:CPIAUCSL", "old": 0.4, "old_source": "bls_file"}, {"at": "2026-11-13T15:00:00Z", "field": "actual", "new": 0.4941, "new_source": "fred:CPIAUCSL", "old": 0.3, "old_source": "finnhub"}, {"at": "2026-11-13T15:30:00Z", "field": "actual", "new": 0.4, "new_source": "manual", "old": 0.4941, "old_source": "fred:CPIAUCSL"}], "session": "", "sources": ["bls_file", "finnhub_economic", "fred", "manual"], "status": "released", "surprise": 0.508, "surprise_basis": "(actual - consensus) / typical move", "symbol": "", "time": "2026-11-13T13:30:00Z", "time_et": "08:30", "time_firm": "confirmed", "typical_move": 0.1967470629943069, "unit": "", "updated": "2026-11-13T15:30:00Z"}
+{"actual": 0.2, "actual_source": "finnhub", "agency": "", "consensus": 0.3, "consensus_source": "finnhub", "country": "US", "day": "2026-11-13", "event": "Core CPI MoM", "id": "cal:2026-11-13:macro_release:core-cpi-mom", "importance": "high", "indicator": true, "kind": "macro_release", "name": "Core CPI MoM", "notation_vote": false, "period": "", "prior": 0.3, "revenue_actual": null, "revenue_estimate": null, "revisions": [], "session": "", "sources": ["finnhub_economic"], "status": "released", "surprise": -0.1, "surprise_basis": "actual - consensus", "symbol": "", "time": "2026-11-13T13:30:00Z", "time_et": "08:30", "time_firm": "confirmed", "typical_move": null, "unit": "%", "updated": "2026-11-13T15:00:00Z"}
+== 13 show 2026-12-11
+rc=0
+{"actual": null, "actual_source": "", "agency": "BLS", "consensus": null, "consensus_source": "none", "country": "US", "day": "2026-12-11", "id": "cal:2026-12-11:macro_release:producer-price-index", "importance": "medium", "indicator": false, "kind": "macro_release", "name": "Producer Price Index", "notation_vote": false, "period": "", "prior": null, "revenue_actual": null, "revenue_estimate": null, "revisions": [], "session": "", "sources": ["fred"], "status": "scheduled", "surprise": null, "surprise_basis": "", "symbol": "", "time": "2026-12-11T13:30:00Z", "time_et": "08:30", "time_firm": "usual_time", "typical_move": null, "unit": "", "updated": "2026-11-12T20:00:00Z"}
+{"actual": null, "actual_source": "", "agency": "BLS", "consensus": null, "consensus_source": "none", "country": "US", "cross_checked": "", "day": "2026-12-11", "id": "cal:2026-12-11:macro_release:employment-situation", "importance": "high", "indicator": false, "kind": "macro_release", "manual": {"day": "2026-12-11", "time_et": "10:00"}, "name": "Employment Situation", "notation_vote": false, "period": "November 2026", "prior": null, "revenue_actual": null, "revenue_estimate": null, "revisions": [{"at": "2026-11-13T15:40:00Z", "field": "status", "new": "postponed", "new_source": "manual", "old": "scheduled", "old_source": "calendar"}, {"at": "2026-11-13T15:40:00Z", "field": "day", "new": "2026-12-11", "new_source": "manual", "old": "2026-12-04", "old_source": "bls_file"}, {"at": "2026-11-13T15:40:00Z", "field": "time_et", "new": "10:00", "new_source": "manual", "old": "08:30", "old_source": "bls_file"}], "session": "", "sources": ["bls_file", "fred", "manual"], "status": "scheduled", "surprise": null, "surprise_basis": "", "symbol": "", "time": "2026-12-11T15:00:00Z", "time_et": "10:00", "time_firm": "confirmed", "typical_move": null, "unit": "", "updated": "2026-11-13T15:40:00Z"}
+{"actual": null, "actual_source": "", "agency": "BLS", "consensus": null, "consensus_source": "none", "country": "US", "day": "2026-12-11", "id": "cal:2026-12-11:macro_release:real-earnings", "importance": "low", "indicator": false, "kind": "macro_release", "name": "Real Earnings", "notation_vote": false, "period": "November", "prior": null, "revenue_actual": null, "revenue_estimate": null, "revisions": [], "session": "", "sources": ["bls_file"], "status": "scheduled", "surprise": null, "surprise_basis": "", "symbol": "", "time": "", "time_et": "", "time_firm": "date_only", "typical_move": null, "unit": "", "updated": "2026-11-12T20:00:00Z"}
+== 14 show an empty day
+rc=0
+== 15 set bad day
+rc=2
+== 16 set bad time
+rc=2
+== 17 set too many values
+rc=2
+== 18 fetch, every source failed
+rc=1
+{"entries": 0, "days_written": {}, "failed": ["finnhub"], "not_on_plan": [], "fred": true}

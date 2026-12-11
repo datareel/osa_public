@@ -1,0 +1,18 @@
+{"mode": "live", "responses": {
+ "GET /openapi/config": [[200, {"token_check_enabled": true}]],
+ "POST /auth/tokens/create": [[200, {"token": "TOKEN9", "expires": 1795000000000, "status": "PENDING"}]],
+ "POST /auth/tokens/check": [[200, {"token": "TOKEN9", "expires": 1795000000000, "status": "PENDING"}], [200, {"token": "TOKEN9", "expires": 1795000000000, "status": "NORMAL"}]],
+ "GET /trading/accounts/list": [[200, {"accounts": [{"account_id": "LIVE1", "account_class": "INDIVIDUAL_MARGIN", "nested": {"a": 1}}]}]],
+ "GET /trading/assets/balances/get": [[500, {"message": "internal"}]],
+ "GET /trading/assets/positions/list": [[401, {"error_code": "UNAUTHORIZED", "message": "bad token"}]],
+ "GET /market-data/stocks/snapshots/list": [[403, {"error_code": "MARKET_DATA_NOT_SUBSCRIBED", "message": "no"}]],
+ "GET /trading/instruments/stocks/profiles/list": [[429, {"error_code": "TOO_MANY", "message": "x"}]],
+ "GET /trading/orders/open-orders/list": [[200, {"orders": []}]]
+},
+"calls": [
+ ["account_type", {}], ["settled_cash", {}], ["positions", {}],
+ ["place", {"orders": [{"client_order_id": "x", "symbol": "ABC", "instrument_type": "EQUITY", "market": "US"}], "combo_id": null}],
+ ["cancel", {"client_order_id": "x"}], ["quotes", {"symbols": ["AAA"]}], ["quotes", {"symbols": ["AAA"]}],
+ ["overnight_supported", {"symbols": ["AAA"]}], ["borrow_status", {"symbols": ["AAA"]}], ["tradability", {"symbols": ["AAA"]}],
+ ["check_lines", {"mode": "live"}], ["account_id", {}]
+]}

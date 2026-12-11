@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIP process checker - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/process_check.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html" class="here" aria-current="page">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>SIP process checker</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#how-it-works">How it works</a></li><li><a href="#running-it">Running it</a></li><li><a href="#status-colors">Status colors</a></li><li><a href="#the-checks">The checks</a></li><li><a href="#output-files">Output files</a></li><li><a href="#admin-upload">Admin upload</a></li><li><a href="#testing">Testing</a></li></ol></details>
+<p class="lead"><code>automate/osa_sip_process_check.sh</code> checks that a day's SIP processing ran the way the schedule
+says it should, and says what went wrong when it did not. It only reads what the SIP jobs leave behind (the process
+manager's history and config, the run logs, the cron logs, the archive folders and the crontab), so it is safe to run
+at any time, by hand or from cron.</p>
+
+<div class="note"><b>Code</b>: <code>python/osa_sip/osa_sip/proc_check.py</code> (standard library, Python 3.6+, RHEL 8,
+9 and 10), wrapper <code>automate/osa_sip_process_check.sh</code>, upload <code>automate/osa_admin_upload.sh</code>.
+Notes: <code>docs/automation/osa_sip_process_check.md</code>. The PNG needs matplotlib, so the wrapper uses
+<code>OSA_PYTHON</code> when it is set; with the plain system <code>python3</code> everything but the PNG works.</div>
+
+<h2 id="how-it-works">How it works<a class="anchor" href="#how-it-works" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 536" role="img" aria-label="One process check" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M300.0,46 V61.0"/><path class="fl-line" d="M84.8,61.0 H515.2"/><path class="fl-line" d="M84.8,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M228.2,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M371.8,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M515.2,61.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M84.8,156 V171.0"/><path class="fl-line" d="M228.2,156 V171.0"/><path class="fl-line" d="M371.8,156 V171.0"/><path class="fl-line" d="M515.2,156 V171.0"/><path class="fl-line" d="M84.8,171.0 H515.2"/><path class="fl-line" d="M300.0,171.0 V184" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,234 V249.0 H300.0 V262" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,320 V335.0 H300.0 V348" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,382 V397.0 H300.0 V410" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,444 V459.0 H300.0 V472" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="560.0" height="32" rx="16.0"/><text class="fl-t" x="300.0" y="34.0" text-anchor="middle">cron :07 every hour 04-23, and 02:07 for yesterday + today</text><rect class="fl-src" x="20.0" y="76" width="129.5" height="80" rx="4"/><text class="fl-t" x="84.8" y="112.0" text-anchor="middle">manager history</text><text class="fl-t" x="84.8" y="128.0" text-anchor="middle">+ config</text><rect class="fl-src" x="163.5" y="76" width="129.5" height="80" rx="4"/><text class="fl-t" x="228.2" y="96.0" text-anchor="middle">run logs (live</text><text class="fl-t" x="228.2" y="112.0" text-anchor="middle">or</text><text class="fl-t" x="228.2" y="128.0" text-anchor="middle">logs/archive/</text><text class="fl-t" x="228.2" y="144.0" text-anchor="middle">*.gz)</text><rect class="fl-src" x="307.0" y="76" width="129.5" height="80" rx="4"/><text class="fl-t" x="371.8" y="112.0" text-anchor="middle">cron logs +</text><text class="fl-t" x="371.8" y="128.0" text-anchor="middle">crontab</text><rect class="fl-src" x="450.5" y="76" width="129.5" height="80" rx="4"/><text class="fl-t" x="515.2" y="120.0" text-anchor="middle">archive folders</text><rect class="fl-box" x="20.0" y="186" width="560.0" height="48" rx="6"/><text class="fl-t" x="300.0" y="206.0" text-anchor="middle">Rebuild the day: every SIP run, every cron job, every anchor and cadence</text><text class="fl-t" x="300.0" y="222.0" text-anchor="middle">window</text><rect class="fl-box" x="20.0" y="264" width="560.0" height="56" rx="6"/><text class="fl-t" x="300.0" y="296.0" text-anchor="middle">Check manager, schedule, runs, run logs, cron, archive, logs</text><line class="fl-dash" x1="582" y1="292.0" x2="598" y2="292.0"/><text class="fl-n" x="602" y="280.0">each row: date, time,</text><text class="fl-n" x="602" y="296.0">category, check, status,</text><text class="fl-n" x="602" y="312.0">detail</text><polygon class="fl-dec" points="32.0,350 568.0,350 580.0,366.0 568.0,382 32.0,382 20.0,366.0"/><text class="fl-t" x="300.0" y="370.0" text-anchor="middle">Worst of FAIL / ERROR / WARN?</text><path class="fl-out" d="M20.0,412 H570.0 L580.0,422 V444 H20.0 Z"/><text class="fl-t" x="300.0" y="432.0" text-anchor="middle">report .txt + .csv + runs .csv + timeline .png + index .json</text><rect class="fl-box" x="20.0" y="474" width="560.0" height="48" rx="6"/><text class="fl-t" x="300.0" y="494.0" text-anchor="middle">osa_admin_upload.sh: proc/admin -&gt; the web host, outside the web root (admin</text><text class="fl-t" x="300.0" y="510.0" text-anchor="middle">page only)</text></svg><figcaption>One process check</figcaption></figure>
+
+<h2 id="running-it">Running it<a class="anchor" href="#running-it" aria-label="Link to this section">#</a></h2>
+<pre><code>osa_sip_process_check.sh                      # today, so far (what is not due yet is INFO)
+osa_sip_process_check.sh --date yesterday     # a whole past day
+osa_sip_process_check.sh --date 2026-10-23 --days 5
+osa_sip_process_check.sh --quiet --upload     # one line per day, then upload for the website</code></pre>
+<table>
+<thead><tr><th>Option</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>--date D</code></td><td>The (last) day to check: <code>YYYY-MM-DD</code>, <code>today</code> (default) or <code>yesterday</code></td></tr>
+<tr><td><code>--days N</code></td><td>Check N days ending with <code>--date</code></td></tr>
+<tr><td><code>--quiet</code></td><td>One summary line per day instead of the full report</td></tr>
+<tr><td><code>--no-png</code></td><td>Skip the PNG</td></tr>
+<tr><td><code>--color auto|always|never</code></td><td>Terminal colors (auto: only on a terminal; <code>NO_COLOR</code> turns them off)</td></tr>
+<tr><td><code>--out DIR</code></td><td>Output folder (default <code>$OSAproc/admin/osa_process_checking/sip</code>)</td></tr>
+<tr><td><code>--keep-days N</code></td><td>Days of output files kept (default 90)</td></tr>
+<tr><td><code>--crontab FILE</code></td><td>Read the crontab from a file instead of <code>crontab -l</code></td></tr>
+<tr><td><code>--upload</code></td><td>Afterwards upload <code>~/osa_data/proc/admin</code> to the website (<code>osa_admin_upload.sh</code>)</td></tr>
+</tbody>
+</table>
+<p>Exit codes: 0 no FAIL or ERROR (warnings allowed), 1 a FAIL or ERROR was found or the upload failed, 64 bad options.</p>
+
+<h2 id="status-colors">Status colors<a class="anchor" href="#status-colors" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><span class="badge ok">PASS</span></td><td>The check passed.</td></tr>
+<tr><td><span class="badge bad">FAIL</span></td><td>The schedule or a requirement was not met: a missing or late anchor run, a job that did not run.</td></tr>
+<tr><td><span class="badge bad">ERROR</span></td><td>A processing error: a failed run, a traceback, a failed upload, a job that logged errors.</td></tr>
+<tr><td><span class="badge warn">WARN</span></td><td>Worth a look, the data was still produced: a slow run, a missed cadence slot, a rate limit.</td></tr>
+<tr><td><span class="badge">NO IMPACT</span></td><td>Went wrong but was recovered: an upload retried, a ticker skipped, a run stopped for an anchor as designed.</td></tr>
+<tr><td><span class="badge">INFO</span></td><td>Facts (counts, sizes) and checks that are not due yet.</td></tr>
+</tbody>
+</table>
+<p>The day's overall status is the worst of FAIL, ERROR and WARN; NO IMPACT and INFO leave it a PASS.</p>
+
+<h2 id="the-checks">The checks<a class="anchor" href="#the-checks" aria-label="Link to this section">#</a></h2>
+<p>The report is ordered by time: each row carries the time of the run, job or anchor it checks; day-level checks come
+last. A cron job checks as FAIL when it has not run 30 minutes after its time (times come from the crontab, or the
+production times for past days).</p>
+<table>
+<thead><tr><th>Category</th><th>Checks</th></tr></thead>
+<tbody>
+<tr><td>manager</td><td>(today) the manager and its supervisor are running, the heartbeat is fresh, it is not paused or draining; the day's manager log has no crashes, hangs or errors.</td></tr>
+<tr><td>schedule</td><td>The open run started at 9:30:00, the close run at 16:00:00 and the after-hours close at 20:00 (WARN after 60 s, FAIL after <code>late_minutes</code>); the open run published within <code>publish_within_min</code>; nothing held the run lock at 9:30 / 16:00; the pre-open / pre-close runs finished by 9:29:30 / 15:59:30 (and not more than 15 min before); every cadence window was served; no two runs overlapped; (today) a run within the last 45 min inside a window.</td></tr>
+<tr><td>runs</td><td>The day's runs by result and profile; failed runs (ERROR), lock-busy runs (NO IMPACT), stopped runs (NO IMPACT for an anchor, ERROR for <code>max_run_minutes</code>); runs over 1.5x their expected time.</td></tr>
+<tr><td>run log</td><td>Every run log is found; the Finviz token was set; the universe came from Finviz; the stocks analyzed match the run's profile options; the gainers screen ran for the right session (pre, regular, post); tracebacks, ERROR lines, rate limits (429), failed or retried uploads, an empty day trade list.</td></tr>
+<tr><td>cron</td><td>(today) the crontab has the manager <code>ensure</code> lines and no old <code>run_osa_sip_model.sh</code> lines, and has validate, archive, log rotate and purge; validate ran at 5:32 without errors; (today) the quote poller ran in the last 15 min and the trader's 15:55 flatten ran.</td></tr>
+<tr><td>archive</td><td>Every good run has its archived report set; no more than <code>--keep-runs</code> (60) runs; <code>osa_archive.sh</code> ran at 20:30 without errors; (today) the website update stamp matches the last good run; the size of <code>screeners/sip</code> and free disk (WARN under 10%, ERROR under 5%).</td></tr>
+<tr><td>logs</td><td>Log rotate (01:10) and purge (01:40) ran with 0 errors; log folder size; <code>osa_sip.log</code> / <code>osa_sip_manager.log</code> within their rotation size; nothing older than <code>OSA_LOG_KEEP_DAYS</code>; no unrotated per-run logs from before yesterday.</td></tr>
+</tbody>
+</table>
+
+<h2 id="output-files">Output files<a class="anchor" href="#output-files" aria-label="Link to this section">#</a></h2>
+<p>All in <code>~/osa_data/proc/admin/osa_process_checking/sip</code> (or <code>--out</code>); files older than
+<code>--keep-days</code> are deleted.</p>
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.csv</code></td><td>The check rows: <code>date,time,category,check,status,detail</code></td></tr>
+<tr><td><code>sip_process_runs_&lt;YYYYmmdd&gt;.csv</code></td><td>One row per SIP run: start, end, minutes, expected, profile, kind, result, exit code, stocks analyzed, gainers, list size, source, errors, log</td></tr>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.txt</code></td><td>The terminal report without colors</td></tr>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.png</code></td><td>The day's timeline (runs by profile and result, cron jobs, cadence windows, anchors), run times against estimates, checks by category</td></tr>
+<tr><td><code>sip_process_check_index.json</code></td><td>The days checked, newest first, with their status and counts (read by the website)</td></tr>
+</tbody>
+</table>
+
+<h2 id="admin-upload">Admin upload<a class="anchor" href="#admin-upload" aria-label="Link to this section">#</a></h2>
+<p><code>osa_admin_upload.sh [FOLDER ...]</code> is the shared upload for everything under
+<code>~/osa_data/proc/admin</code> (the SIP checker now; TAM and FAM checkers can use it later). It calls
+<code>osa_upload.sh</code> (rsync over ssh with timeouts and retries, the <code>OSA_UPLOAD_*</code> settings) with
+<code>--relative</code>, so the server gets <code>osa_data/proc/admin/&lt;FOLDER&gt;</code>, <b>outside the web root</b>.
+The website shows it only on its admin pages, to the admin user. Two uploads wait for each other (flock);
+<code>OSA_UPLOAD=0</code> skips it. Exit codes: 0 uploaded or nothing to do, 1 an upload failed, 64 bad options.</p>
+<pre><code>osa_admin_upload.sh                            # all of proc/admin
+osa_admin_upload.sh osa_process_checking/sip   # one folder</code></pre>
+
+<h2 id="testing">Testing<a class="anchor" href="#testing" aria-label="Link to this section">#</a></h2>
+<pre><code>cd python/osa_sip &amp;&amp; python3 -m unittest tests.test_proc_check</code></pre>
+<p>The tests build a fake <code>osa_data</code> with a day of runs simulated by the manager's own planner, then break
+it: a late open run, a missed window, a failed run, a profile mismatch, a traceback, a missing token, the wrong
+gainers session, missing jobs and archive sets, rotated gzipped logs.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="archiving.html">&larr; Data archiving</a><a class="next" href="troubleshooting.html">Troubleshooting &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

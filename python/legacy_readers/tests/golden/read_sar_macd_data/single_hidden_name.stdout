@@ -1,0 +1,2 @@
+Ticker,Date,Time,Close,Change_Pct,Volume,Open,High,Low,PSAR,SAR_Trend,SAR_Signal,SAR_Buy_Date,SAR_Buy_Days,SAR_Buy_Bars,SAR_Sell_Date,SAR_Sell_Days,SAR_Sell_Bars,MACD,MACD_Signal,MACD_Hist,MACD_Cross,MACD_Cross_Date,MACD_Cross_Days,MACD_Cross_Bars,Combined_Signal,RSI_14,ADX_14,Score,Trend,Trend_Age,Action,Open_Close_Pct,High_Low_Pct,Open_High_Pct,Source_File
+.HIDDEN.CSV,2026-11-06,,11.4,5.555555556,3100000,10.8,11.5,10.7,9.9,1,Buy,2026-11-05,1,1,,,,0.15,0.07,0.08,Up,2026-11-05,1,1,Bullish,72.5,27.25,5,Bullish,1,BUY,5.555555556,6.956521739,6.086956522,.hidden.csv

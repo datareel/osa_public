@@ -1,0 +1,1 @@
+{"schema": "pick_review/1", "day": "2026-10-30", "phase": "regular", "side": "long", "keep": ["AAA"], "drop": [{"ticker": "EEE", "reason": "old file"}]}

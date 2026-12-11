@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "ex/finvizfinance_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: overview\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  company, Company, text, 2\n  sector, Sector, text, 2\n  industry, Industry, text, 2\n  country, Country, text, 2\n  market_cap, Market Cap, dollars, 2\n  pe, P/E, number, 1\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file ex/finvizfinance_overview.csv\nINFO - Reading CSV file ex/finvizfinance_overview.csv\nINFO - ex/finvizfinance_overview.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

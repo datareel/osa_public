@@ -1,0 +1,4 @@
+INFO - Reading SAR/MACD report legacy/legacy_edge.txt
+ERROR - SAR parse error on line 9
+ERROR - MACD parse error on line 10
+ERROR - SAR parse error on line 11

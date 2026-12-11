@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--top10",
+  "--csv",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Change,Volume,Price,Market Cap,P/E,Country,Company,Sector,Industry\nAA,5.88,7373563,49.36,9180000000,13.19,USA,Alcoa Corporation,Basic Materials,Aluminum\nAACG,4.19,4959,1.12,31660000,,China,\"ATA, Creativity, Global\",\"Consumer,,,,, Defensive\",Education & Training Services\nAAAU,-0.07,476139,15.68,,,USA,Goldman Sachs Physical Gold ETF,Financial,Exchange Traded Fund\nAAC,-0.1,1004,11.99,1340000000,90.98,USA,Ares Acquisition Corporation,Financial,Shell Companies\nTicker,Change,Volume,Price,Market Cap,P/E,Country,Company,Sector,Industry\nAAC,-0.1,1004,11.99,1340000000,90.98,USA,Ares Acquisition Corporation,Financial,Shell Companies\nAAAU,-0.07,476139,15.68,,,USA,Goldman Sachs Physical Gold ETF,Financial,Exchange Traded Fund\nAACG,4.19,4959,1.12,31660000,,China,\"ATA, Creativity, Global\",\"Consumer,,,,, Defensive\",Education & Training Services\nAA,5.88,7373563,49.36,9180000000,13.19,USA,Alcoa Corporation,Basic Materials,Aluminum\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

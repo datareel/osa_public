@@ -1,0 +1,1 @@
+{"schema": "trade_plan/1", "day": "2026-10-30", "phase": "regular", "side": "long", "entries": [{"ticker": "AAA", "buy": 10, "stop": 10.5, "target": 11}]}

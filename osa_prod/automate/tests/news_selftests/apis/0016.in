@@ -1,0 +1,1 @@
+{"api": "alphavantage", "symbols": ["XRX"], "since": 0, "data": "@T20d@", "settings": {}, "responses": [{"match": "alphavantage.co", "body": "{\"Information\": \"rate limit\"}"}], "fake_now": 1793390400.0}

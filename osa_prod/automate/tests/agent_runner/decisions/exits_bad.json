@@ -1,0 +1,1 @@
+{"schema": "exits/1", "day": "@DAY@", "side": "long", "tickers": {"TK00": {"exit": "target2"}}, "context": "@CONTEXT@"}

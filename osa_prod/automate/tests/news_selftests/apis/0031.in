@@ -1,0 +1,1 @@
+{"api": "nasdaq_halts", "symbols": [], "since": 0, "data": "@T35d@", "settings": {}, "responses": [{"match": "nasdaqtrader.com", "body_file": "@FX@/halts.xml"}], "fake_now": 1793390400.0}

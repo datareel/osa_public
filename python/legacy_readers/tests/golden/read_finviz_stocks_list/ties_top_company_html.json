@@ -1,0 +1,14 @@
+{
+ "args": [
+  "--top=5",
+  "--top_by=company",
+  "--html",
+  "--html_title=T",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "<p><table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<td bgcolor=\"A0CFF\"><font face=\"Arial,Helvetica,Sans-serif\"><b>&nbsp;T&nbsp;Top 5 Highest Company</b></font></td>\n</tr>\n<table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<th valign=\"middle\">\n<p align=\"center\">Ticker</th>\n<th valign=\"middle\">\n<p align=\"center\">Company</th>\n<th valign=\"middle\">\n<p align=\"center\">Volume</th>\n<th valign=\"middle\">\n<p align=\"center\">Change</th>\n<th valign=\"middle\">\n<p align=\"center\">Price</th>\n<th valign=\"middle\">\n<p align=\"center\">Market Cap</th>\n<th valign=\"middle\">\n<p align=\"center\">P/E</th>\n<th valign=\"middle\">\n<p align=\"center\">Country</th>\n<th valign=\"middle\">\n<p align=\"center\">Sector</th>\n<th valign=\"middle\">\n<p align=\"center\">Industry</th>\n<th valign=\"middle\">\n<p align=\"center\">Notes</th>\n<th valign=\"middle\">\n<p align=\"center\">Score</th>\n</tr>\n</table>\n</table></p>\n<p><table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<td bgcolor=\"A0CFF\"><font face=\"Arial,Helvetica,Sans-serif\"><b>&nbsp;T&nbsp;Top 5 Lowest Company</b></font></td>\n</tr>\n<table border=\"1\" cellspacing=1 bordercolor=\"#000000\" cellpadding=\"1\" width=\"100%\">\n<tr>\n<th valign=\"middle\">\n<p align=\"center\">Ticker</th>\n<th valign=\"middle\">\n<p align=\"center\">Company</th>\n<th valign=\"middle\">\n<p align=\"center\">Volume</th>\n<th valign=\"middle\">\n<p align=\"center\">Change</th>\n<th valign=\"middle\">\n<p align=\"center\">Price</th>\n<th valign=\"middle\">\n<p align=\"center\">Market Cap</th>\n<th valign=\"middle\">\n<p align=\"center\">P/E</th>\n<th valign=\"middle\">\n<p align=\"center\">Country</th>\n<th valign=\"middle\">\n<p align=\"center\">Sector</th>\n<th valign=\"middle\">\n<p align=\"center\">Industry</th>\n<th valign=\"middle\">\n<p align=\"center\">Notes</th>\n<th valign=\"middle\">\n<p align=\"center\">Score</th>\n</tr>\n</table>\n</table></p>\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, finviz format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

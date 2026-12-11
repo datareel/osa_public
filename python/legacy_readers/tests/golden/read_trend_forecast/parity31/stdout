@@ -1,0 +1,7 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 AAPL      65.9  HOLD       Sideways    49     348.67     351.73     330.61          -  Neutral     High        Low         2026-10-29 00:00:00
+   2 TSLA      65.9  HOLD       Sideways    21     405.65     410.85     349.33          -  Neutral     High        Low         2026-10-29 00:00:00
+   3 AMD       44.1  SELL       Bearish     10     571.30     562.97     502.60     623.29  Neutral     High        Low         2026-10-29 00:00:00
+   4 SPY       41.9  HOLD       Sideways    47     770.13     781.62     758.68          -  Bearish     High        Unavailable 2026-10-29 00:00:00
+   5 NVDA      30.1  HOLD       Sideways    49     213.85     243.37     210.18          -  Neutral     High        Low         2026-10-29 00:00:00
+   6 GME       26.1  HOLD       Bearish      3      23.90      24.82      22.87      26.89  Bullish     Low         Low         2026-10-29 00:00:00

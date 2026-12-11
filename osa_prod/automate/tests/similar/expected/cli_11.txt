@@ -1,0 +1,20 @@
+query: EARLY 2026-11-12 09:35 (refused): session=regular, price=12, vs_vwap_pct=4, rsi=77, from_high_pct=-0.5, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_little, news_age_min=90, toxicity=5, spy_day_pct=-0.3
+days read: 2026-11-10, 2026-11-11, 2026-11-12; not available: sector ETF trend, market_cap, float_pct, employees_band, tiny_staff, tiny_lab
+
+ 1. d=0.63 (11 shared) RUN2 2026-11-11 11:30 live taken: took it: -$15 (-1.5%)
+    11:30 live: taken RUN2
+    features: session=regular, price=7.7, vs_vwap_pct=0.8, rsi=62, from_high_pct=-4, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_little, news_age_min=5, toxicity=10, spy_day_pct=0.42, market_cap=2.1e+09, float_pct=90, employees_band=1000+, tiny_staff=False, tiny_lab=False
+    labels: live_only; lessons: the live account lesson
+ 2. d=1.13 (10 shared) WIN 2026-11-10 10:00 paper taken: took it: +$80 (+8.0%)
+    10:00 paper: taken WIN
+    features: session=regular, price=25, vs_vwap_pct=0.5, rsi=55, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating='', news_age_min=None, spy_day_pct=-0.3
+ 3. d=1.19 (10 shared) BIO 2026-11-10 10:45 paper taken: took it: +$32 (+3.2%)
+    10:45 paper: taken BIO
+    features: session=regular, price=2.5, vs_vwap_pct=3.9, rsi=73, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_lot, news_age_min=27, spy_day_pct=-0.3, market_cap=8e+07, float_pct=75, employees_band=under 10, tiny_staff=True, tiny_lab=True
+    labels: biotech_pop, tiny_staff, tiny_lab; lessons: -
+ 4. d=2.40 (4 shared) NONE 2026-11-11 11:00 paper refused: refused; afterwards +0.0% at best, ended +0.0%
+    11:00 paper: refused NONE
+    features: session=regular, news_rating=up_little, news_age_min=5, spy_day_pct=0.42
+
+4 similar (regular, 4 past setups searched): taken 3: win rate 2/3 (67%), avg +3.2% P&L; refused/missed 1: win rate 0/1 (0%), avg +0.0% afterwards; top labels: live_only x1 (RUN2 11/11); biotech_pop x1 (BIO 11/10); tiny_staff x1 (BIO 11/10)
+rc=0

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "ex/finvizelite_valuation.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: valuation\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  market_cap, Market Cap, dollars, 2\n  pe, P/E, number, 1\n  fwd_pe, Fwd P/E, number, 1\n  peg, PEG, number, 1\n  ps, P/S, number, 2\n  pb, P/B, number, 2\n  pc, P/C, number, 2\n  pfcf, P/FCF, number, 1\n  eps_this_y, EPS this Y, percent, 2\n  eps_next_y, EPS next Y, percent, 1\n  eps_past_5y, EPS past 5Y, percent, 1\n  eps_next_5y, EPS next 5Y, percent, 1\n  sales_past_5y, Sales past 5Y, percent, 2\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file ex/finvizelite_valuation.csv\nINFO - Reading CSV file ex/finvizelite_valuation.csv\nINFO - ex/finvizelite_valuation.csv: valuation table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

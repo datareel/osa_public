@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "ex/finvizfinance_financial.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: financial\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  market_cap, Market Cap, dollars, 2\n  dividend, Dividend, percent, 1\n  roa, ROA, percent, 2\n  roe, ROE, percent, 2\n  roi, ROI, percent, 2\n  curr_r, Curr R, number, 2\n  quick_r, Quick R, number, 2\n  lt_debt_eq, LTDebt/Eq, number, 2\n  debt_eq, Debt/Eq, number, 2\n  gross_m, Gross M, percent, 2\n  oper_m, Oper M, percent, 2\n  profit_m, Profit M, percent, 2\n  earnings, Earnings, text, 2\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file ex/finvizfinance_financial.csv\nINFO - Reading CSV file ex/finvizfinance_financial.csv\nINFO - ex/finvizfinance_financial.csv: financial table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

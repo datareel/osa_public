@@ -1,0 +1,11 @@
+DataReel 7.5.2, vendored for osa_public.
+Source: git@git-server:datareel/datareel tag 7.5.2 -> 1de75470f6d563549fb83871c84eea5e9ed367e7
+Copied 2026-12-10: CMakeLists.txt, LICENSE, READMEs, RELEASE_NOTES_7.5.txt, RELEASE_NOTES_7.5.1.txt, RELEASE_NOTES_7.5.2.txt, version.txt, AGENTS.md, include/, src/, utils/, docs/ai/
+(the same file set as osa_prod's copy).
+Local change (public copy only): include/gxcsv.h, include/gxproclock.h and include/strutil.h say "the author's" where
+the release names a person (one comment line each), and utils/objrepl/run_fuzz_objrepl.sh and run_prop_objrepl.sh
+default their output folders to /home/user/... where the release has the author's home path (2 lines each, the
+same text as the osa_prod/ copy after the publish name list); every other copied file is byte-identical to tag 7.5.2.
+Not copied: examples/, tests/, build/, env/, python/, the older release notes.
+Previously: tag 7.5 (c2d44919, 11/28/2026); before that 7.4 beta 3 (tag 7.4-beta3, 33ae517).
+Update only to a newer DataReel release tag, never to a branch or beta.

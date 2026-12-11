@@ -1,0 +1,109 @@
+[
+ {
+  "stamp": "20261116_080001",
+  "phase": "pre",
+  "picks_in": [],
+  "feed_wrote": [
+   "AAAA",
+   "BBBB",
+   "FFFF"
+  ],
+  "feed_removed": [],
+  "feed_skipped": {
+   "CCCC": "price 0.5 under 1.00",
+   "DDDD": "dollar volume 200,000 under 1,000,000",
+   "EEEE": "down_lot news",
+   "SOXL": "ETF not on the fast 3x list"
+  }
+ },
+ {
+  "stamp": "20261116_080502",
+  "phase": "pre",
+  "picks_in": [
+   "AAAA",
+   "BBBB",
+   "FFFF"
+  ],
+  "day": [
+   "XXXX",
+   "YYYY",
+   "AAAA"
+  ],
+  "session": [
+   "XXXX",
+   "YYYY",
+   "AAAA"
+  ],
+  "pick_slots_day": [
+   "AAAA"
+  ],
+  "pick_slots_session": [
+   "AAAA"
+  ],
+  "why": {
+   "AAAA": "listed: pre, day",
+   "BBBB": "technical gate: under VWAP with a falling 5 minute trend",
+   "FFFF": "not recorded: the production run did not analyze it, so the snapshot has no bars to replay it with (a live run fetches them)"
+  },
+  "recorded": {
+   "day_match": true,
+   "session_match": true
+  },
+  "feed_wrote": [
+   "HHHH"
+  ],
+  "feed_removed": [
+   "FFFF"
+  ],
+  "feed_skipped": {}
+ },
+ {
+  "stamp": "20261116_081000",
+  "phase": "pre",
+  "picks_in": [
+   "AAAA",
+   "BBBB",
+   "HHHH"
+  ],
+  "day": [
+   "XXXX",
+   "YYYY",
+   "AAAA"
+  ],
+  "session": [
+   "XXXX",
+   "YYYY",
+   "AAAA"
+  ],
+  "pick_slots_day": [
+   "AAAA"
+  ],
+  "pick_slots_session": [
+   "AAAA"
+  ],
+  "why": {
+   "AAAA": "listed: pre, day",
+   "BBBB": "technical gate: under VWAP",
+   "HHHH": "not in the list pool (no plan: price floor, too few bars or no session trade)"
+  },
+  "recorded": {
+   "day_match": true,
+   "session_match": true
+  },
+  "feed_wrote": [],
+  "feed_removed": [],
+  "feed_skipped": {}
+ },
+ {
+  "stamp": "20261116_160502",
+  "phase": "post",
+  "picks_in": [],
+  "feed_wrote": [
+   "IIII"
+  ],
+  "feed_removed": [],
+  "feed_skipped": {}
+ }
+]
+work folder: @W@/w2
+rc 0

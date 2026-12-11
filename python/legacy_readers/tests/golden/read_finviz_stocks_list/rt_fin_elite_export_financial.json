@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--max=roe:0",
+  "--columns=curr_r,profit_m",
+  "elite_export_financial.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "SNDL, Curr R = 6.10, Profit M = -25.6%\n",
+ "stderr": "Opening file elite_export_financial.csv\nINFO - Reading CSV file elite_export_financial.csv\nINFO - elite_export_financial.csv: financial table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

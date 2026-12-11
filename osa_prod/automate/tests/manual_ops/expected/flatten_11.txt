@@ -1,0 +1,16 @@
+{"time": "T", "event": "start", "want": {"NTHI": 20}, "first_pct": 1.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0}, "sell": {"NTHI": 20}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 20, "bid": 4.71, "limit": 4.66, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 20, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 20, "filled": 0.0, "status": "SUBMITTED", "limit": 4.66}}, "no_bid": [], "unfilled": {"NTHI": 20}, "dry_run": true}
+OSA manual paper flatten 2026-11-13 (done):
+  NTHI 0/20 filled, status SUBMITTED, last limit 4.66
+  STILL UNFILLED: NTHI 20
+rc=1
+{"time": "T", "event": "start", "want": {"NTHI": 20}, "first_pct": 1.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0}, "sell": {"NTHI": 20}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 20, "bid": 4.71, "limit": 4.66, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 20, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 20, "filled": 0.0, "status": "SUBMITTED", "limit": 4.66}}, "no_bid": [], "unfilled": {"NTHI": 20}, "dry_run": true}

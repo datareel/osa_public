@@ -1,0 +1,1 @@
+{"api": "marketaux", "symbols": ["BOOM"], "since": 0, "data": "@T22d@", "settings": {}, "responses": [{"match": "marketaux.com", "body": "{\"error\": {\"code\": \"usage_limit_reached\", \"message\": \"Usage limit reached\"}}"}], "fake_now": 1793390400.0}

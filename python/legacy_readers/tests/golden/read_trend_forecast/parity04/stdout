@@ -1,0 +1,20 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 HIGH     140.0  BUY        Bullish     12      50.00      50.00      45.00     109.50  Bullish     Moderate    Low         2026-10-27 00:00:00
+   2 TSLA      74.7  HOLD       Sideways    13     405.94     406.88     400.50          -  Neutral     High        Low         2026-10-29 11:15:00
+   3 MSFT      66.6  HOLD       Bullish     42     523.27     551.15     526.23     500.16  Bullish     High        Low         2026-10-29 00:00:00
+   4 AAPL      65.9  HOLD       Sideways    49     348.74     351.73     330.61          -  Neutral     High        Low         2026-10-29 00:00:00
+   5 ALPC      64.0  HOLD       Bearish     12     123.45     131.05     118.20     109.50  Bullish     Moderate    Low         2026-10-28 00:00:00
+   6 TIE1      64.0  BUY        Bullish     12     123.45     131.05     118.20     109.50  Bullish     Moderate    Low         2026-10-28 00:00:00
+   7 AMC       62.2  HOLD       Sideways     8       3.10       3.20       2.70          -  Bullish     Low         Low         2026-10-29 00:00:00
+   8 BIGN      55.0             Sideways    12 1234567.89 1300000.00  999999.99     -12.50  Bullish     Moderate    Low         2026-10-27 00:00:00
+   9 PLTR      51.6  BUY        Bullish      3     195.15     212.94     195.31     179.71  Neutral     Moderate    Low         2026-10-29 00:00:00
+  10 AMD       44.1  SELL       Bearish     10     571.30     562.97     502.60     623.29  Neutral     High        Low         2026-10-29 00:00:00
+  11 SPY       34.4  SELL       Bearish      6     770.10     770.13     767.27     773.23  Bearish     High        Unavailable 2026-10-29 11:15:00
+  12 quot      33.3  BUY        Bullish      -     123.45     131.05     118.20     109.50                                      
+  13 NVDA      30.1  HOLD       Sideways    49     213.85     243.37     210.18          -  Neutral     High        Low         2026-10-29 00:00:00
+  14 QQQ       27.3  SELL       Bearish      6     716.51     718.87     711.62     724.21  Bearish     High        Unavailable 2026-10-29 11:15:00
+  15 GME       26.1  HOLD       Bearish      3      23.90      24.82      22.87      26.89  Bullish     Low         Low         2026-10-29 00:00:00
+  16 NEW1      12.0  BUY        Bullish     12     123.45     131.05     118.20     109.50  Bullish     Moderate    Low         2026-10-28 00:00:00
+  17 BLNK         -  SELL       Bearish     12          -     131.05     118.20     109.50  Bullish     High        High        2026-10-27 00:00:00
+  18 SHRT         -                          -          -          -          -          -                                      2026-10-27
+  19 NEGS      -5.0  BUY        Bullish     12       0.00      10.00          -     109.50  Bullish     Moderate    Low         2026-10-27 00:00:00

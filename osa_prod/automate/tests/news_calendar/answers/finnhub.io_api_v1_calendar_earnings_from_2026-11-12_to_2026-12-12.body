@@ -1,0 +1,89 @@
+{
+ "earningsCalendar": [
+  {
+   "date": "2026-11-12",
+   "epsActual": null,
+   "epsEstimate": 1.25,
+   "hour": "amc",
+   "quarter": 3,
+   "revenueActual": null,
+   "revenueEstimate": 2100000000.0,
+   "symbol": "ACMR",
+   "year": 2026
+  },
+  {
+   "date": "2026-11-10",
+   "epsActual": 0.55,
+   "epsEstimate": 0.5,
+   "hour": "bmo",
+   "quarter": 3,
+   "revenueActual": 1000000000.0,
+   "revenueEstimate": 900000000.0,
+   "symbol": "ZTPH",
+   "year": 2026
+  },
+  {
+   "date": "2026-11-16",
+   "epsActual": null,
+   "epsEstimate": -0.12,
+   "hour": "dmh",
+   "quarter": 4,
+   "revenueActual": null,
+   "revenueEstimate": 12345678.9,
+   "symbol": "QXYZ",
+   "year": 2026
+  },
+  {
+   "date": "2026-11-17",
+   "epsActual": null,
+   "epsEstimate": 0,
+   "hour": "",
+   "quarter": 0,
+   "revenueActual": null,
+   "revenueEstimate": null,
+   "symbol": "ZERO",
+   "year": 2026
+  },
+  {
+   "date": "2026-11-18",
+   "epsActual": null,
+   "epsEstimate": "0.07",
+   "hour": "BMO",
+   "quarter": 1,
+   "revenueActual": null,
+   "revenueEstimate": 1e+16,
+   "symbol": " LOWC ",
+   "year": 2027
+  },
+  {
+   "date": "2026-11-19",
+   "epsActual": null,
+   "epsEstimate": null,
+   "hour": null,
+   "quarter": 2,
+   "revenueActual": null,
+   "revenueEstimate": 1.234e-05,
+   "symbol": "TINY",
+   "year": null
+  },
+  {
+   "date": "2026-11-20",
+   "symbol": "",
+   "epsEstimate": 1.0
+  },
+  {
+   "date": "2026/11/20",
+   "symbol": "BADD",
+   "epsEstimate": 1.0
+  },
+  {
+   "date": "2026-11-12",
+   "epsActual": null,
+   "epsEstimate": 2.5,
+   "hour": "amc",
+   "quarter": 3,
+   "symbol": "CAF\u00c9",
+   "year": 2026
+  }
+ ]
+}

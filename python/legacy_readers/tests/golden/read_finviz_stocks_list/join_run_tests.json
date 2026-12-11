@@ -1,0 +1,14 @@
+{
+ "args": [
+  "--csv",
+  "--columns=company,rsi,short_float",
+  "elite_export_overview.csv",
+  "finvizelite_technical.csv",
+  "finvizfinance_ownership.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Company,RSI,Short Float\nAAPL,Apple Inc,61.25,0.75\nSNDL,SNDL Inc,34.8,6.4\n",
+ "stderr": "Opening file elite_export_overview.csv\nINFO - Reading CSV file elite_export_overview.csv\nINFO - elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\nOpening file finvizelite_technical.csv\nINFO - Reading CSV file finvizelite_technical.csv\nINFO - finvizelite_technical.csv: technical table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file finvizfinance_ownership.csv\nINFO - Reading CSV file finvizfinance_ownership.csv\nINFO - finvizfinance_ownership.csv: ownership table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

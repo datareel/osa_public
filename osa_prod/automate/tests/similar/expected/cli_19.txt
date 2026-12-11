@@ -1,0 +1,2 @@
+8 similar (10 past setups searched): taken 5: win rate 2/5 (40%), avg -1.6% P&L; refused/missed 3: win rate 0/2 (0%), avg -11.5% afterwards; top labels: tiny_staff x2 (BIO 11/10, SKIP 11/10); tiny_lab x2 (BIO 11/10, SKIP 11/10); live_only x1 (RUN2 11/11)
+rc=0

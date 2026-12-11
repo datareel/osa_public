@@ -1,0 +1,26 @@
+# readme_check.sh: vendored trees, documented by their own files and named in their parent README
+cpp/3plibs/datareel
+cpp/3plibs/third_party/nlohmann
+automate/tests/market_reader/paid
+automate/tests/market_reader/free
+automate/tests/news_calendar/answers
+automate/tests/news_calendar/inputs
+automate/tests/news_calendar/expected
+automate/tests/hold_features/tam_replay
+automate/tests/hold_features/wl_single
+automate/tests/hold_features/pool
+automate/tests/hold_features/fam
+automate/tests/sip_features/finviz_feed/data
+automate/tests/similar/fixture
+automate/tests/similar/expected
+automate/tests/agent_runner/data
+automate/tests/agent_runner/decisions
+automate/tests/agent_runner/expected
+automate/tests/agent_runner/replies
+automate/tests/journal_export/data
+automate/tests/journal_export/expected
+automate/tests/legacy_screeners
+automate/tests/analogs/root
+automate/tests/analogs/expected
+automate/tests/patterns_collect/lists
+automate/tests/patterns_collect/candles

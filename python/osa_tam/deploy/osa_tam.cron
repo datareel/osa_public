@@ -1,0 +1,6 @@
+# crontab -e   (times are the server's local time zone)
+# Weekdays at 4:35 PM US Eastern, after the close (server clock set to America/New_York):
+35 16 * * 1-5  cd $HOME/osa_public/python/osa_tam && ./osa_tam_analyzer.py --tickers-file tickers.txt --log-level WARNING >> $HOME/osa_data/logs/cron.log 2>&1
+# Or analyze every watch list in ~/osa_data/profiles/*/watchlists and write one report per watch list
+# (uses OSA_PUBLIC_REPO, default $HOME/git/osa_public; the script writes its own log in ~/osa_data/logs):
+# 35 16 * * 1-5  $HOME/git/osa_public/automate/osa_tam_watchlists.sh > /dev/null 2>&1

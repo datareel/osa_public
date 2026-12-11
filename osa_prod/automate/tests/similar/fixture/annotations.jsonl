@@ -1,0 +1,8 @@
+{"id": "2026-11-11|paper|DILU", "day": "2026-11-11", "ticker": "DILU", "learn": true, "labels": ["dilution_offering", "news_spike_fade"], "lessons": ["float far under outstanding"], "facts": {"market_cap": 30000000, "float_pct_of_total": 70}}
+{"id": "2026-11-10|paper|WIN", "day": "2026-11-10", "ticker": "WIN", "learn": false, "labels": ["trader_bug"]}
+{"id": "2026-11-11|live|RUN2", "labels": ["live_only"], "lessons": ["the live account lesson"]}
+{"id": "2026-11-10|paper|BIO", "labels": ["news_spike_fade", "biotech_pop"], "facts": {"toxicity": 15, "employees": 7}}
+{"id": "2026-11-10|paper|BIO", "labels": ["biotech_pop"], "facts": {"employees": 8}}
+{"id": "2026-11-05|paper|ZZLOS", "labels": ["gap_down"]}
+
+not json

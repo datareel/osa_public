@@ -1,0 +1,5 @@
+Ticker,Company,Sector,Industry,Country,Price,Change,Volume,Source
+AAAA,Alpha Test Corp,Technology,Software - Application,USA,5.5,0.6,2500000.0,pre_gainers
+HHHH,Theta Test Corp,Technology,Software - Infrastructure,USA,8.0,0.45,500000.0,pre_gainers
+BBBB,Beta Test Inc,Technology,Biotechnology,USA,2.9,0.3,1200000.0,pre_gainers
+FFFF,Zeta Test Inc,Technology,Restaurants,USA,5.6,0.08,1000000.0,pre_gainers

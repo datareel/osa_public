@@ -1,0 +1,2 @@
+Ticker,Date,Time,Close,Change_Pct,Volume,Open,High,Low,PSAR,SAR_Trend,SAR_Signal,SAR_Buy_Date,SAR_Buy_Days,SAR_Buy_Bars,SAR_Sell_Date,SAR_Sell_Days,SAR_Sell_Bars,MACD,MACD_Signal,MACD_Hist,MACD_Cross,MACD_Cross_Date,MACD_Cross_Days,MACD_Cross_Bars,Combined_Signal,RSI_14,ADX_14,Score,Trend,Trend_Age,Action,Open_Close_Pct,High_Low_Pct,Open_High_Pct,Source_File
+JJJ,2026-11-06,,1234567.891,,1.23456789e+11,1000,1500,900,1100000,1,Buy,,,,,,,12.3456,1.5,10.8456,,,,,Bullish,100,100,7,Bullish,100,BUY,123356.7891,40,33.33333333,JJJ_trend_20261106_160000.csv

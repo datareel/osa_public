@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--change=1e1",
+  "finvizfinance_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "",
+ "stderr": "Opening file finvizfinance_stocks_list_example.csv\nINFO - Reading CSV file finvizfinance_stocks_list_example.csv\nINFO - finvizfinance_stocks_list_example.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 6 stocks\n"
+}

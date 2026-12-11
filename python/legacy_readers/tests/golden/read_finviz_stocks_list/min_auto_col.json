@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--min=notes:1",
+  "--columns=notes",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "BBB, Notes = 3.5\nCCC, Notes = 7%\nEEE, Notes = 4M\nIII, Notes = 1e3\nLLL, Notes = 0x10\nNNN, Notes = 5.\nRRR, Notes = 10\nSSS, Notes = 10\nTTT, Notes = 9\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, finviz format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

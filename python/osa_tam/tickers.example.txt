@@ -1,0 +1,4 @@
+# One or more ticker symbols per line; commas, spaces and # comments are allowed
+AAPL MSFT NVDA AMZN GOOGL META TSLA
+SPY QQQ IWM
+GME AMC        # squeeze candidates

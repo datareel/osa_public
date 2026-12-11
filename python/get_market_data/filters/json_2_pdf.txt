@@ -1,0 +1,2 @@
+
+$ jq . finviz_filters_2026_10_02.json | paps --font="Monospace 10" | ps2pdf - finviz_filters_2026_10_02.pdf

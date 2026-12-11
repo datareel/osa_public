@@ -1,0 +1,5 @@
+Ticker,Date,Time,Close,Change_Pct,Volume,Open,High,Low,PSAR,SAR_Trend,SAR_Signal,SAR_Buy_Date,SAR_Buy_Days,SAR_Buy_Bars,SAR_Sell_Date,SAR_Sell_Days,SAR_Sell_Bars,MACD,MACD_Signal,MACD_Hist,MACD_Cross,MACD_Cross_Date,MACD_Cross_Days,MACD_Cross_Bars,Combined_Signal,RSI_14,ADX_14,Score,Trend,Trend_Age,Action,Open_Close_Pct,High_Low_Pct,Open_High_Pct,Source_File
+ABC,2022-07-29 ,,,,,,,,,1,Buy,2022-07-01,3,3,2022-07-20,9,9,,,,,,,,Mixed,,,,,,,,,,legacy_bytes.txt
+N
+"Q""T",07/29/2022,,,,,,,,,1,Buy,"07/01, 2022",3,3,07/20/2022,9,9,,,,,,,,Mixed,,,,,,,,,,legacy_bytes.txt
+ÈTF,07/29/2022,,11,,1500,10,12,9,,-1,Sell,07/01/2022,28,28,07/20/2022,9,9,0.5,0.4,0.1,,,,,Mixed,,,,,,,10,25,16.66666667,legacy_bytes.txt

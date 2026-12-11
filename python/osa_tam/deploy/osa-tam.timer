@@ -1,0 +1,10 @@
+# ~/.config/systemd/user/osa-tam.timer
+[Unit]
+Description=Run OSA TAM after the US market close
+
+[Timer]
+OnCalendar=Mon..Fri 16:35 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target

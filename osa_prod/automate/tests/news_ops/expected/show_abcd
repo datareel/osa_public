@@ -1,0 +1,14 @@
+ABCD: 6 items in 7 days; tags Regulatory 2, Product 1, M&A 1, Earnings 1; via finviz, nasdaq
+11/18 08:00  news          Is ABCD stock a buy after the approval? [Regulatory]
+              Example Fool via nasdaq  https://www.nasdaq.com/articles/abcd-buy
+11/18 04:00  press_release ABCD Announces FDA Approval of Its Lead Drug [Regulatory]
+              GlobeNewswire via finviz+nasdaq  https://example.com/a1
+11/17 21:30  press_release ABCD Wins $40 Million Government Contract [Product]
+              PR Newswire via finviz  https://example.com/a3
+11/17 19:15  news          ABCD and XYZQ shares move premarket on sector news
+              Example Wire via finviz  https://example.com/ax
+11/17 16:45  press_release ABCD to Acquire Small Rival in All-Cash Deal at $12.50 Per Share in Cash; Definitive Merger Agreement Signed A [M&A]
+              Business Wire via finviz  https://example.com/a2
+11/17 10:00  news          ABCD reports third quarter results [Earnings]
+              Nasdaq via nasdaq  https://www.example.com/abcd-q3
+rc=0

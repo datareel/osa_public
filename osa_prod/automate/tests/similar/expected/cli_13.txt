@@ -1,0 +1,26 @@
+query: - 2026-11-11 23:59 (flags): session=regular, vs_vwap_pct=-1.5, from_high_pct=-3, day_change_pct=12, toxicity=12, float_pct=80, spy_vs_vwap_pct=0.1, spy_day_pct=0.4
+days read: 2026-11-05, 2026-11-10; not available: sector ETF trend, price, rsi, market_cap, news_rating, news_age_min, employees_band, tiny_staff, tiny_lab
+
+ 1. d=1.18 (7 shared) BIO 2026-11-10 10:45 paper taken: took it: +$32 (+3.2%)
+    10:45 paper: taken BIO
+    features: session=regular, price=2.5, vs_vwap_pct=3.9, rsi=73, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_lot, news_age_min=27, spy_day_pct=-0.3, market_cap=8e+07, float_pct=75, employees_band=under 10, tiny_staff=True, tiny_lab=True
+    labels: biotech_pop, tiny_staff, tiny_lab; lessons: -
+ 2. d=1.37 (6 shared) WIN 2026-11-10 10:00 paper taken: took it: +$80 (+8.0%)
+    10:00 paper: taken WIN
+    features: session=regular, price=25, vs_vwap_pct=0.5, rsi=55, from_high_pct=-1, day_change_pct=10, spy_vs_vwap_pct=0, news_rating='', news_age_min=None, spy_day_pct=-0.3
+ 3. d=1.88 (5 shared) ZZLOS 2026-11-05 10:20 paper taken: took it: -$110 (-5.2%)
+    10:20 paper: took ZZLOS (vwap_reclaim), buy 4.20, stop 3.98, T1 4.50.
+    features: session=regular, price=4.2, vs_vwap_pct=11.11, rsi=82, from_high_pct=-0.4, day_change_pct=40, spy_vs_vwap_pct=0, news_rating='', news_age_min=None
+    labels: gap_down, gap_through_the_stop; lessons: Refuse entries more than 5% over VWAP.
+ 4. d=2.32 (2 shared) ZZWIN 2026-11-05 09:41 paper taken: took it: +$84 (+8.2%)
+    09:41 paper: took ZZWIN (gap_and_go, model v3), buy 3.42, stop 3.31, T1 3.70; toxicity 10 (spread). 1 news item(s) about it were live.
+    features: session=regular, news_rating=up_lot, news_age_min=91.02, toxicity=10
+ 5. d=2.57 (1 shared) ZZMIS 2026-11-05 09:30 list missed: missed; the list's result Win (+3.1%)
+    09:30 list: ZZMIS was on the list and no account entered it; the list's own result: Win (hit 2 of 4 targets).
+    features: session=regular, news_rating='', news_age_min=None
+ 6. d=2.57 (1 shared) ZZRUN 2026-11-05 09:36 paper refused: refused; afterwards +48.0% at best, ended +22.0%
+    09:36 paper: refused ZZRUN (runner): list runner (+15%): not enough bars this session, 44 times until 10:04. Afterwards it ran +48.0% at best and ended +22.0%: the refusal cost money.
+    features: session=regular, news_rating='', news_age_min=None
+
+6 similar (regular, 6 past setups searched): taken 4: win rate 3/4 (75%), avg +3.5% P&L; refused/missed 2: win rate 2/2 (100%), avg +12.6% afterwards; top labels: biotech_pop x1 (BIO 11/10); tiny_staff x1 (BIO 11/10); tiny_lab x1 (BIO 11/10)
+rc=0

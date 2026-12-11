@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--data_dir=",
+  "--latest",
+  "--table=overview"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The data_dir switch requires an input argument\n",
+ "stderr": ""
+}

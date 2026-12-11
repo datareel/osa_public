@@ -1,0 +1,2 @@
+no cached 1 minute candles for NOPE on 2026-11-20
+rc=1

@@ -1,0 +1,10 @@
+{
+ "args": [
+  "--debug=2"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "\nRead Finviz Data File version 3.00\nProduced by: DataReel Software Development\n\nStarting program with command line arguments.\nRun with the --help argument for list of switches.\n\n",
+ "stderr": "Debug mode is on\ndebug_level = 2\nERROR - You must input a CSV file name or use --table with --latest\n"
+}

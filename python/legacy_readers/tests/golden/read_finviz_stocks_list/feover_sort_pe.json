@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--sortby=pe",
+  "ex/finvizelite_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, P/E = 38.49, Volume = 7.08M, Change = 0.64%, \"Price = $335.76\", Market Cap = 4.9T, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics\nSNDL, P/E = -, Volume = 2.5M, Change = -3.47%, \"Price = $1.95\", Market Cap = 512.3M, Country = Canada, Company = SNDL Inc, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic\n",
+ "stderr": "Opening file ex/finvizelite_overview.csv\nINFO - Reading CSV file ex/finvizelite_overview.csv\nINFO - ex/finvizelite_overview.csv: overview table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

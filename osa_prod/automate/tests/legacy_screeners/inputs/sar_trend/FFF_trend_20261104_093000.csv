@@ -1,0 +1,6 @@
+﻿Date,Time,Timezone,Open,High,Low,Close,Volume,PSAR,SAR_Trend,MACD,MACD_Signal,MACD_Hist,RSI_14,ADX_14,Score,Raw_Trend,Trend,Trend_Change,Trend_Age,Action
+2026-11-01,00:00:00,ET,100,101,99,100,abc,95,-1,-1.5,-1.0,-0.5,40,35,-3,-1,Bearish,0,7,"SELL, ""now"""
+
+2026-11-02,00:00:00,ET,100,102,99, 101.5 ,1e3,96,-1,-1.2,-1.1,-0.1,45,36,-2,-1,Bearish,0,8,"multi
+line"
+2026-11-03,00:00:00,ET,0,0,0,0,999.4,0x10,1,-1.1,-1.1,nan,31,30,-1,-1,"Bear<ish>",0,9,

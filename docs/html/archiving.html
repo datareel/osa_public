@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data archiving - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/archiving.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html" class="here" aria-current="page">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>Data archiving</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#two-archiving-mechanisms">Two archiving mechanisms</a></li><li><a href="#osa-archive-sh-step-by-step">osa_archive.sh step by step</a></li><li><a href="#retention-settings">Retention settings</a></li><li><a href="#what-must-never-be-purged">What must never be purged</a></li><li><a href="#checking-disk-use">Checking disk use</a></li></ol></details>
+<p class="lead">Every model run writes a new time stamped set of files. Archiving keeps the uploaded web folders
+small while keeping the full run history on the workstation, off the web. Nothing but logs is deleted by
+default.</p>
+
+<h2 id="two-archiving-mechanisms">Two archiving mechanisms<a class="anchor" href="#two-archiving-mechanisms" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Data</th><th>Mechanism</th><th>When</th><th>Where old runs go</th></tr></thead>
+<tbody>
+<tr><td>SIP <code>reports/archive</code>, <code>reports/archive/charts</code>, <code>watchlists/archive</code></td><td>The SIP run itself (<code>storage.prune_runs</code>)</td><td>end of every SIP run</td><td>Runs past the newest <code>--keep-runs</code> (60 in production) move to <code>archive/history/</code>.</td></tr>
+<tr><td>SIP <code>validation/archive</code></td><td>The validation run</td><td>05:32 daily</td><td>Past the newest 60 move to <code>validation/archive/history/</code>.</td></tr>
+<tr><td>TAM <code>all_stocks/&lt;T&gt;/</code>, <code>summary_reports/</code></td><td><code>automate/osa_archive.sh</code></td><td>20:30 daily</td><td>Runs older than <code>OSA_WEB_KEEP_DAYS</code> (3) move to <code>&lt;folder&gt;/archive/</code>.</td></tr>
+<tr><td>FAM <code>fam/&lt;T&gt;/</code>, <code>summary_reports/</code></td><td><code>automate/osa_archive.sh</code></td><td>20:30 daily</td><td>Same as TAM.</td></tr>
+<tr><td>TAM / FAM per ticker <code>--keep-runs</code></td><td>The analyzers</td><td>every run</td><td>Only the newest 10 runs per ticker are kept by the analyzer.</td></tr>
+<tr><td>Per-run logs</td><td><code>osa_archive.sh</code> (and each analyzer for its own run logs)</td><td>20:30 daily</td><td>Deleted after <code>OSA_LOG_KEEP_DAYS</code> (30).</td></tr>
+</tbody>
+</table>
+<p>Every upload passes <code>--exclude=archive</code>, so anything under an <code>archive</code> folder stays on the
+workstation.</p>
+
+<h2 id="osa-archive-sh-step-by-step">osa_archive.sh step by step<a class="anchor" href="#osa-archive-sh-step-by-step" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 620" role="img" aria-label="automate/osa_archive.sh (cron 20:30 every day)" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M300.0,46 V61.0 H300.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,124 V139.0 H300.0 V152" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,194 V209.0 H300.0 V222" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,256 V271.0 H300.0 V284" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,342 V357.0 H300.0 V370" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,412 V427.0 H300.0 V440" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,482 V497.0 H300.0 V510" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,544 V559.0 H300.0 V572" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="560.0" height="32" rx="16.0"/><text class="fl-t" x="300.0" y="34.0" text-anchor="middle">osa_archive.sh [--dry-run]</text><rect class="fl-box" x="20.0" y="76" width="560.0" height="48" rx="6"/><text class="fl-t" x="300.0" y="96.0" text-anchor="middle">Compute cutoffs from OSA_WEB_KEEP_DAYS (3), OSA_LOG_KEEP_DAYS (30),</text><text class="fl-t" x="300.0" y="112.0" text-anchor="middle">OSA_ARCHIVE_KEEP_DAYS (0)</text><rect class="fl-box" x="20.0" y="154" width="560.0" height="40" rx="6"/><text class="fl-t" x="300.0" y="178.0" text-anchor="middle">1. For every folder under all_stocks/ and fam/ (not css, archive, history)</text><line class="fl-dash" x1="582" y1="174.0" x2="598" y2="174.0"/><text class="fl-n" x="602" y="170.0">only files named</text><text class="fl-n" x="602" y="186.0">*_YYYYmmdd_HHMMSS.ext</text><polygon class="fl-dec" points="32.0,224 568.0,224 580.0,240.0 568.0,256 32.0,256 20.0,240.0"/><text class="fl-t" x="300.0" y="244.0" text-anchor="middle">Older than the web cutoff and not the newest run of the folder?</text><rect class="fl-box" x="20.0" y="286" width="560.0" height="56" rx="6"/><text class="fl-t" x="300.0" y="318.0" text-anchor="middle">Move it to &lt;folder&gt;/archive/</text><line class="fl-dash" x1="582" y1="314.0" x2="598" y2="314.0"/><text class="fl-n" x="602" y="302.0">the newest run always stays</text><text class="fl-n" x="602" y="318.0">live, so a stale ticker</text><text class="fl-n" x="602" y="334.0">still shows a chart</text><rect class="fl-box" x="20.0" y="372" width="560.0" height="40" rx="6"/><text class="fl-t" x="300.0" y="396.0" text-anchor="middle">2. Delete run_*.log and *_&lt;digits&gt;*.log in logs/ older than OSA_LOG_KEEP_DAYS</text><line class="fl-dash" x1="582" y1="392.0" x2="598" y2="392.0"/><text class="fl-n" x="602" y="388.0">never the rotating</text><text class="fl-n" x="602" y="404.0">osa_&lt;model&gt;.log</text><polygon class="fl-dec" points="32.0,442 568.0,442 580.0,462.0 568.0,482 32.0,482 20.0,462.0"/><text class="fl-t" x="300.0" y="466.0" text-anchor="middle">3. OSA_ARCHIVE_KEEP_DAYS &gt; 0?</text><line class="fl-dash" x1="582" y1="462.0" x2="598" y2="462.0"/><text class="fl-n" x="602" y="458.0">off by default: history is</text><text class="fl-n" x="602" y="474.0">kept forever</text><rect class="fl-box" x="20.0" y="512" width="560.0" height="32" rx="6"/><text class="fl-t" x="300.0" y="532.0" text-anchor="middle">Delete archive/ and history/ files older than that</text><path class="fl-out" d="M20.0,574 H570.0 L580.0,584 V606 H20.0 Z"/><text class="fl-t" x="300.0" y="594.0" text-anchor="middle">osa_archive_&lt;stamp&gt;.log: N archived, N logs purged, N errors</text></svg><figcaption>automate/osa_archive.sh (cron 20:30 every day)</figcaption></figure>
+<pre><code>~/git/osa_public/automate/osa_archive.sh --dry-run          # show what would move or be deleted
+OSA_WEB_KEEP_DAYS=7 ~/git/osa_public/automate/osa_archive.sh  # keep a week live this time</code></pre>
+<p>Exit codes: 0 done (also when nothing moved), 1 a move or delete failed, 64 bad options. The age of a file comes
+from the stamp in its name, so files copied with rsync or git age correctly.</p>
+
+<h2 id="retention-settings">Retention settings<a class="anchor" href="#retention-settings" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Variable</th><th>Default</th><th>Production advice</th></tr></thead>
+<tbody>
+<tr><td><code>OSA_WEB_KEEP_DAYS</code></td><td>3</td><td>Enough for the site; raise it if people compare charts across a week.</td></tr>
+<tr><td><code>OSA_LOG_KEEP_DAYS</code></td><td>30</td><td>Long enough to compare a month of runs.</td></tr>
+<tr><td><code>OSA_ARCHIVE_KEEP_DAYS</code></td><td>0 (forever)</td><td>Leave at 0 unless the disk fills. Validation and the learning database need old SIP lists.</td></tr>
+</tbody>
+</table>
+
+<h2 id="what-must-never-be-purged">What must never be purged<a class="anchor" href="#what-must-never-be-purged" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><code>screeners/sip/validation/learning.jsonl</code>: the confidence model's whole memory.</li>
+<li><code>screeners/sip/reports/archive/sip_daytrade_top10_&lt;stamp&gt;.csv</code> for recent days: validation replays
+the last list at or before 9:30 of the day it checks.</li>
+<li><code>trading/webull/&lt;mode&gt;/*.jsonl</code>: the trading ledger, also read by the AGBRF goal history.</li>
+<li><code>logs/osa_tam_runtimes.csv</code> and <code>var/osa_sip_manager/history.jsonl</code>: run time history
+(the manager learns its profile run times from it).</li>
+</ul>
+
+<h2 id="checking-disk-use">Checking disk use<a class="anchor" href="#checking-disk-use" aria-label="Link to this section">#</a></h2>
+<pre><code>du -sh ~/osa_data/* | sort -h
+du -sh ~/osa_data/all_stocks/*/archive 2&gt;/dev/null | sort -h | tail
+find ~/osa_data -path '*/archive/*' -type f | wc -l</code></pre>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="data_sets.html">&larr; Production data sets</a><a class="next" href="process_check.html">SIP process checker &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

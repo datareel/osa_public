@@ -1,0 +1,12 @@
+# NAME:Electric Vehicle and Automotive Stocks
+# PROC:YES
+BLNK
+CHPT
+CVNA
+F
+LCID
+LIDR
+NIO
+RIVN
+TSLA
+XPON

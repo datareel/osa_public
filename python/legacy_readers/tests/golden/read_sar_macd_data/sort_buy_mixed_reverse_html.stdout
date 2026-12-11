@@ -1,0 +1,213 @@
+<div class="osa-sm">
+<style>
+.osa-sm {
+  color-scheme: light;
+  --bg: #f6f5f1; --surface: #fcfcfb; --surface-2: #f0efea; --border: #e2e0d8; --row-alt: #f8f7f3; --row-hover: #eef3fb;
+  --text: #0b0b0b; --text-2: #52514e; --muted: #8a8880; --accent: #2a78d6;
+  --up: #0b7a0b; --down: #c0392b;
+  --bull-bg: #e3f4e3; --bull-fg: #0b6b0b; --bear-bg: #fbe5e3; --bear-fg: #b03228;
+  --mixed-bg: #fdf0d5; --mixed-fg: #8a5a00; --bar-pos: #3fa34d; --bar-neg: #d0574a; --bar-track: #e6e4dd;
+  background: var(--bg); color: var(--text);
+  font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  padding: 20px 16px 32px; max-width: 1500px; margin: 0 auto; box-sizing: border-box;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .osa-sm {
+    color-scheme: dark;
+    --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --border: #33322f; --row-alt: #1e1e1d; --row-hover: #1f2836;
+    --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86; --accent: #5b9ef0;
+    --up: #4cc04c; --down: #ef6b5e;
+    --bull-bg: #163a16; --bull-fg: #7fdc7f; --bear-bg: #42201c; --bear-fg: #f19a90;
+    --mixed-bg: #3f3115; --mixed-fg: #f0c060; --bar-pos: #4cc04c; --bar-neg: #ef6b5e; --bar-track: #33322f;
+  }
+}
+:root[data-theme="dark"] .osa-sm {
+  color-scheme: dark;
+  --bg: #121211; --surface: #1a1a19; --surface-2: #232321; --border: #33322f; --row-alt: #1e1e1d; --row-hover: #1f2836;
+  --text: #f0efec; --text-2: #c3c2b7; --muted: #8f8e86; --accent: #5b9ef0;
+  --up: #4cc04c; --down: #ef6b5e;
+  --bull-bg: #163a16; --bull-fg: #7fdc7f; --bear-bg: #42201c; --bear-fg: #f19a90;
+  --mixed-bg: #3f3115; --mixed-fg: #f0c060; --bar-pos: #4cc04c; --bar-neg: #ef6b5e; --bar-track: #33322f;
+}
+.osa-sm *, .osa-sm *::before, .osa-sm *::after { box-sizing: border-box; }
+.osa-sm a { color: var(--accent); text-decoration: none; font-weight: 600; }
+.osa-sm a:hover { text-decoration: underline; }
+.osa-sm .sm-head h1 { margin: 0 0 4px; font-size: 24px; line-height: 1.2; }
+.osa-sm .sm-head h1 .date { color: var(--text-2); font-weight: 400; font-size: 18px; }
+.osa-sm .sm-head p { margin: 0; color: var(--text-2); }
+.osa-sm .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 16px 0 12px; }
+.osa-sm .stat { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--border);
+  border-radius: 10px; padding: 10px 12px; color: inherit; font: inherit; }
+.osa-sm .stat:hover { border-color: var(--accent); }
+.osa-sm .stat.bull { border-left-color: var(--bar-pos); }
+.osa-sm .stat.bear { border-left-color: var(--bar-neg); }
+.osa-sm .stat .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.osa-sm .stat .value { font-size: 22px; font-weight: 650; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.osa-sm .stat .of { color: var(--muted); font-size: 12px; }
+.osa-sm .toolbar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin: 0 0 10px; }
+.osa-sm .find { flex: 0 1 220px; min-width: 140px; padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--surface); color: var(--text); font: inherit; }
+.osa-sm .find:focus, .osa-sm button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.osa-sm .chips { display: inline-flex; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+.osa-sm .chips button { border: 0; border-right: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+  padding: 6px 12px; font: inherit; cursor: pointer; }
+.osa-sm .chips button:last-child { border-right: 0; }
+.osa-sm .chips button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.osa-sm .count { color: var(--muted); font-size: 13px; }
+.osa-sm .tbl-wrap { overflow: auto; max-height: 78vh; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; }
+.osa-sm table { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-numeric: tabular-nums; }
+.osa-sm th, .osa-sm td { padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; vertical-align: middle; }
+.osa-sm thead th { position: sticky; top: 0; z-index: 2; background: var(--surface-2); padding: 0; }
+.osa-sm thead th button { display: flex; align-items: center; gap: 4px; width: 100%; padding: 9px 10px; border: 0; background: none;
+  color: var(--text-2); font: inherit; font-size: 12px; font-weight: 650; text-transform: uppercase; letter-spacing: .03em; cursor: pointer; }
+.osa-sm thead th.num button { justify-content: flex-end; }
+.osa-sm thead th button:hover { color: var(--text); }
+.osa-sm thead th[aria-sort] button { color: var(--accent); }
+.osa-sm .arrow::after { content: "\2195"; opacity: .35; font-size: 11px; }
+.osa-sm th[aria-sort="ascending"] .arrow::after { content: "\25B2"; opacity: 1; }
+.osa-sm th[aria-sort="descending"] .arrow::after { content: "\25BC"; opacity: 1; }
+.osa-sm th:first-child, .osa-sm td:first-child { position: sticky; left: 0; z-index: 1; background: inherit; }
+.osa-sm thead th:first-child { z-index: 3; }
+.osa-sm tbody tr { background: var(--surface); }
+.osa-sm tbody tr:nth-child(even of :not([hidden])) { background: var(--row-alt); }
+.osa-sm tbody tr:hover { background: var(--row-hover); }
+.osa-sm tbody tr:last-child td { border-bottom: 0; }
+.osa-sm td.num { text-align: right; }
+.osa-sm td.tk a, .osa-sm td.tk { font-weight: 650; }
+.osa-sm .sub { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+.osa-sm .ago { font-weight: 600; }
+.osa-sm .na { color: var(--muted); }
+.osa-sm .up { color: var(--up); } .osa-sm .down { color: var(--down); }
+.osa-sm .hot { color: var(--down); font-weight: 600; } .osa-sm .cold { color: var(--up); font-weight: 600; }
+.osa-sm .weak { color: var(--muted); }
+.osa-sm .badge { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 650; }
+.osa-sm .badge.bull { background: var(--bull-bg); color: var(--bull-fg); }
+.osa-sm .badge.bear { background: var(--bear-bg); color: var(--bear-fg); }
+.osa-sm .badge.mixed { background: var(--mixed-bg); color: var(--mixed-fg); }
+.osa-sm .hist { display: inline-flex; align-items: center; gap: 8px; }
+.osa-sm .hbar { display: inline-block; width: 54px; height: 6px; background: var(--bar-track); border-radius: 3px; overflow: hidden; }
+.osa-sm .hbar i { display: block; height: 100%; border-radius: 3px; }
+.osa-sm .hbar.pos i { background: var(--bar-pos); }
+.osa-sm .hbar.neg i { background: var(--bar-neg); margin-left: auto; }
+.osa-sm .empty { padding: 16px; margin: 0; color: var(--muted); }
+.osa-sm .sm-foot { color: var(--muted); font-size: 12.5px; margin-top: 14px; }
+.osa-sm .sm-foot p { margin: 6px 0; }
+.osa-sm .sm-foot .badge { font-size: 11px; }
+@media (max-width: 640px) {
+  .osa-sm { padding: 14px 16px 24px; }
+  .osa-sm .sm-head h1 { font-size: 20px; }
+  .osa-sm .stat .value { font-size: 19px; }
+  .osa-sm .find { flex: 1 1 100%; }
+  .osa-sm th, .osa-sm td { padding: 6px 8px; }
+}
+</style>
+<header class="sm-head">
+  <h1>SAR and MACD Signals</h1>
+  <p>9 tickers &middot; data as of 2026-11-06 12:00 &middot; generated YYYY-MM-DD HH:MM</p>
+</header>
+<div class="stats"><button type="button" class="stat bull" data-f="bull"><span class="label">Bullish</span><span class="value">2</span><span class="of">of 9</span></button><button type="button" class="stat bear" data-f="bear"><span class="label">Bearish</span><span class="value">2</span><span class="of">of 9</span></button><button type="button" class="stat bull" data-f="sarbuy"><span class="label">SAR buy</span><span class="value">5</span><span class="of">of 9</span></button><button type="button" class="stat bear" data-f="sarsell"><span class="label">SAR sell</span><span class="value">2</span><span class="of">of 9</span></button><button type="button" class="stat " data-f="macdup"><span class="label">MACD above signal</span><span class="value">3</span><span class="of">of 9</span></button></div>
+<div class="toolbar">
+  <input type="search" class="find" placeholder="Find ticker" aria-label="Find ticker">
+  <div class="chips" role="group" aria-label="Show"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="bull" aria-pressed="false">Bullish</button><button type="button" data-f="bear" aria-pressed="false">Bearish</button><button type="button" data-f="mixed" aria-pressed="false">Mixed</button></div>
+  <span class="count" aria-live="polite"></span>
+</div>
+<div class="tbl-wrap">
+<table>
+<thead><tr><th scope="col" data-type="text" data-first="ascending"><button type="button" title="Ticker symbol">Ticker<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" data-first="descending"><button type="button" title="Bullish when SAR is below price and MACD is above its signal line, bearish when both are the other way, mixed otherwise">Signal<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="Last close">Close<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="Change from the previous bar&#x27;s close">Chg %<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="Volume of the last bar">Volume<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" data-first="descending"><button type="button" title="Parabolic SAR: Buy when the SAR dot is below price, Sell when above. The number is the SAR level">SAR<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="ascending" aria-sort="descending"><button type="button" title="Last SAR buy flip (dots moved below price)">SAR buy<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="ascending"><button type="button" title="Last SAR sell flip (dots moved above price)">SAR sell<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="MACD (12, 26); green above its signal line, red below">MACD<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="MACD signal line (9)">Signal line<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="MACD minus its signal line">Histogram<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="ascending"><button type="button" title="Last time MACD crossed its signal line">MACD cross<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="RSI (14)">RSI<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="ADX (14) trend strength; below 20 is a weak trend">ADX<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="Trend score: sum of 7 indicator votes, -7 to +7">Score<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="text" data-first="descending"><button type="button" title="Confirmed trend from the trend script">Trend<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="High to low range as a percent of the high">Day range %<span class="arrow" aria-hidden="true"></span></button></th><th scope="col" data-type="num" class="num" data-first="descending"><button type="button" title="Open to close move of the last bar">Open/Close %<span class="arrow" aria-hidden="true"></span></button></th></tr></thead>
+<tbody>
+<tr data-sig="bull" data-sar="buy" data-t="AAA" data-macdup="1"><td class="tk" data-v="AAA">AAA<span class="sub">2026-11-06</span></td><td data-v="1"><span class="badge bull">Bullish</span></td><td class="num" data-v="11.4">11.40</td><td class="num" data-v="5.555555556"><span class="up">+5.56%</span></td><td class="num" data-v="3100000"><span title="3,100,000">3.10M</span></td><td data-v="1"><span class="badge bull">Buy</span><span class="sub">9.90</span></td><td class="num" data-v="1"><span class="ago">1d ago</span><span class="sub">2026-11-05</span></td><td class="num" data-v="3"><span class="ago">3d ago</span><span class="sub">2026-11-03</span></td><td class="num" data-v="0.15"><span class="up">0.150</span></td><td class="num" data-v="0.07">0.0700</td><td class="num" data-v="0.08"><span class="hist"><span class="hbar pos"><i style="width:1%"></i></span><span class="up">0.0800</span></span></td><td class="num" data-v="1"><span class="badge bull">Up</span> <span class="ago">1d ago</span><span class="sub">2026-11-05</span></td><td class="num hot" data-v="72.5">72.5</td><td class="num" data-v="27.25">27.2</td><td class="num" data-v="5"><span class="up">+5</span></td><td data-v="Bullish"><span class="badge bull">Bullish</span><span class="sub">1 bars</span><span class="sub">BUY</span></td><td class="num" data-v="6.956521739">6.96%</td><td class="num" data-v="5.555555556"><span class="up">+5.56%</span></td></tr>
+<tr data-sig="mixed" data-sar="buy" data-t="GG,G"><td class="tk" data-v="GG,G">GG,G<span class="sub">07/29/2022</span></td><td data-v="0"><span class="badge mixed">Mixed</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v="1"><span class="badge bull">Buy</span></td><td class="num" data-v="1"><span class="ago">1d ago</span><span class="sub">07/28/2022</span></td><td class="num" data-v="28"><span class="ago">28d ago</span><span class="sub">07/01/2022</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td></tr>
+<tr data-sig="mixed" data-sar="none" data-t="HHH"><td class="tk" data-v="HHH">HHH<span class="sub">2026-11-06</span></td><td data-v="0"><span class="badge mixed">Mixed</span></td><td class="num" data-v="-4e-05">-0.0000</td><td class="num" data-v="0"><span class="flat">+0.00%</span></td><td class="num" data-v="-0.4"><span title="0">0</span></td><td data-v="0"><span class="badge mixed">Neutral</span><span class="sub">-0.0001</span></td><td class="num" data-v="1"><span class="ago">2d ago</span><span class="sub">2026-11-04</span></td><td class="num" data-v="2"><span class="ago">3d ago</span><span class="sub">2026-11-03</span></td><td class="num" data-v="0.003"><span class="flat">0.0030</span></td><td class="num" data-v="0.003">0.0030</td><td class="num" data-v="-1e-07"><span class="hist"><span class="hbar neg"><i style="width:0%"></i></span><span class="down">-0.0000</span></span></td><td class="num" data-v="3"><span class="badge bear">Down</span> <span class="ago">6d ago</span><span class="sub">2026-10-31</span></td><td class="num hot" data-v="70">70.0</td><td class="num" data-v="20">20.0</td><td class="num" data-v="-0.4"><span class="down">+0</span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="-4.99999999e+10">-49999999900.00%</td><td class="num" data-v="-99"><span class="down">-99.00%</span></td></tr>
+<tr data-sig="bear" data-sar="sell" data-t="III"><td class="tk" data-v="III">III<span class="sub">2026-11-06 12:00</span></td><td data-v="-1"><span class="badge bear">Bearish</span></td><td class="num" data-v="5.5">5.50</td><td class="num" data-v="10"><span class="up">+10.00%</span></td><td class="num" data-v="10"><span title="10">10</span></td><td data-v="-1"><span class="badge bear">Sell</span><span class="sub">6.00</span></td><td class="num" data-v="1"><span class="ago">1 bar ago</span><span class="sub">garbage 00:00</span></td><td class="num" data-v="0"><span class="ago">this bar</span><span class="sub">2026-11-06 12:00</span></td><td class="num" data-v="-2"><span class="down">-2.00</span></td><td class="num" data-v="-1">-1.00</td><td class="num" data-v="-1"><span class="hist"><span class="hbar neg"><i style="width:9%"></i></span><span class="down">-1.00</span></span></td><td class="num" data-v="0"><span class="badge bear">Down</span> <span class="ago">this bar</span><span class="sub">2026-11-06 12:00</span></td><td class="num cold" data-v="30">30.0</td><td class="num weak" data-v="10">10.0</td><td class="num" data-v="1"><span class="up">+1</span></td><td data-v="Bullish"><span class="badge bull">Bullish</span><span class="sub">1 bars</span><span class="sub">HOLD</span></td><td class="num" data-v="33.33333333">33.33%</td><td class="num" data-v="10"><span class="up">+10.00%</span></td></tr>
+<tr data-sig="mixed" data-sar="buy" data-t="SAR_CSV1:FFF"><td class="tk" data-v="SAR_CSV1:FFF">SAR_CSV1:FFF<span class="sub">07/29/2022</span></td><td data-v="0"><span class="badge mixed">Mixed</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v="1"><span class="badge bull">Buy</span></td><td class="num" data-v="1"><span class="ago">1d ago</span><span class="sub">07/28/2022</span></td><td class="num" data-v="28"><span class="ago">28d ago</span><span class="sub">07/01/2022</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td></tr>
+<tr data-sig="mixed" data-sar="buy" data-t="FFF"><td class="tk" data-v="FFF">FFF<span class="sub">2026-11-03</span></td><td data-v="0"><span class="badge mixed">Mixed</span></td><td class="num" data-v="0">0.0000</td><td class="num" data-v="-100"><span class="down">-100.00%</span></td><td class="num" data-v="999.4"><span title="999">999</span></td><td data-v="1"><span class="badge bull">Buy</span><span class="sub">16.00</span></td><td class="num" data-v="0"><span class="ago">today</span><span class="sub">2026-11-03</span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="-1.1"><span class="flat">-1.10</span></td><td class="num" data-v="-1.1">-1.10</td><td class="num" data-v="0"><span class="hist"><span class="hbar pos"><i style="width:0%"></i></span><span class="flat">0.0000</span></span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="31">31.0</td><td class="num" data-v="30">30.0</td><td class="num" data-v="-1"><span class="down">-1</span></td><td data-v="Bear&lt;ish&gt;"><span class="badge mixed">Bear&lt;ish&gt;</span><span class="sub">9 bars</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td></tr>
+<tr data-sig="bear" data-sar="sell" data-t="BBB"><td class="tk" data-v="BBB">BBB<span class="sub">11/06/2026 09:45</span></td><td data-v="-1"><span class="badge bear">Bearish</span></td><td class="num" data-v="0.4949">0.4949</td><td class="num" data-v="-0.0202020202"><span class="down">-0.02%</span></td><td class="num" data-v="1999999999"><span title="1,999,999,999">2.00B</span></td><td data-v="-1"><span class="badge bear">Sell</span><span class="sub">0.5290</span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="2"><span class="ago">2 bars ago</span><span class="sub">11/06/2026 09:35</span></td><td class="num" data-v="-0.0018"><span class="down">-0.0018</span></td><td class="num" data-v="-0.0017">-0.0017</td><td class="num" data-v="-0.0001"><span class="hist"><span class="hbar neg"><i style="width:0%"></i></span><span class="down">-0.0001</span></span></td><td class="num" data-v="0"><span class="badge bear">Down</span> <span class="ago">this bar</span><span class="sub">11/06/2026 09:45</span></td><td class="num cold" data-v="29.95">29.9</td><td class="num weak" data-v="19.95">19.9</td><td class="num" data-v="-6"><span class="down">-6</span></td><td data-v="Bearish"><span class="badge bear">Bearish</span><span class="sub">15 bars</span><span class="sub">SELL</span></td><td class="num" data-v="3.80761523">3.81%</td><td class="num" data-v="-0.0202020202"><span class="down">-0.02%</span></td></tr>
+<tr data-sig="mixed" data-sar="none" data-t="CCC" data-macdup="1"><td class="tk" data-v="CCC">CCC<span class="sub">2026-11-04</span></td><td data-v="0"><span class="badge mixed">Mixed</span></td><td class="num" data-v="1250.25">1,250.25</td><td class="num" data-v="1.27582017"><span class="up">+1.28%</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v="0"><span class="badge mixed">Neutral</span><span class="sub">1,210.00</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="6.25"><span class="up">6.25</span></td><td class="num" data-v="5.75">5.75</td><td class="num" data-v="0.5"><span class="hist"><span class="hbar pos"><i style="width:5%"></i></span><span class="up">0.500</span></span></td><td class="num" data-v="0"><span class="badge bull">Up</span> <span class="ago">today</span><span class="sub">2026-11-04</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td></tr>
+<tr data-sig="bull" data-sar="buy" data-t="JJJ" data-macdup="1"><td class="tk" data-v="JJJ">JJJ<span class="sub">2026-11-06</span></td><td data-v="1"><span class="badge bull">Bullish</span></td><td class="num" data-v="1234567.891">1,234,567.89</td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="1.23456789e+11"><span title="123,456,789,012">123.46B</span></td><td data-v="1"><span class="badge bull">Buy</span><span class="sub">1,100,000.00</span></td><td data-v=""><span class="na">&ndash;</span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num" data-v="12.3456"><span class="up">12.35</span></td><td class="num" data-v="1.5">1.50</td><td class="num" data-v="10.8456"><span class="hist"><span class="hbar pos"><i style="width:100%"></i></span><span class="up">10.85</span></span></td><td data-v=""><span class="na">&ndash;</span></td><td class="num hot" data-v="100">100.0</td><td class="num" data-v="100">100.0</td><td class="num" data-v="7"><span class="up">+7</span></td><td data-v="Bullish"><span class="badge bull">Bullish</span><span class="sub">100 bars</span><span class="sub">BUY</span></td><td class="num" data-v="40">40.00%</td><td class="num" data-v="123356.7891"><span class="up">+123356.79%</span></td></tr>
+</tbody>
+</table>
+<p class="empty none-shown" hidden>No tickers match the filter.</p>
+</div>
+<footer class="sm-foot">
+  <p><b>Signal</b>: <span class="badge bull">Bullish</span> SAR below price and MACD above its signal line; <span class="badge bear">Bearish</span> SAR above price and MACD below its signal line; <span class="badge mixed">Mixed</span> the two disagree. SAR buy and sell show the last flip of the Parabolic SAR; MACD cross shows the last time MACD crossed its signal line. Click a column title to sort; click again to reverse.</p>
+  <p>Rules based readings from public market data. Not financial advice.</p>
+</footer>
+<script>
+(function () {
+  var root = document.currentScript && document.currentScript.closest('.osa-sm');
+  if (!root) return;
+  var table = root.querySelector('table'), tbody = table.tBodies[0];
+  var heads = Array.prototype.slice.call(table.tHead.rows[0].cells);
+  var rows = Array.prototype.slice.call(tbody.rows);
+  var find = root.querySelector('.find'), count = root.querySelector('.count');
+  var none = root.querySelector('.none-shown'), filter = 'all';
+
+  function value(row, col, numeric) {
+    var v = row.cells[col].getAttribute('data-v');
+    if (v === null || v === '') return null;
+    if (!numeric) return v.toLowerCase();
+    var n = parseFloat(v);
+    return isNaN(n) ? null : n;
+  }
+
+  function sortBy(col, dir) {
+    var numeric = heads[col].getAttribute('data-type') === 'num';
+    var keyed = rows.map(function (r, i) { return { r: r, i: i, v: value(r, col, numeric) }; });
+    keyed.sort(function (a, b) {
+      if (a.v === null || b.v === null) return a.v === b.v ? a.i - b.i : (a.v === null ? 1 : -1);
+      var c = numeric ? a.v - b.v : (a.v < b.v ? -1 : (a.v > b.v ? 1 : 0));
+      return c !== 0 ? (dir === 'ascending' ? c : -c) : a.i - b.i;
+    });
+    rows = keyed.map(function (k) { return k.r; });
+    rows.forEach(function (r) { tbody.appendChild(r); });
+    heads.forEach(function (h, i) {
+      if (i === col) h.setAttribute('aria-sort', dir); else h.removeAttribute('aria-sort');
+    });
+  }
+
+  heads.forEach(function (h, col) {
+    h.querySelector('button').addEventListener('click', function () {
+      var cur = h.getAttribute('aria-sort');
+      var dir = cur ? (cur === 'ascending' ? 'descending' : 'ascending') : h.getAttribute('data-first');
+      sortBy(col, dir);
+    });
+  });
+
+  function matches(r) {
+    var q = find.value.trim().toUpperCase();
+    if (q && (r.getAttribute('data-t') || '').toUpperCase().indexOf(q) === -1) return false;
+    var sig = r.getAttribute('data-sig'), sar = r.getAttribute('data-sar');
+    switch (filter) {
+      case 'bull': return sig === 'bull';
+      case 'bear': return sig === 'bear';
+      case 'mixed': return sig === 'mixed';
+      case 'sarbuy': return sar === 'buy';
+      case 'sarsell': return sar === 'sell';
+      case 'macdup': return r.hasAttribute('data-macdup');
+      default: return true;
+    }
+  }
+
+  function apply() {
+    var shown = 0;
+    rows.forEach(function (r) { var ok = matches(r); r.hidden = !ok; if (ok) shown++; });
+    count.textContent = 'Showing ' + shown + ' of ' + rows.length;
+    if (none) none.hidden = shown !== 0 || rows.length === 0;
+    root.querySelectorAll('.chips button').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-f') === filter ? 'true' : 'false');
+    });
+  }
+
+  root.querySelectorAll('[data-f]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f');
+      filter = (filter === f && !b.closest('.chips')) ? 'all' : f;
+      apply();
+    });
+  });
+  find.addEventListener('input', apply);
+  apply();
+})();
+</script>
+</div>

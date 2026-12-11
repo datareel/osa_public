@@ -1,0 +1,4 @@
+{"point": "session_plan", "key": "pre", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_pre.json", "side": "long", "time": "2026-10-30T11:10:00"}
+{"point": "session_plan", "key": "regular", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_regular.json", "side": "long", "time": "2026-10-30T11:10:00"}
+{"point": "session_plan", "key": "post", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_post.json", "side": "long", "time": "2026-10-30T11:10:00"}
+{"point": "trade_plan", "key": "20261030_100000", "status": "applied", "why": "valid", "notes": ["AAA listed twice, the first kept"], "path": "@ROOT@/agent/2026-10-30/trade_plan_20261030_100000.json", "side": "long", "time": "2026-10-30T11:10:00"}

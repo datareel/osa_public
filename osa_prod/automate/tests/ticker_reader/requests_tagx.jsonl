@@ -1,0 +1,5 @@
+{"retries": 0, "wait": 0.1, "request_delay": 0.0}
+{"op":"profile","symbol":"TAGX"}
+{"op":"balance","symbol":"TAGX"}
+{"op":"income","symbol":"TAGX"}
+{"quit":true}

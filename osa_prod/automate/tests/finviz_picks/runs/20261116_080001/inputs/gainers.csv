@@ -1,0 +1,9 @@
+Ticker,Company,Sector,Industry,Country,Price,Change,Volume,Source
+AAAA,Alpha Test Corp,Technology,Software - Application,USA,5.0,0.5,2000000.0,pre_gainers
+BBBB,Beta Test Inc,Technology,Biotechnology,USA,3.0,0.4,1000000.0,pre_gainers
+CCCC,Gamma Test Ltd,Technology,Oil & Gas E&P,USA,0.5,0.35,9000000.0,pre_gainers
+DDDD,Delta Test Co,Technology,Airlines,USA,2.0,0.3,100000.0,pre_gainers
+SOXL,Direxion Daily Semiconductor Bull 3X Shares,Technology,Exchange Traded Fund,USA,30.0,0.2,1000000.0,pre_gainers
+EEEE,Epsilon Test Corp,Technology,Semiconductors,USA,4.0,0.25,1000000.0,pre_gainers
+FFFF,Zeta Test Inc,Technology,Restaurants,USA,6.0,0.15,1000000.0,pre_gainers
+GGGG,Eta Test Corp,Technology,Utilities - Regulated Electric,USA,7.0,0.05,1000000.0,pre_gainers

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run the models - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/running_models.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html" class="here" aria-current="page">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>How to run the models</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#before-you-run">Before you run</a></li><li><a href="#three-ways-to-run-a-model">Three ways to run a model</a></li><li><a href="#sip">SIP</a></li><li><a href="#tam">TAM</a></li><li><a href="#fam">FAM</a></li><li><a href="#supporting-jobs">Supporting jobs</a></li><li><a href="#exit-codes">Exit codes</a></li><li><a href="#testing-changes">Testing changes</a></li></ol></details>
+<p class="lead">How to run SIP, TAM and FAM by hand: the production wrappers, the analyzers directly, test runs
+that do not touch the web site, and exit codes. Every option of every model is listed on its model page.</p>
+
+<h2 id="before-you-run">Before you run<a class="anchor" href="#before-you-run" aria-label="Link to this section">#</a></h2>
+<ul>
+<li>Source the token: <code>source ~/.finviz_auth</code> (SIP and FAM).</li>
+<li>Use the venv Python if you made one (<code>source ~/osa_venv/bin/activate</code>, or <code>OSA_PYTHON</code> for the wrappers).</li>
+<li>Check nothing else is running: <code>~/git/osa_public/automate/osa_update.sh status</code> and
+<code>osa_sip_manager.sh status</code>. Each model holds a run lock; a second run of the same model exits 3.</li>
+<li>To keep a test away from production data and the web site, set <code>OSA_UPLOAD=0</code> and point the data at
+a scratch folder with <code>--data-dir</code> (analyzers) or <code>OSAdata=...</code> (wrappers).</li>
+</ul>
+
+<h2 id="three-ways-to-run-a-model">Three ways to run a model<a class="anchor" href="#three-ways-to-run-a-model" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Way</th><th>Example</th><th>Writes the update time</th><th>Uploads</th></tr></thead>
+<tbody>
+<tr><td>Production wrapper (what cron runs)</td><td><code>automate/run_osa_sip_model.sh</code></td><td>yes</td><td>yes (unless <code>OSA_UPLOAD=0</code>)</td></tr>
+<tr><td>Through the SIP manager</td><td><code>automate/osa_sip_manager.sh run fast</code></td><td>yes</td><td>yes</td></tr>
+<tr><td>Analyzer directly</td><td><code>python/osa_sip/osa_sip_analyzer.py --source seed</code></td><td>no</td><td>no</td></tr>
+</tbody>
+</table>
+<p>Options given to a wrapper are passed through to its analyzer, after the wrapper's own defaults, so they win.</p>
+
+<h2 id="sip">SIP<a class="anchor" href="#sip" aria-label="Link to this section">#</a></h2>
+<pre><code># Production style: the run the manager or cron would make, with upload
+. ~/.finviz_auth; ~/git/osa_public/automate/run_osa_sip_model.sh
+
+# Through the manager (waits for the current run; full / fast / slim)
+~/git/osa_public/automate/osa_sip_manager.sh run fast
+
+# Analyzer only, from python/osa_sip
+cd ~/git/osa_public/python/osa_sip
+./osa_sip_analyzer.py                                  # auto source: Finviz, Nasdaq, then Yahoo
+./osa_sip_analyzer.py --source nasdaq                  # free Nasdaq screener
+./osa_sip_analyzer.py --source none AMC GME            # only these tickers
+./osa_sip_analyzer.py --source seed --seed-file my_list.txt
+./osa_sip_analyzer.py --candidates 30 --daytrade-candidates 15 --daytrade-mover-bars 5   # the "fast" profile
+
+# Validation and confidence
+./osa_sip_analyzer.py --validate                       # the most recent weekday
+./osa_sip_analyzer.py --validate 2026-10-16 --shares 500
+./osa_sip_analyzer.py --confidence
+~/git/osa_public/automate/osa_sip_validate.sh          # previous day + confidence + upload (cron 05:32)</code></pre>
+<p>A full run takes about 6 to 8 minutes. See <a href="sip.html#all-start-up-options">SIP start-up options</a>.</p>
+
+<h2 id="tam">TAM<a class="anchor" href="#tam" aria-label="Link to this section">#</a></h2>
+<pre><code># Production: every watch list of every profile, reports, upload
+~/git/osa_public/automate/run_osa_tam_model.sh
+~/git/osa_public/automate/osa_tam_watchlists.sh -n                       # dry run: list watch lists and tickers
+~/git/osa_public/automate/osa_tam_watchlists.sh -r                       # rewrite the reports only
+~/git/osa_public/automate/osa_tam_watchlists.sh -- --request-delay 3     # options after -- go to the analyzer
+
+# Analyzer only
+cd ~/git/osa_public/python/osa_tam
+./osa_tam_analyzer.py AAPL MSFT NVDA
+./osa_tam_analyzer.py -f tickers.example.txt --log-level WARNING
+./osa_tam_analyzer.py --interval 1h AAPL                                 # hourly bars (60 days)
+./osa_tam_watchlist_report.py --name "Space" --output ~/osa_data/profiles/openstock/reports/space.html ASTS LUNR RKLB</code></pre>
+<p>Allow about 25 seconds per ticker with the default 2 second request delay and 6 option expirations.
+See <a href="tam.html#all-start-up-options">TAM start-up options</a>.</p>
+
+<h2 id="fam">FAM<a class="anchor" href="#fam" aria-label="Link to this section">#</a></h2>
+<pre><code># Production: every watch list ticker, upload
+. ~/.finviz_auth; ~/git/osa_public/automate/run_osa_fam_model.sh
+
+# Analyzer only
+cd ~/git/osa_public/python/osa_fam
+./osa_fam_analyzer.py AAPL MSFT NVDA
+./osa_fam_analyzer.py --watchlists
+./osa_fam_analyzer.py -f my_list.txt --replace-summary</code></pre>
+<p>See <a href="fam.html#all-start-up-options">FAM start-up options</a>.</p>
+
+<h2 id="supporting-jobs">Supporting jobs<a class="anchor" href="#supporting-jobs" aria-label="Link to this section">#</a></h2>
+<pre><code>~/git/osa_public/automate/osa_sip_quote_poller.sh                    # one poll of the top 10 prices
+~/git/osa_public/automate/osa_trader.sh status --mode dry_run    # see sip_trader.html
+~/git/osa_public/automate/osa_archive.sh --dry-run                   # what the archiver would move and purge</code></pre>
+
+<h2 id="exit-codes">Exit codes<a class="anchor" href="#exit-codes" aria-label="Link to this section">#</a></h2>
+<p>All three analyzers and their wrappers share the same codes, so cron logs and the SIP manager read them the same
+way.</p>
+<table>
+<thead><tr><th>Code</th><th>Meaning</th><th>Update time written</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>Done</td><td>yes</td><td>Nothing.</td></tr>
+<tr><td>2</td><td>Done, but some tickers failed (the rest are written)</td><td>yes</td><td>Look for <code>skipped</code> / <code>failed</code> lines in the run log; usually a delisted symbol or a data hiccup.</td></tr>
+<tr><td>1</td><td>Nothing analyzed, or (wrapper) a write or upload failed</td><td>only if the analysis ran</td><td>Read the run log; see <a href="troubleshooting.html">Troubleshooting</a>.</td></tr>
+<tr><td>3</td><td>Another run of the same model holds the run lock</td><td>no</td><td>Wait; check the manager or <code>osa_update.sh status</code>.</td></tr>
+<tr><td>64</td><td>Bad command line options</td><td>no</td><td>Check the options with <code>--help</code>.</td></tr>
+</tbody>
+</table>
+
+<h2 id="testing-changes">Testing changes<a class="anchor" href="#testing-changes" aria-label="Link to this section">#</a></h2>
+<p>Each package has offline unit tests (no network, no keys, fake data providers):</p>
+<pre><code>cd ~/git/osa_public/python
+python3 -m unittest discover -s osa_sip/tests
+python3 -m unittest discover -s osa_tam/tests -v
+python3 -m unittest discover -s osa_fam/tests</code></pre>
+<p>Then one run against a scratch data folder before the change goes live:</p>
+<pre><code>OSA_UPLOAD=0 OSAdata=/tmp/osa_test ~/git/osa_public/automate/run_osa_sip_model.sh --source none AAPL MSFT AMD
+ls /tmp/osa_test/screeners/sip/reports</code></pre>
+<p>The run lock is per data folder (<code>screeners/sip/.osa_sip.lock</code> for SIP), so a test against a scratch
+folder can run while production runs. It still shares the Yahoo rate limit with production, so keep test runs small
+during market hours.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="automation.html">&larr; Automation</a><a class="next" href="logging.html">Logging &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

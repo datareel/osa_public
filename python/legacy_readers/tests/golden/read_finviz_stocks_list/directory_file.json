@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in\nINFO - Reading CSV file in\nERROR - Fatal I/O error reading file in\n"
+}

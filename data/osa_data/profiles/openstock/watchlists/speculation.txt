@@ -1,0 +1,5 @@
+# NAME:Speculation
+# PROC:NO
+AMZN
+NFLX
+NXE

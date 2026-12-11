@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--source=finviz",
+  "ex/elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Volume,Change,Price,Market Cap,P/E,Country,Company,Sector,Industry\nAAPL,7081848,0.64,335.76,4900140,38.49,USA,Apple Inc,Technology,Consumer Electronics\nSNDL,2500100,-3.47,1.95,512.3,,Canada,SNDL Inc,Healthcare,Drug Manufacturers - Specialty & Generic\n",
+ "stderr": "Opening file ex/elite_export_overview.csv\nINFO - Reading CSV file ex/elite_export_overview.csv\nINFO - ex/elite_export_overview.csv: overview table, finviz format\nINFO - CSV file read complete, 2 stocks\n"
+}

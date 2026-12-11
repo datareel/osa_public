@@ -1,0 +1,151 @@
+<p class="lead">How OSA runs unattended on the production workstation: the crontab, the SIP process manager, the
+wrappers in <code>automate/</code>, uploads and safe code updates.</p>
+
+<h2>The production crontab</h2>
+<p>The schedule is <code>automate/osa_models_prod2.crontab</code> (<code>osa_models_prod1.crontab</code> is the
+previous version, kept for reference). It is installed as a <b>managed block</b> between the lines
+<code># &gt;&gt;&gt; OSA crontab</code> and <code># &lt;&lt;&lt; OSA crontab</code>, because the same user's crontab
+also holds the OCA (open_crypto) block. Times are US Eastern (<code>CRON_TZ=America/New_York</code>).</p>
+<div data-diagram="cron-timeline"></div>
+
+<table class="sortable">
+<thead><tr><th>When (ET)</th><th>Days</th><th>Command</th><th>Cron log</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td data-sort="0300">03:00 and 20:30</td><td>Mon-Fri</td><td><code>run_osa_tam_model.sh</code></td><td><code>run_osa_tam_model_cron.log</code></td><td>TAM for every watch list ticker, morning and evening update (~30 min for ~80 tickers).</td></tr>
+<tr><td data-sort="0532">05:32</td><td>Mon-Fri</td><td><code>osa_sip_validate.sh</code></td><td><code>osa_sip_validate_cron.log</code></td><td>Replays the previous weekday's pre-open SIP list, rebuilds the confidence model, uploads.</td></tr>
+<tr><td data-sort="0000">@reboot and every minute</td><td>all</td><td><code>osa_sip_manager.sh ensure</code></td><td><code>osa_sip_manager_cron.log</code></td><td>Process check: starts the SIP process manager (and its supervisor) if gone, restarts both if hung. Does nothing while healthy.</td></tr>
+<tr><td data-sort="0400">every 5 min 04:00-20:55</td><td>Mon-Fri</td><td><code>osa_sip_quote_poller.sh</code></td><td><code>osa_sip_quote_poller_cron.log</code></td><td>Appends the day trade top 10's Finviz prices to the tick store (bars backup source).</td></tr>
+<tr><td data-sort="0900">every 5 min 09:00-15:50</td><td>Mon-Fri</td><td><code>osa_trader.sh cycle --mode dry_run</code></td><td><code>osa_sip_trader_cycle_cron.log</code></td><td>One SIP trader cycle against the latest day trade list (the trader checks its own entry window).</td></tr>
+<tr><td data-sort="1555">15:55</td><td>Mon-Fri</td><td><code>osa_trader.sh flatten --mode dry_run</code></td><td><code>osa_sip_trader_flatten_cron.log</code></td><td>Cancels the trader's orders and sells everything it opened, before the close.</td></tr>
+<tr><td data-sort="2030">20:30</td><td>every day</td><td><code>osa_archive.sh</code></td><td><code>osa_archive_cron.log</code></td><td>Moves old TAM / FAM runs off the web folders into <code>archive/</code> and purges old per-run logs.</td></tr>
+<tr><td data-sort="0110">01:10 and 01:40</td><td>every day</td><td><code>osa_log_rotate.sh rotate</code> / <code>purge</code></td><td><code>osa_log_rotate_cron.log</code>, <code>osa_log_purge_cron.log</code></td><td>Files yesterday's per-run logs into <code>logs/archive/YYYYmmdd/</code> gzipped, then deletes days past <code>OSA_LOG_KEEP_DAYS</code>. See <a href="logging.html#log-rotate-and-purge">Logging</a>.</td></tr>
+<tr><td data-sort="0207">:07 hourly 04-23, and 02:07</td><td>every day</td><td><code>osa_sip_process_check.sh --quiet --upload</code> (02:07 adds <code>--days 2</code>)</td><td><code>osa_sip_process_check_cron.log</code></td><td>Checks the day's SIP schedule, runs, logs and jobs; uploads the report for the admin page. See <a href="process_check.html">SIP process checker</a>.</td></tr>
+<tr><td data-sort="2130">21:30</td><td>Mon-Fri</td><td><code>run_osa_fam_model.sh</code></td><td><code>run_osa_fam_model_cron.log</code></td><td>FAM for every watch list ticker (weekly would be enough; daily catches updates).</td></tr>
+</tbody>
+</table>
+<p>Every model line sources <code>~/.finviz_auth</code> first. The cron logs are overwritten by each run and sit in
+<code>~/osa_data/logs</code> next to the per-run logs the scripts write themselves. The old cron schedule of SIP
+runs is kept in the file as commented lines, as a fallback for the process manager.</p>
+<div class="warn"><b>Overlaps to know about.</b> TAM (20:30) and the archive job (20:30) start together; that is safe
+because the archive job only moves files of runs older than <code>OSA_WEB_KEEP_DAYS</code>. TAM and SIP both download
+price history from Yahoo; the schedule keeps TAM away from the dense SIP windows. If the logs show many
+<code>price history ... retry</code> lines, Yahoo is rate limiting.</div>
+
+<h2>The SIP process manager</h2>
+<p><code>automate/osa_sip_manager.sh</code> (code: <code>python/osa_sip/osa_sip/manager.py</code>) is one
+background process that starts every SIP run instead of cron. Cron cannot see what a run is doing: a slow run held
+the run lock and the next run, sometimes the all-important 9:30 open run, exited 3 and did nothing. The manager
+runs one SIP run at a time, follows its progress and plans the day around learned run times.</p>
+<div data-diagram="sip-day"></div>
+<ul>
+<li><b>Anchor runs</b> start at exactly 9:30:00 (open), 16:00:00 (close) and 20:00:00 (after-hours close). A run
+still going 30 s before the open or the close is stopped (SIGINT to its process group, then SIGTERM, then SIGKILL),
+even one the manager did not start.</li>
+<li><b>Pre-anchor runs</b> are timed to finish at 9:29:30 and 15:59:30. The 9:29:30 run is the pre-open list that
+validation replays.</li>
+<li><b>Cadence runs</b> fill the rest: every 30 min from 4:00, 15 from 7:00, 5 from 9:30 to 10:30, 15 midday, 5 from
+15:00 to 16:30, then 30 until 20:00. A cadence run starts only if it can finish before the next pre-anchor run.</li>
+<li><b>Profiles.</b> Each run uses the richest of <code>full</code>, <code>fast</code> and <code>slim</code> whose
+expected run time (80th percentile of its last 8 good runs) fits before the next deadline. The 9:30 open run must
+publish within 6 min, so it normally runs <code>fast</code>.</li>
+<li><b>Supervision.</b> A small supervisor restarts a crashed manager within seconds and kills and restarts a hung one
+(no heartbeat for 120 s). The cron <code>ensure</code> line is the backstop for the supervisor.</li>
+</ul>
+
+<pre class="flow" title="How the manager decides, every 2 seconds">
+[s] tick (every tick_sec = 2 s)
+[d] Paused, draining, weekend or holiday? :: pause / drain / holidays in config.json
+[d] Anchor (9:30 / 16:00 / 20:00) within 30 s and a run is going? :: preempt: SIGINT, SIGTERM, SIGKILL
+[d] Is a run going now? :: follow its progress file, stop it after max_run_minutes (45)
+Pick the next slot: anchor, pre-anchor or cadence
+Pick the richest profile that finishes before the next deadline :: full, fast or slim from history.jsonl
+Launch run_osa_sip_model.sh with the profile options :: token from FINVIZ_AUTH via the environment
+[o] state.json, history.jsonl, run_osa_sip_model_mgr_&lt;stamp&gt;.log
+</pre>
+
+<h3>Everyday commands</h3>
+<pre><code>~/git/osa_public/automate/osa_sip_manager.sh status          # manager, current run (stage, ETA), next run
+~/git/osa_public/automate/osa_sip_manager.sh plan            # today's planned runs with the learned run times
+~/git/osa_public/automate/osa_sip_manager.sh run [fast]      # a run now (after the current one)
+~/git/osa_public/automate/osa_sip_manager.sh pause | resume  # no new runs; the current one finishes
+~/git/osa_public/automate/osa_sip_manager.sh stop-run        # stop the current run
+~/git/osa_public/automate/osa_sip_manager.sh history -n 20   # the last runs
+~/git/osa_public/automate/osa_sip_manager.sh stop --wait 300 # stop the manager (cron ensure restarts it within a minute)</code></pre>
+<p>For a long break use <code>pause</code>, not <code>stop</code>. Settings live in
+<code>~/osa_data/var/osa_sip_manager/config.json</code>: copy only the keys you change from
+<code>automate/osa_sip_manager.config.example.json</code>, then run <code>reload</code> and <code>plan</code>. The
+example file documents every key (windows, anchors, profiles, retry times, hang detection). Full details:
+<code>docs/automation/osa_sip_manager.md</code>.</p>
+
+<h3>Going back to cron for SIP</h3>
+<pre><code>osa_sip_manager.sh stop --wait 300
+crontab -e     # comment out the two manager lines, un-comment the run_osa_sip_model.sh lines</code></pre>
+
+<h2>The wrappers</h2>
+<p>Cron never calls Python directly. Each model has a <code>run_*</code> entry point that calls a worker script, which
+runs the analyzer, writes the last update time and uploads.</p>
+<pre class="flow" title="One model run through its wrapper (SIP shown; TAM and FAM follow the same steps)">
+[s] run_osa_sip_model.sh (adds --finviz-max-age 0.5 --keep-runs 60)
+osa_sip_screener.sh: source set_vars.sh, open osa_sip_screener_&lt;stamp&gt;.log
+$OSA_PYTHON osa_sip_analyzer.py "$@" :: exit 0 done, 2 some tickers failed, 1 nothing analyzed, 3 busy, 64 bad options
+[d] Exit code?
+[s] 3: another run active, exit 3 | 1 or 64: error, keep the old update time | 0 or 2: write osa_sip_last_update.txt
+osa_upload screeners/ (archive excluded), then the update time :: OSA_UPLOAD=0 skips; a failed upload exits 1
+[s] web site shows the new run
+</pre>
+<table>
+<thead><tr><th>Model</th><th>Cron entry</th><th>Worker</th><th>Uploads</th><th>Update time file</th></tr></thead>
+<tbody>
+<tr><td>SIP</td><td><code>run_osa_sip_model.sh</code></td><td><code>osa_sip_screener.sh</code></td><td><code>$OSAscreeners</code></td><td><code>all_stocks/osa_sip_last_update.txt</code></td></tr>
+<tr><td>SIP validation</td><td><code>osa_sip_validate.sh</code></td><td>(itself)</td><td><code>$OSAscreeners</code></td><td><code>all_stocks/osa_sip_validate_last_update.txt</code></td></tr>
+<tr><td>TAM</td><td><code>run_osa_tam_model.sh</code></td><td><code>osa_tam_watchlists.sh</code></td><td><code>$OSAall_stocks</code>, <code>$OSAprofiles</code>, <code>$OSAscreeners</code> (the update time travels inside <code>all_stocks</code>)</td><td><code>all_stocks/osa_tam_last_update.txt</code></td></tr>
+<tr><td>FAM</td><td><code>run_osa_fam_model.sh</code></td><td><code>osa_fam_watchlists.sh</code></td><td><code>$OSAdata/fam</code></td><td><code>all_stocks/osa_fam_last_update.txt</code></td></tr>
+</tbody>
+</table>
+<p>The update time files hold a Unix time and are written through a temporary file and a rename, so the web site's
+data status page never reads half a file. They are uploaded only after the data, so the site never claims data that
+is not there yet.</p>
+
+<h2>Uploads</h2>
+<p>Admin data (<code>~/osa_data/proc/admin</code>, the process checker reports) goes up with <code>osa_admin_upload.sh</code> to <code>osa_data/proc/admin</code> on the host, outside the web root, so only the website's admin pages can show it. See <a href="process_check.html#admin-upload">Admin upload</a>.</p>
+<p><code>automate/osa_upload.sh</code> defines <code>osa_upload SRC DEST_SUBDIR [rsync options]</code>. It runs rsync
+over ssh with <code>BatchMode=yes</code> (a missing key fails at once instead of waiting for a password), connect and
+I/O timeouts, a time limit per attempt and up to 4 retries with doubling waits. rsync exit 24 (a file vanished
+during the copy) counts as success; exits 1, 2 and 4 (bad options or protocol) are not retried. Settings are in
+<a href="environment.html#upload-settings">Environment variables</a>.</p>
+
+<h2 id="safe-code-updates">Safe code updates</h2>
+<p>Pulling new code under a running job can mix old and new code. <code>automate/osa_update.sh</code> pauses the OSA
+cron lines, lets running jobs finish, stops what is left, pulls, then resumes cron and restarts only what it
+stopped. It only ever touches open_stock lines and processes; the OCA jobs keep running.</p>
+<pre class="flow" title="osa_update.sh update">
+[s] osa_update.sh update --remote server --crontab automate/osa_models_prod2.crontab
+[d] Could cron still be paused at the 15:55 trader flatten? :: refuses unless --force
+1. Pause cron: prefix the OSA lines with "#OSA_PAUSED# " (crontab backup kept) | Tell the SIP manager to drain
+2. Wait up to --wait seconds (300) for running jobs to finish
+3. Stop what is still running: SIGINT, SIGTERM after --grace (30 s), SIGKILL; record each command line | Stop the SIP manager
+4. git pull --ff-only from your git server or origin (--remote, asked if not given) in open_stock and websites :: skipped with --no-pull
+5. Merge --crontab FILE as the OSA block (or un-pause the old lines) | Restart the recorded jobs and the SIP manager
+[s] done: osa_update.sh status shows the state
+</pre>
+<pre><code>~/git/osa_public/automate/osa_update.sh status
+~/git/osa_public/automate/osa_update.sh update --remote server --crontab ~/git/osa_public/automate/osa_models_prod2.crontab
+~/git/osa_public/automate/osa_update.sh stop --dry-run        # what would be paused and stopped
+~/git/osa_public/automate/osa_update.sh stop --wait 0 ; (install / test by hand) ; osa_update.sh start</code></pre>
+<table>
+<thead><tr><th>Option</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>--wait SEC</code></td><td>Seconds to let running jobs finish first (default 300, 0 = stop now).</td></tr>
+<tr><td><code>--grace SEC</code></td><td>Seconds between SIGINT and SIGTERM (default 30).</td></tr>
+<tr><td><code>--crontab FILE</code></td><td>Merge FILE as the OSA block. The first merge into a crontab without markers removes the old OSA lines and puts the block first.</td></tr>
+<tr><td><code>--remote REMOTE|github</code></td><td>Where <code>update</code> pulls from: your git server (the remote named by <code>--remote</code>) or GitHub (remote <code>origin</code>). Asked for when not given; with no terminal, <code>update</code> exits 64. The remote is checked before any job is stopped.</td></tr>
+<tr><td><code>--no-pull</code></td><td><code>update</code> without the git pull.</td></tr>
+<tr><td><code>--no-restart</code></td><td>Resume cron only; cron's <code>ensure</code> brings the SIP manager back within a minute.</td></tr>
+<tr><td><code>--dry-run</code></td><td>Show what would be paused and stopped.</td></tr>
+<tr><td><code>--force</code></td><td>Run even when cron could be paused at the 15:55 flatten (any start from 15:50 on weekdays, or earlier when <code>--wait</code> + grace would reach 15:55, e.g. 15:49 with the default wait), or stop again while already paused.</td></tr>
+</tbody>
+</table>
+<div class="tip"><b>Best time to update:</b> evenings after 21:30 FAM finishes, or weekends. During the day run it
+between SIP runs and never between 15:48 and 16:00.</div>
+<p>Review and merge pull requests in a separate clone (<code>~/git/review</code>), never in the live checkout; see
+<code>docs/quick_commands/github_prs.md</code>.</p>

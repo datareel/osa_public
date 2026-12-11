@@ -1,0 +1,28 @@
+rc 0
+INFO    [osa_fam] OSA FAM 1.0.0, log ROOT/logs/osa_fam_run_STAMP.log
+INFO    [osa_fam.pipeline] run STAMP: 2 tickers, data in ROOT/fam
+WARNING [osa_fam.pipeline] Finviz Elite token not set (FINVIZ_AUTH_TOKEN): using the Yahoo company profile only for fundamentals, which is less reliable. Load the token from the secrets database (`. automate/osa_keys.sh finviz`) for the Elite fundamentals source.
+INFO    [osa_fam.toxic] Nasdaq split calendar: 2 reverse splits
+INFO    [osa_fam.ticker] SPY: FAM score nan (Limited data)
+INFO    [osa_fam.ticker] ACB: FAM score 27.8 (Limited data), At risk: Upcoming reverse split (1-for-4 on 2026-12-04)
+INFO    [osa_fam.pipeline]   ACB      FAM  27.8 Limited data
+INFO    [osa_fam.pipeline]   SPY      FAM   nan Limited data
+INFO    [osa_fam.pipeline] run STAMP finished: 2 ok, 0 failed, 0 ETFs/funds skipped, 0 toxic
+INFO    [osa_fam] summary page: ROOT/fam/summary_reports/fam_summary.html
+./ACB/ACB.html d59d0fdff9d5e421
+./ACB/ACB.inc.html f23659ebda77330d
+./ACB/ACB_checks_STAMP.csv e68e1dc28dc80364
+./ACB/ACB_fundamentals_STAMP.csv f1b7d2ae37168ddb
+./ACB/ACB_report_STAMP.html d59d0fdff9d5e421
+./ACB/ACB_toxic_STAMP.csv 27fcdebeda18d2ac
+./SPY/SPY.html 048ea10ed0cfbe02
+./SPY/SPY.inc.html 86a10507cb4ea3bb
+./SPY/SPY_checks_STAMP.csv 5b16b6ff0ededb6e
+./SPY/SPY_fundamentals_STAMP.csv 8f402c74c9c1e3d3
+./SPY/SPY_report_STAMP.html 048ea10ed0cfbe02
+./SPY/SPY_toxic_STAMP.csv f881af94f83ca2d3
+./css/osa_fam.css edbcd961c104ff57
+./summary_reports/fam_summary.csv 17a3fe78af731cf2
+./summary_reports/fam_summary.html d6075ce633cbd69f
+./summary_reports/fam_summary.inc.html 0cf88814bb06928f
+./summary_reports/fam_summary_STAMP.csv 2ebde2c6bf99bbac

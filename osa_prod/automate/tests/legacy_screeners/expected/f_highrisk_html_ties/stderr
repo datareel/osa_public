@@ -1,0 +1,8 @@
+Opening file ties_overview.csv
+INFO - Reading CSV file ties_overview.csv
+INFO - ties_overview.csv: overview table, finviz format
+ERROR - Parse error on line 3 of ties_overview.csv: 14 fields, header has 13
+ERROR - Parse error on line 6 of ties_overview.csv: 15 fields, header has 13
+ERROR - Parse error on line 8 of ties_overview.csv: 15 fields, header has 13
+ERROR - Parse error on line 13 of ties_overview.csv: 4 fields, header has 13
+INFO - CSV file read complete, 23 stocks

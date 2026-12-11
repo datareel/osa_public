@@ -1,0 +1,102 @@
+{
+ "schema_version": 1,
+ "id": "public_CCC_1500",
+ "day": "2026-11-18",
+ "account": "paper",
+ "core": "public",
+ "entry_type": "plan_limit",
+ "ticker": "CCC",
+ "result": "Open",
+ "net": 0.0,
+ "net_pct": 0.0,
+ "shares": 30,
+ "avg_buy": 3.1,
+ "avg_sell": null,
+ "plan": {
+  "Buy_Start": 3.1,
+  "Add_Price": 3.1,
+  "Stop_Exit": 2.95,
+  "Sell_Target_1": 3.5,
+  "Sell_Target_2": 3.5,
+  "Reward_Risk": 2.5
+ },
+ "fills": [
+  {
+   "time": "2026-11-18T15:00:04",
+   "client_order_id": "osa261118CCCb1",
+   "leg": "b1",
+   "side": "BUY",
+   "order_type": "LIMIT",
+   "qty": 30.0,
+   "price": 3.1
+  }
+ ],
+ "exits": [],
+ "events": [
+  {
+   "time": "2026-11-18T14:59:00",
+   "event": "entry_levels",
+   "ticker": "CCC",
+   "levels": {
+    "Buy_Start": 3.1,
+    "Add_Price": 3.1,
+    "Stop_Exit": 2.95,
+    "Sell_Target_1": 3.5,
+    "Sell_Target_2": 3.5,
+    "Reward_Risk": 2.5,
+    "Direction": "Bullish",
+    "Exit_Plan": null
+   }
+  },
+  {
+   "time": "2026-11-18T14:59:00",
+   "event": "placed",
+   "intent": {
+    "ticker": "CCC",
+    "leg": "b1",
+    "side": "BUY",
+    "order_type": "LIMIT",
+    "quantity": 30,
+    "client_order_id": "osa261118CCCb1",
+    "limit_price": 3.1,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "entry",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118CCCb1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T15:00:04",
+   "event": "status",
+   "client_order_id": "osa261118CCCb1",
+   "ticker": "CCC",
+   "status": "FILLED",
+   "filled_qty": 30.0,
+   "filled_price": 3.1,
+   "order_id": "VIRT-osa261118CCCb1",
+   "slot": "regular"
+  }
+ ],
+ "settings": {
+  "source": "current",
+  "path": "DATA/trading/trade_settings_paper.json",
+  "settings": {
+   "max_open_positions": 5,
+   "extended_hours": false,
+   "stop_pct": 3.5
+  }
+ },
+ "git_commit": "",
+ "bars_1m": [],
+ "review": {},
+ "htf": {},
+ "mtf": {},
+ "likely_cause": null,
+ "notes": null,
+ "internal": "news headlines and trade data: never publish"
+}

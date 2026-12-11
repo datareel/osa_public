@@ -1,0 +1,24 @@
+true
+{"ids": ["A", "B"], "merged": 0, "new": 2, "symbols": ["XA", "XB"]}
+true
+{"ids": ["A"], "merged": 1, "new": 0, "symbols": ["XA", "ZA"]}
+true
+{"ids": ["A"], "merged": 1, "new": 0, "symbols": ["WA", "XA", "ZA"]}
+{"held": 1, "written": 0}
+true
+{"ids": ["B"], "merged": 1, "new": 0, "symbols": ["VB", "XB"]}
+true
+{"ids": ["A"], "merged": 1, "new": 0, "symbols": ["WA", "XA", "ZA"]}
+true
+{"ids": ["B"], "merged": 1, "new": 0, "symbols": ["UB", "VB", "XB"]}
+true
+{"ids": ["C"], "merged": 0, "new": 1, "symbols": ["XC"]}
+true
+{"ids": ["A"], "merged": 1, "new": 0, "symbols": ["TA", "WA", "XA", "ZA"]}
+true
+true
+{"held": 0, "written": 1}
+{"ids": ["C", "D"], "merged": 1, "new": 1, "symbols": ["XC", "XD", "YC"]}
+{"held": 0, "written": 1}
+{"held": 0, "written": 0}
+{"ids": ["D"], "merged": 1, "new": 0, "symbols": ["XD", "YD"]}

@@ -1,0 +1,7 @@
+Ticker,Company,Sector,Industry,Country,Market Cap,P/E,Price,Change,Volume
+AAPL,Apple Inc,Technology,Consumer Electronics,USA,4900140000000.0,38.49,335.76,0.64%,7081848
+NVDA,NVIDIA Corp,Technology,Semiconductors,USA,4410000500000.0,52.1,181.2,-2.15%,190331200
+SOFI,"SoFi Technologies, Inc.",Financial,Credit Services,USA,31220750000.0,,27.85,8.91%,88123400
+AA,Alcoa Corporation,Basic Materials,Aluminum,USA,9180000000.0,13.19,49.36,5.88%,7373563
+F,Ford Motor Co,Consumer Cyclical,Auto Manufacturers,USA,51230100000.0,9.8,12.84,-0.31%,61002000
+UAMY,United States Antimony Corp,Basic Materials,Other Industrial Metals & Mining,USA,912400000.0,,7.42,12.30%,5402200

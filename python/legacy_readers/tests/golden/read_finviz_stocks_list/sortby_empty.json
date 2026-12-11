@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--sortby=",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The sortby switch requires an input argument\n",
+ "stderr": ""
+}

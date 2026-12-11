@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":0,"error":"ApiError: marketaux: every request failed, the last: ApiError: marketaux: Usage limit reached","urls":["https://api.marketaux.com/v1/news/all?symbols=BOOM&filter_entities=true&language=en&published_after=2026-10-28T20%3A00&api_token=SECRETtoken12345"],"headers":[{"Accept":"application/json"}],"available":""}

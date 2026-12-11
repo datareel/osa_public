@@ -1,0 +1,2 @@
+rc 64
+error: give ticker symbols, --tickers-file or --watchlists (with tickers in them)

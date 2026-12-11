@@ -1,0 +1,4 @@
+yfinance>=0.2.50
+pandas>=1.5
+numpy>=1.23
+finvizfinance>=1.0

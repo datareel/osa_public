@@ -1,0 +1,3 @@
+source here (HOST) [standby] -> target peer (X/peer) [active]
+REFUSED - sync inside trading hours (04:00-20:00 on a weekday); run it after 20:05 or on the weekend, or add --force
+rc=3

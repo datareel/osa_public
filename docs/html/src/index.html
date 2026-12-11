@@ -1,0 +1,90 @@
+<p class="lead">OSA (Open Stock Analysis) is a set of rules based stock market models by DataReel Software
+Development. It screens the market, scores stocks and writes reports, charts and watch lists that are uploaded
+to <a href="https://ocacore.com/stocks/">ocacore.com/stocks</a>. This is the local documentation of the
+<code>datareel/open_stock</code> repository.</p>
+
+<div class="cards">
+  <a class="card" href="sip.html"><b>OSA SIP</b><span>Stocks In Play. The day trade top 10 with buy, add, stop and sell levels, refreshed through the trading day.</span></a>
+  <a class="card" href="tam.html"><b>OSA TAM</b><span>Technical Analysis Model. Trend, options and squeeze checks with BUY / HOLD / SELL / SHORT SELL actions for every watch list ticker.</span></a>
+  <a class="card" href="fam.html"><b>OSA FAM</b><span>Fundamental Analysis Model. A 0-100 fundamentals score next to the original swing trade score.</span></a>
+  <a class="card" href="sip_trader.html"><b>SIP trader</b><span>Turns the day trade top 10 into dry run or paper orders, with risk limits and a kill switch.</span></a>
+</div>
+
+<h2>How the pieces fit</h2>
+<p>Every model is a Python program that reads market data, writes its files under <code>~/osa_data</code>
+and is started by a BASH wrapper in <code>automate/</code>. Cron (and, for SIP, the SIP process manager)
+starts the wrappers. Each wrapper writes a run log, records its last update time and uploads the results to the
+web site with rsync. The PHP pages in the <code>datareel/websites</code> repository read the uploaded files.</p>
+
+<pre class="flow" title="OSA from market data to the web site">
+[x] Finviz Elite CSV export (subscription) | [x] Yahoo Finance via yfinance (free) | [x] Nasdaq screener / Yahoo lists (fallbacks)
+python/get_market_data :: one subpackage per data source
+OSA SIP (automate/run_osa_sip_model.sh) | OSA TAM (automate/run_osa_tam_model.sh) | OSA FAM (automate/run_osa_fam_model.sh)
+[o] ~/osa_data/screeners/sip | [o] ~/osa_data/all_stocks | [o] ~/osa_data/fam
+automate/osa_upload.sh (rsync over ssh, retries) :: only after a run finished with exit 0 or 2
+[s] ocacore.com/stocks (PHP pages in datareel/websites)
+</pre>
+
+<h2>What runs when</h2>
+<p>On the production workstation the schedule lives in <code>automate/osa_models_prod2.crontab</code>.
+All times are US Eastern (<code>CRON_TZ=America/New_York</code>).</p>
+<div data-diagram="cron-timeline"></div>
+<p>See <a href="automation.html">Automation</a> for every line, the SIP process manager and safe code updates.</p>
+
+<h2>Repository map</h2>
+<table>
+<thead><tr><th>Folder</th><th>Contents</th><th>Documentation</th></tr></thead>
+<tbody>
+<tr><td><code>automate/</code></td><td>Cron entry points, the SIP process manager, uploads, archiving, safe code updates, the production crontabs</td><td><a href="automation.html">Automation</a>, <a href="bash.html">BASH scripts</a></td></tr>
+<tr><td><code>bash/</code></td><td>Environment setup (<code>env/set_vars.sh</code>), calculators, legacy queries and screeners</td><td><a href="bash.html">BASH scripts</a>, <a href="environment.html">Environment variables</a></td></tr>
+<tr><td><code>cpp/</code></td><td>C++ readers and report writers built on the DataReel library (<code>cpp/3plibs/datareel</code>)</td><td><a href="cpp.html">C++ build and programs</a></td></tr>
+<tr><td><code>python/osa_sip</code></td><td>SIP model, SIP process manager, quote poller, SIP trader</td><td><a href="sip.html">SIP model</a>, <a href="sip_trader.html">SIP trader</a></td></tr>
+<tr><td><code>python/osa_tam</code></td><td>TAM model and the watch list report writer</td><td><a href="tam.html">TAM model</a></td></tr>
+<tr><td><code>python/osa_fam</code></td><td>FAM model</td><td><a href="fam.html">FAM model</a></td></tr>
+<tr><td><code>python/get_market_data</code></td><td>Market data access: Finviz Elite, yfinance, finvizfinance, Alpha Vantage scaffold</td><td><a href="python.html">Python programs</a></td></tr>
+<tr><td><code>python/technical_analysis</code>, <code>post_analysis</code>, ...</td><td>Indicator examples, trend forecast prototypes, the original swing trade profile scripts</td><td><a href="python.html">Python programs</a></td></tr>
+<tr><td><code>osa_data/</code></td><td>Seed copy of the data folder: <code>etc/profiles.dat</code> and the openstock profile watch lists</td><td><a href="data_sets.html">Production data sets</a></td></tr>
+<tr><td><code>docs/</code></td><td>This documentation (<code>docs/html</code>), Markdown notes and the earlier PDF / SVG diagrams</td><td>this page</td></tr>
+</tbody>
+</table>
+
+<h2>Where to start</h2>
+<ul>
+<li>New to OSA, or setting up a machine: <a href="quick_start.html">Quick start</a>.</li>
+<li>Everyday commands: <a href="quick_commands.html">Quick commands</a>.</li>
+<li>Something looks wrong on the site: <a href="troubleshooting.html">Troubleshooting</a>, then the model page.</li>
+<li>Changing code that is live: read <a href="automation.html#safe-code-updates">Safe code updates</a> first.</li>
+</ul>
+
+<h2>The docs folder</h2>
+<p>Each folder under <code>docs/</code> is a topic; its HTML page here is the full explanation, and the folder keeps
+the notes, drawings and command lists that go with it.</p>
+<table>
+<thead><tr><th>Folder</th><th>Holds</th><th>Pages</th></tr></thead>
+<tbody>
+<tr><td><code>docs/html/</code></td><td>These pages and their sources (<code>src/</code>, <code>build_docs.py</code>)</td><td>all</td></tr>
+<tr><td><code>docs/automation/</code></td><td><code>osa_sip_manager.md</code>, <code>osa_log_rotate.md</code>, <code>osa_sip_process_check.md</code></td><td><a href="automation.html">Automation</a>, <a href="logging.html">Logging</a>, <a href="process_check.html">SIP process checker</a>, <a href="archiving.html">Data archiving</a></td></tr>
+<tr><td><code>docs/quick_commands/</code></td><td>Day to day commands, PR review, Finviz screen URLs</td><td><a href="quick_commands.html">Quick commands</a></td></tr>
+<tr><td><code>docs/osa_data/</code></td><td>The data folder drawing (<code>OSA_Data_Layout.svg</code> / <code>.pdf</code>)</td><td><a href="data_sets.html">Production data sets</a></td></tr>
+<tr><td><code>docs/osa_sip/</code></td><td>SIP model notes</td><td><a href="sip.html">SIP model</a></td></tr>
+<tr><td><code>docs/sip_trader/</code></td><td>SIP trader notes</td><td><a href="sip_trader.html">SIP trader</a></td></tr>
+<tr><td><code>docs/osa_tam/</code></td><td>TAM model drawing</td><td><a href="tam.html">TAM model</a></td></tr>
+<tr><td><code>docs/osa_fam/</code></td><td>FAM model notes</td><td><a href="fam.html">FAM model</a></td></tr>
+<tr><td><code>docs/cpp/</code></td><td>C++ notes</td><td><a href="cpp.html">C++ build and programs</a></td></tr>
+<tr><td><code>docs/python/</code></td><td>Python notes</td><td><a href="python.html">Python programs</a></td></tr>
+</tbody>
+</table>
+<p>Setting up a machine from scratch: <a href="quick_start.html">Quick start</a>, then <a href="environment.html">Environment
+variables</a> and <a href="automation.html">Automation</a>. Using the web pages is covered by the website's own help pages.</p>
+
+<h2>About this documentation</h2>
+<p>The pages are plain HTML and work straight from disk: open <code>docs/html/index.html</code> in a browser.
+The sources are the fragments in <code>docs/html/src/</code>. After editing one, rebuild the pages:</p>
+<pre><code>python3 docs/html/build_docs.py          # rebuild every page
+python3 docs/html/build_docs.py --check  # report pages that are out of date</code></pre>
+<p>The build adds the menu, the "On this page" list and the previous / next links, and turns the
+<code>&lt;pre class="flow"&gt;</code> blocks into the flowcharts you see here. The syntax is described at the top of
+<code>build_docs.py</code>. Standard library Python only, no network.</p>
+<p>The Markdown notes in <code>docs/</code> (for example <code>docs/automation/osa_sip_manager.md</code> and
+<code>docs/quick_commands/</code>) and the model README files in <code>python/osa_*/README.md</code> stay where they
+are; these pages link to them where they hold more detail.</p>

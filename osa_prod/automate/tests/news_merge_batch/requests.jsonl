@@ -1,0 +1,24 @@
+{"op": "set_now", "now": 1795000000}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": ["XA"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}, {"id": "B", "time": "2026-11-20T15:00:00Z", "title": "Title B", "symbols": ["XB"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "set_now", "now": 1795000060}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": ["ZA"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "set_now", "now": 1795000120}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": ["WA"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "store_flush", "force": false}
+{"op": "set_now", "now": 1795000180}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "B", "time": "2026-11-20T15:00:00Z", "title": "Title B", "symbols": ["VB"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1, "summary": "B summary"}]}
+{"op": "set_now", "now": 1795000200}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": [], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1, "summary": "A summary"}]}
+{"op": "set_now", "now": 1795000260}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "B", "time": "2026-11-20T15:00:00Z", "title": "Title B", "symbols": ["UB"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "set_now", "now": 1795000600}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "C", "time": "2026-11-20T15:00:00Z", "title": "Title C", "symbols": ["XC"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "set_now", "now": 1795000700}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": ["TA"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "append_line", "day": "2026-11-20", "line": {"id": "A", "time": "2026-11-20T15:00:00Z", "title": "Title A", "symbols": ["XA", "ZA", "WA"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1, "summary": "A summary", "publishers": ["P2"]}}
+{"op": "set_now", "now": 1795001100}
+{"op": "store_flush", "force": false}
+{"op": "store_add", "merge_batch_sec": 300, "items": [{"id": "C", "time": "2026-11-20T15:00:00Z", "title": "Title C", "symbols": ["YC"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}, {"id": "D", "time": "2026-11-20T15:00:00Z", "title": "Title D", "symbols": ["XD"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}
+{"op": "store_flush", "force": true}
+{"op": "store_flush", "force": true}
+{"op": "store_add", "merge_batch_sec": 0, "items": [{"id": "D", "time": "2026-11-20T15:00:00Z", "title": "Title D", "symbols": ["YD"], "apis": ["nasdaq"], "kind": "news", "fetched": "2026-11-20T15:01:00Z", "rating": "up_little", "rating_rule": "no rule (neutral)", "rating_conf": 0.1}]}

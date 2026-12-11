@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--max=roe:0",
+  "--columns=curr_r,profit_m",
+  "finvizfinance_financial.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "SNDL, Curr R = 6.10, Profit M = -25.6%\n",
+ "stderr": "Opening file finvizfinance_financial.csv\nINFO - Reading CSV file finvizfinance_financial.csv\nINFO - finvizfinance_financial.csv: financial table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

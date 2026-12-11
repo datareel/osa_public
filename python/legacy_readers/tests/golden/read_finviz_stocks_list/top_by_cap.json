@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--top=2",
+  "--top_by=cap",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "UUU, Market Cap = 1.2T, Volume = 4M, Change = -0.01%, \"Price = $0.01\", P/E = -5.50, Country = USA, Company = U, Sector = Tech, Industry = Soft, Notes = tab\there, Score = 2\nTTT, Market Cap = 999B, Volume = 3M, Change = 15%, \"Price = $10.00\", P/E = 13.19, Country = USA, Company = T, Sector = Tech, Industry = Soft, Notes = 9, Score = 3\nDDD, Market Cap = -3.2B, Volume = 2.5B, Change = 0%, \"Price = $3.21\", P/E = 13.19, Country = USA, Company = D, Sector = Tech, Industry = Soft, Notes = abc, Score = 2\nVVV, Market Cap = 0, Volume = 0, Change = 4.4%, \"Price = $100.00\", P/E = 90.98, Country = USA, Company = V, Sector = Tech, Industry = Soft, Notes = last, Score = 1\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, finviz format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

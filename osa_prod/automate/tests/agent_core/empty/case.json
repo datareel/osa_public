@@ -1,0 +1,28 @@
+{
+ "root": "@ROOT@",
+ "now": "2026-10-30T12:00:00",
+ "manifest": {
+  "agent": {
+   "enabled": true
+  }
+ },
+ "limits": {
+  "entries": {
+   "pre": 10,
+   "regular": 20,
+   "post": 5
+  },
+  "tickers": [
+   "AAA",
+   "BBB",
+   "CCC",
+   "DDD",
+   "FFF"
+  ]
+ },
+ "phase": "regular",
+ "human": {},
+ "settings": {
+  "goal_trades_pre": 10
+ }
+}

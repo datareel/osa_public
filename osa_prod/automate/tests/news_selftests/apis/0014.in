@@ -1,0 +1,1 @@
+{"api": "finnhub", "symbols": ["XRX", "BOOM"], "since": 0, "data": "@T18d@", "settings": {}, "responses": [{"match": "finnhub.io", "body": "{\"error\": \"API limit reached\"}"}], "fake_now": 1793390400.0}

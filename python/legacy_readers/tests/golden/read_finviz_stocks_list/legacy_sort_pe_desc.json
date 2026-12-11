@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--sortby=pe",
+  "--descending",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAC, P/E = 90.98, Volume = 1K, Change = -0.1%, \"Price = $11.99\", Market Cap = 1.34B, Country = USA, Company = Ares Acquisition Corporation, Sector = Financial, Industry = Shell Companies\nAA, P/E = 13.19, Volume = 7.37M, Change = 5.88%, \"Price = $49.36\", Market Cap = 9.18B, Country = USA, Company = Alcoa Corporation, Sector = Basic Materials, Industry = Aluminum\nAAAU, P/E = -, Volume = 476.14K, Change = -0.07%, \"Price = $15.68\", Market Cap = -, Country = USA, Company = Goldman Sachs Physical Gold ETF, Sector = Financial, Industry = Exchange Traded Fund\nAACG, P/E = -, Volume = 4.96K, Change = 4.19%, \"Price = $1.12\", Market Cap = 31.66M, Country = China, Company = ATA, Creativity, Global, Sector = Consumer,,,,, Defensive, Industry = Education & Training Services\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

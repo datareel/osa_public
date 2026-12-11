@@ -1,0 +1,9 @@
+./backups/config_sync_S/.drsecrets/drtrade_secrets.ehd c6bdf6f65f3845da9085e9ae5790b494
+./backups/config_sync_S/.drsecrets/drtrade_secrets.ehx c9512565ef6194ca664dc41ec0de7a53
+./.config/osa/alerts.env c62122d172b000396b6b38a9e959fad3
+./.config/osa/news_keys.env 8d9c307cb7f3c4a32822a51922d1ceaa
+./.config/osa/webull.env 61e9c06ea9a85a5088a499df6458d276
+./.drsecrets/drtrade_secrets.ehd c6bdf6f65f3845da9085e9ae5790b494
+./.drsecrets/drtrade_secrets.ehx 27f237e6b7f96587b6202ff3607ad88a
+./osa_data/var/osa_core_engine/personal/params.json 5890595e16cbebb8866e1842e4bd6ec7
+./osa_data/var/osa_core_engine/main/params.json 5f2b9323c39ee3c861a7b382d205c3d3

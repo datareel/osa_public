@@ -1,0 +1,4 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 BIGN      55.0             Sideways    12 1234567.89 1300000.00  999999.99     -12.50  Bullish     Moderate    Low         2026-10-27 00:00:00
+   2 ALPC      64.0  HOLD       Bearish     12     123.45     131.05     118.20     109.50  Bullish     Moderate    Low         2026-10-28 00:00:00
+   3 TIE1      64.0  BUY        Bullish     12     123.45     131.05     118.20     109.50  Bullish     Moderate    Low         2026-10-28 00:00:00

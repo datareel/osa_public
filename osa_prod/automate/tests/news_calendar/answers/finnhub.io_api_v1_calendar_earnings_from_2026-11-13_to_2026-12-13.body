@@ -1,0 +1,26 @@
+{
+ "earningsCalendar": [
+  {
+   "date": "2026-11-12",
+   "epsActual": 1.31,
+   "epsEstimate": 1.27,
+   "hour": "amc",
+   "quarter": 3,
+   "revenueActual": 2200000000.0,
+   "revenueEstimate": 2100000000.0,
+   "symbol": "ACMR",
+   "year": 2026
+  },
+  {
+   "date": "2026-11-16",
+   "epsActual": null,
+   "epsEstimate": -0.1,
+   "hour": "bmo",
+   "quarter": 4,
+   "revenueActual": null,
+   "revenueEstimate": 12345678.9,
+   "symbol": "QXYZ",
+   "year": 2026
+  }
+ ]
+}

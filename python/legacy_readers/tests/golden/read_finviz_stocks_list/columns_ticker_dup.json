@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--columns=ticker,price,price,cap",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AA, \"Price = $49.36\", Market Cap = 9.18B\nAAAU, \"Price = $15.68\", Market Cap = -\nAAC, \"Price = $11.99\", Market Cap = 1.34B\nAACG, \"Price = $1.12\", Market Cap = 31.66M\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

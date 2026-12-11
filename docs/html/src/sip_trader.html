@@ -1,0 +1,367 @@
+<p class="lead">The SIP trader is a separate process that turns the SIP day trade top 10 into orders. In
+this version it trades <b>dry run</b> (no API calls, simulated fills) and <b>paper</b> (the Webull sandbox, through the Webull API; the cron mode).
+<b>Live</b> is built but refused in code: only the read-only <code>check</code> and <code>status</code> run (see
+<a href="#live">Live (real money)</a>).</p>
+
+<div class="note"><b>Code</b>: <code>python/osa_sip/osa_sip/broker/</code>, script <code>osa_sip_trader.py</code>,
+wrapper <code>automate/osa_trader.sh</code>. Designs: <code>python/osa_sip/docs/sip_trader_design.md</code>,
+<code>webull_openapi_notes.md</code>, <code>agbrf_design.md</code>. Not financial advice.</div>
+
+<h2 id="api-stack">Broker API stack</h2>
+<p>The SIP trader is broker neutral: it plans, sizes and manages orders, and a <b>broker API</b> sends them.
+Webull is the first API in the stack; another broker is one more module next to it. The trade setting
+<code>api</code> picks the API (default <code>webull</code>); dry run never reaches an API.</p>
+<table>
+<thead><tr><th>Part</th><th>Code</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>SIP trader</td><td><code>broker/trader.py</code>, <code>planner.py</code>, <code>risk.py</code>, <code>strategy.py</code>, <code>agbrf.py</code></td><td>The cycle, entries, exits, risk limits, goal based risk and kill switch, the same for every API.</td></tr>
+<tr><td>Shared broker code</td><td><code>broker/base.py</code></td><td><code>BrokerError</code> and its error classes (auth, reject, infra), log redaction, the dry-run broker and the live rehearsal (<code>--preview-only</code>).</td></tr>
+<tr><td>API registry</td><td><code>broker/apis/__init__.py</code></td><td>The interface every API implements (account, cash, positions, preview, place, replace, cancel, order; optional quotes and check details) and the lookup by name.</td></tr>
+<tr><td>Webull API</td><td><code>broker/apis/webull.py</code></td><td>Webull OpenAPI through the official SDK: credentials from <code>webull.env</code>, paper (sandbox) and live hosts, quote snapshots, the <code>check</code> details.</td></tr>
+</tbody>
+</table>
+<p>Each API keeps its ledgers, tokens and rehearsal files in <code>~/osa_data/trading/&lt;api&gt;/&lt;mode&gt;/</code>,
+so the Webull API's stay in <code>trading/webull/paper</code> and <code>trading/webull/live</code>. Settings,
+kill switches and locks are the SIP trader's and are shared by every API. <code>broker/webull_client.py</code>
+is the old module name, kept so existing imports work.</p>
+
+<h2>Modes</h2>
+<table>
+<thead><tr><th>Mode</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td><code>off</code> (default)</td><td>Nothing (only <code>kill</code> works, to block every mode).</td></tr>
+<tr><td><code>dry_run</code></td><td>No API calls. Orders are filled against the latest prices with <code>dry_run_cash</code> ($10,000) of pretend settled cash. Production cron runs this.</td></tr>
+<tr><td><code>paper</code></td><td>The Webull sandbox (<code>api.sandbox.webull.com</code>) with <code>WEBULL_PAPER_APP_KEY</code> / <code>_SECRET</code>.</td></tr>
+<tr><td><code>live</code></td><td>Real money at <code>api.webull.com</code>, cash account only. Off by default: the per-broker live switch (<code>automate/osa_trader.sh switch</code>, docs/safeguards.md); at <code>view</code> read-only (<code>check</code>, <code>status</code>), at <code>on</code> orders.</td></tr>
+</tbody>
+</table>
+
+<h2>One cycle</h2>
+<p>Cron runs <code>cycle</code> every 5 minutes from 4:00 to 19:50 and <code>flatten --scheduled</code> at 15:55 and 19:55.
+With extended hours off (the default) a cycle before 9:25 does nothing, and only the 15:55 flatten acts; with
+<code>extended_hours</code> on, the pre-market and after-hours cycles trade too and only the 19:55 flatten acts (see
+<a href="#extended-hours">Extended hours</a>). All state is in the day's ledger, so a crash or a rerun carries on, and
+deterministic client order ids stop duplicate orders.</p>
+<pre class="flow" title="osa_sip_trader.py cycle">
+[s] cron: osa_trader.sh cycle --mode dry_run
+Take the trader lock; load trade_settings.json; check the kill switch
+Read sip_daytrade_top10.csv (the latest SIP run) :: rows with Day_Trade_Score under 55, price out of $1-200 or denylisted are skipped
+Refresh each pick's trend read from fresh 5 minute bars (intraday.analyze) + higher low
+Sync our orders and fills from the broker into the ledger
+Place or repair exits for what we hold :: OCO: target limit + stop
+[d] Inside 09:35-11:30, under every limit and the AGBRF goal allows it?
+Enter new positions by entry mode: full, scale_in or bottom
+[o] ledger: trading/webull/&lt;mode&gt;/&lt;date&gt;.jsonl
+</pre>
+
+<h2>Entry modes</h2>
+<table>
+<thead><tr><th>Mode</th><th>When</th><th>Buy limits</th></tr></thead>
+<tbody>
+<tr><td><code>full</code></td><td>Not in a downtrend and the pick's Entry_Style is Full size</td><td>One buy at Buy_Start</td></tr>
+<tr><td><code>scale_in</code></td><td>Downtrend bottoming (Bounce likely, or Holding with a higher low) or Entry_Style Scale in</td><td>Thirds at Buy_Start, Add_Price and a flush level halfway from Add_Price to Stop_Exit</td></tr>
+<tr><td><code>bottom</code></td><td>Strong downtrend (Exhausted, Bearish intraday trend, or Hold off)</td><td>Nothing while it falls; one full size buy at Add_Price once price is at or under it, above the stop and bottoming</td></tr>
+</tbody>
+</table>
+<p>A buy limit more than 3% above the last price is refused (<code>max_limit_drift_pct</code>).</p>
+
+<h2>Exits</h2>
+<ul>
+<li><b>split</b> (more upside predicted: daily direction Bullish, intraday trend not Bearish, peak not broken, sell-off
+not Exhausted, reward / risk 1.5+): half at Target 1, half at Target 2; the stop moves to cost after Target 1. If the
+peak breaks or the sell-off turns Exhausted the Target 2 half is dropped.</li>
+<li><b>target1</b> (otherwise): everything at Target 1.</li>
+<li>Each exit is an OCO pair: a limit at the target and a stop at Stop_Exit.</li>
+<li><b>Flatten</b> at 15:55 (19:55 with extended hours): cancel our open orders and sell everything the trader opened.
+Positions it did not open are never touched.</li>
+</ul>
+
+<h2 id="runners">Runners: explosive runner mode, the big gainer exit, the open bridge</h2>
+<p>Built after 11/05 (LABT ran +306 % while the step 2 score and the step 3 VWAP extension refused it and Target 1
+exits sold at +5-7 %). Code: <code>broker/explosive.py</code> and <code>broker/trader.py</code>. Every part is a setting,
+and its rollback is that setting.</p>
+<table>
+<thead><tr><th>Setting (default)</th><th>What it does</th><th>Rollback</th></tr></thead>
+<tbody>
+<tr><td><code>explosive_runner</code> (<code>on</code> in paper; live is held to <code>shadow</code> in code)</td>
+<td>A list row up <code>explosive_min_gain_pct</code> (50 %) from the previous close, on <code>explosive_min_rvol</code>
+(5x) its 20 day average daily volume and <code>explosive_min_dollar_volume</code> ($5M) traded, its last 5 minute close
+above the VWAP (from 04:00) and the 5m EMA9, with higher lows (last 3 bars' low over the 3 before) and the close at least
+<code>explosive_min_hod_frac</code> (0.8) of the high of day, in a session of <code>explosive_sessions</code> (regular,
+post). Fresh news is recorded, required only with <code>explosive_require_news</code>. A fast 3x ETF qualifies at
+<code>explosive_etf_min_gain_pct</code> / <code>explosive_etf_min_rvol</code> (20 %, 3x).
+<b>on</b>: the gates in <code>explosive_skip</code> (step 2 score / grid, step 3 VWAP extension; also at the place-time
+check and the resting re-check) are skipped; one buy 0.5 % over the last price at <code>explosive_size_factor</code>
+(0.5) x the position limit (the risk limit still caps it); stop = the highest of the last 3 bars' low, 0.98 x VWAP and
+-15 %; no Target 1 sale (a resting cap <code>explosive_cap_pct</code> 100 % over the buy); out on 2 5 minute closes in
+a row under the EMA9 (<code>explosive_trail_closes</code>), the stop or the normal flatten. The stop order, the
+broken-setup cancel, max positions, the daily loss and the kill switch stay. Ledger <code>runner_mode</code>.
+<b>shadow</b>: no order changes; <code>runner_shadow</code> (would-be buy, stop, size, plan) and
+<code>runner_shadow_exit</code> (price, why, P&amp;L) lines for the 20:00 review.</td>
+<td><code>"explosive_runner": "shadow"</code> or <code>"off"</code></td></tr>
+<tr><td><code>big_gainer_exit</code> (<code>on</code>; live off)</td>
+<td>An entry up <code>big_gainer_min_gain_pct</code> (20 %) on the day, or a runner qualified in shadow, sells
+<code>big_gainer_t1_frac</code> (1/3) at Target 1 and keeps the list's stop on the rest (not moved to cost); after
+Target 1 the rest is sold on 2 5m closes under the EMA9 (or the stop, the cap, the flatten). Other entries keep their
+exits. Entry levels carry <code>Exit_Plan</code> (<code>runner</code> / <code>partial</code>) and
+<code>Trail_Cap</code>; the exit mode is <code>runner</code> or <code>partial</code>.</td>
+<td><code>"big_gainer_exit": "off"</code></td></tr>
+<tr><td><code>open_bridge</code> (on; live off)</td>
+<td>No 09:25-09:35 hole: pre-market entries run to 09:30 (not <code>pre_entry_end</code>) and from 09:30 to
+<code>entry_start</code> the trader trades today's Pre-market tab rows (carried rows, the regular session's rules).</td>
+<td><code>"open_bridge": false</code></td></tr>
+<tr><td><code>runner_vwap_closes</code> (2), <code>runner_reclaim_volume_rising</code> (on)</td>
+<td>The explosive runner needs its last 2 finished 5 minute closes above the VWAP, and a fresh VWAP reclaim on rising
+volume (11/05 11:25: SOXL, ALAB, PLTR tagged VWAP once and were rejected).</td>
+<td><code>"runner_vwap_closes": 1</code>, <code>"runner_reclaim_volume_rising": false</code></td></tr>
+<tr><td><code>price_tier_max</code> (10), <code>price_tier_sessions</code> (<code>all</code>)</td>
+<td>design rule 11/05: "keep that to 10 dollars or less", "Anything over that needs to be a premium stock". A buy over $10
+is refused ("price tier: over $10, not premium") unless the ticker is premium-tier (the row's Premium_Slot or
+<code>var/osa_sip_run_cpp/premium_effective.json</code>) or a fast 3x ETF, or the row holds a list spot of <code>price_tier_exempt</code> (gainer, news, etf, pick: personal's
+option 1), or with <code>gainer_screen</code> (default) a row from the gainers screen or the news / hot path in every
+session. Without the premium file the premium seed names (PLTR, ALAB, NVDA, AMD, AVGO, TSLA, META, MU, SMCI, ARM, COIN,
+MSTR) count as premium. <code>pre</code>: the pre-market only.</td>
+<td><code>"price_tier_max": 0</code></td></tr>
+<tr><td><code>tier_sizing</code> (off), <code>tier_shares</code> (1000)</td>
+<td>Paper only. on: a buy at or under the price tier is sized in shares (the first <code>runner_ladder_shares</code> step,
+else <code>tier_shares</code>), capped by the position limit, the risk to the stop and <code>runner_max_volume_pct</code>
+of the session volume.</td>
+<td><code>"tier_sizing": "off"</code></td></tr>
+<tr><td><code>align_bypass</code> (<code>off</code>; live shadow at most)</td>
+<td>11/05: the step 2 trend alignment refused or cancelled LABT, AEHL, SOXS, LABD, MGNI, ADMA, XERS, ZNB, DNUT. A row
+holding an ETF / gainer / news / pick spot, or from the gainers screen or the news path (the price tier's detection),
+has the step 2 score taken without its align component - at entry, at the place-time check and in the resting
+re-check - when its last <code>runner_vwap_closes</code> 5 minute closes are above VWAP (a fresh reclaim on rising
+volume). Stop, broken-setup cancel, max positions, daily loss and kill switch stay. Ledger <code>align_bypass</code>.</td>
+<td><code>"align_bypass": "off"</code></td></tr>
+<tr><td><code>low_bounce</code> (<code>shadow</code> until the owner OKs the numbers; live <code>shadow</code>), <code>low_bounce_target</code> (<code>usd</code> | <code>vwap</code> minus <code>low_bounce_vwap_offset_cents</code>), <code>low_bounce_target_usd</code> (5),
+<code>low_bounce_stop_usd</code> (3), <code>low_bounce_time_stop_min</code> (60), <code>low_bounce_max_tries</code> (2),
+<code>low_bounce_no_entry_min</code> (30)</td>
+<td>P6, design rule 11/05: "Buy at the session lows and sell at the 4 or 5 dollar bounce" (<code>broker/low_bounce.py</code>).
+Premium-tier names down on the day, regular session: the first 5 minute bar after the session-low flush bar whose low
+holds over the flush low and whose close is over the flush bar's high triggers a buy 0.05 % over the last; target +$5,
+stop -$3, out after 60 minutes, sized by the risk to the stop (capped by the position limit); steps 2 and vwap_ext do
+not apply. Ledger <code>low_bounce</code> (entry, target, stop, session low). The 11/02-11/05 study: buying the new low
+itself lost; this variant was about even (+$115 on 52 trades). Its own branch: needs the owner's go.</td>
+<td><code>"low_bounce": "off"</code></td></tr>
+<tr><td><code>etf_news_only_exempt</code> (on)</td>
+<td>The fast 3x ETFs of the nightly effective list are not held to <code>news_only_sessions</code> (no news of their own;
+the sector move is the catalyst). The news gate against bad news still applies.</td>
+<td><code>"etf_news_only_exempt": false</code></td></tr>
+</tbody>
+</table>
+
+<h2 id="extended-hours">Extended hours (pre-market and after hours)</h2>
+<p>Off by default: set <code>"extended_hours": true</code> in <code>trade_settings.json</code>. The day then runs from
+4:00 to 20:00 ET in three sessions, each traded from its own list, written by the SIP runs in that session:</p>
+<table>
+<thead><tr><th>Session</th><th>List</th><th>Entries</th><th>Exits</th></tr></thead>
+<tbody>
+<tr><td>Pre-market 4:00-9:30</td><td><code>sip_daytrade_top10_pre.csv</code></td><td>04:00-09:15, only inside the stock's learned pre-market low window (&plusmn;10 min) and with 3+ days of pre-market trading learned</td><td>Limit sells at the targets; the stop is watched by the trader</td></tr>
+<tr><td>Day 9:30-16:00</td><td><code>sip_daytrade_top10_regular.csv</code> (the blended list until one exists)</td><td>09:35-11:30</td><td>OCO target + stop pairs, as without extended hours</td></tr>
+<tr><td>After hours 16:00-20:00</td><td><code>sip_daytrade_top10_post.csv</code></td><td>16:05-19:00, only inside the learned after-hours low window</td><td>Limit sells; watched stop; flatten 19:55</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b>Orders</b>: outside 9:30-16:00 Webull takes no market or stop order, so every extended-hours order is a
+<code>LIMIT</code> with <code>support_trading_session</code> <code>ALL</code>. Regular-session orders stay <code>CORE</code>.</li>
+<li><b>Watched stop</b>: each cycle, once the last price is at or under the stop, the targets are cancelled and a limit
+sell goes in 1% under the last price (<code>ext_stop_slippage_pct</code>), re-priced lower each cycle while it falls.
+Cycles are 5 minutes apart, so a fast drop can fill well under the stop: that is why the size is smaller.</li>
+<li><b>Size</b>: <code>ext_size_factor</code> (0.5) times the position cost and risk per trade.</li>
+<li><b>Session boundaries</b>: positions carry across 9:30 and 16:00. At the first cycle of the new session the exits are
+cancelled and re-placed in that session's style (limit sells, or target + stop pairs), keeping the plan levels recorded
+at entry and a stop already moved to cost. After Target 1 only the Target 2 half is re-placed.</li>
+<li><b>Flatten</b> at 19:55 (<code>ext_flatten_at</code>): limit sells 2% under the last price
+(<code>ext_flatten_slippage_pct</code>), since there is no market order after hours.</li>
+<li>A list for the wrong session or day is never traded, and without a session list the pre-market and after hours
+take no entries. The AGBRF entries-per-day cap (<code>goal_trades_per_day</code>, 3) covers the whole day.</li>
+<li><code>osa_update.sh</code> refuses to pause cron across either flatten (15:55 or 19:55) without <code>--force</code>.</li>
+</ul>
+<p>The pre-market and after-hours lists rank and level stocks their own way: half the day trade score plus the
+session's move and catalyst, and levels from each stock's own pre-market / after-hours dip and swing
+(<code>daytrade.session_list</code>; see the SIP page).</p>
+
+<h2>Risk limits</h2>
+<p>In <code>~/osa_data/trading/trade_settings.json</code> (any key left out keeps its default; sized for $10k):</p>
+<table class="sortable">
+<thead><tr><th>Setting</th><th class="num">Default</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>max_position_dollars</code></td><td class="num">3300</td><td>Cost of one full position, all chunks</td></tr>
+<tr><td><code>max_risk_per_trade</code></td><td class="num">200</td><td>Loss if the stop hits with every chunk filled</td></tr>
+<tr><td><code>max_total_exposure</code></td><td class="num">10000</td><td>Open positions + working buys, never above start-of-day settled cash</td></tr>
+<tr><td><code>max_open_positions</code></td><td class="num">3</td><td></td></tr>
+<tr><td><code>max_orders_per_day</code></td><td class="num">30</td><td>Every place and replace counts, exits too</td></tr>
+<tr><td><code>max_daily_loss</code></td><td class="num">500</td><td>Realized + unrealized; trips the kill switch</td></tr>
+<tr><td><code>min_day_trade_score</code></td><td class="num">55</td><td>Picks below are ignored</td></tr>
+<tr><td><code>ext_min_session_score</code></td><td class="num">35</td><td>The same for the pre-market and after-hours lists (their session score)</td></tr>
+<tr><td><code>min_price</code> / <code>max_price</code></td><td class="num">1 / 200</td><td></td></tr>
+<tr><td><code>entry_start</code> / <code>entry_end</code></td><td class="num">09:35 / 11:30</td><td>New entries only inside</td></tr>
+<tr><td><code>manage_end</code> / <code>flatten_at</code></td><td class="num">15:50 / 15:55</td><td></td></tr>
+<tr><td><code>max_api_errors</code></td><td class="num">5</td><td>Consecutive broker errors trip the kill switch</td></tr>
+<tr><td><code>extended_hours</code></td><td class="num">false</td><td>Trade the pre-market and after-hours lists too</td></tr>
+<tr><td><code>pre_entry_start</code> / <code>pre_entry_end</code></td><td class="num">04:00 / 09:15</td><td>Pre-market entries</td></tr>
+<tr><td><code>post_entry_start</code> / <code>post_entry_end</code></td><td class="num">16:05 / 19:00</td><td>After-hours entries</td></tr>
+<tr><td><code>ext_manage_end</code> / <code>ext_flatten_at</code></td><td class="num">19:50 / 19:55</td><td>With extended hours on</td></tr>
+<tr><td><code>ext_size_factor</code></td><td class="num">0.5</td><td>Extended-hours position cost and risk, times the limits</td></tr>
+<tr><td><code>ext_stop_slippage_pct</code> / <code>ext_flatten_slippage_pct</code></td><td class="num">1.0 / 2.0</td><td>Limit sell under the last price for a watched stop / the flatten</td></tr>
+<tr><td><code>ext_require_window</code> / <code>ext_window_slack_min</code></td><td class="num">true / 10</td><td>Buy only in the learned low window, give or take</td></tr>
+<tr><td><code>ext_min_timing_days</code></td><td class="num">3</td><td>Days of real extended trading the window must come from</td></tr>
+<tr><td><code>regular_start</code></td><td class="num">09:25</td><td>With extended hours off, earlier cycles do nothing</td></tr>
+</tbody>
+</table>
+<p>A cash account spends settled cash only, never the day's sale proceeds.</p>
+
+<h2>Goal based risk (AGBRF)</h2>
+<p>A weekly goal (<code>goal_amount</code> $1000 on <code>goal_base_capital</code> $10,000) sets the risk per trade:
+risk = (today's target - today's P/L) / (entries left x (win rate x reward:risk - loss rate)), between
+<code>goal_min_risk</code> ($10) and <code>goal_max_risk_pct</code> (2%) of capital. Less risk as the goal gets close,
+more as it gets far; no new entries once the goal or today's share is made, after 3 entries a day, or while capital is
+under 50% of the base. The excess carries into the next period (up to 50% of the goal). See the projection:</p>
+<pre><code>~/git/osa_public/automate/osa_trader.sh goal --mode dry_run</code></pre>
+
+<h2>Kill switch</h2>
+<p><code>~/osa_data/trading/KILL</code> stops new buys; protective sells and the flatten still run. It trips itself on
+the daily loss limit, repeated broker errors, an authentication failure or a position mismatch. Only
+<code>unkill</code> clears it.</p>
+<pre><code>osa_trader.sh kill --mode paper --reason "manual stop" [--flatten]   # --flatten also sells everything
+osa_trader.sh unkill
+osa_trader.sh status --mode dry_run</code></pre>
+<p><code>OSA_TRADING_DISABLED=1</code> is stronger: every command except <code>kill</code> refuses to run, including the
+flatten.</p>
+
+<h2 id="human">Human controls (human bias)</h2>
+<p>While watching the trader, the owner can tell it what to do and not to do. The monitor's control panel
+(<code>cpp/bin/osa_trader_flow</code>) writes the files; the trader reads them in every cycle and fast pass
+(<code>broker/human.py</code>), so a change acts within about 30 seconds while something is held or working, else
+at the next 5 minute cycle. Files are per mode, in <code>~/osa_data/trading/webull/&lt;mode&gt;/human/</code>:</p>
+<table>
+<thead><tr><th>Control</th><th>File</th><th>What the trader does</th></tr></thead>
+<tbody>
+<tr><td>Pause entries</td><td><code>controls.json</code> <code>pause_entries</code>: all, pre, regular, post</td><td>No new entries (that session, or all); working buys, positions and exits are left alone.</td></tr>
+<tr><td>Block a ticker</td><td><code>controls.json</code> <code>tickers.T.block</code></td><td>No new entry in the ticker today (refused "human: blocked").</td></tr>
+<tr><td>Size down</td><td><code>tickers.T.size_factor</code> 0.1 to 1</td><td>New entries in the ticker sized smaller; never larger, the hard limits stay.</td></tr>
+<tr><td>Buy offset</td><td><code>tickers.T.buy_offset_pct</code> -5 to +1</td><td>New entry buys priced that % lower, or a little closer to the market.</td></tr>
+<tr><td>Cancel buys</td><td><code>commands/&lt;id&gt;.json</code> <code>cancel_buys</code></td><td>Cancels the ticker's working entry orders once; it is not entered again today.</td></tr>
+<tr><td>Cancel one buy</td><td><code>commands/&lt;id&gt;.json</code> <code>cancel_order</code> + <code>order</code></td><td>Cancels one working entry buy (exits stay the trader's).</td></tr>
+<tr><td>Reprice a buy</td><td><code>reprice_buy</code> + <code>order</code>, <code>price</code></td><td>Moves one working entry buy's limit lower (never higher).</td></tr>
+<tr><td>Raise the stop</td><td><code>raise_stop</code> + <code>price</code></td><td>Raises a held position's stop (above the current one, under the last price): resting stops replaced, the watched stop moves too.</td></tr>
+<tr><td>Sell now</td><td><code>commands/&lt;id&gt;.json</code> <code>sell_now</code></td><td>Cancels the ticker's orders and sells what the trader holds with a marketable limit (the watched stop's order), kept marketable until it fills.</td></tr>
+</tbody>
+</table>
+<p><code>controls.json</code> carries its <code>day</code> and is ignored on other days; a torn or unreadable file keeps
+the day's last good controls (the ledger's last <code>human_controls</code> line). A command older than 15 minutes,
+or from another day, is never done: it is recorded as <code>expired</code> and archived, so after a failover the
+standby never replays an old sell. <code>sell_now</code> sells no more than the broker holds. Nothing here can buy, raise a
+size or loosen a limit. Every change is a <code>human_controls</code> ledger line and every command a
+<code>human</code> line (started, done), so the report, the replay and the regressions see what the owner did. The
+kill switch buttons of the panel run the <code>kill</code> / <code>unkill</code> / <code>flatten</code> commands below.</p>
+
+<h2 id="chart-trading">Manual trades: the chart trading view and short tickets</h2>
+<p>The manual trade window (<code>cpp/bin/osa_manual_trade</code>) has two views: <b>View &gt; Ticket</b> (the order
+ticket) and <b>View &gt; Chart only</b> (<code>Ctrl+K</code> switches, <code>--view=chart</code> starts on it). In the
+chart only view a candlestick chart fills the window (1, 5 or 15 minute candles 4:00-20:00 ET, pre-market and after
+hours shaded, volume, VWAP, the prior close, the SIP pick's entry, T1-T3 and stop from the current session's list, the
+account's working orders and position averages) under a thin bar: ticker, PAPER / VIRTUAL / DRY RUN / LIVE (LIVE in
+red), last price, the size in shares and the <b>Armed</b> switch. A crosshair follows the mouse; the right axis shows
+the price under it snapped to the order tick ($0.01 at $1 and over, $0.0001 under $1) and a tag says what a click
+there does: under the last price <i>Buy long LMT p x N sh ($cost)</i>, over it <i>Sell short LMT ...</i>, with the risk
+to the stop (the ticket's Stop-Loss %, or the drag's stop).</p>
+<ul>
+<li>Clicks act only while Armed. Armed is off at start, after every confirm dialog, on another ticker or account,
+and Esc turns it off. Live stays view only while live trading is off in code.</li>
+<li>Left click: Buy long limit at that price (a sell short over the last price); Shift+click or the right-click menu:
+Sell short limit; click-drag: the entry at the press and the stop at the release (a stop under the entry is a buy,
+over it a short). The right-click menu also offers <i>Sell held shares</i> when the account holds free shares.</li>
+<li>A click never sends. It fills the order form, the ticket is checked by <code>osa_sip_manual_trade.py check</code>
+and the usual confirm dialog opens; Send goes through <code>submit</code> and <code>osa_trader.sh manual</code>
+as from the ticket. Esc (or Cancel) sends nothing.</li>
+<li>Fat-finger guard: a click more than 10 % from the last price is refused (setting <code>fat_finger_pct</code> in the
+window's saved settings).</li>
+</ul>
+<p>The candles come from <code>osa_trader.sh manual-bars --ticker T --interval 5m</code> (read-only, no lock, no
+broker, no log file; JSON from <code>quotes.resolve_bars</code>, the same Alpaca SIP / Yahoo / Finviz path as the
+trader), polled every 5 seconds. Nothing is stored. <code>manual-status</code> adds <code>working_orders</code>,
+<code>averages</code> and <code>short</code> (the short gate's answer) for the overlays and the Sell short button.</p>
+<p><b>Short tickets</b> (side <code>SHORT</code>, <code>broker/manual.py</code>): a ladder of limit short sales, each
+higher than the one before, a stop over them that must be set (buy to cover) and optional cover targets under them
+(an OCO pair with the stop in the regular session; a target and a watched stop outside it, as for long tickets).
+They go through <code>broker/short_trader.short_gate</code>: <code>allow_short</code> on, a MARGIN account, the kill
+switch (holds the entries, as for buys) and, live, the pattern day trader rule (manual day trades count too). A cash
+account is refused with the reason and the windows grey Sell short with it; a ticker the account or the SIP trader holds
+long is refused. Like every manual ticket a short is outside the trader's limits and never covered at the end of the
+day by the flatten.</p>
+<p>Other windows open the chart trading view filled in, never sending: <code>osa_sip</code> (its Pick chart and the
+session chart: click = Buy long, Shift / right-click menu = Sell held shares or Sell short; a Chart only box hides the
+table), the ticker menu of <code>osa_trader_flow</code> and <code>osa_trades</code> (<i>Chart trade T</i>) and
+<code>osa_news</code>'s row menu.</p>
+
+<h2>Commands</h2>
+<table>
+<thead><tr><th>Command</th><th>Does</th></tr></thead>
+<tbody>
+<tr><td><code>check --mode paper|live</code></td><td>Account and its type, balance, positions, open orders, kill switch state; places nothing</td></tr>
+<tr><td><code>cycle</code></td><td>One 5 minute cycle</td></tr>
+<tr><td><code>flatten [--scheduled]</code></td><td>Cancel our orders, sell what we hold; with <code>--scheduled</code> (cron) only at the day's own flatten time</td></tr>
+<tr><td><code>status</code></td><td>JSON of today's positions, orders and limits</td></tr>
+<tr><td><code>goal</code></td><td>AGBRF goal state and risk per trade projection</td></tr>
+<tr><td><code>kill [--flatten] [--reason R]</code>, <code>unkill</code></td><td>Kill switch</td></tr>
+<tr><td><code>manual</code>, <code>manual-status [--quote T]</code>, <code>manual-cancel --ticket ID</code></td><td>Work the manual tickets now; the manual trade window's account view (read-only JSON); cancel a ticket</td></tr>
+<tr><td><code>manual-bars --ticker T [--interval 1m|5m|15m]</code></td><td>One day of candles and the prior close as JSON for the chart trading view (read-only, no lock, no broker)</td></tr>
+</tbody>
+</table>
+<p>Options: <code>--mode</code>, <code>--data-dir</code>, <code>--plan-file</code> (default the SIP day trade CSV, or the
+current session's list with extended hours on),
+<code>--settings-file</code>, <code>--log-level</code>. Exit codes: 0 done (also "another trader run holds the lock"),
+1 broker error, 2 configuration error.</p>
+
+<h2 id="live">Live (real money)</h2>
+<p>Live trading is <b>off by default</b> (the live switch, <code>trading/live_switches.json</code>). While it is off nothing is sent to
+the live host; at <code>view</code> the live broker is read-only: preview, place, replace and cancel raise before any call to Webull. <code>check --mode live</code> verifies the
+production keys, the 2FA token, the account type, the balance fields, positions and open orders, and places nothing.
+Run it by hand the first time to approve the 2FA prompt on the phone.</p>
+<table>
+<thead><tr><th>Rule</th><th>Live</th></tr></thead>
+<tbody>
+<tr><td>Account</td><td><code>WEBULL_LIVE_ACCOUNT_ID</code> required; cycles refuse unless Webull shows it as a <b>cash</b> account (no margin, so no pattern day trader rule)</td></tr>
+<tr><td>Cash</td><td>Settled cash only, never the balance less unsettled cash, never today's sale proceeds (no good faith violations)</td></tr>
+<tr><td>Position size</td><td><code>live_position_dollars</code> $100 in every session (pre-market, day, after hours: no half size)</td></tr>
+<tr><td>Positions</td><td>By market conditions and capital: <code>live_max_positions</code> 5 x SPY's session trend (Bullish 1.0, Neutral 0.6, Bearish 0.3) x the recent session score (60+ 1.0, 40-60 0.6, under 40 0.3, none 0.6), rounded, never more than the settled cash pays for. 0 means no new entries</td></tr>
+<tr><td>Limits</td><td><code>live_max_daily_loss</code> $25 (kill switch), <code>live_max_risk_per_trade</code> $25, <code>live_max_orders_per_day</code> 30, total exposure $500</td></tr>
+<tr><td>Ledger, token</td><td><code>trading/webull/live/</code>, separate from paper</td></tr>
+</tbody>
+</table>
+<p>Going live: the owner says go, the live switch on with its typed confirm (<code>--confirm "LIVE WEBULL"</code>), the
+commented live lines in <code>automate/osa_models_prod2.crontab</code> turned on, installed with <code>osa_update.sh</code>.
+The positions rule can be tried on paper first with <code>"dynamic_positions": true</code> in trade_settings.json.</p>
+
+<h2 id="regression">Regression corrections</h2>
+<p>The SIP trader regression (<code>osa_sip/regression/trader_model.py</code>) learns from the trader's own
+ledgers, per broker API, account mode and session, and every cycle applies its corrections automatically:
+buy limits up to 0.5% higher where unfilled entries keep missing winners (never above the last price), and
+for a losing session a smaller size (down to x0.5) and a higher score floor (up to +10). Corrections never
+raise size or limits. Live, until it has 5 closed trades of its own, takes only the size and floor parts of
+the paper fit. Each change is a <code>corrections</code> line in the ledger; <code>OSA_REGRESSION=off</code>
+applies none. See <code>docs/automation/osa_sip_regression.md</code>.</p>
+<p><b>Human overrides.</b> From the monitor the owner can override each model (<code>sip</code>,
+<code>sip_trader</code>) while watching: <code>~/osa_data/var/osa_regression/&lt;model&gt;/human.json</code> turns its
+corrections off, off for some sessions, scales them down (<code>strength</code> 0 to 1) or freezes them on the fit
+copied to <code>frozen.json</code> (<code>regression/human.py</code>). An override only makes corrections smaller or
+older, never larger; it is named in the corrections source (the SIP run log and the trader's
+<code>corrections</code> line).</p>
+
+<h2>Credentials (Webull API)</h2>
+<pre><code>mkdir -p ~/.config/osa; umask 077
+cat &gt; ~/.config/osa/webull.env &lt;&lt;'EOF'
+export WEBULL_PAPER_APP_KEY=...
+export WEBULL_PAPER_APP_SECRET=...
+# live (production keys, the cash account to trade):
+export WEBULL_LIVE_APP_KEY=...
+export WEBULL_LIVE_APP_SECRET=...
+export WEBULL_LIVE_ACCOUNT_ID=...
+EOF
+chmod 600 ~/.config/osa/webull.env</code></pre>
+<p>The wrapper sources this file itself, so the crontab line just runs the script (a <code>. webull.env</code> prefix
+in front of it breaks the line). The 2FA token is kept in <code>~/osa_data/trading/webull/&lt;mode&gt;/token</code>,
+owner only. Install the SDK with <code>pip install -r python/osa_sip/requirements-trading.txt</code> in its own venv
+and set <code>OSA_TRADER_PYTHON</code>.</p>

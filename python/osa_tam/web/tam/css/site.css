@@ -1,0 +1,103 @@
+/* Layout of the OSA TAM pages: header with the top menu, left menu, main column and the
+ * bottom menu. The reports themselves are styled by osa_trend.css. Replace with the site's own
+ * stylesheet when the pages use the site's header and menus. */
+
+body {
+  --site-bg: #f4f3ef; --site-surface: #ffffff; --site-border: #e1dfd7; --site-text: #121211;
+  --site-muted: #6b6a63; --site-accent: #1f6fd1; --site-head-bg: #15233a; --site-head-text: #ffffff;
+  --site-current: #e7effa; --site-buy: #0b6b0b; --site-sell: #b03228;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  body[data-osa-theme="auto"] {
+    --site-bg: #111211; --site-surface: #1a1b1a; --site-border: #33342f; --site-text: #f0efea;
+    --site-muted: #9a998f; --site-accent: #4b93eb; --site-head-bg: #0b1424; --site-head-text: #f0efea;
+    --site-current: #1d2a3d; --site-buy: #85de85; --site-sell: #f3a197;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  background: var(--site-bg); color: var(--site-text);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+a { color: var(--site-accent); }
+
+.site-skip { position: absolute; left: -9999px; }
+.site-skip:focus { left: 8px; top: 8px; z-index: 10; padding: 8px 12px; background: var(--site-surface); }
+
+/* Header and top menu */
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px;
+  padding: 12px 20px; background: var(--site-head-bg); color: var(--site-head-text);
+}
+.site-brand { color: inherit; font-size: 19px; font-weight: 700; text-decoration: none; }
+.site-brand span { font-weight: 400; opacity: .75; font-size: 15px; margin-left: 4px; }
+.site-top-menu { display: flex; flex-wrap: wrap; gap: 4px; margin-left: auto; }
+.site-top-menu a {
+  color: inherit; text-decoration: none; padding: 6px 12px; border-radius: 8px; opacity: .85;
+}
+.site-top-menu a:hover, .site-top-menu a[aria-current] { background: rgba(255,255,255,.14); opacity: 1; }
+.site-menu-toggle, .site-menu-button { display: none; }
+
+/* Left menu and main column */
+.site-body {
+  flex: 1; display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 20px;
+  width: 100%; max-width: 1520px; margin: 0 auto; padding: 20px;
+}
+.site-main { min-width: 0; }
+.site-left-box {
+  position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow: auto;
+  background: var(--site-surface); border: 1px solid var(--site-border); border-radius: 14px;
+}
+.site-left-box summary { padding: 12px 14px; font-weight: 650; cursor: pointer; }
+.site-left-menu { list-style: none; margin: 0; padding: 0 6px 8px; }
+.site-left-menu a {
+  display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center;
+  padding: 6px 8px; border-radius: 8px; color: var(--site-text); text-decoration: none; font-size: 14px;
+}
+.site-left-menu a:hover { background: var(--site-bg); }
+.site-left-menu a[aria-current] { background: var(--site-current); color: var(--site-accent); font-weight: 650; }
+.site-tick { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.site-score { color: var(--site-muted); font-variant-numeric: tabular-nums; font-size: 13px; }
+.site-action { font-size: 11px; font-weight: 700; letter-spacing: .03em; color: var(--site-muted); min-width: 34px; text-align: right; }
+.site-action.site-buy { color: var(--site-buy); }
+.site-action.site-sell { color: var(--site-sell); }
+
+.site-profile-list { margin: 16px 0 0; padding-left: 20px; font-size: 16px; line-height: 2; }
+
+.site-message {
+  padding: 24px; background: var(--site-surface); border: 1px solid var(--site-border); border-radius: 14px;
+}
+
+/* Bottom menu */
+.site-footer {
+  padding: 18px 20px 24px; border-top: 1px solid var(--site-border); background: var(--site-surface);
+  color: var(--site-muted); font-size: 13px; text-align: center;
+}
+.site-bottom-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; margin-bottom: 6px; }
+.site-bottom-menu a { text-decoration: none; font-size: 14px; }
+.site-footer p { margin: 0; }
+
+/* Tablets and phones: the left menu moves above the report, folded; the top menu folds behind "Menu" */
+@media (max-width: 900px) {
+  .site-body { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 12px; }
+  .site-left-box { position: static; max-height: none; }
+  .site-left-box:not([open]) summary { padding-bottom: 12px; }
+  .site-left-menu { max-height: 50vh; overflow: auto; }
+}
+@media (max-width: 600px) {
+  .site-header { padding: 10px 12px; }
+  .site-menu-button {
+    display: block; margin-left: auto; padding: 6px 12px; border: 1px solid rgba(255,255,255,.35);
+    border-radius: 8px; cursor: pointer;
+  }
+  .site-top-menu { display: none; width: 100%; flex-direction: column; margin: 0; }
+  .site-menu-toggle:checked ~ .site-top-menu { display: flex; }
+  .site-body { padding: 8px 0; }
+  .site-left-box, .site-message { border-radius: 0; border-left: 0; border-right: 0; }
+  .site-main .osa { border-radius: 0; padding: 14px 12px; }
+}

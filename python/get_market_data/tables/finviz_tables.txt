@@ -1,0 +1,14 @@
+ Finviz Screener Views
+ 
+• Overview (v=111): Displays core data like ticker, company name, sector, industry, country, market cap, P/E, price, and volume.
+
+• Valuation (v=121): Focuses on valuation metrics including P/E, Forward P/E, PEG, P/S, P/B, P/Cash, and P/FCF.
+
+• Financial (v=151): Outlines profitability and balance sheet data like Dividend Yield, ROA, ROE, ROI, Profit Margin, and Debt/Eq.
+
+• Ownership (v=131): Tracks institutional and insider stakes, including Insider Ownership, Transactions, and Institutional Ownership.
+
+• Performance (v=141): Breaks down returns across specific intervals (Week, Month, Year, YTD) and volatility parameters (Beta, ATR).
+
+• Technical (v=171): Highlights technical indicators like SMA50, SMA200, 52-week highs/lows, and RSI.
+

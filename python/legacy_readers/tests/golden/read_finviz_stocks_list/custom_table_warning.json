@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--table=overview",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAA, Foo Bar = 1, Baz% = x\nBBB, Foo Bar = -, Baz% = 2.5\nCCC, Foo Bar = 3, Baz% = -\n",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nWARNING - in/custom.csv was given as a overview table but its columns look like custom; reading the columns it has\nWARNING - overview column company is missing\nWARNING - overview column sector is missing\nWARNING - overview column industry is missing\nWARNING - overview column country is missing\nWARNING - overview column market_cap is missing\nWARNING - overview column pe is missing\nWARNING - overview column price is missing\nWARNING - overview column change is missing\nWARNING - overview column volume is missing\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

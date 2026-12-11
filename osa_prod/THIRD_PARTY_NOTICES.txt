@@ -1,0 +1,44 @@
+Open Stock Analysis (OSA) production (osa_prod) - third-party notices
+Verify the versions at each release.
+
+OSA is distributed as source code only: no binaries are released. A user
+who builds it gets the components below either from this source tree
+(vendored) or from their own system / pip install.
+
+Vendored in this source tree (cpp/3plibs/, their license texts travel with them)
+Component              Version    License                         Where
+---------------------  ---------  ------------------------------  -----------------------------------
+DataReel               7.5.2      GNU LGPL v3 or later            cpp/3plibs/datareel (LICENSE;
+                                                                  also COPYING.LESSER)
+SQLite                 3.54.1     public domain                   cpp/3plibs/sqlite (licenses/sqlite.txt)
+nlohmann/json          3.11.3     MIT                             cpp/3plibs/third_party/nlohmann
+                                                                  (LICENSE.MIT; licenses/nlohmann_json.txt)
+
+Installed by the user (not in this source tree)
+Component              Version    License                         Used for
+---------------------  ---------  ------------------------------  -----------------------------------
+wxWidgets              3.3.x      wxWindows Library Licence 3.1   the OSA windows (a static build the
+                                                                  user makes; its own built-in libpng,
+                                                                  libjpeg, libtiff, PCRE2, expat, zlib)
+OpenSSL (libcrypto)    3.x        Apache License 2.0              system library
+libcurl                system     curl license (MIT-style)        system library
+zlib (zlib-ng compat)  system     zlib license                    system library
+PCRE2                  system     BSD 3-Clause (PCRE2 licence)    system library
+expat                  system     MIT                             system library
+GTK 3, GLib, Pango,    system     GNU LGPL, MIT, BSD              system libraries (the windows, the
+ Cairo and others                                                 SIP run's charts)
+EPDB (encrypted        current    GNU GPL v3 or later             separate program (epdb_auth_tool,
+ password database)                                               fcrypt / fdecrypt); called, not linked
+Python (CPython)       3.9+       PSF License                     runtime of the Python API bridges
+yfinance               1.7.0      Apache License 2.0              pip (osa_yahoo bridge)
+pandas                 3.0.6      BSD 3-Clause                    pip
+NumPy                  1.26.4     BSD 3-Clause (+ bundled)        pip
+matplotlib             3.9.1      Matplotlib License (PSF-based)  pip (cone charts)
+webull-openapi-        3.0.4      Apache License 2.0              pip (the Webull broker bridge)
+ python-sdk
+
+Notes
+- All licenses above are compatible with GNU GPL v3. Versions of the
+  installed components are the ones on the build workstation.
+- DataReel (LGPL) is statically linked when a user builds OSA; the full
+  OSA source is published, so the LGPL relinking requirement is met.

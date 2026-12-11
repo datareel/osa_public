@@ -1,0 +1,1 @@
+{"schema": "pick_review/1", "day": "2026-10-30", "phase": "regular", "side": "long", "keep": ["aaa", "ZZZ", " bbb "], "reason": "review", "list_stamp": "x", "drop": [{"ticker": "BBB", "reason": "weak"}, {"ticker": "ccc", "reason": ""}, {"ticker": "QQQQ", "reason": "not listed"}, {"ticker": "BBB", "reason": "weak again"}]}

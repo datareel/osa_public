@@ -1,0 +1,16 @@
+{
+ "args": [
+  "--csv",
+  "ex/finvizelite_overview.csv",
+  "ex/finvizelite_valuation.csv",
+  "ex/finvizelite_financial.csv",
+  "ex/finvizelite_ownership.csv",
+  "ex/finvizelite_performance.csv",
+  "ex/finvizelite_technical.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Volume,Change,Price,Market Cap,P/E,Country,Company,Sector,Industry,Fwd P/E,PEG,P/S,P/B,P/C,P/FCF,EPS this Y,EPS next Y,EPS past 5Y,EPS next 5Y,Sales past 5Y,Dividend,ROA,ROE,ROI,Curr R,Quick R,LTDebt/Eq,Debt/Eq,Gross M,Oper M,Profit M,Earnings,Avg Volume,Outstanding,Float,Insider Own,Insider Trans,Inst Own,Inst Trans,Short Float,Short Ratio,Rel Volume,Perf Week,Perf Month,Perf Quart,Perf Half,Perf Year,Perf YTD,Volatility W,Volatility M,Recom,Change from Open,Gap,ATR,Beta,RSI,SMA20,SMA50,SMA200,52W High,52W Low\nAAPL,7081848,0.64,335.76,4900140000000,38.49,USA,Apple Inc,Technology,Consumer Electronics,33.1,3.02,11.85,52.1,75.3,42.2,10.25,9.8,15.4,12.75,8.7,0.45,28.5,150.2,60.1,0.87,0.83,1.21,1.45,46.2,31.5,24.3,Oct 30/a,52340500,14600500000,14580200000,0.1,-1.2,62.3,0.4,0.75,2.1,0.42,1.2,4.5,8.1,12.3,25.4,18.2,1.1,1.4,1.9,0.31,0.33,5.82,1.21,61.25,2.1,4.3,12.5,-3.2,48.7\nSNDL,2500100,-3.47,1.95,512300000,,Canada,SNDL Inc,Healthcare,Drug Manufacturers - Specialty & Generic,,,0.8,0.55,2.1,,-120,,,,45.1,,-12.4,-15.2,-14.8,6.1,4.2,0.02,0.05,22.1,-18.3,-25.6,Nov 06/b,3420100,262700000,255100000,2.5,0,8.9,-3.1,6.4,4.8,1.85,-8.4,-15.2,-22.3,-30.1,-45.6,-38.2,5.6,6.2,2.8,-2.1,-1.4,0.14,3.05,34.8,-6.2,-12.1,-25.4,-58.3,4.1\n",
+ "stderr": "Opening file ex/finvizelite_overview.csv\nINFO - Reading CSV file ex/finvizelite_overview.csv\nINFO - ex/finvizelite_overview.csv: overview table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file ex/finvizelite_valuation.csv\nINFO - Reading CSV file ex/finvizelite_valuation.csv\nINFO - ex/finvizelite_valuation.csv: valuation table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file ex/finvizelite_financial.csv\nINFO - Reading CSV file ex/finvizelite_financial.csv\nINFO - ex/finvizelite_financial.csv: financial table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file ex/finvizelite_ownership.csv\nINFO - Reading CSV file ex/finvizelite_ownership.csv\nINFO - ex/finvizelite_ownership.csv: ownership table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file ex/finvizelite_performance.csv\nINFO - Reading CSV file ex/finvizelite_performance.csv\nINFO - ex/finvizelite_performance.csv: performance table, elite format\nINFO - CSV file read complete, 2 stocks\nOpening file ex/finvizelite_technical.csv\nINFO - Reading CSV file ex/finvizelite_technical.csv\nINFO - ex/finvizelite_technical.csv: technical table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

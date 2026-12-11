@@ -1,0 +1,1 @@
+{"api": "yahoo", "symbols": ["XRX", "BOOM"], "since": 0, "data": "@T86d@", "settings": {}, "responses": [], "fake_now": 1793390400.0, "child_test": {"routes": [["feeds.finance.yahoo.com", "@FX@/yahoo_rss.xml"]], "settings": {}, "now": 1793390400.0}}

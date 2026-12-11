@@ -1,0 +1,3 @@
+source here (HOST) [standby] -> target peer (X/peer) [active]
+REFUSED - sync inside the no-switch window 03:50-04:15; run it after 20:05 or on the weekend, or add --force
+rc=3

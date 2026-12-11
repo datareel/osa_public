@@ -1,0 +1,10 @@
+query: - 2026-11-13 23:59 (flags): 
+days read: 2026-11-10, 2026-11-11, 2026-11-12; not available: sector ETF trend, session, price, vs_vwap_pct, rsi, from_high_pct, day_change_pct, toxicity, market_cap, float_pct, news_rating, news_age_min, spy_vs_vwap_pct, spy_day_pct, employees_band, tiny_staff, tiny_lab
+
+ 1. d=0.00 (0 shared) DILU 2026-11-11 16:10 paper taken: took it: -$120 (-12.0%)
+    16:10 paper: taken DILU
+    features: session=post, price=0.7, vs_vwap_pct=-2, rsi=88, from_high_pct=-10, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=up_little, news_age_min=5, toxicity=60, spy_day_pct=0.42, market_cap=3e+07, float_pct=70
+    labels: dilution_offering, news_spike_fade; lessons: float far under outstanding
+
+1 similar labelled dilution_offering (1 past setups searched): taken 1: win rate 0/1 (0%), avg -12.0% P&L; refused/missed 0: no result recorded; top labels: dilution_offering x1 (DILU 11/11); news_spike_fade x1 (DILU 11/11)
+rc=0

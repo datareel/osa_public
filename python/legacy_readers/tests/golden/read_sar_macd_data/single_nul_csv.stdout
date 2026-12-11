@@ -1,0 +1,2 @@
+Ticker,Date,Time,Close,Change_Pct,Volume,Open,High,Low,PSAR,SAR_Trend,SAR_Signal,SAR_Buy_Date,SAR_Buy_Days,SAR_Buy_Bars,SAR_Sell_Date,SAR_Sell_Days,SAR_Sell_Bars,MACD,MACD_Signal,MACD_Hist,MACD_Cross,MACD_Cross_Date,MACD_Cross_Days,MACD_Cross_Bars,Combined_Signal,RSI_14,ADX_14,Score,Trend,Trend_Age,Action,Open_Close_Pct,High_Low_Pct,Open_High_Pct,Source_File
+NUL,2026-11-05,,1.75,16.66666667,,1,2,0.5,1,-1,Sell,,,,2026-11-05,0,0,0.1,0.2,-0.1,Down,2026-11-05,0,0,Bearish,,,,Bearish

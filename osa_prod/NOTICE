@@ -1,0 +1,85 @@
+Open Stock Analysis (OSA)
+Copyright (C) 2022-2026 DataReel Software Development
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. The full license text is in the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License for more details.
+
+SCOPE OF THIS LICENSE
+---------------------
+Only the source code that DataReel Software Development publishes in
+the official ocacore source distribution is open source: for OSA, the
+public osa_public repository, including its osa_prod/ folder (the
+cleaned copy of the OSA production source), at a published release,
+with their build files. That code, and only that code, is licensed
+under the GNU GPL.
+
+Nothing else is licensed, published or made open source by this
+distribution. In particular, the following are not part of the Program,
+are not distributed with it, and remain private to DataReel Software
+Development (ocacore):
+  - market, news and account data from brokers, exchanges and other
+    data providers (each provider's own terms apply);
+  - model core rules, settings, policies, parameters and other
+    configuration kept outside this source distribution;
+  - algorithmic code, models and tools derived from the Program that
+    are not in this source distribution;
+  - databases and their content, reports, logs, trade records and
+    results;
+  - keys, credentials and account details.
+
+Forks, user builds and derived work. Anyone may use, study and modify
+this source code under the GNU GPL. The data, rules, settings, trading
+methods and strategies that a user or another entity creates or uses
+with it are not part of the Program, are not covered by this license,
+and remain private to the entity that created them. The GNU GPL does
+not require anyone to publish changes they keep and use privately. A
+modified version of this source code that is conveyed to others is
+governed by the GNU GPL, as the GNU GPL itself requires.
+
+This section explains what the license covers; it adds no restriction
+to the rights the GNU GPL grants for the Program.
+
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU GPL VERSION 3
+---------------------------------------------------------
+The following terms supplement the GNU GPL version 3 as permitted by its
+section 7. They do not restrict any right granted by the GNU GPL.
+
+7(a) Additional disclaimer - not financial advice.
+Any program included in this distribution is only for data analysis.
+Output data should never be interpreted as any kind of financial advice.
+By using this software you are assuming the entire risk of interpreting
+the output data and agree that any financial loss or gain you incur is
+exclusively based on your interpretation and implementation. The authors
+and copyright holders cannot be held accountable for your financial loss
+or be given credit for your financial gain. Before making any financial
+decisions please consult a professional financial advisor, broker, or
+other licensed financial professional. This disclaimer is in addition to,
+and does not limit, sections 15 and 16 of the GNU GPL.
+
+7(b) Preservation of notices.
+Each copy of this program, in source or object code form, must keep this
+NOTICE file (or an equivalent "Legal Notices" display in an interactive
+user interface) intact, including the disclaimer in 7(a).
+
+7(c) Modified versions.
+A modified version must be marked in reasonable ways as different from
+the original version and must not be presented as an official Open
+Stock Analysis (OSA) or ocacore release.
+
+7(e) Names and logos.
+This license grants no right to use the names "Open Stock Analysis",
+"OSA", "ocacore", "Open Crypto Analysis", "Open Trading Tools", "OTT",
+"DataReel" or "EPDB", or their logos, except as needed to describe the
+origin of the work and to reproduce the content of this NOTICE file.
+
+THIRD-PARTY COMPONENTS
+----------------------
+This distribution contains or links to software under other licenses.
+See THIRD_PARTY_NOTICES.txt.

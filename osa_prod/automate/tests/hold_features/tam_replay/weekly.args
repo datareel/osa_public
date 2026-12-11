@@ -1,0 +1,1 @@
+WKA WKB --no-charts --log-level ERROR --interval 1wk --plot-bars 120 --horizon 4

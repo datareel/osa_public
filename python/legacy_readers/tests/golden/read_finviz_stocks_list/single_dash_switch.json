@@ -1,0 +1,11 @@
+{
+ "args": [
+  "-x",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "Error unknown command line switch -x\n",
+ "stderr": ""
+}

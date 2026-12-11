@@ -1,0 +1,4393 @@
+{
+ "active": {
+  "NVDA": {
+   "id": "fam-NVDA-202610232130",
+   "model": "fam",
+   "product": "NVDA",
+   "name": "NVIDIA Corp",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 210.9600067138672,
+   "score": 93.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 90/100 (strong); 13% under its 5 year high; 1.04x the 200 day average; 1y +2% vs SPY; trend +57% a year",
+   "entry_low": 196.19280624389648,
+   "entry_high": 210.9600067138672,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 167.17328585263226,
+     "weight": 0.25,
+     "filled": "2026-11-10T11:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 147.11249155031638,
+     "weight": 0.25,
+     "filled": "2026-11-19T14:30:00-05:00"
+    }
+   ],
+   "stop": 125.04561781776891,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 328.95346,
+     "part": 0.25,
+     "eta": "2028-02-22T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 427.639498,
+     "part": 0.3333333333333333,
+     "eta": "2028-12-01T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 577.3133223000001,
+     "part": 0.5,
+     "eta": "2029-10-24T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 90.0,
+    "pace": 0.4,
+    "last_price": 163.8249969482422
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 125.04561781776891,
+   "held": 1.0,
+   "filled_weight": 1.0,
+   "cost": 184.05144770767075,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 210.96",
+     "price": 210.9600067138672
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 210.96",
+     "price": 210.9600067138672
+    },
+    {
+     "time": "2026-11-04T12:06:03-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 203.47999572753906
+    },
+    {
+     "time": "2026-11-04T19:37:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 200.1300048828125
+    },
+    {
+     "time": "2026-11-05T10:37:22-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 184.58590698242188
+    },
+    {
+     "time": "2026-11-04T23:19:08-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 184.58590698242188
+    },
+    {
+     "time": "2026-11-05T10:56:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 186.32000732421875
+    },
+    {
+     "time": "2026-11-05T10:56:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 186.32000732421875
+    },
+    {
+     "time": "2026-11-05T12:46:16-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 182.91000366210938
+    },
+    {
+     "time": "2026-11-05T13:23:12-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 182.75999450683594
+    },
+    {
+     "time": "2026-11-05T16:01:26-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.59500122070312
+    },
+    {
+     "time": "2026-11-05T19:54:31-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T19:09:51-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T18:54:44-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T18:05:29-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T17:29:47-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T17:00:08-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-05T16:58:49-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 181.60000610351562
+    },
+    {
+     "time": "2026-11-06T09:41:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 189.82130432128906
+    },
+    {
+     "time": "2026-11-06T06:49:44-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 189.82130432128906
+    },
+    {
+     "time": "2026-11-06T05:40:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 189.82130432128906
+    },
+    {
+     "time": "2026-11-05T22:37:39-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 189.82130432128906
+    },
+    {
+     "time": "2026-11-06T12:28:21-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 185.60000610351562
+    },
+    {
+     "time": "2026-11-06T13:47:41-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 187.86000061035156
+    },
+    {
+     "time": "2026-11-06T14:57:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 187.08999633789062
+    },
+    {
+     "time": "2026-11-06T13:58:53-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 187.08999633789062
+    },
+    {
+     "time": "2026-11-09T09:58:21-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 179.3699951171875
+    },
+    {
+     "time": "2026-11-09T08:49:22-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 179.3699951171875
+    },
+    {
+     "time": "2026-11-09T05:21:29-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 179.3699951171875
+    },
+    {
+     "time": "2026-11-09T05:21:29-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 179.3699951171875
+    },
+    {
+     "time": "2026-11-09T00:12:36-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 179.3699951171875
+    },
+    {
+     "time": "2026-11-09T18:09:28-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 186.63999938964844
+    },
+    {
+     "time": "2026-11-09T17:29:32-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 186.63999938964844
+    },
+    {
+     "time": "2026-11-10T11:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 167.17",
+     "price": 167.17328585263226
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 162.85000610351562
+    },
+    {
+     "time": "2026-11-17T15:00:02-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 153.33999633789062
+    },
+    {
+     "time": "2026-11-19T14:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 2: bought 25% of the full size at 147.11",
+     "price": 147.11249155031638
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 145.97999572753906
+    }
+   ],
+   "warnings": {
+    "below_w50": {
+     "level": "TRIM",
+     "text": "Two weekly closes under the 50 week average: the long trend is turning down",
+     "since": "2026-11-13T16:00:00-05:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "MU": {
+   "id": "fam-MU-202610232130",
+   "model": "fam",
+   "product": "MU",
+   "name": "Micron Technology Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 877.5499877929688,
+   "score": 90.5,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 95/100 (strong); 30% under its 5 year high; 1.20x the 200 day average; 1y +285% vs SPY; trend +138% a year",
+   "entry_low": 709.9357488296508,
+   "entry_high": 805.0817770233156,
+   "entry_by": "2026-12-22T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 708.4719637805177,
+     "weight": 0.25,
+     "filled": "2026-11-05T09:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 611.8621505377198,
+     "weight": 0.25,
+     "filled": "2026-11-20T10:30:00-05:00"
+    }
+   ],
+   "stop": 520.0828279570618,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 1288.130843237305,
+     "part": 0.25,
+     "eta": "2028-03-21T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 1674.5700962084966,
+     "part": 0.3333333333333333,
+     "eta": "2028-12-29T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 2260.6696298814704,
+     "part": 0.5,
+     "eta": "2029-11-21T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 95.0,
+    "pace": 0.4,
+    "last_price": 704.5
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-04T10:30:00-05:00",
+   "current_stop": 520.0828279570618,
+   "held": 1.0,
+   "filled_weight": 1.0,
+   "cost": 732.6244170912171,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 877.55",
+     "price": 877.5499877929688
+    },
+    {
+     "time": "2026-11-04T10:30:00-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 805.08",
+     "price": 805.0817770233156
+    },
+    {
+     "time": "2026-11-05T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 708.47",
+     "price": 708.4719637805177
+    },
+    {
+     "time": "2026-11-05T10:37:22-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 678.6295776367188
+    },
+    {
+     "time": "2026-11-05T05:36:02-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 678.6295776367188
+    },
+    {
+     "time": "2026-11-05T10:56:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 698.1882934570312
+    },
+    {
+     "time": "2026-11-05T10:56:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 698.1882934570312
+    },
+    {
+     "time": "2026-11-05T12:46:16-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 677.47998046875
+    },
+    {
+     "time": "2026-11-05T12:26:24-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 677.47998046875
+    },
+    {
+     "time": "2026-11-05T12:04:42-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 677.47998046875
+    },
+    {
+     "time": "2026-11-05T13:23:12-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 670.6500244140625
+    },
+    {
+     "time": "2026-11-05T13:14:20-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 670.6500244140625
+    },
+    {
+     "time": "2026-11-05T12:59:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 670.6500244140625
+    },
+    {
+     "time": "2026-11-05T13:30:58-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 690.8499755859375
+    },
+    {
+     "time": "2026-11-05T15:01:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 669.2750244140625
+    },
+    {
+     "time": "2026-11-05T16:02:29-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 658.7000122070312
+    },
+    {
+     "time": "2026-11-05T16:32:40-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 656.3900146484375
+    },
+    {
+     "time": "2026-11-05T16:10:47-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 656.3900146484375
+    },
+    {
+     "time": "2026-11-06T09:35:01-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 694.739990234375
+    },
+    {
+     "time": "2026-11-06T08:18:43-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 694.739990234375
+    },
+    {
+     "time": "2026-11-06T02:19:57-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 694.739990234375
+    },
+    {
+     "time": "2026-11-06T11:18:01-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 695.72998046875
+    },
+    {
+     "time": "2026-11-06T12:16:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 691.25
+    },
+    {
+     "time": "2026-11-09T04:07:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 734.9199829101562
+    },
+    {
+     "time": "2026-11-09T08:28:56-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 734.4899291992188
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 690.4400024414062
+    },
+    {
+     "time": "2026-11-20T10:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 2: bought 25% of the full size at 611.86",
+     "price": 611.8621505377198
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "FCX": {
+   "id": "fam-FCX-202610232130",
+   "model": "fam",
+   "product": "FCX",
+   "name": "Freeport-McMoRan Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 65.18000030517578,
+   "score": 89.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 82/100 (strong); 19% under its 5 year high; 1.01x the 200 day average; 1y +40% vs SPY; trend +20% a year",
+   "entry_low": 60.61740028381348,
+   "entry_high": 65.18000030517578,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 57.35840026855469,
+     "weight": 0.25,
+     "filled": "2026-11-05T10:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 49.5368002319336,
+     "weight": 0.25,
+     "filled": "2026-11-19T12:30:00-05:00"
+    }
+   ],
+   "stop": 42.106280197143555,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 80.06712214676648,
+     "part": 0.25,
+     "eta": "2027-12-03T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 117.32400054931641,
+     "part": 0.3333333333333333,
+     "eta": "2029-10-29T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 162.95000076293945,
+     "part": 0.5,
+     "eta": "2031-10-03T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 82.0,
+    "pace": 0.20463457606428914,
+    "last_price": 49.79499816894531
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 42.106280197143555,
+   "held": 1.0,
+   "filled_weight": 1.0,
+   "cost": 59.313800277709966,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 65.18",
+     "price": 65.18000030517578
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 65.18",
+     "price": 65.18000030517578
+    },
+    {
+     "time": "2026-11-01T06:13:22-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 65.19000244140625
+    },
+    {
+     "time": "2026-11-01T05:12:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 65.19000244140625
+    },
+    {
+     "time": "2026-11-05T10:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 57.36",
+     "price": 57.35840026855469
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 59.2400016784668
+    },
+    {
+     "time": "2026-11-19T12:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 2: bought 25% of the full size at 49.54",
+     "price": 49.5368002319336
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 49.119998931884766
+    }
+   ],
+   "warnings": {
+    "below_w50": {
+     "level": "TRIM",
+     "text": "Two weekly closes under the 50 week average: the long trend is turning down",
+     "since": "2026-11-13T16:00:00-05:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "BNY": {
+   "id": "fam-BNY-202610232130",
+   "model": "fam",
+   "product": "BNY",
+   "name": "Bank Of New York Mellon Corp",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 145.27000427246094,
+   "score": 87.4,
+   "rating": "BUY",
+   "reasons": "fundamentals 83/100 (strong); 12% under its 5 year high; 1.05x the 200 day average; 1y +20% vs SPY; trend +55% a year",
+   "entry_low": 135.1011039733887,
+   "entry_high": 145.27000427246094,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 127.83760375976563,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 110.40520324707032,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 93.84442276000976,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 174.32400512695312,
+     "part": 0.25,
+     "eta": "2027-05-12T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 261.4860076904297,
+     "part": 0.3333333333333333,
+     "eta": "2028-07-27T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 363.17501068115234,
+     "part": 0.5,
+     "eta": "2029-07-20T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 82.8,
+    "pace": 0.4,
+    "last_price": 145.63999938964844
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 93.84442276000976,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 72.63500213623047,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 145.27",
+     "price": 145.27000427246094
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 145.27",
+     "price": 145.27000427246094
+    },
+    {
+     "time": "2026-11-02T20:02:02-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 147.77999877929688
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 144.8300018310547
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "NEM": {
+   "id": "fam-NEM-202610232130",
+   "model": "fam",
+   "product": "NEM",
+   "name": "Newmont Corp",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 108.87000274658203,
+   "score": 87.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 94/100 (strong); 19% under its 5 year high; 0.97x the 200 day average; 1y +10% vs SPY; trend +64% a year",
+   "entry_low": 101.2491025543213,
+   "entry_high": 108.87000274658203,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 95.80560241699219,
+     "weight": 0.25,
+     "filled": "2026-11-20T13:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 82.74120208740234,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 70.33002177429199,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 136.09525,
+     "part": 0.25,
+     "eta": "2027-06-28T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 195.96600494384765,
+     "part": 0.3333333333333333,
+     "eta": "2028-07-27T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 272.1750068664551,
+     "part": 0.5,
+     "eta": "2029-07-20T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 94.0,
+    "pace": 0.4,
+    "last_price": 100.70010375976562
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 70.33002177429199,
+   "held": 0.75,
+   "filled_weight": 0.75,
+   "cost": 78.38640197753907,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 108.87",
+     "price": 108.87000274658203
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 108.87",
+     "price": 108.87000274658203
+    },
+    {
+     "time": "2026-10-30T16:00:00-04:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 106.61000061035156
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 100.05000305175781
+    },
+    {
+     "time": "2026-11-20T13:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 95.81",
+     "price": 95.80560241699219
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "ANET": {
+   "id": "fam-ANET-202610232130",
+   "model": "fam",
+   "product": "ANET",
+   "name": "Arista Networks Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 172.3699951171875,
+   "score": 86.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 81/100 (strong); 21% under its 5 year high; 1.05x the 200 day average; 1y +2% vs SPY; trend +49% a year",
+   "entry_low": 160.3040954589844,
+   "entry_high": 172.3699951171875,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 151.685595703125,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 131.0011962890625,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 111.35101684570313,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 243.58655,
+     "part": 0.25,
+     "eta": "2027-11-05T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 316.662515,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-17T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 430.92498779296875,
+     "part": 0.5,
+     "eta": "2029-07-20T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 81.0,
+    "pace": 0.4,
+    "last_price": 179.48500061035156
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 111.35101684570313,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 86.18499755859375,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 172.37",
+     "price": 172.3699951171875
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 172.37",
+     "price": 172.3699951171875
+    },
+    {
+     "time": "2026-11-05T14:03:05-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 161.9499969482422
+    },
+    {
+     "time": "2026-11-18T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 193.94000244140625
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-18T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "META": {
+   "id": "fam-META-202610232130",
+   "model": "fam",
+   "product": "META",
+   "name": "Meta Platforms Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 642.6199951171875,
+   "score": 86.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 89/100 (strong); 19% under its 5 year high; 1.02x the 200 day average; 1y -24% vs SPY; trend +21% a year",
+   "entry_low": 597.6365954589844,
+   "entry_high": 642.6199951171875,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 529.7557336255359,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 487.03784013120884,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 413.9821641115275,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 843.3938,
+     "part": 0.25,
+     "eta": "2028-04-10T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 1156.7159912109375,
+     "part": 0.3333333333333333,
+     "eta": "2029-10-29T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1606.5499877929688,
+     "part": 0.5,
+     "eta": "2031-09-25T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 89.0,
+    "pace": 0.2057555104924964,
+    "last_price": 593.0258178710938
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 413.9821641115275,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 321.30999755859375,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 642.62",
+     "price": 642.6199951171875
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 642.62",
+     "price": 642.6199951171875
+    },
+    {
+     "time": "2026-11-02T02:03:53-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 616.8099975585938
+    },
+    {
+     "time": "2026-11-01T03:37:01-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 616.8099975585938
+    },
+    {
+     "time": "2026-11-03T07:42:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 618.3900146484375
+    },
+    {
+     "time": "2026-11-03T03:14:07-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 618.3900146484375
+    },
+    {
+     "time": "2026-11-02T21:55:49-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 618.3900146484375
+    },
+    {
+     "time": "2026-11-05T20:56:38-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 623.7899780273438
+    },
+    {
+     "time": "2026-11-09T13:42:30-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 644.7449951171875
+    },
+    {
+     "time": "2026-11-06T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 610.1500244140625
+    },
+    {
+     "time": "2026-11-10T01:12:48-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 640.9600219726562
+    },
+    {
+     "time": "2026-11-18T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 616.3800048828125
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-18T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "ADI": {
+   "id": "fam-ADI-202610232130",
+   "model": "fam",
+   "product": "ADI",
+   "name": "Analog Devices Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 391.07000732421875,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 80/100 (strong); 12% under its 5 year high; 1.06x the 200 day average; 1y +43% vs SPY; trend +32% a year",
+   "entry_low": 363.69510681152343,
+   "entry_high": 391.07000732421875,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 344.1416064453125,
+     "weight": 0.25,
+     "filled": "2026-11-20T15:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 297.21320556640626,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 252.63122473144531,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 472.4375,
+     "part": 0.25,
+     "eta": "2027-07-01T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 703.9260131835938,
+     "part": 0.3333333333333333,
+     "eta": "2028-12-04T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 977.6750183105469,
+     "part": 0.5,
+     "eta": "2030-02-11T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 80.0,
+    "pace": 0.3220736657042025,
+    "last_price": 376.8999938964844
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 252.63122473144531,
+   "held": 0.75,
+   "filled_weight": 0.75,
+   "cost": 281.5704052734375,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 391.07",
+     "price": 391.07000732421875
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 391.07",
+     "price": 391.07000732421875
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 377.44000244140625
+    },
+    {
+     "time": "2026-11-20T15:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 344.14",
+     "price": 344.1416064453125
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "APH": {
+   "id": "fam-APH-202610272130",
+   "model": "fam",
+   "product": "APH",
+   "name": "Amphenol Corp",
+   "issued": "2026-10-27T21:30:02.639350-04:00",
+   "issued_price": 75.2699966430664,
+   "score": 85.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 80/100 (strong); 16% under its 5 year high; 1.00x the 200 day average; 1y -3% vs SPY; trend +62% a year",
+   "entry_low": 70.00109687805175,
+   "entry_high": 75.2699966430664,
+   "entry_by": "2026-11-11T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 60.00137680227477,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 52.8012115860018,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 44.88102984810153,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 102.97368,
+     "part": 0.25,
+     "eta": "2027-10-05T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 135.48599395751953,
+     "part": 0.3333333333333333,
+     "eta": "2028-07-31T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 188.17499160766602,
+     "part": 0.5,
+     "eta": "2029-07-24T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-04T16:00:00-05:00",
+   "reviews": [
+    "2027-01-29T16:00:00-05:00",
+    "2027-04-30T16:00:00-04:00",
+    "2027-08-02T16:00:00-04:00",
+    "2027-10-29T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 80.0,
+    "pace": 0.4,
+    "last_price": 76.41000366210938
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-27T21:30:02.639350-04:00",
+   "current_stop": 44.88102984810153,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 37.6349983215332,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-27T21:30:02.639350-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 75.27",
+     "price": 75.2699966430664
+    },
+    {
+     "time": "2026-10-27T21:30:02.639350-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 75.27",
+     "price": 75.2699966430664
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 75.61000061035156
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "GOOG": {
+   "id": "fam-GOOG-202610282130",
+   "model": "fam",
+   "product": "GOOG",
+   "name": "Alphabet Inc",
+   "issued": "2026-10-28T21:30:02.577949-04:00",
+   "issued_price": 316.8299865722656,
+   "score": 82.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 81/100 (strong); 22% under its 5 year high; 0.93x the 200 day average; 1y +6% vs SPY; trend +44% a year",
+   "entry_low": 294.65188751220705,
+   "entry_high": 316.8299865722656,
+   "entry_by": "2026-11-12T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 269.53517861435256,
+     "weight": 0.25,
+     "filled": "2026-11-20T13:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 237.19095718063025,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 201.6123136035357,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 422.35715,
+     "part": 0.25,
+     "eta": "2027-09-09T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 570.2939758300781,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-01T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 792.0749664306641,
+     "part": 0.5,
+     "eta": "2029-07-25T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-05T16:00:00-05:00",
+   "reviews": [
+    "2027-02-01T16:00:00-05:00",
+    "2027-05-03T16:00:00-04:00",
+    "2027-08-03T16:00:00-04:00",
+    "2027-11-01T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 81.0,
+    "pace": 0.4,
+    "last_price": 279.9700012207031
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-28T21:30:02.577949-04:00",
+   "current_stop": 201.6123136035357,
+   "held": 0.75,
+   "filled_weight": 0.75,
+   "cost": 225.79878793972097,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-28T21:30:02.577949-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 316.83",
+     "price": 316.8299865722656
+    },
+    {
+     "time": "2026-10-28T21:30:02.577949-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 316.83",
+     "price": 316.8299865722656
+    },
+    {
+     "time": "2026-10-30T16:00:00-04:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 278.2200012207031
+    },
+    {
+     "time": "2026-10-30T16:00:00-04:00",
+     "kind": "warning",
+     "text": "WATCH: 50 day average crossed under the 200 day average (death cross)",
+     "price": 278.2200012207031
+    },
+    {
+     "time": "2026-11-02T06:00:30-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 283.32000732421875
+    },
+    {
+     "time": "2026-11-02T05:34:58-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 283.32000732421875
+    },
+    {
+     "time": "2026-11-02T04:34:30-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 283.32000732421875
+    },
+    {
+     "time": "2026-11-01T18:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 283.32000732421875
+    },
+    {
+     "time": "2026-11-02T21:55:49-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 276.82000732421875
+    },
+    {
+     "time": "2026-11-03T14:19:32-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 277.8299865722656
+    },
+    {
+     "time": "2026-11-04T05:27:07-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 278.2699890136719
+    },
+    {
+     "time": "2026-11-04T12:06:03-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 290.55999755859375
+    },
+    {
+     "time": "2026-11-10T01:12:48-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 286.39190673828125
+    },
+    {
+     "time": "2026-11-18T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 279.20001220703125
+    },
+    {
+     "time": "2026-11-20T13:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 269.54",
+     "price": 269.53517861435256
+    }
+   ],
+   "warnings": {
+    "below_w50": {
+     "level": "TRIM",
+     "text": "Two weekly closes under the 50 week average: the long trend is turning down",
+     "since": "2026-10-30T16:00:00-04:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-18T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "STX": {
+   "id": "fam-STX-202610292130",
+   "model": "fam",
+   "product": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "issued": "2026-10-29T21:30:02.871689-04:00",
+   "issued_price": 697.969970703125,
+   "score": 85.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 83/100 (strong); 39% under its 5 year high; 1.01x the 200 day average; 1y +168% vs SPY; trend +150% a year",
+   "entry_low": 649.1120727539063,
+   "entry_high": 697.969970703125,
+   "entry_by": "2026-11-13T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 614.21357421875,
+     "weight": 0.25,
+     "filled": "2026-11-02T09:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 530.457177734375,
+     "weight": 0.25,
+     "filled": "2026-11-05T09:30:00-05:00"
+    }
+   ],
+   "stop": 450.88860107421874,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 1116.751953125,
+     "part": 0.25,
+     "eta": "2028-03-27T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 1451.7775390625,
+     "part": 0.3333333333333333,
+     "eta": "2029-01-05T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1959.899677734375,
+     "part": 0.5,
+     "eta": "2029-11-28T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-06T16:00:00-05:00",
+   "reviews": [
+    "2027-02-02T16:00:00-05:00",
+    "2027-05-04T16:00:00-04:00",
+    "2027-08-04T16:00:00-04:00",
+    "2027-11-02T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 83.0,
+    "pace": 0.4,
+    "last_price": 519.7550048828125
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-29T21:30:02.871689-04:00",
+   "current_stop": 450.88860107421874,
+   "held": 1.0,
+   "filled_weight": 1.0,
+   "cost": 633.235873413086,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-29T21:30:02.871689-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 697.97",
+     "price": 697.969970703125
+    },
+    {
+     "time": "2026-10-29T21:30:02.871689-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 697.97",
+     "price": 697.969970703125
+    },
+    {
+     "time": "2026-11-02T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 614.21",
+     "price": 614.21357421875
+    },
+    {
+     "time": "2026-11-02T09:36:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 605.7899780273438
+    },
+    {
+     "time": "2026-11-02T16:43:48-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 593.760009765625
+    },
+    {
+     "time": "2026-11-05T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 2: bought 25% of the full size at 522.79",
+     "price": 522.7899780273438
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 528.2899780273438
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 521.3900146484375
+    }
+   ],
+   "warnings": {
+    "below_w50": {
+     "level": "TRIM",
+     "text": "Two weekly closes under the 50 week average: the long trend is turning down",
+     "since": "2026-11-13T16:00:00-05:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "ABNB": {
+   "id": "fam-ABNB-202610292130",
+   "model": "fam",
+   "product": "ABNB",
+   "name": "Airbnb Inc",
+   "issued": "2026-10-29T21:30:02.871689-04:00",
+   "issued_price": 166.0449981689453,
+   "score": 83.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 75/100 (strong); 22% under its 5 year high; 1.13x the 200 day average; 1y +13% vs SPY; trend +1% a year",
+   "entry_low": 154.42184829711914,
+   "entry_high": 166.0449981689453,
+   "entry_by": "2026-11-13T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 146.11959838867188,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 101.87759719848633,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 86.59595761871337,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 199.25399780273438,
+     "part": 0.25,
+     "eta": "2028-11-01T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 298.88099670410156,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-02T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 415.1124954223633,
+     "part": 0.5,
+     "eta": "2031-10-09T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-06T16:00:00-05:00",
+   "reviews": [
+    "2027-02-02T16:00:00-05:00",
+    "2027-05-04T16:00:00-04:00",
+    "2027-08-04T16:00:00-04:00",
+    "2027-11-02T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 75.0,
+    "pace": 0.08,
+    "last_price": 173.0850067138672
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-29T21:30:02.871689-04:00",
+   "current_stop": 86.59595761871337,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 83.02249908447266,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-29T21:30:02.871689-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 166.04",
+     "price": 166.0449981689453
+    },
+    {
+     "time": "2026-10-29T21:30:02.871689-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 166.04",
+     "price": 166.0449981689453
+    },
+    {
+     "time": "2026-11-18T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 180.2100067138672
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-18T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "CVS": {
+   "id": "fam-CVS-202610302130",
+   "model": "fam",
+   "product": "CVS",
+   "name": "CVS Health Corp",
+   "issued": "2026-10-30T21:30:02.515464-04:00",
+   "issued_price": 90.25,
+   "score": 84.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 72/100 (strong); 17% under its 5 year high; 1.03x the 200 day average; 1y +4% vs SPY; trend +19% a year",
+   "entry_low": 83.9325,
+   "entry_high": 90.25,
+   "entry_by": "2026-11-16T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 69.35379809511686,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 61.03134232370284,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 51.87664097514741,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 115.48,
+     "part": 0.25,
+     "eta": "2028-04-07T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 162.45000000000002,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-05T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 225.625,
+     "part": 0.5,
+     "eta": "2031-10-10T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-07T16:00:00-05:00",
+   "reviews": [
+    "2027-02-03T16:00:00-05:00",
+    "2027-05-05T16:00:00-04:00",
+    "2027-08-05T16:00:00-04:00",
+    "2027-11-03T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 71.9,
+    "pace": 0.18800994871665977,
+    "last_price": 79.5999984741211
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-10-30T21:30:02.515464-04:00",
+   "current_stop": 51.87664097514741,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 45.125,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-30T21:30:02.515464-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 90.25",
+     "price": 90.25
+    },
+    {
+     "time": "2026-10-30T21:30:02.515464-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 90.25",
+     "price": 90.25
+    },
+    {
+     "time": "2026-11-04T11:54:01-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 80.12000274658203
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 80.04000091552734
+    },
+    {
+     "time": "2026-11-20T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: 50 day average crossed under the 200 day average (death cross)",
+     "price": 80.84
+    }
+   ],
+   "warnings": {
+    "death_cross": {
+     "level": "WATCH",
+     "text": "50 day average crossed under the 200 day average (death cross)",
+     "since": "2026-11-20T16:00:00-05:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "AMD": {
+   "id": "fam-AMD-202610302130",
+   "model": "fam",
+   "product": "AMD",
+   "name": "Advanced Micro Devices, Inc.",
+   "issued": "2026-10-30T21:30:02.515464-04:00",
+   "issued_price": 504.79998779296875,
+   "score": 83.5,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 81/100 (strong); 23% under its 5 year high; 1.23x the 200 day average; 1y +72% vs SPY; trend +53% a year",
+   "entry_low": 398.17403887863156,
+   "entry_high": 451.53756986236573,
+   "entry_by": "2026-12-30T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 397.35306147888184,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 343.16855309539795,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 291.69327013108824,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 658.52001953125,
+     "part": 0.25,
+     "eta": "2027-12-16T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 856.076025390625,
+     "part": 0.3333333333333333,
+     "eta": "2028-09-28T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1155.7026342773438,
+     "part": 0.5,
+     "eta": "2029-08-21T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-07T16:00:00-05:00",
+   "reviews": [
+    "2027-02-03T16:00:00-05:00",
+    "2027-05-05T16:00:00-04:00",
+    "2027-08-05T16:00:00-04:00",
+    "2027-11-03T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 81.0,
+    "pace": 0.4,
+    "last_price": 454.448486328125
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-05T09:30:00-05:00",
+   "current_stop": 291.69327013108824,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 224.86500549316406,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-30T21:30:02.515464-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 504.80",
+     "price": 504.79998779296875
+    },
+    {
+     "time": "2026-11-05T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 449.73",
+     "price": 449.7300109863281
+    },
+    {
+     "time": "2026-11-05T13:14:20-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 412.927001953125
+    },
+    {
+     "time": "2026-11-05T18:05:29-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 404.3999938964844
+    },
+    {
+     "time": "2026-11-05T17:21:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 404.3999938964844
+    },
+    {
+     "time": "2026-11-05T16:32:40-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 404.3999938964844
+    },
+    {
+     "time": "2026-11-06T09:41:50-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 446.2550048828125
+    },
+    {
+     "time": "2026-11-06T02:19:57-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 446.2550048828125
+    },
+    {
+     "time": "2026-11-05T22:22:36-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 446.2550048828125
+    },
+    {
+     "time": "2026-11-06T10:48:31-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 444.489990234375
+    },
+    {
+     "time": "2026-11-06T12:25:01-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 435.30999755859375
+    },
+    {
+     "time": "2026-11-06T11:37:12-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 442.1549987792969
+    },
+    {
+     "time": "2026-11-06T13:47:41-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 445.5249938964844
+    },
+    {
+     "time": "2026-11-09T00:20:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 496.5
+    },
+    {
+     "time": "2026-11-09T16:17:45-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 449.0400085449219
+    },
+    {
+     "time": "2026-11-10T03:35:58-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 520.3200073242188
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 489.19000244140625
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "MFG": {
+   "id": "fam-MFG-202611022130",
+   "model": "fam",
+   "product": "MFG",
+   "name": "Mizuho Financial Group, Inc.",
+   "issued": "2026-11-02T21:30:02.180184-05:00",
+   "issued_price": 9.609999656677246,
+   "score": 93.7,
+   "rating": "BUY",
+   "reasons": "fundamentals 91/100 (strong); 16% under its 5 year high; 1.01x the 200 day average; 1y +28% vs SPY; trend +54% a year",
+   "entry_low": 8.93729968070984,
+   "entry_high": 9.609999656677246,
+   "entry_by": "2026-11-17T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 8.456799697875976,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 7.303599739074707,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 6.208059778213501,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 11.63623,
+     "part": 0.25,
+     "eta": "2027-06-01T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 17.297999382019043,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-04T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 24.024999141693115,
+     "part": 0.5,
+     "eta": "2029-07-30T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-10T16:00:00-05:00",
+   "reviews": [
+    "2027-02-04T16:00:00-05:00",
+    "2027-05-06T16:00:00-04:00",
+    "2027-08-06T16:00:00-04:00",
+    "2027-11-04T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 91.4,
+    "pace": 0.4,
+    "last_price": 9.255000114440918
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-02T21:30:02.180184-05:00",
+   "current_stop": 6.208059778213501,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 4.804999828338623,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 9.61",
+     "price": 9.609999656677246
+    },
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 9.61",
+     "price": 9.609999656677246
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 9.390000343322754
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "AZN": {
+   "id": "fam-AZN-202611022130",
+   "model": "fam",
+   "product": "AZN",
+   "name": "AstraZeneca PLC",
+   "issued": "2026-11-02T21:30:02.180184-05:00",
+   "issued_price": 186.5800018310547,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 76/100 (strong); 11% under its 5 year high; 1.04x the 200 day average; 1y +2% vs SPY; trend +14% a year; At risk: Reverse split in the last 12 months (1-for-2 on 2026-02-02)",
+   "entry_low": 173.51940170288086,
+   "entry_high": 186.5800018310547,
+   "entry_by": "2026-11-17T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 156.47820373535157,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 122.78671513530342,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 104.3687078650079,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 223.89600219726563,
+     "part": 0.25,
+     "eta": "2028-04-05T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 335.84400329589846,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-06T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 466.4500045776367,
+     "part": 0.5,
+     "eta": "2031-10-13T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-10T16:00:00-05:00",
+   "reviews": [
+    "2027-02-04T16:00:00-05:00",
+    "2027-05-06T16:00:00-04:00",
+    "2027-08-06T16:00:00-04:00",
+    "2027-11-04T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 76.0,
+    "pace": 0.13705051056639705,
+    "last_price": 176.1199951171875
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-02T21:30:02.180184-05:00",
+   "current_stop": 104.3687078650079,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 93.29000091552734,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 186.58",
+     "price": 186.5800018310547
+    },
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 186.58",
+     "price": 186.5800018310547
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 175.41000366210938
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "TSM": {
+   "id": "fam-TSM-202611022130",
+   "model": "fam",
+   "product": "TSM",
+   "name": "Taiwan Semiconductor Manufacturing Company Limited",
+   "issued": "2026-11-02T21:30:02.180184-05:00",
+   "issued_price": 398.6300048828125,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 92/100 (strong); 18% under its 5 year high; 1.00x the 200 day average; 1y +19% vs SPY; trend +67% a year",
+   "entry_low": 370.72590454101567,
+   "entry_high": 398.6300048828125,
+   "entry_by": "2026-11-17T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 350.79440429687503,
+     "weight": 0.25,
+     "filled": "2026-11-20T09:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 302.9588037109375,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 257.5149831542969,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 584.39294,
+     "part": 0.25,
+     "eta": "2027-12-23T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 759.710822,
+     "part": 0.3333333333333333,
+     "eta": "2028-10-04T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1025.6096097,
+     "part": 0.5,
+     "eta": "2029-08-28T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-10T16:00:00-05:00",
+   "reviews": [
+    "2027-02-04T16:00:00-05:00",
+    "2027-05-06T16:00:00-04:00",
+    "2027-08-06T16:00:00-04:00",
+    "2027-11-04T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 92.0,
+    "pace": 0.4,
+    "last_price": 367.4100036621094
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-02T21:30:02.180184-05:00",
+   "current_stop": 257.5149831542969,
+   "held": 0.75,
+   "filled_weight": 0.75,
+   "cost": 283.875,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 398.63",
+     "price": 398.6300048828125
+    },
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 398.63",
+     "price": 398.6300048828125
+    },
+    {
+     "time": "2026-11-06T08:30:26-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 374.8800048828125
+    },
+    {
+     "time": "2026-11-06T06:45:20-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 374.8800048828125
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 352.0899963378906
+    },
+    {
+     "time": "2026-11-20T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 338.24",
+     "price": 338.239990234375
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "MUFG": {
+   "id": "fam-MUFG-202611022130",
+   "model": "fam",
+   "product": "MUFG",
+   "name": "Mitsubishi UFJ Financial Group, Inc.",
+   "issued": "2026-11-02T21:30:02.180184-05:00",
+   "issued_price": 21.450000762939453,
+   "score": 85.3,
+   "rating": "BUY",
+   "reasons": "fundamentals 79/100 (strong); 12% under its 5 year high; 1.06x the 200 day average; 1y +27% vs SPY; trend +42% a year",
+   "entry_low": 19.948500709533693,
+   "entry_high": 21.450000762939453,
+   "entry_by": "2026-11-17T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 18.87600067138672,
+     "weight": 0.25,
+     "filled": "2026-11-20T13:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 16.302000579833983,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 13.856700492858884,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 25.740000915527343,
+     "part": 0.25,
+     "eta": "2027-05-20T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 38.61000137329102,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-04T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 53.62500190734863,
+     "part": 0.5,
+     "eta": "2029-07-30T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-10T16:00:00-05:00",
+   "reviews": [
+    "2027-02-04T16:00:00-05:00",
+    "2027-05-06T16:00:00-04:00",
+    "2027-08-06T16:00:00-04:00",
+    "2027-11-04T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 78.6,
+    "pace": 0.4,
+    "last_price": 19.34000015258789
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-02T21:30:02.180184-05:00",
+   "current_stop": 13.856700492858884,
+   "held": 0.75,
+   "filled_weight": 0.75,
+   "cost": 15.444000549316407,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 21.45",
+     "price": 21.450000762939453
+    },
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 21.45",
+     "price": 21.450000762939453
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 19.649999618530273
+    },
+    {
+     "time": "2026-11-20T13:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 18.88",
+     "price": 18.87600067138672
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "RTX": {
+   "id": "fam-RTX-202611022130",
+   "model": "fam",
+   "product": "RTX",
+   "name": "RTX Corp",
+   "issued": "2026-11-02T21:30:02.180184-05:00",
+   "issued_price": 202.7899932861328,
+   "score": 83.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 70/100 (strong); 10% under its 5 year high; 1.04x the 200 day average; 1y +4% vs SPY; trend +41% a year",
+   "entry_low": 188.59469375610354,
+   "entry_high": 202.7899932861328,
+   "entry_by": "2026-11-17T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 168.24969116027938,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 148.05972822104584,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 125.85076898788897,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 243.34799194335938,
+     "part": 0.25,
+     "eta": "2027-05-20T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 365.02198791503906,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-04T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 506.97498321533203,
+     "part": 0.5,
+     "eta": "2029-07-30T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-10T16:00:00-05:00",
+   "reviews": [
+    "2027-02-04T16:00:00-05:00",
+    "2027-05-06T16:00:00-04:00",
+    "2027-08-06T16:00:00-04:00",
+    "2027-11-04T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 70.0,
+    "pace": 0.4,
+    "last_price": 193.44000244140625
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-02T21:30:02.180184-05:00",
+   "current_stop": 125.85076898788897,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 101.3949966430664,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 202.79",
+     "price": 202.7899932861328
+    },
+    {
+     "time": "2026-11-02T21:30:02.180184-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 202.79",
+     "price": 202.7899932861328
+    },
+    {
+     "time": "2026-11-04T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: 50 day average crossed under the 200 day average (death cross)",
+     "price": 198.42999267578125
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 193.44000244140625
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "MS": {
+   "id": "fam-MS-202611042130",
+   "model": "fam",
+   "product": "MS",
+   "name": "Morgan Stanley",
+   "issued": "2026-11-04T21:30:02.454399-05:00",
+   "issued_price": 193.97000122070312,
+   "score": 87.6,
+   "rating": "BUY",
+   "reasons": "fundamentals 79/100 (strong); 16% under its 5 year high; 1.01x the 200 day average; 1y +7% vs SPY; trend +45% a year",
+   "entry_low": 180.3921011352539,
+   "entry_high": 193.97000122070312,
+   "entry_by": "2026-11-19T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 153.2410593527194,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 134.85213223039307,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 114.62431239583411,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 232.76400146484374,
+     "part": 0.25,
+     "eta": "2027-05-24T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 349.14600219726566,
+     "part": 0.3333333333333333,
+     "eta": "2028-08-08T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 484.9250030517578,
+     "part": 0.5,
+     "eta": "2029-08-01T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-12T16:00:00-05:00",
+   "reviews": [
+    "2027-02-08T16:00:00-05:00",
+    "2027-05-10T16:00:00-04:00",
+    "2027-08-10T16:00:00-04:00",
+    "2027-11-08T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 79.3,
+    "pace": 0.4,
+    "last_price": 172.47000122070312
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-04T21:30:02.454399-05:00",
+   "current_stop": 114.62431239583411,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 96.98500061035156,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 193.97",
+     "price": 193.97000122070312
+    },
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 193.97",
+     "price": 193.97000122070312
+    },
+    {
+     "time": "2026-11-06T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 181.44000244140625
+    },
+    {
+     "time": "2026-11-13T13:36:40-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 189.8300018310547
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: 50 day average crossed under the 200 day average (death cross)",
+     "price": 190.64999389648438
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 174.97999572753906
+    }
+   ],
+   "warnings": {
+    "death_cross": {
+     "level": "WATCH",
+     "text": "50 day average crossed under the 200 day average (death cross)",
+     "since": "2026-11-13T16:00:00-05:00"
+    },
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "COP": {
+   "id": "fam-COP-202611042130",
+   "model": "fam",
+   "product": "COP",
+   "name": "Conoco Phillips",
+   "issued": "2026-11-04T21:30:02.454399-05:00",
+   "issued_price": 136.94000244140625,
+   "score": 87.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 89/100 (strong); 11% under its 5 year high; 1.13x the 200 day average; 1y +41% vs SPY; trend +4% a year",
+   "entry_low": 127.35420227050781,
+   "entry_high": 136.94000244140625,
+   "entry_by": "2026-11-19T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 120.5072021484375,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 104.07440185546875,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 88.46324157714844,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 164.3280029296875,
+     "part": 0.25,
+     "eta": "2028-11-07T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 246.49200439453125,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-08T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 342.3500061035156,
+     "part": 0.5,
+     "eta": "2031-10-15T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-12T16:00:00-05:00",
+   "reviews": [
+    "2027-02-08T16:00:00-05:00",
+    "2027-05-10T16:00:00-04:00",
+    "2027-08-10T16:00:00-04:00",
+    "2027-11-08T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 89.0,
+    "pace": 0.08,
+    "last_price": 132.86000061035156
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-04T21:30:02.454399-05:00",
+   "current_stop": 88.46324157714844,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 68.47000122070312,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 136.94",
+     "price": 136.94000244140625
+    },
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 136.94",
+     "price": 136.94000244140625
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 134.99000549316406
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "XOM": {
+   "id": "fam-XOM-202611042130",
+   "model": "fam",
+   "product": "XOM",
+   "name": "ExxonMobil Holdings Corp",
+   "issued": "2026-11-04T21:30:02.454399-05:00",
+   "issued_price": 169.27000427246094,
+   "score": 83.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 81/100 (strong); 10% under its 5 year high; 1.10x the 200 day average; 1y +35% vs SPY; trend +19% a year",
+   "entry_low": 157.42110397338868,
+   "entry_high": 169.27000427246094,
+   "entry_by": "2026-11-19T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 148.95760375976562,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 128.64520324707033,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 109.34842276000977,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 203.1240051269531,
+     "part": 0.25,
+     "eta": "2027-11-19T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 304.6860076904297,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-08T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 423.17501068115234,
+     "part": 0.5,
+     "eta": "2031-10-15T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-12T16:00:00-05:00",
+   "reviews": [
+    "2027-02-08T16:00:00-05:00",
+    "2027-05-10T16:00:00-04:00",
+    "2027-08-10T16:00:00-04:00",
+    "2027-11-08T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 81.0,
+    "pace": 0.1924504908369995,
+    "last_price": 157.67999267578125
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-04T21:30:02.454399-05:00",
+   "current_stop": 109.34842276000977,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 84.63500213623047,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 169.27",
+     "price": 169.27000427246094
+    },
+    {
+     "time": "2026-11-04T21:30:02.454399-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 169.27",
+     "price": 169.27000427246094
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 158.92999267578125
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "BP": {
+   "id": "fam-BP-202611052130",
+   "model": "fam",
+   "product": "BP",
+   "name": "BP p.l.c.",
+   "issued": "2026-11-05T21:30:02.528430-05:00",
+   "issued_price": 44.70000076293945,
+   "score": 84.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 73/100 (strong); 13% under its 5 year high; 1.05x the 200 day average; 1y +22% vs SPY; trend +15% a year",
+   "entry_low": 41.57100070953369,
+   "entry_high": 44.70000076293945,
+   "entry_by": "2026-11-20T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 39.33600067138672,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 33.97200057983398,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 28.87620049285888,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 54.37632,
+     "part": 0.25,
+     "eta": "2028-04-06T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 80.46000137329102,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-09T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 111.75000190734863,
+     "part": 0.5,
+     "eta": "2031-10-16T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-13T16:00:00-05:00",
+   "reviews": [
+    "2027-02-09T16:00:00-05:00",
+    "2027-05-11T16:00:00-04:00",
+    "2027-08-11T16:00:00-04:00",
+    "2027-11-09T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 73.0,
+    "pace": 0.14917506731007601,
+    "last_price": 42.54499816894531
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-05T21:30:02.528430-05:00",
+   "current_stop": 28.87620049285888,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 22.350000381469727,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-05T21:30:02.528430-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 44.70",
+     "price": 44.70000076293945
+    },
+    {
+     "time": "2026-11-05T21:30:02.528430-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 44.70",
+     "price": 44.70000076293945
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 43.209999084472656
+    },
+    {
+     "time": "2026-11-23T07:17:51-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 42.619998931884766
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    },
+    "event_dc6767df": {
+     "level": "TRIM",
+     "text": "Event risk: take some off",
+     "since": "2026-11-23T07:17:51-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "TXN": {
+   "id": "fam-TXN-202611052130",
+   "model": "fam",
+   "product": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "issued": "2026-11-05T21:30:02.528430-05:00",
+   "issued_price": 278.1499938964844,
+   "score": 84.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 76/100 (strong); 16% under its 5 year high; 1.07x the 200 day average; 1y +63% vs SPY; trend +20% a year",
+   "entry_low": 258.67949432373047,
+   "entry_high": 278.1499938964844,
+   "entry_by": "2026-11-20T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 244.77199462890624,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 211.39399536132814,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 179.68489605712892,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 336.86206,
+     "part": 0.25,
+     "eta": "2027-11-18T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 500.6699890136719,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-09T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 695.3749847412109,
+     "part": 0.5,
+     "eta": "2031-10-16T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-13T16:00:00-05:00",
+   "reviews": [
+    "2027-02-09T16:00:00-05:00",
+    "2027-05-11T16:00:00-04:00",
+    "2027-08-11T16:00:00-04:00",
+    "2027-11-09T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 76.0,
+    "pace": 0.2044503715734003,
+    "last_price": 289.25
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-05T21:30:02.528430-05:00",
+   "current_stop": 179.68489605712892,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 139.0749969482422,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-05T21:30:02.528430-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 278.15",
+     "price": 278.1499938964844
+    },
+    {
+     "time": "2026-11-05T21:30:02.528430-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 278.15",
+     "price": 278.1499938964844
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 285.75
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "CVX": {
+   "id": "fam-CVX-202611092130",
+   "model": "fam",
+   "product": "CVX",
+   "name": "Chevron Corp",
+   "issued": "2026-11-09T21:30:02.361717-05:00",
+   "issued_price": 212.61000061035156,
+   "score": 88.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 85/100 (strong); 10% under its 5 year high; 1.10x the 200 day average; 1y +32% vs SPY; trend +16% a year",
+   "entry_low": 197.72730056762697,
+   "entry_high": 212.61000061035156,
+   "entry_by": "2026-11-24T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 187.09680053710937,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 161.58360046386719,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 137.3460603942871,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 255.13200073242186,
+     "part": 0.25,
+     "eta": "2028-02-16T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 382.6980010986328,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-13T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 531.5250015258789,
+     "part": 0.5,
+     "eta": "2031-10-20T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-17T16:00:00-05:00",
+   "reviews": [
+    "2027-02-11T16:00:00-05:00",
+    "2027-05-13T16:00:00-04:00",
+    "2027-08-13T16:00:00-04:00",
+    "2027-11-11T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 85.0,
+    "pace": 0.15526871668213427,
+    "last_price": 206.35000610351562
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-09T21:30:02.361717-05:00",
+   "current_stop": 137.3460603942871,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 106.30500030517578,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-09T21:30:02.361717-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 212.61",
+     "price": 212.61000061035156
+    },
+    {
+     "time": "2026-11-09T21:30:02.361717-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 212.61",
+     "price": 212.61000061035156
+    },
+    {
+     "time": "2026-11-19T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 206.5
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-19T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "SHEL": {
+   "id": "fam-SHEL-202611112130",
+   "model": "fam",
+   "product": "SHEL",
+   "name": "Shell plc",
+   "issued": "2026-11-11T21:30:02.386782-05:00",
+   "issued_price": 97.2699966430664,
+   "score": 87.5,
+   "rating": "BUY",
+   "reasons": "fundamentals 83/100 (strong); 11% under its 5 year high; 1.10x the 200 day average; 1y +18% vs SPY; trend +18% a year",
+   "entry_low": 90.46109687805176,
+   "entry_high": 97.2699966430664,
+   "entry_by": "2026-11-27T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 85.59759704589844,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 73.92519744873047,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 62.8364178314209,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 116.72399597167968,
+     "part": 0.25,
+     "eta": "2027-12-30T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 175.08599395751955,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-15T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 243.17499160766602,
+     "part": 0.5,
+     "eta": "2031-10-22T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-19T16:00:00-05:00",
+   "reviews": [
+    "2027-02-16T16:00:00-05:00",
+    "2027-05-17T16:00:00-04:00",
+    "2027-08-17T16:00:00-04:00",
+    "2027-11-15T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 83.0,
+    "pace": 0.17618974012739708,
+    "last_price": 93.0
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-11T21:30:02.386782-05:00",
+   "current_stop": 62.8364178314209,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 48.6349983215332,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-11T21:30:02.386782-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 97.27",
+     "price": 97.2699966430664
+    },
+    {
+     "time": "2026-11-11T21:30:02.386782-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 97.27",
+     "price": 97.2699966430664
+    },
+    {
+     "time": "2026-11-18T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: SPY closed under its 200 day average: a weak market",
+     "price": 94.33999633789062
+    }
+   ],
+   "warnings": {
+    "market_weak": {
+     "level": "WATCH",
+     "text": "SPY closed under its 200 day average: a weak market",
+     "since": "2026-11-18T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "MSFT": {
+   "id": "fam-MSFT-202611202130",
+   "model": "fam",
+   "product": "MSFT",
+   "name": "Microsoft Corp",
+   "issued": "2026-11-20T21:30:04.091871-05:00",
+   "issued_price": 484.52,
+   "score": 83.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 80/100 (strong); 13% under its 5 year high; 1.10x the 200 day average; 1y -5% vs SPY; trend +7% a year",
+   "entry_low": 450.60360000000003,
+   "entry_high": 484.52,
+   "entry_by": "2026-12-08T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 426.3776,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 346.9326,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 294.89270999999997,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 636.12427,
+     "part": 0.25,
+     "eta": "2028-11-24T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 872.136,
+     "part": 0.3333333333333333,
+     "eta": "2029-11-27T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1211.3,
+     "part": 0.5,
+     "eta": "2031-10-31T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-01T16:00:00-05:00",
+   "reviews": [
+    "2027-02-25T16:00:00-05:00",
+    "2027-05-26T16:00:00-04:00",
+    "2027-08-26T16:00:00-04:00",
+    "2027-11-24T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 80.0,
+    "pace": 0.08,
+    "last_price": 495.7149963378906
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-11-20T21:30:04.091871-05:00",
+   "current_stop": 294.89270999999997,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 242.26,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-11-20T21:30:04.091871-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 484.52",
+     "price": 484.52
+    },
+    {
+     "time": "2026-11-20T21:30:04.091871-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 484.52",
+     "price": 484.52
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-11-23T12:50:01.153609-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  }
+ },
+ "closed": [
+  {
+   "id": "fam-SNDK-202610232130",
+   "model": "fam",
+   "product": "SNDK",
+   "name": "Sandisk Corp",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 1238.030029296875,
+   "score": 90.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 92/100 (strong); 47% under its 5 year high; 1.00x the 200 day average; 1y +632% vs SPY; trend +1831% a year",
+   "entry_low": 1151.3679272460938,
+   "entry_high": 1238.030029296875,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 1089.46642578125,
+     "weight": 0.25,
+     "filled": "2026-11-02T13:30:00-05:00"
+    },
+    {
+     "label": "Average down 2",
+     "price": 940.902822265625,
+     "weight": 0.25,
+     "filled": "2026-11-05T09:30:00-05:00"
+    }
+   ],
+   "stop": 799.7673989257812,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 1980.8480468750001,
+     "part": 0.25,
+     "eta": "2028-03-21T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 2575.1024609375004,
+     "part": 0.3333333333333333,
+     "eta": "2028-12-29T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 3476.388322265626,
+     "part": 0.5,
+     "eta": "2029-11-21T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 92.0,
+    "pace": 0.4,
+    "last_price": 81.77999877929688
+   },
+   "cooldown_days": 14.0,
+   "status": "STOPPED",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 799.7673989257812,
+   "held": 0.0,
+   "filled_weight": 1.0,
+   "cost": 1126.6073266601563,
+   "proceeds": 110.62625122070312,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 1,238.03",
+     "price": 1238.030029296875
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 1,238.03",
+     "price": 1238.030029296875
+    },
+    {
+     "time": "2026-11-02T09:24:02-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 1130.22998046875
+    },
+    {
+     "time": "2026-11-01T21:09:08-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 1130.22998046875
+    },
+    {
+     "time": "2026-11-01T21:09:08-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 1130.22998046875
+    },
+    {
+     "time": "2026-11-02T13:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 1: bought 25% of the full size at 1,089.47",
+     "price": 1089.46642578125
+    },
+    {
+     "time": "2026-11-04T02:08:44-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 1126.52001953125
+    },
+    {
+     "time": "2026-11-05T09:30:00-05:00",
+     "kind": "buy",
+     "text": "Average down 2: bought 25% of the full size at 940.90",
+     "price": 940.902822265625
+    },
+    {
+     "time": "2026-11-05T10:28:52-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 866.0999755859375
+    },
+    {
+     "time": "2026-11-05T12:26:24-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 833.0700073242188
+    },
+    {
+     "time": "2026-11-05T14:13:37-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.7100219726562
+    },
+    {
+     "time": "2026-11-05T14:02:32-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.7100219726562
+    },
+    {
+     "time": "2026-11-05T13:30:58-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.7100219726562
+    },
+    {
+     "time": "2026-11-05T16:10:47-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 806.281005859375
+    },
+    {
+     "time": "2026-11-05T19:54:31-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 806.4299926757812
+    },
+    {
+     "time": "2026-11-05T18:54:44-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 806.4299926757812
+    },
+    {
+     "time": "2026-11-05T17:08:04-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 806.4299926757812
+    },
+    {
+     "time": "2026-11-05T16:58:49-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 806.4299926757812
+    },
+    {
+     "time": "2026-11-06T10:22:04-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.3499755859375
+    },
+    {
+     "time": "2026-11-06T08:33:45-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.3499755859375
+    },
+    {
+     "time": "2026-11-06T06:49:44-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.3499755859375
+    },
+    {
+     "time": "2026-11-05T22:37:39-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 854.3499755859375
+    },
+    {
+     "time": "2026-11-06T10:45:22-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 841.5211181640625
+    },
+    {
+     "time": "2026-11-06T14:05:38-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 824.27001953125
+    },
+    {
+     "time": "2026-11-06T14:14:30-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 832.155029296875
+    },
+    {
+     "time": "2026-11-09T04:07:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 884.969970703125
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Two weekly closes under the 50 week average: the long trend is turning down",
+     "price": 885.010009765625
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "sell",
+     "text": "Weekly close 110.63 below the stop 799.77: sold 100% of the holding (100% of the full size) at 110.63",
+     "price": 110.62625122070312
+    },
+    {
+     "time": "2026-11-13T16:00:00-05:00",
+     "kind": "close",
+     "text": "Weekly close 110.63 below the stop 799.77",
+     "price": 110.62625122070312
+    }
+   ],
+   "warnings": {
+    "below_w50": {
+     "level": "TRIM",
+     "text": "Two weekly closes under the 50 week average: the long trend is turning down",
+     "since": "2026-11-13T16:00:00-05:00"
+    }
+   },
+   "checked": "2026-11-20T10:50:01.247259-05:00",
+   "closed": "2026-11-13T16:00:00-05:00",
+   "close_reason": "Weekly close 110.63 below the stop 799.77",
+   "close_price": 110.62625122070312,
+   "result_pct": -0.901805847873672
+  },
+  {
+   "id": "fam-AMZN-202610232130",
+   "model": "fam",
+   "product": "AMZN",
+   "name": "Amazon.com Inc",
+   "issued": "2026-10-23T21:30:02.168265-04:00",
+   "issued_price": 248.0,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 82/100 (strong); 14% under its 5 year high; 1.02x the 200 day average; 1y -1% vs SPY; trend +19% a year",
+   "entry_low": 230.64000000000001,
+   "entry_high": 248.0,
+   "entry_by": "2026-11-09T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 199.92000000000002,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 164.60760498046875,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 139.91646423339844,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 331.71967,
+     "part": 0.25,
+     "eta": "2028-07-06T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 446.40000000000003,
+     "part": 0.3333333333333333,
+     "eta": "2029-10-29T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 620.0,
+     "part": 0.5,
+     "eta": "2031-10-03T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-10-31T16:00:00-04:00",
+   "reviews": [
+    "2027-01-27T16:00:00-05:00",
+    "2027-04-28T16:00:00-04:00",
+    "2027-07-29T16:00:00-04:00",
+    "2027-10-27T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 82.0,
+    "pace": 0.18821143276624563,
+    "last_price": 268.2049865722656
+   },
+   "cooldown_days": 14.0,
+   "status": "SOLD",
+   "entered": "2026-10-23T21:30:02.168265-04:00",
+   "current_stop": 139.91646423339844,
+   "held": 0.0,
+   "filled_weight": 0.5,
+   "cost": 124.0,
+   "proceeds": 134.1024932861328,
+   "events": [
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 248.00",
+     "price": 248.0
+    },
+    {
+     "time": "2026-10-23T21:30:02.168265-04:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 248.00",
+     "price": 248.0
+    },
+    {
+     "time": "2026-11-02T09:27:00-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 253.2550048828125
+    },
+    {
+     "time": "2026-11-02T12:20:14-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 249.52000427246094
+    },
+    {
+     "time": "2026-11-02T16:00:00-05:00",
+     "kind": "warning",
+     "text": "WATCH: Fundamentals score down 22 points since the plan (82 to 60)",
+     "price": 245.6300048828125
+    },
+    {
+     "time": "2026-11-03T07:15:38-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 246.4600067138672
+    },
+    {
+     "time": "2026-11-05T10:03:12-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 261.4849853515625
+    },
+    {
+     "time": "2026-11-05T17:00:08-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 260.2099914550781
+    },
+    {
+     "time": "2026-11-06T09:41:34-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 263.7850036621094
+    },
+    {
+     "time": "2026-11-06T11:33:04-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 262.5799865722656
+    },
+    {
+     "time": "2026-11-10T01:12:48-05:00",
+     "kind": "warning",
+     "text": "TRIM: Event risk: take some off",
+     "price": 270.5799865722656
+    },
+    {
+     "time": "2026-11-10T12:11:50-05:00",
+     "kind": "warning",
+     "text": "SELL: Event risk: sell now",
+     "price": 268.2049865722656
+    },
+    {
+     "time": "2026-11-10T12:11:50-05:00",
+     "kind": "sell",
+     "text": "Sell signal: Event risk: sell now: sold 100% of the holding (50% of the full size) at 268.20",
+     "price": 268.2049865722656
+    },
+    {
+     "time": "2026-11-10T12:11:50-05:00",
+     "kind": "close",
+     "text": "Sell signal: Event risk: sell now",
+     "price": 268.2049865722656
+    }
+   ],
+   "warnings": {
+    "fundamentals": {
+     "level": "WATCH",
+     "text": "Fundamentals score down 22 points since the plan (82 to 60)",
+     "since": "2026-11-02T16:00:00-05:00"
+    },
+    "event_1c9790d4": {
+     "level": "SELL",
+     "text": "Event risk: sell now",
+     "since": "2026-11-10T12:11:50-05:00"
+    },
+    "event_bb9a45da": {
+     "level": "TRIM",
+     "text": "Event risk: take some off",
+     "since": "2026-11-10T01:12:48-05:00"
+    }
+   },
+   "checked": "2026-11-10T12:50:02.566117-05:00",
+   "closed": "2026-11-10T12:11:50-05:00",
+   "close_reason": "Sell signal: Event risk: sell now",
+   "close_price": 268.2049865722656,
+   "result_pct": 0.08147172004945813
+  },
+  {
+   "id": "fam-MRVL-202610272130",
+   "model": "fam",
+   "product": "MRVL",
+   "name": "Marvell Technology Inc",
+   "issued": "2026-10-27T21:30:02.639350-04:00",
+   "issued_price": 233.77999877929688,
+   "score": 85.0,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 84/100 (strong); 29% under its 5 year high; 1.30x the 200 day average; 1y +146% vs SPY; trend +49% a year",
+   "entry_low": 174.81772319450377,
+   "entry_high": 198.24690259170535,
+   "entry_by": "2026-12-24T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 174.45727428070072,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 150.66764596969608,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 128.06749907424165,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 317.1950441467286,
+     "part": 0.25,
+     "eta": "2028-03-23T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 412.3535573907472,
+     "part": 0.3333333333333333,
+     "eta": "2029-01-03T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 556.6773024775088,
+     "part": 0.5,
+     "eta": "2029-11-26T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-11-04T16:00:00-05:00",
+   "reviews": [
+    "2027-01-29T16:00:00-05:00",
+    "2027-04-30T16:00:00-04:00",
+    "2027-08-02T16:00:00-04:00",
+    "2027-10-29T16:00:00-04:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 84.0,
+    "pace": 0.4,
+    "last_price": 243.57000732421875
+   },
+   "cooldown_days": 14.0,
+   "status": "CANCELLED",
+   "entered": null,
+   "current_stop": 128.06749907424165,
+   "held": 0.0,
+   "filled_weight": 0.0,
+   "cost": 0.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-10-27T21:30:02.639350-04:00",
+     "kind": "issued",
+     "text": "Plan issued at 233.78",
+     "price": 233.77999877929688
+    },
+    {
+     "time": "2026-10-28T21:30:02.577949-04:00",
+     "kind": "close",
+     "text": "Cancelled: no longer in the top 10 before the entry",
+     "price": null
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-10-28T21:30:02.577949-04:00",
+   "closed": "2026-10-28T21:30:02.577949-04:00",
+   "close_reason": "Cancelled: no longer in the top 10 before the entry",
+   "close_price": null,
+   "result_pct": null
+  }
+ ],
+ "cooldown": {
+  "AMZN": "2026-11-24T12:50:02.566117-05:00",
+  "SNDK": "2026-12-04T10:50:01.247259-05:00"
+ }
+}

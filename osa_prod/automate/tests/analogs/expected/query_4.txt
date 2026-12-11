@@ -1,0 +1,15 @@
+{
+ "ticker": "MEDS",
+ "bar": "2026-11-13T09:35:00-05:00",
+ "Analog_N": 10,
+ "Analog_Pair": "t5_s3",
+ "Analog_Win": 0.6,
+ "Analog_Loss": 0.4,
+ "Analog_Fade": 0.4,
+ "Analog_EV": 1.8,
+ "Analog_Ret15": 0.848,
+ "Analog_MAE": 7.457,
+ "Analog_Phase": "regular",
+ "Analog_Dist": 3.7196
+}
+rc=0

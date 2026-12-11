@@ -1,0 +1,904 @@
+{
+ "osa_sip": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Tickers to analyze as well as the screened ones",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "-f, --tickers-file TICKERS_FILE",
+     "help": "File with ticker symbols, for example a watch list (# starts a comment); may be repeated",
+     "choices": ""
+    },
+    {
+     "flags": "--data-dir DATA_DIR",
+     "help": "Data directory (default: $OSA_DATA or ~/osa_data)",
+     "choices": ""
+    },
+    {
+     "flags": "--snapshot DIR|latest",
+     "help": "Run on an input snapshot (a shadow run: no screens, no market data calls): a snapshot folder, or 'latest' for the production core's newest one",
+     "choices": ""
+    },
+    {
+     "flags": "--core CORE",
+     "help": "SIP core to run (default: $OSA_CORE, else the production core on today's paths); a dev core writes under cores/<name> and its core.json sip_settings come before these options",
+     "choices": ""
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "validation and confidence (instead of a new screen)",
+   "rows": [
+    {
+     "flags": "--validate YYYY-MM-DD",
+     "help": "Backtest the day trade list for a past trading day (default: the most recent weekday) and record the results, then exit",
+     "choices": ""
+    },
+    {
+     "flags": "--confidence",
+     "help": "Rebuild the confidence model from the learning database and exit",
+     "choices": ""
+    },
+    {
+     "flags": "--session-scores YYYY-MM-DD",
+     "help": "Score the pre-market, day and after-hours lists of today (and finish the last few days), or of the given day, for the confidence page, then exit",
+     "choices": ""
+    },
+    {
+     "flags": "--shares SHARES",
+     "help": "Shares per trade in the validation (default: 1000)",
+     "choices": ""
+    },
+    {
+     "flags": "--trader-replay TRADER_REPLAY",
+     "help": "The validation's trader replay: the settings it runs with, or off (default: paper)",
+     "choices": "paper, live, off"
+    },
+    {
+     "flags": "--replay-from HH:MM",
+     "help": "The trader replay starts at this cycle (US Eastern), e.g. the time the kill switch was cleared that day (default: 04:00, the whole day)",
+     "choices": ""
+    },
+    {
+     "flags": "--confidence-lookback CONFIDENCE_LOOKBACK",
+     "help": "Days of results the confidence model uses, 0 for all (default: all)",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "candidate list",
+   "rows": [
+    {
+     "flags": "--source SOURCE",
+     "help": "auto: Finviz, then Nasdaq, then Yahoo; nasdaq: free Nasdaq screener; seed: a fixed watch-list file; none: only the given tickers (default: auto)",
+     "choices": "auto, finviz, nasdaq, yahoo, seed, none"
+    },
+    {
+     "flags": "--finviz-auth TOKEN",
+     "help": "Finviz Elite auth token (or set FINVIZ_AUTH_TOKEN): download the Elite CSV export instead of scraping the screener page",
+     "choices": ""
+    },
+    {
+     "flags": "--seed-file FILE",
+     "help": "Seed watch-list file for --source seed (default: watchlists/sip_seed.txt)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-tables FINVIZ_TABLES",
+     "help": "Finviz tables joined by ticker (default: overview,technical,performance,ownership)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-avg-volume FINVIZ_AVG_VOLUME",
+     "help": "Finviz average volume filter, for example \"Over 1M\" (default: Over 2M)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-max-age FINVIZ_MAX_AGE",
+     "help": "Hours a downloaded Finviz table is reused (default: 4)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-script FINVIZ_SCRIPT",
+     "help": "Finviz download script (default: python/get_market_data/finvizfinance/get_finvizfinance_stock_table.py of this repository)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-sleep FINVIZ_SLEEP",
+     "help": "Seconds between Finviz requests, one per table and exchange (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-retries FINVIZ_RETRIES",
+     "help": "Retries of a blocked or failed Finviz request (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-retry-wait FINVIZ_RETRY_WAIT",
+     "help": "Seconds before the first Finviz retry, doubled each time (default: 60)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-timeout FINVIZ_TIMEOUT",
+     "help": "Seconds the whole Finviz download may take (default: 3600)",
+     "choices": ""
+    },
+    {
+     "flags": "--yahoo-screens YAHOO_SCREENS",
+     "help": "Yahoo lists used without Finviz (default: most_actives,day_gainers,day_losers,small_cap_gainers)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-price MIN_PRICE",
+     "help": "Lowest price (default: 1)",
+     "choices": ""
+    },
+    {
+     "flags": "--max-price MAX_PRICE",
+     "help": "Highest price, 0 for none (default: 0)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-avg-volume MIN_AVG_VOLUME",
+     "help": "Lowest average daily volume (default: 1,000,000)",
+     "choices": ""
+    },
+    {
+     "flags": "--include-etfs",
+     "help": "Keep ETFs in the candidate list",
+     "choices": ""
+    },
+    {
+     "flags": "--no-movers",
+     "help": "Turn off the movers screen (the second Finviz pass for today's gappers)",
+     "choices": ""
+    },
+    {
+     "flags": "--movers-avg-volume MOVERS_AVG_VOLUME",
+     "help": "Finviz average-volume floor for the movers pass (default: Over 300K)",
+     "choices": ""
+    },
+    {
+     "flags": "--movers-min-rel-volume MOVERS_MIN_REL_VOLUME",
+     "help": "Keep movers trading at least this x their average today (default: 1.5)",
+     "choices": ""
+    },
+    {
+     "flags": "--movers-min-price MOVERS_MIN_PRICE",
+     "help": "Price floor for the movers pass (default: 1)",
+     "choices": ""
+    },
+    {
+     "flags": "--movers-top MOVERS_TOP",
+     "help": "Gainers on each dedicated pre/intraday/post list (default: 25)",
+     "choices": ""
+    },
+    {
+     "flags": "--movers-min-change MOVERS_MIN_CHANGE",
+     "help": "A stock must be up at least this fraction to make a gainers list (default: 0.02)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-gainers",
+     "help": "Turn off the gainers screen (the dedicated Finviz pass for the session's gainers; the lists then rank the main universe by change instead)",
+     "choices": ""
+    },
+    {
+     "flags": "--gainers-avg-volume GAINERS_AVG_VOLUME",
+     "help": "Average-volume floor for the gainers screen (default: Over 100K)",
+     "choices": ""
+    },
+    {
+     "flags": "--gainers-min-price GAINERS_MIN_PRICE",
+     "help": "Price floor for the gainers screen (default: 1)",
+     "choices": ""
+    },
+    {
+     "flags": "--finviz-countries FINVIZ_COUNTRIES",
+     "help": "Finviz Elite exports: auto = all companies on NASDAQ/NYSE/AMEX (the free scrape stays US only), usa = US companies only (geo_usa), all (default: auto)",
+     "choices": "auto, usa, all"
+    },
+    {
+     "flags": "--alpaca-gainers, --no-alpaca-gainers",
+     "help": "Also scan every US-listed stock from Alpaca SIP snapshots for gainers (foreign and sub-$1 included), merged with the Finviz gainers (default: off)",
+     "choices": ""
+    },
+    {
+     "flags": "--alpaca-gainers-min-price ALPACA_GAINERS_MIN_PRICE",
+     "help": "Price floor of the Alpaca gainers (default: 0.01)",
+     "choices": ""
+    },
+    {
+     "flags": "--alpaca-gainers-min-dollar-volume ALPACA_GAINERS_MIN_DOLLAR_VOLUME",
+     "help": "Session $ volume an Alpaca gainer needs (default: 250000)",
+     "choices": ""
+    },
+    {
+     "flags": "--alpaca-gainers-max-spread-pct ALPACA_GAINERS_MAX_SPREAD_PCT",
+     "help": "Widest quote spread, % of the mid (default: 5)",
+     "choices": ""
+    },
+    {
+     "flags": "--candidates CANDIDATES",
+     "help": "Most active pre-screened stocks that get the full analysis (default: 50)",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "scoring",
+   "rows": [
+    {
+     "flags": "--fresh-bars FRESH_BARS",
+     "help": "A SAR flip or MACD cross this many days old or newer is fresh (default: 5)",
+     "choices": ""
+    },
+    {
+     "flags": "--news-days NEWS_DAYS",
+     "help": "Days of news counted (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-score MIN_SCORE",
+     "help": "SIP score needed for LONG WATCH / SHORT WATCH (default: 50)",
+     "choices": ""
+    },
+    {
+     "flags": "--list-min-score LIST_MIN_SCORE",
+     "help": "SIP score needed to be in a top list at all (default: 30)",
+     "choices": ""
+    },
+    {
+     "flags": "--top TOP",
+     "help": "Stocks in each top list (default: 10)",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "day trade top list",
+   "rows": [
+    {
+     "flags": "--show-swing-lists",
+     "help": "Also show the top-10 long and short swing lists (SIP is day-trade-first; off by default)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-top DAYTRADE_TOP",
+     "help": "Stocks in the day trade list (default: 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-candidates DAYTRADE_CANDIDATES",
+     "help": "Best stocks that get 5 minute pre-market / after hours bars, one download each (default: 25)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-mover-bars DAYTRADE_MOVER_BARS",
+     "help": "Most-active movers that ALSO get bars, so pre-market gappers can earn a top-10 spot (default: 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-gainers DAYTRADE_GAINERS",
+     "help": "Biggest session gainers from the gainers screen that are analyzed and get bars, so pre-market / after-hours runners can make the list (default: 20)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-gainer-slots DAYTRADE_GAINER_SLOTS",
+     "help": "Spots on the day trade list held for the biggest pre-market / after-hours gainers when they do not score their way in; 0 = none (default: 5)",
+     "choices": ""
+    },
+    {
+     "flags": "--session-gainer-slots SESSION_GAINER_SLOTS",
+     "help": "Spots on the pre-market / after-hours session lists held for that session's biggest gainers by session move; 0 = none, -1 = the same as --daytrade-gainer-slots (default: -1)",
+     "choices": ""
+    },
+    {
+     "flags": "--session-gainer-min-move SESSION_GAINER_MIN_MOVE",
+     "help": "Session move a gainers screen stock needs for a session list gainer spot, 0.20 = 20% (default: 0.2)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-tech-gate",
+     "help": "List picks without the technical confirmation gate (testing only; techcheck.py)",
+     "choices": ""
+    },
+    {
+     "flags": "--profile-source PROFILE_SOURCE",
+     "help": "profile fields (company, float, short, earnings time) from Yahoo (default) or Finviz Elite",
+     "choices": "yahoo, finviz"
+    },
+    {
+     "flags": "--no-news-hot",
+     "help": "Ignore the news hot list (no news hot picks, no blocking of stocks with bad news)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-news-slots DAYTRADE_NEWS_SLOTS",
+     "help": "Spots on the day trade and session lists held for news hot picks (explode / up_lot news with a plan); 0 = none (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-min-score DAYTRADE_MIN_SCORE",
+     "help": "Day trade score needed to be listed (default: 30). Toxicity flags (offering / dilution news, Collapse_Risk, the Toxicity score) never lower a score or keep a stock off a list: the params file's sip.toxicity_scoring is \"info\" (notes only, the default); \"penalty\" takes the old dt_dilution_penalty off the score again",
+     "choices": ""
+    },
+    {
+     "flags": "--no-session-lists",
+     "help": "Do not write the pre-market / after-hours session lists (sip_daytrade_top10_pre / _post)",
+     "choices": ""
+    },
+    {
+     "flags": "--session-min-score SESSION_MIN_SCORE",
+     "help": "Session score needed on a pre-market / after-hours list (default: 30)",
+     "choices": ""
+    },
+    {
+     "flags": "--short-top SHORT_TOP",
+     "help": "Stocks on the short day trade list (sip_daytrade_short_top10*.csv); 0 writes none (default)",
+     "choices": ""
+    },
+    {
+     "flags": "--short-min-score SHORT_MIN_SCORE",
+     "help": "Short score needed on the short list (default: 40)",
+     "choices": ""
+    },
+    {
+     "flags": "--daytrade-lookback DAYTRADE_LOOKBACK",
+     "help": "Days of run-ups and dips the levels come from (default: 60)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-intraday",
+     "help": "Skip the pre-market / after hours bars (the list then uses the last close)",
+     "choices": ""
+    },
+    {
+     "flags": "--chase-mode CHASE_MODE",
+     "help": "When buying counts as chasing an extended move: halfway (to Target 1), target1, or atr (one ATR above the entry) (default: halfway)",
+     "choices": "halfway, target1, atr"
+    },
+    {
+     "flags": "--no-intraday-timing",
+     "help": "Skip the intraday entry/peak/bounce timing and trend-cycle analysis",
+     "choices": ""
+    },
+    {
+     "flags": "--no-charts",
+     "help": "Skip the day trade intraday and summary charts",
+     "choices": ""
+    },
+    {
+     "flags": "--bars-source BARS_SOURCE",
+     "help": "Intraday bars: yahoo (yfinance only), auto (yfinance with the Finviz 5-min poll as a hot backup), or finviz (Finviz polls only, extrapolated) (default: auto)",
+     "choices": "yahoo, auto, finviz"
+    }
+   ]
+  },
+  {
+   "title": "production",
+   "rows": [
+    {
+     "flags": "--retries RETRIES",
+     "help": "Retries per download (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--retry-wait RETRY_WAIT",
+     "help": "Seconds before the first retry, doubled each time (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds between data downloads (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-batch-downloads",
+     "help": "Download each stock's bars on its own (the old way) instead of in bulk",
+     "choices": ""
+    },
+    {
+     "flags": "--download-workers N",
+     "help": "Single downloads in flight at once, still --request-delay apart (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--keep-runs KEEP_RUNS",
+     "help": "Runs of archived files kept (default: 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--log-level LOG_LEVEL",
+     "help": "Console log level; the log files always get DEBUG (default: INFO)",
+     "choices": "DEBUG, INFO, WARNING, ERROR"
+    }
+   ]
+  }
+ ],
+ "osa_tam": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Ticker symbols, for example AAPL MSFT NVDA",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "-f, --tickers-file TICKERS_FILE",
+     "help": "File with ticker symbols (one or more per line, # starts a comment)",
+     "choices": ""
+    },
+    {
+     "flags": "--data-dir DATA_DIR",
+     "help": "Data directory (default: $OSA_DATA or ~/osa_data)",
+     "choices": ""
+    },
+    {
+     "flags": "--interval INTERVAL",
+     "help": "Bar size: 1d, 1wk, 1h, 30m, 15m, 5m (default: 1d)",
+     "choices": ""
+    },
+    {
+     "flags": "--period PERIOD",
+     "help": "History to download (default: 5y daily, 60d intraday)",
+     "choices": ""
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "trend detection",
+   "rows": [
+    {
+     "flags": "--adx-threshold ADX_THRESHOLD",
+     "help": "ADX below this is sideways (default: 20)",
+     "choices": ""
+    },
+    {
+     "flags": "--score-threshold SCORE_THRESHOLD",
+     "help": "Indicator votes needed for bullish or bearish (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--confirm-bars CONFIRM_BARS",
+     "help": "Bars a new trend must hold before it is confirmed (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--fresh-bars FRESH_BARS",
+     "help": "A trend this young is new: BUY / SHORT SELL (default: 5)",
+     "choices": ""
+    },
+    {
+     "flags": "--horizon HORIZON",
+     "help": "Bars ahead for the chance-of-continuing figure (default: 5)",
+     "choices": ""
+    },
+    {
+     "flags": "--plot-bars PLOT_BARS",
+     "help": "Most recent bars drawn on the chart (default: 300)",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options, catalysts and squeeze checks",
+   "rows": [
+    {
+     "flags": "--option-days OPTION_DAYS",
+     "help": "Use option expirations within this many days (default: 45)",
+     "choices": ""
+    },
+    {
+     "flags": "--max-expirations MAX_EXPIRATIONS",
+     "help": "Most option expirations to download (default: 6)",
+     "choices": ""
+    },
+    {
+     "flags": "--unusual-volume UNUSUAL_VOLUME",
+     "help": "Minimum contract volume counted as unusual (default: 500)",
+     "choices": ""
+    },
+    {
+     "flags": "--bullish-pc BULLISH_PC",
+     "help": "Put/call volume ratio at or below this is bullish (default: 0.7)",
+     "choices": ""
+    },
+    {
+     "flags": "--bearish-pc BEARISH_PC",
+     "help": "Put/call volume ratio at or above this is bearish (default: 1)",
+     "choices": ""
+    },
+    {
+     "flags": "--near-days NEAR_DAYS",
+     "help": "Options expiring within this many days are short dated (default: 14)",
+     "choices": ""
+    },
+    {
+     "flags": "--rate RATE",
+     "help": "Risk free rate for option gamma (default: 0.04)",
+     "choices": ""
+    },
+    {
+     "flags": "--news-days NEWS_DAYS",
+     "help": "Days of news to use (default: 7)",
+     "choices": ""
+    },
+    {
+     "flags": "--analyst-days ANALYST_DAYS",
+     "help": "Days of analyst rating changes to use (default: 30)",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "production",
+   "rows": [
+    {
+     "flags": "--retries RETRIES",
+     "help": "Retries per download (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--retry-wait RETRY_WAIT",
+     "help": "Seconds before the first retry, doubled each time (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds to wait between data downloads (price history, option chains, news, analyst actions, earnings calendar, short interest) (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--pause PAUSE",
+     "help": "Extra seconds between tickers (default: 0)",
+     "choices": ""
+    },
+    {
+     "flags": "--keep-runs KEEP_RUNS",
+     "help": "Runs of files kept per ticker; older ones are deleted (default: 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--replace-summary",
+     "help": "Summary lists only the tickers of this run (default: merge with earlier runs)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-charts",
+     "help": "Skip the PNG charts",
+     "choices": ""
+    },
+    {
+     "flags": "--log-level LOG_LEVEL",
+     "help": "Console log level; the log files always get DEBUG (default: INFO)",
+     "choices": "DEBUG, INFO, WARNING, ERROR"
+    },
+    {
+     "flags": "--site-url SITE_URL",
+     "help": "Public site URL printed at the end (default: https://ocacore.com/stocks/tam)",
+     "choices": ""
+    }
+   ]
+  }
+ ],
+ "osa_fam": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Ticker symbols, for example AAPL MSFT NVDA",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "-f, --tickers-file TICKERS_FILE",
+     "help": "Watch list or ticker file (# starts a comment); may be repeated",
+     "choices": ""
+    },
+    {
+     "flags": "--watchlists",
+     "help": "Add every ticker of the watch lists under <data dir>/profiles/*/watchlists",
+     "choices": ""
+    },
+    {
+     "flags": "--data-dir DATA_DIR",
+     "help": "Data directory (default: $OSA_DATA or ~/osa_data)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-coverage MIN_COVERAGE",
+     "help": "Share of the score that needs data for a rating (default: 0.5)",
+     "choices": ""
+    },
+    {
+     "flags": "--replace-summary",
+     "help": "Summary lists only the tickers of this run (default: merge with earlier runs)",
+     "choices": ""
+    },
+    {
+     "flags": "--retries RETRIES",
+     "help": "Retries per download (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--retry-wait RETRY_WAIT",
+     "help": "Seconds before the first retry, doubled each time (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds between data downloads (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--keep-runs KEEP_RUNS",
+     "help": "Runs of files kept per ticker (default: 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--log-level LOG_LEVEL",
+     "help": "Console log level; the log files always get DEBUG (default: INFO)",
+     "choices": "DEBUG, INFO, WARNING, ERROR"
+    },
+    {
+     "flags": "--finviz-auth TOKEN",
+     "help": "screener subscription token (or set FINVIZ_AUTH_TOKEN): use its export as the primary fundamentals source, with the company profiles filling only the missing fields",
+     "choices": ""
+    },
+    {
+     "flags": "--include-etfs",
+     "help": "Analyze ETFs and funds too (default: skipped and left out of the output, since a company fundamentals score does not apply to a fund)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-split-calendar",
+     "help": "Do not read the Nasdaq split calendar (upcoming reverse splits for the toxic assets check); the split history from the company profile is still used",
+     "choices": ""
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  }
+ ],
+ "osa_tam_swing": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Tickers added to the pool, e.g. AAPL MSFT",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "--top TOP",
+     "help": "Stocks on the list (default 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-score MIN_SCORE",
+     "help": "Score a stock needs for a plan (default 55)",
+     "choices": ""
+    },
+    {
+     "flags": "--pool POOL",
+     "help": "Stocks considered, most traded (TAM) or largest (FAM) first (default 150)",
+     "choices": ""
+    },
+    {
+     "flags": "--pool-source POOL_SOURCE",
+     "help": "Where the stock pool comes from (default auto: the saved screener tables, the screener subscription, the Nasdaq screener, then the seed list)",
+     "choices": "auto, tables, elite, nasdaq, seed"
+    },
+    {
+     "flags": "--follow",
+     "help": "Only move the active plans on the latest hourly bars and write the pages again (the scores and the top 10 stay those of the last full run)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-watchlists",
+     "help": "Skip the watch lists of the profiles",
+     "choices": ""
+    },
+    {
+     "flags": "--user USER",
+     "help": "Only this profile's watch lists (default: every profile)",
+     "choices": ""
+    },
+    {
+     "flags": "--watchlists-only",
+     "help": "Only the watch lists (the top 10 page and plan book are left as they are)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds between data downloads (default 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--keep-runs KEEP_RUNS",
+     "help": "Archived runs kept",
+     "choices": ""
+    },
+    {
+     "flags": "--data-dir DATA_DIR",
+     "help": "Data folder (default $OSA_DATA, $OSAdata or ~/osa_data)",
+     "choices": ""
+    },
+    {
+     "flags": "--log-level LOG_LEVEL",
+     "help": "",
+     "choices": "DEBUG, INFO, WARNING, ERROR"
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  }
+ ],
+ "osa_fam_longhold": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Tickers added to the pool, e.g. AAPL MSFT",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "--top TOP",
+     "help": "Stocks on the list (default 10)",
+     "choices": ""
+    },
+    {
+     "flags": "--min-score MIN_SCORE",
+     "help": "Score a stock needs for a plan (default 60)",
+     "choices": ""
+    },
+    {
+     "flags": "--pool POOL",
+     "help": "Stocks considered, most traded (TAM) or largest (FAM) first (default 120)",
+     "choices": ""
+    },
+    {
+     "flags": "--pool-source POOL_SOURCE",
+     "help": "Where the stock pool comes from (default auto: the saved screener tables, the screener subscription, the Nasdaq screener, then the seed list)",
+     "choices": "auto, tables, elite, nasdaq, seed"
+    },
+    {
+     "flags": "--follow",
+     "help": "Only move the active plans on the latest hourly bars and write the pages again (the scores and the top 10 stay those of the last full run)",
+     "choices": ""
+    },
+    {
+     "flags": "--no-watchlists",
+     "help": "Skip the watch lists of the profiles",
+     "choices": ""
+    },
+    {
+     "flags": "--user USER",
+     "help": "Only this profile's watch lists (default: every profile)",
+     "choices": ""
+    },
+    {
+     "flags": "--watchlists-only",
+     "help": "Only the watch lists (the top 10 page and plan book are left as they are)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds between data downloads (default 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--keep-runs KEEP_RUNS",
+     "help": "Archived runs kept",
+     "choices": ""
+    },
+    {
+     "flags": "--data-dir DATA_DIR",
+     "help": "Data folder (default $OSA_DATA, $OSAdata or ~/osa_data)",
+     "choices": ""
+    },
+    {
+     "flags": "--log-level LOG_LEVEL",
+     "help": "",
+     "choices": "DEBUG, INFO, WARNING, ERROR"
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  }
+ ],
+ "osa_fam_swing_trade": [
+  {
+   "title": "positional arguments",
+   "rows": [
+    {
+     "flags": "tickers",
+     "help": "Ticker symbols, for example AAPL MSFT NVDA",
+     "choices": ""
+    }
+   ]
+  },
+  {
+   "title": "options",
+   "rows": [
+    {
+     "flags": "-o, --output-dir OUTPUT_DIR",
+     "help": "Also write <TICKER>_swing_trade_analysis_<stamp>.txt into this folder",
+     "choices": ""
+    },
+    {
+     "flags": "-q, --quiet",
+     "help": "Print only the score line of each ticker",
+     "choices": ""
+    },
+    {
+     "flags": "--retries RETRIES",
+     "help": "Retries per download (default: 3)",
+     "choices": ""
+    },
+    {
+     "flags": "--request-delay SECONDS",
+     "help": "Seconds between data downloads (default: 2)",
+     "choices": ""
+    },
+    {
+     "flags": "--version",
+     "help": "show program's version number and exit",
+     "choices": ""
+    }
+   ]
+  }
+ ]
+}

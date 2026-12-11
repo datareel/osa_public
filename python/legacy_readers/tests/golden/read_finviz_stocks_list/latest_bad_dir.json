@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--latest",
+  "--table=overview",
+  "--data_dir=in/nodir"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - Cannot open data directory in/nodir\n"
+}

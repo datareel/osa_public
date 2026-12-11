@@ -1,0 +1,61 @@
+// ------------------------------- //
+// -------- Start of File -------- //
+// ------------------------------- //
+// ----------------------------------------------------------- // 
+// C++ Source Code File Name: dbasekey.cpp
+// Compiler Used: MSVC, GCC
+// Produced By: DataReel Software Development Team
+// File Creation Date: 08/22/2000 
+// Date Last Modified: 10/26/2026
+// Copyright (c) 2001-2026 DataReel Software Development
+// ----------------------------------------------------------- // 
+// ------------- Program Description and Details ------------- // 
+// ----------------------------------------------------------- // 
+/*
+This library is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 3 of the License, or (at your option) any later version.
+ 
+This library is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+
+You should have received a copy of the GNU Lesser General Public
+License along with this library. If not, see
+<https://www.gnu.org/licenses/>.
+
+The DatabaseKeyB base class is an abstract base class used define
+database key types and the methods by which database keys are
+sorted.  
+*/
+// ----------------------------------------------------------- // 
+#include "gxdlcode.h"
+
+#include "dbasekey.h"
+
+namespace datareel {
+
+
+
+DatabaseKeyB::DatabaseKeyB(void *kptr)
+{
+  db_key = kptr;
+  right_child = (FAU)0;
+}
+
+DatabaseKeyB::~DatabaseKeyB()
+{
+  // PC-lint 04/21/2004: Safe to ignore message about base
+  // not freeing DatabaseKeyB::db_key pointer. The derived
+  // class is responsible for allocating and freeing any 
+  // free store memory used for the db_key pointer.
+}
+
+} // namespace datareel
+
+// ----------------------------------------------------------- //
+// ------------------------------- //
+// --------- End of File --------- //
+// ------------------------------- //

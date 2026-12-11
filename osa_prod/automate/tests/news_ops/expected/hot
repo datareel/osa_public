@@ -1,0 +1,70 @@
+events.jsonl: {"event": "hot", "key": "38bdf895c8851d61:ABCD", "symbol": "ABCD", "rating": "explode", "rule": "FDA approval", "published": "2026-11-18T13:05:00Z", "seen": "2026-11-18T15:00:00Z", "rated": "2026-11-18T15:00:00Z", "seen_sec": 6900.0, "rated_sec": 6900.0}
+events.jsonl: {"event": "hot", "key": "8dc655e90b93f309:XYZQ", "symbol": "XYZQ", "rating": "down_lot", "rule": "offering", "published": "2026-11-18T12:30:00Z", "seen": "2026-11-18T15:00:00Z", "rated": "2026-11-18T15:00:00Z", "seen_sec": 9000.0, "rated_sec": 9000.0}
+events.jsonl: {"event": "story_copy", "key": "3be59f3110c4cca4:XYZQ", "symbol": "XYZQ", "of": "8dc655e90b93f309:XYZQ", "rating": "down_lot", "published": "2026-11-18T12:30:00Z", "title": "XYZQ Prices $5 Million Registered Direct Offering"}
+hot_list.json: {
+hot_list.json:  "updated":"-",
+hot_list.json:  "items": [
+hot_list.json:   {
+hot_list.json:    "key": "38bdf895c8851d61:ABCD",
+hot_list.json:    "id": "38bdf895c8851d61",
+hot_list.json:    "symbol": "ABCD",
+hot_list.json:    "rating": "explode",
+hot_list.json:    "rule": "FDA approval",
+hot_list.json:    "conf": 0.8,
+hot_list.json:    "score": 3,
+hot_list.json:    "title": "ABCD Announces FDA Approval of Its Lead Drug",
+hot_list.json:    "url": "https://example.com/a1",
+hot_list.json:    "publisher": "GlobeNewswire",
+hot_list.json:    "apis": [
+hot_list.json:     "finviz"
+hot_list.json:    ],
+hot_list.json:    "kind": "press_release",
+hot_list.json:    "tags": [
+hot_list.json:     "Regulatory"
+hot_list.json:    ],
+hot_list.json:    "published": "2026-11-18T13:05:00Z",
+hot_list.json:    "seen": "2026-11-18T15:00:00Z",
+hot_list.json:    "rated": "2026-11-18T15:00:00Z",
+hot_list.json:    "liquidity": "unknown",
+hot_list.json:    "price": null,
+hot_list.json:    "avg_volume": null,
+hot_list.json:    "float_shares": null,
+hot_list.json:    "market_cap": null,
+hot_list.json:    "check": null
+hot_list.json:   },
+hot_list.json:   {
+hot_list.json:    "key": "8dc655e90b93f309:XYZQ",
+hot_list.json:    "id": "8dc655e90b93f309",
+hot_list.json:    "symbol": "XYZQ",
+hot_list.json:    "rating": "down_lot",
+hot_list.json:    "rule": "offering",
+hot_list.json:    "conf": 0.7,
+hot_list.json:    "score": -2,
+hot_list.json:    "title": "XYZQ Prices $5 Million Registered Direct Offering, Priced At-the-Market",
+hot_list.json:    "url": "https://example.com/x1",
+hot_list.json:    "publisher": "Accesswire",
+hot_list.json:    "apis": [
+hot_list.json:     "finviz",
+hot_list.json:     "google"
+hot_list.json:    ],
+hot_list.json:    "kind": "press_release",
+hot_list.json:    "tags": [
+hot_list.json:     "Capital",
+hot_list.json:     "Offering"
+hot_list.json:    ],
+hot_list.json:    "published": "2026-11-18T12:30:00Z",
+hot_list.json:    "seen": "2026-11-18T15:00:00Z",
+hot_list.json:    "rated": "2026-11-18T15:00:00Z",
+hot_list.json:    "liquidity": "unknown",
+hot_list.json:    "price": null,
+hot_list.json:    "avg_volume": null,
+hot_list.json:    "float_shares": null,
+hot_list.json:    "market_cap": null,
+hot_list.json:    "check": null,
+hot_list.json:    "copy_keys": [
+hot_list.json:     "3be59f3110c4cca4:XYZQ"
+hot_list.json:    ],
+hot_list.json:    "copies": 1
+hot_list.json:   }
+hot_list.json:  ]
+hot_list.json: }

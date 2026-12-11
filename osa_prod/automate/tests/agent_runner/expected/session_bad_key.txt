@@ -1,0 +1,6 @@
+rc: 2
+--- stdout
+
+--- stderr
+ERROR: session_plan needs --key pre|regular|post
+

@@ -1,0 +1,267 @@
+{
+"answers": [
+{
+"id": 0,
+"ok": true,
+"result": "MARGIN"
+},
+{
+"error": {
+"auth_failure": false,
+"class": "infra",
+"closing_only": false,
+"code": "SDK.UnknownServerError",
+"message": "balance: ServerException: HTTP Status: 500, Code: SDK.UnknownServerError, Msg: internal, RequestID: None",
+"rate_limited": false,
+"retry_after": null,
+"status": 500
+},
+"id": 1,
+"ok": false
+},
+{
+"error": {
+"auth_failure": true,
+"class": "auth",
+"closing_only": false,
+"code": "UNAUTHORIZED",
+"message": "positions: ServerException: HTTP Status: 401, Code: UNAUTHORIZED, Msg: bad token, RequestID: None",
+"rate_limited": false,
+"retry_after": null,
+"status": 401
+},
+"id": 2,
+"ok": false
+},
+{
+"error": {
+"auth_failure": false,
+"class": "bridge",
+"closing_only": false,
+"code": "",
+"message": "TradeConfigError: place refused: the live broker is read-only (the live switch is not on)",
+"rate_limited": false,
+"retry_after": null,
+"status": null
+},
+"id": 3,
+"ok": false
+},
+{
+"error": {
+"auth_failure": false,
+"class": "bridge",
+"closing_only": false,
+"code": "",
+"message": "TradeConfigError: cancel refused: the live broker is read-only (the live switch is not on)",
+"rate_limited": false,
+"retry_after": null,
+"status": null
+},
+"id": 4,
+"ok": false
+},
+{
+"id": 5,
+"ok": true,
+"result": {}
+},
+{
+"id": 6,
+"ok": true,
+"result": {}
+},
+{
+"id": 7,
+"ok": true,
+"result": {}
+},
+{
+"id": 8,
+"ok": true,
+"result": {}
+},
+{
+"error": {
+"auth_failure": false,
+"class": "rate",
+"closing_only": false,
+"code": "TOO_MANY",
+"message": "instruments: ServerException: HTTP Status: 429, Code: TOO_MANY, Msg: x, RequestID: None",
+"rate_limited": true,
+"retry_after": null,
+"status": 429
+},
+"id": 9,
+"ok": false
+},
+{
+"error": {
+"auth_failure": false,
+"class": "infra",
+"closing_only": false,
+"code": "SDK.UnknownServerError",
+"message": "balance: ServerException: HTTP Status: 500, Code: SDK.UnknownServerError, Msg: internal, RequestID: None",
+"rate_limited": false,
+"retry_after": null,
+"status": 500
+},
+"id": 10,
+"ok": false
+},
+{
+"id": 11,
+"ok": true,
+"result": "LIVE1"
+}
+],
+"sent": [
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/openapi/config",
+"x-version": "v3"
+},
+{
+"body": "{}",
+"category": null,
+"method": "POST",
+"url": "https://api.webull.com/auth/tokens/create",
+"x-version": "v3"
+},
+{
+"body": "{\"token\":\"TOKEN9\"}",
+"category": null,
+"method": "POST",
+"url": "https://api.webull.com/auth/tokens/check",
+"x-version": "v3"
+},
+{
+"body": "{\"token\":\"TOKEN9\"}",
+"category": null,
+"method": "POST",
+"url": "https://api.webull.com/auth/tokens/check",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/accounts/list",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/assets/balances/get?account_id=LIVE1",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/assets/positions/list?account_id=LIVE1",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/market-data/stocks/snapshots/list?symbols=AAA&category=US_STOCK&extend_hour_required=True",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/instruments/stocks/profiles/list?symbols=AAA&category=US_STOCK",
+"x-version": "v3"
+},
+{
+"body": null,
+"category": null,
+"method": "GET",
+"url": "https://api.webull.com/trading/assets/balances/get?account_id=LIVE1",
+"x-version": "v3"
+}
+]
+}

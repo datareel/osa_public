@@ -1,0 +1,1 @@
+{"point": "exits", "key": "20261030_101000", "status": "fallback", "why": "invalid: exits are {T: {\"exit\": \"target1\"}}: the agent can only make an exit earlier", "notes": [], "path": "@ROOT@/agent/2026-10-30/exits_20261030_101000.json", "side": "long", "time": "2026-10-30T10:11:00"}

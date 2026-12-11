@@ -1,0 +1,24 @@
+bull: S&P 500 12.3% under its high (700.00 on 2025-02-19), since 2024-04-02 or earlier
+{
+ "bear_drawdown_pct": 20.0,
+ "computed_state": "bull",
+ "correction_drawdown_pct": 10.0,
+ "drawdown_pct": 12.35,
+ "generated": "2025-04-01T20:25:00-04:00",
+ "high_close": 700.0,
+ "high_date": "2025-02-19",
+ "high_sessions": 504,
+ "last_close": 613.55,
+ "last_date": "2025-04-01",
+ "last_source": "daily close",
+ "override": "auto",
+ "sessions": 250,
+ "since": "2024-04-02",
+ "since_exact": false,
+ "sma200": null,
+ "sma50": 650.0,
+ "state": "bull",
+ "symbol": "SPY",
+ "version": 1
+}
+rc 0

@@ -1,0 +1,65 @@
+<p class="lead">Set up a Linux workstation (RHEL 8, 9 or 10, or Fedora) to run the OSA models by hand, then put them
+on the production schedule.</p>
+
+<h2>1. Get the code</h2>
+<p>The repositories are private and hosted on your git server (the <code>git-server</code>
+SSH host, set up in <code>~/.ssh/config</code>).</p>
+<pre><code>mkdir -p ~/git && cd ~/git
+git clone git@git-server:datareel/osa_public
+git clone git@git-server:datareel/websites      # the PHP site (only needed for site work)</code></pre>
+<p>Every script assumes the repository is at <code>~/git/osa_public</code>. If it is elsewhere, export
+<code>OSA_PUBLIC_REPO</code> (see <a href="environment.html">Environment variables</a>).</p>
+
+<h2>2. Create the data folders</h2>
+<pre><code>source ~/git/osa_public/bash/env/set_vars.sh   # sets OSAdata, OSAlogs, ... and runs make_osa_dirs.sh</code></pre>
+<p>This creates <code>~/osa_data</code> with <code>logs/</code>, <code>proc/</code>, <code>etc/</code>,
+<code>var/</code>, <code>all_stocks/</code>, <code>profiles/openstock/{watchlists,reports,public}/archive</code> and
+<code>screeners/</code>. The models create their own sub folders on the first run. Copy the seed watch lists if this
+is a new machine:</p>
+<pre><code>cp -rn ~/git/osa_public/osa_data/etc ~/git/osa_public/osa_data/profiles ~/osa_data/</code></pre>
+
+<h2>3. Install the Python packages</h2>
+<p>Python 3.9 or newer is needed for the models (the SIP process manager itself runs on any Python 3.6+ standard
+library). A virtual environment keeps the system Python clean:</p>
+<pre><code>python3 -m venv ~/osa_venv
+source ~/osa_venv/bin/activate
+pip install -r ~/git/osa_public/python/osa_sip/requirements.txt \
+            -r ~/git/osa_public/python/osa_tam/requirements.txt \
+            -r ~/git/osa_public/python/osa_fam/requirements.txt
+export OSA_PYTHON=~/osa_venv/bin/python3       # the automate/ wrappers use $OSA_PYTHON</code></pre>
+<p>The SIP trader needs its own SDK: <code>pip install -r python/osa_sip/requirements-trading.txt</code>, best in
+a separate venv (<code>OSA_TRADER_PYTHON</code>).</p>
+
+<h2>4. Store the Finviz Elite token</h2>
+<p>SIP and FAM work best with a Finviz Elite subscription. The token is a credential: keep it in a file only you can
+read and never put it on a command line or in the repository.</p>
+<pre><code>umask 077; echo "export FINVIZ_AUTH_TOKEN='your_token'" &gt; ~/.finviz_auth; chmod 600 ~/.finviz_auth
+source ~/.finviz_auth</code></pre>
+<p>Without a token SIP falls back to the free Nasdaq screener and Yahoo lists, and FAM uses Yahoo only.</p>
+
+<h2>5. Run each model once by hand</h2>
+<pre><code>cd ~/git/osa_public/python
+OSA_UPLOAD=0 ../automate/run_osa_sip_model.sh            # SIP, no upload (about 6-8 min)
+./osa_tam/osa_tam_analyzer.py AAPL MSFT                   # TAM for two tickers
+./osa_fam/osa_fam_analyzer.py AAPL MSFT                   # FAM for two tickers
+python3 -m unittest discover -s osa_sip/tests             # offline tests (also osa_tam/tests, osa_fam/tests)</code></pre>
+<p>Open the reports from disk: <code>~/osa_data/screeners/sip/reports/sip_report.html</code>,
+<code>~/osa_data/all_stocks/AAPL/AAPL.html</code> and <code>~/osa_data/fam/AAPL/AAPL.html</code>.
+<a href="running_models.html">How to run the models</a> has every option.</p>
+
+<h2>6. Set up the upload</h2>
+<p>The wrappers upload with rsync over ssh (<code>automate/osa_upload.sh</code>). Cron has no ssh agent, so use a key
+without a passphrase that is only allowed on the web host, and point <code>OSA_UPLOAD_KEY</code> at it if it is not one
+of ssh's default key files. Test it once by hand so the host key is accepted:</p>
+<pre><code>ssh -p 2222 -i ~/.ssh/osa_upload_key web.example.com true</code></pre>
+
+<h2>7. Install the production schedule</h2>
+<div class="danger"><b>Never</b> install the crontab with a plain <code>crontab FILE</code>. The same user's crontab
+also holds the OCA (open_crypto) jobs, and a plain install would delete them.</div>
+<pre><code>~/git/osa_public/automate/osa_update.sh start --crontab ~/git/osa_public/automate/osa_models_prod2.crontab
+crontab -l                                   # check
+~/git/osa_public/automate/osa_sip_manager.sh status</code></pre>
+<p>The merge replaces only the block between <code># &gt;&gt;&gt; OSA crontab</code> and <code># &lt;&lt;&lt; OSA crontab</code>.
+The crontab uses absolute paths of the production workstation
+(<code>~/...</code>); edit them on any other machine.
+See <a href="automation.html">Automation</a>.</p>

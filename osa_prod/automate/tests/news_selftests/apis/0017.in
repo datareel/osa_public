@@ -1,0 +1,1 @@
+{"api": "marketaux", "symbols": ["BOOM", "XRX"], "since": 0, "data": "@T21d@", "settings": {}, "responses": [{"match": "marketaux.com", "body_file": "@FX@/marketaux.json"}], "fake_now": 1793390400.0}

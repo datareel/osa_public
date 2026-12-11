@@ -1,0 +1,7 @@
+{"retries": 0, "wait": 0.1, "request_delay": 0.0}
+{"op":"history","symbol":"AAPL","period":"1y","interval":"1d"}
+{"op":"balance","symbol":"AAPL"}
+{"op":"income","symbol":"AAPL"}
+{"op":"info","symbol":"AAPL"}
+{"op":"chain","symbol":"AAPL","expiration":"2026-11-27"}
+{"quit":true}

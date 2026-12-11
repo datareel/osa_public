@@ -1,0 +1,36 @@
+rc 0
+INFO    [osa_fam] OSA FAM 1.0.0, log ROOT/logs/osa_fam_run_STAMP.log
+INFO    [osa_fam.pipeline] run STAMP: 3 tickers, data in ROOT/fam
+WARNING [osa_fam.pipeline] Finviz Elite token not set (FINVIZ_AUTH_TOKEN): using the Yahoo company profile only for fundamentals, which is less reliable. Load the token from the secrets database (`. automate/osa_keys.sh finviz`) for the Elite fundamentals source.
+INFO    [osa_fam.toxic] Nasdaq split calendar: 2 reverse splits
+INFO    [osa_fam.ticker] ACB: FAM score 27.8 (Limited data), At risk: Upcoming reverse split (1-for-4 on 2026-12-04)
+INFO    [osa_fam.ticker] STRONG: FAM score 100.0 (Strong)
+INFO    [osa_fam.ticker] WEAK: FAM score 0.0 (Poor), At risk: Reverse split in the last 12 months (1-for-10 on 2026-11-03); warning signs: Current ratio under 1
+INFO    [osa_fam.pipeline]   STRONG   FAM 100.0 Strong
+INFO    [osa_fam.pipeline]   ACB      FAM  27.8 Limited data
+INFO    [osa_fam.pipeline]   WEAK     FAM   0.0 Poor
+INFO    [osa_fam.pipeline] run STAMP finished: 3 ok, 0 failed, 0 ETFs/funds skipped, 0 toxic
+INFO    [osa_fam] summary page: ROOT/fam/summary_reports/fam_summary.html
+./ACB/ACB.html d59d0fdff9d5e421
+./ACB/ACB.inc.html f23659ebda77330d
+./ACB/ACB_checks_STAMP.csv e68e1dc28dc80364
+./ACB/ACB_fundamentals_STAMP.csv f1b7d2ae37168ddb
+./ACB/ACB_report_STAMP.html d59d0fdff9d5e421
+./ACB/ACB_toxic_STAMP.csv 27fcdebeda18d2ac
+./STRONG/STRONG.html 1536bdeeb2ddabd4
+./STRONG/STRONG.inc.html 7034ba396fcd48b0
+./STRONG/STRONG_checks_STAMP.csv 63d68757f15204cf
+./STRONG/STRONG_fundamentals_STAMP.csv 2ff1b4e642d1ad0b
+./STRONG/STRONG_report_STAMP.html 1536bdeeb2ddabd4
+./STRONG/STRONG_toxic_STAMP.csv 93be61d0978e14cc
+./WEAK/WEAK.html f52d95071ab1adc9
+./WEAK/WEAK.inc.html 1e23bd98330472ab
+./WEAK/WEAK_checks_STAMP.csv 7135184ea9d27e93
+./WEAK/WEAK_fundamentals_STAMP.csv 0a52a1b947c971cb
+./WEAK/WEAK_report_STAMP.html f52d95071ab1adc9
+./WEAK/WEAK_toxic_STAMP.csv 3c8e22c29bd20ad8
+./css/osa_fam.css edbcd961c104ff57
+./summary_reports/fam_summary.csv 9b511245f92024c1
+./summary_reports/fam_summary.html daa1d469b37335c0
+./summary_reports/fam_summary.inc.html e5fdf55fd8f3d200
+./summary_reports/fam_summary_STAMP.csv bb0ebd7595ae2134

@@ -1,0 +1,25 @@
+model test-1 fit 2026-11-19: 1234 samples, days 2026-11-03..2026-11-18
+{
+ "pre": {
+  "5": 120,
+  "15": 118,
+  "30": 0
+ },
+ "regular": {
+  "5": 800,
+  "60": 650
+ },
+ "post": {}
+}
+{
+ "pre": {
+  "today": 71.5,
+  "week": null,
+  "all": null
+ },
+ "regular": {
+  "today": 88.25,
+  "month": 90
+ },
+ "post": {}
+}

@@ -1,0 +1,3 @@
+INFO - Reading SAR/MACD report legacy/legacy_aaa.txt
+WARNING - Not a trend bar CSV file (needs Date, Close, PSAR, SAR_Trend, MACD, MACD_Signal, MACD_Hist): trend/GGG_trend_20261106_160000.csv
+INFO - Read 7 trend CSV files

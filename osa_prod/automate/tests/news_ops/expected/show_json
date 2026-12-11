@@ -1,0 +1,165 @@
+[
+ {
+  "id": "8dc655e90b93f309",
+  "time": "2026-11-18T12:30:00Z",
+  "title": "XYZQ Prices $5 Million Registered Direct Offering, Priced At-the-Market",
+  "url": "https://example.com/x1",
+  "publisher": "Accesswire",
+  "publishers": [
+   "Accesswire"
+  ],
+  "apis": [
+   "finviz"
+  ],
+  "kind": "press_release",
+  "tags": [
+   "Capital",
+   "Offering"
+  ],
+  "symbols_n": 1,
+  "rating": "down_lot",
+  "rating_rule": "offering",
+  "rating_conf": 0.7,
+  "subjects": [
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "3be59f3110c4cca4",
+  "time": "2026-11-18T12:30:00Z",
+  "title": "XYZQ Prices $5 Million Registered Direct Offering",
+  "url": "https://example.com/g1",
+  "publisher": "Accesswire",
+  "publishers": [
+   "Accesswire"
+  ],
+  "apis": [
+   "google"
+  ],
+  "kind": "news",
+  "tags": [
+   "Capital",
+   "Offering"
+  ],
+  "symbols_n": 1,
+  "rating": "down_lot",
+  "rating_rule": "offering",
+  "rating_conf": 0.7,
+  "subjects": [
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "4360665af496b7d2",
+  "time": "2026-11-18T07:15:00Z",
+  "title": "XYZQ Announces 1-for-20 Reverse Stock Split",
+  "url": "https://example.com/x3",
+  "publisher": "GlobeNewswire",
+  "publishers": [
+   "GlobeNewswire"
+  ],
+  "apis": [
+   "finviz"
+  ],
+  "kind": "press_release",
+  "tags": [
+   "Capital"
+  ],
+  "symbols_n": 1,
+  "rating": "down_lot",
+  "rating_rule": "delisting / going concern",
+  "rating_conf": 0.7,
+  "subjects": [
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "2707403a27141c96",
+  "time": "2026-11-18T06:00:00Z",
+  "title": "Is XYZQ stock a buy? Here's why",
+  "url": "https://example.com/x4",
+  "publisher": "Example Fool",
+  "publishers": [
+   "Example Fool"
+  ],
+  "apis": [
+   "finviz"
+  ],
+  "kind": "news",
+  "symbols_n": 1,
+  "rating": "up_little",
+  "rating_rule": "good words",
+  "rating_conf": 0.2,
+  "subjects": [
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "ab5d2e56dc4c677f",
+  "time": "2026-11-18T00:15:00Z",
+  "title": "ABCD and XYZQ shares move premarket on sector news",
+  "url": "https://example.com/ax",
+  "publisher": "Example Wire",
+  "publishers": [
+   "Example Wire"
+  ],
+  "apis": [
+   "finviz"
+  ],
+  "kind": "news",
+  "symbols_n": 2,
+  "rating": "up_little",
+  "rating_rule": "no rule (neutral)",
+  "rating_conf": 0.1,
+  "subjects": [
+   "ABCD",
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "222de2b1dbb90dca",
+  "time": "2026-11-17T22:00:00Z",
+  "title": "Sector roundup: XYZQ, ABCD and others",
+  "url": "https://example.com/g2",
+  "publisher": "Example Daily",
+  "publishers": [
+   "Example Daily"
+  ],
+  "apis": [
+   "google"
+  ],
+  "kind": "news",
+  "symbols_n": 1,
+  "rating": "up_little",
+  "rating_rule": "no rule (neutral)",
+  "rating_conf": 0.1,
+  "subjects": [
+   "XYZQ"
+  ]
+ },
+ {
+  "id": "b53bd2fbec740df6",
+  "time": "2026-11-16T15:00:00Z",
+  "title": "Caf\u00e9 maker XYZQ\u2019s quarterly revenue jumps 40% on record demand",
+  "url": "https://example.com/x2",
+  "publisher": "Example News",
+  "publishers": [
+   "Example News"
+  ],
+  "apis": [
+   "finviz"
+  ],
+  "kind": "news",
+  "tags": [
+   "Earnings"
+  ],
+  "symbols_n": 1,
+  "rating": "up_lot",
+  "rating_rule": "surge",
+  "rating_conf": 0.5,
+  "subjects": [
+   "XYZQ"
+  ]
+ }
+]
+rc=0

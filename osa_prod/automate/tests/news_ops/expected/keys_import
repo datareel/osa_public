@@ -1,0 +1,2 @@
+keys --import / --set: osa_prod reads the news keys only; write them with drsecrets.sh where the database's master key is (nothing changed)
+rc=64

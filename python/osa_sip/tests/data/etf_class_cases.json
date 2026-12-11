@@ -1,0 +1,525 @@
+{
+ "_comment": "etf_class.classify cases: the Python classifier and its C++ twin (osa_sip_run --etf-classify) must give these answers. The overrides are the repo file's (read by the test).",
+ "cases": [
+  {
+   "ticker": "SOXL",
+   "company": "Direxion Daily Semiconductor Bull 3X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SOXS",
+   "company": "Direxion Daily Semiconductor Bear 3X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TQQQ",
+   "company": "ProShares UltraPro QQQ 3x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SQQQ",
+   "company": "ProShares UltraPro Short QQQ -3x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "SPXU",
+   "company": "ProShares UltraPro Short S&P 500",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "UPROX",
+   "company": "ProShares UltraPro S&P 500",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "QLD",
+   "company": "ProShares Ultra QQQ 2x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SSO2",
+   "company": "ProShares Ultra S&P500",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "BITU",
+   "company": "ProShares Ultra Bitcoin ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "QID",
+   "company": "ProShares UltraShort QQQ -2x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "DXD",
+   "company": "ProShares UltraShort Dow 30-2X Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TBT",
+   "company": "ProShares UltraShort 20+ Yr Treasury",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "SH",
+   "company": "ProShares Short S&P500 -1x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "BITI",
+   "company": "ProShares Short Bitcoin ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "FNGU",
+   "company": "MicroSectors FANG+ 3X Leveraged ETNs",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "FNGD",
+   "company": "MicroSectors FANG+ Index -3X Inverse Leveraged ETNs",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "BERZ",
+   "company": "MicroSectors FANG & Innovation -3X ETN",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "GDXU",
+   "company": "MicroSectors Gold Miners 3X Leveraged ETN",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "WTID",
+   "company": "MicroSectorsTM Energy 3X Inverse Leveraged ETNs",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "NRGU",
+   "company": "MicroSectors U.S. Big Oil 3 Leveraged ETNs",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "JETD",
+   "company": "MAX Airlines -3X Inverse Leveraged ETNs",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "SPYU",
+   "company": "MAX S&P 500 4X Leveraged ETN",
+   "industry": "Exchange Traded Fund",
+   "leverage": 4,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "TECS",
+   "company": "Direxion Technology Bear 3X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TMV",
+   "company": "Direxion Daily 20+ Year Treasury Bear -3X Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 3,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "NUGT",
+   "company": "Direxion Daily Gold Miners Index Bull 2X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "DUST",
+   "company": "Direxion Daily Gold Miners Index Bear 2X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TSLL",
+   "company": "Direxion Daily TSLA Bull 2X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "TSLS",
+   "company": "Direxion Daily TSLA Bear 1X ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "NVDL",
+   "company": "GraniteShares 2x Long NVDA Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "NVD",
+   "company": "GraniteShares 2x Short NVDA Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TSL",
+   "company": "GraniteShares 1.25x Long Tesla Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1.25,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "NVDS",
+   "company": "Tradr 1.5X Short NVDA Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1.5,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "TSLQ",
+   "company": "Tradr 2X Short TSLA Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "PLTZ",
+   "company": "Defiance Daily Target 2x Short PLTR ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "MSTX",
+   "company": "Defiance Daily Target 2x Long MSTR ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "QPUX",
+   "company": "Defiance 2X Daily Long Pure Quantum ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SPAX",
+   "company": "T-REX 2X Long SPCX Daily Target ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "NVDG",
+   "company": "Leverage Shares 2X Long NVDA Daily ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SOLT",
+   "company": "2x Solana ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 2,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "HNDL",
+   "company": "Nasdaq 7HANDL Index ETF 1.23x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1.23,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "UDN",
+   "company": "Invesco DB US Dollar Index Bearish Fund -1x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "UUP",
+   "company": "Invesco DB US Dollar Index Bullish Fund",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "HDGE",
+   "company": "AdvisorShares Active Bear ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "DWSH",
+   "company": "AdvisorShares Dorsey Wright Short ETF -1x Shares",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "MST",
+   "company": "Defiance Leveraged Long Income MSTR ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 0,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "BAR",
+   "company": "GraniteShares Gold Trust",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SEMY",
+   "company": "GraniteShares YieldBOOST Semiconductor ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "COM",
+   "company": "Direxion Auspice Broad Commodity Strategy ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "VGSH",
+   "company": "Vanguard Short-Term Treasury ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "BILZ",
+   "company": "PIMCO Ultra Short Government Active ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "VGUS",
+   "company": "Vanguard Ultra-Short Treasury ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "DUSB",
+   "company": "Dimensional Ultrashort Fixed Income ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "ULTY",
+   "company": "YieldMax Ultra Option Income Strategy ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "FTLS",
+   "company": "First Trust Long/Short Equity ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "RDIV",
+   "company": "Invesco S&P Ultra Dividend Revenue ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "ACJL",
+   "company": "Buffered Bulldog ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "BSCQ",
+   "company": "Invesco BulletShares 2026 Corporate Bond ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "SPY",
+   "company": "State Street SPDR S&P 500 ETF Trust",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "XNOIND",
+   "company": "iShares Core S&P 500 ETF",
+   "industry": "",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "AAPL",
+   "company": "Apple Inc",
+   "industry": "Consumer Electronics",
+   "leverage": 1,
+   "inverse": false,
+   "etf": false
+  },
+  {
+   "ticker": "UCTT",
+   "company": "Ultra Clean Holdings Inc",
+   "industry": "Semiconductor Equipment & Materials",
+   "leverage": 1,
+   "inverse": false,
+   "etf": false
+  },
+  {
+   "ticker": "BULL",
+   "company": "Webull Corp",
+   "industry": "Capital Markets",
+   "leverage": 1,
+   "inverse": false,
+   "etf": false
+  },
+  {
+   "ticker": "RFIX",
+   "company": "Simplify Bond Bull ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": false,
+   "etf": true
+  },
+  {
+   "ticker": "FIAT",
+   "company": "YieldMax Short COIN Option Income Strategy ETF",
+   "industry": "Exchange Traded Fund",
+   "leverage": 1,
+   "inverse": true,
+   "etf": true
+  },
+  {
+   "ticker": "  soxl ",
+   "company": "direxion   daily semiconductor  BULL 3x etf",
+   "industry": "exchange traded fund",
+   "leverage": 3,
+   "inverse": false,
+   "etf": true
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--source=elite_export",
+  "--csv",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Volume,Change,Price,Market Cap,P/E,Country,Company,Sector,Industry,Notes,Score\nAAA,1,1,1,1000000000,1,USA,Duplicate,Tech,Soft,dup,9\nBBB,5000000,5,5,31660000,13.19,USA,Same Co,Tech,Soft,3.5,x\nCCC,10000,12.34,0.5,12500000,0,USA,C,Tech,Soft,7,\nDDD,2500000000,0,3.21,-3200000000,13.19,USA,D,Tech,Soft,abc,2\nEEE,3000000000000,1.5,10,,13.19,USA,E,Tech,Soft,4000000,3\nFFF,900,-7.25,10.01,100000000,0,USA,F,Tech,Soft,0,1\nGGG,1004,-7.25,7.77,100000000,-5.5,USA,G,Tech,Soft,zz,1\nHHH,6500000,3.33,1500000.25,2200000000,,USA,H,Tech,Soft,-2,3\nIII,4200000,0,8.88,45000,13.19,USA,I,Tech,Soft,1000,3\nJJJ,12000000,8.1,9.1,7100000000,-5.5,USA,J,Tech,Soft,nan,\nKKK,480000,8.1,2.22,7100000000,13.19,USA,K,Tech,Soft,inf,2\nLLL,4900000,-1,4.44,8000000000,13.19,USA,L,Tech,Soft,16,3\nMMM,1200000,-2.5,5,1340000000,13.19,USA,Q Quoted Co,Tech,Soft,-,3\nNNN,5100000,-1,6.66,9000000000,,USA,N,Tech,Soft,5,x\nOOO,777,2,11.11,10000000000,0,USA,O,Tech,Soft,0.5,2\nPPP,,,3,11000000000,-5.5,USA,P,Tech,Soft,A&B<C>,1\nRRR,1000000,-9.99,-1.25,12000000000,-5.5,USA,R,Tech,Soft,10,x\nSSS,2000000,15,7,1005000000,-5.5,USA,S,Tech,Soft,10,2\nTTT,3000000,15,10,999000000000,13.19,USA,T,Tech,Soft,9,3\nUUU,4000000,-0.01,0.005,1200000000000,-5.5,USA,U,Tech,Soft,tab\there,2\nVVV,0,4.4,99.995,0,90.98,USA,V,Tech,Soft,last,1\nXYZ,,,,1000000000,13.19,USA,X,Tech,Soft,,1\nZZZ,7373563,5,49.36,9180000000,90.98,USA,Alcoa Corporation,Tech,Soft,hello,2\n",
+ "stderr": "Opening file in/ties_overview.csv\nINFO - Reading CSV file in/ties_overview.csv\nINFO - in/ties_overview.csv: overview table, elite_export format\nERROR - Parse error on line 3 of in/ties_overview.csv: 14 fields, header has 13\nERROR - Parse error on line 6 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 8 of in/ties_overview.csv: 15 fields, header has 13\nERROR - Parse error on line 13 of in/ties_overview.csv: 4 fields, header has 13\nINFO - CSV file read complete, 23 stocks\n"
+}

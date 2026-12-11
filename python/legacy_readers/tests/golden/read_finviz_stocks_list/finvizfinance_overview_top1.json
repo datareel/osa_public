@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--top=1",
+  "ex/finvizfinance_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Change = 0.64%, Volume = 7.08M, \"Price = $335.76\", Market Cap = 4.9T, P/E = 38.49, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics\nSNDL, Change = -3.47%, Volume = 2.5M, \"Price = $1.95\", Market Cap = 512.3M, P/E = -, Country = Canada, Company = SNDL Inc, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic\n",
+ "stderr": "Opening file ex/finvizfinance_overview.csv\nINFO - Reading CSV file ex/finvizfinance_overview.csv\nINFO - ex/finvizfinance_overview.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

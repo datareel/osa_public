@@ -1,0 +1,3 @@
+source here (HOST) [standby] -> target peer (X/peer) [active]
+REFUSED - the source is the standby and the target is the active node; add --force
+rc=3

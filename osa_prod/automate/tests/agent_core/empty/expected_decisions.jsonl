@@ -1,0 +1,3 @@
+{"point": "session_plan", "key": "pre", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_pre.json", "side": "long", "time": "2026-10-30T12:00:00"}
+{"point": "session_plan", "key": "regular", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_regular.json", "side": "long", "time": "2026-10-30T12:00:00"}
+{"point": "session_plan", "key": "post", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_post.json", "side": "long", "time": "2026-10-30T12:00:00"}

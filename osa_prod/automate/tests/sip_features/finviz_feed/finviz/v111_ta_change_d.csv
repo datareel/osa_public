@@ -1,0 +1,4 @@
+"No.","Ticker","Company","Sector","Industry","Country","Market Cap","P/E","Price","Change","Volume"
+"1","LOSA","Loser A Inc","Technology","Software","USA","700","","8.00","-35.00%","20000000"
+"2","LOSB","Loser B Corp","Healthcare","Biotechnology","USA","90","","2.10","-28.00%","15000000"
+"3","MANP","Manual Pick Corp","Technology","Semiconductors","USA","900","35.2","12.00","-0.50%","8000000"

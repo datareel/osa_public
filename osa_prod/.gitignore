@@ -1,0 +1,75 @@
+# C/C++ template
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+*.so.5.0
+
+# Fortran module files
+*.mod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug file
+core.*
+
+# EMACS backup files
+*~
+
+# Python
+__pycache__
+
+# Webull SDK defaults (osa_sip_trader.py sets its own token dir and logging; these are backstops)
+conf/token.txt
+webull_trade_sdk.log*
+# Secrets never go in the repository (owner 12/10/2026: every key and session token encrypted, in the secrets database
+# or OSA's key store, ~/.config/osa/keys, outside every checkout): backstops against a stray copy
+token.txt
+token.txt.tmp*
+oauth.json
+oauth.json.tmp*
+*.ehd
+*.ehx
+*_api_key
+*.pem
+*.key
+
+# Program built in its source directory by the old makefiles
+cpp/read_finviz_stocks_list/read_finviz_stocks_list
+cpp/build/
+
+# Built on the node, not committed (docs/automation/osa_sip_regression_cpp.md)
+cpp/bin/osa_regression_fit
+cpp/bin/osa_news_*_selftest
+cpp/bin/osa_news_manager
+cpp/bin/gxrepl
+cpp/bin/gxrepl.prev
+cpp/bin/gxrepl.new
+
+# C++ programs: cmake (cpp/CMakeLists.txt) builds them into cpp/bin on each node; they are never tracked
+# (11/11: tracked copies went stale and a pull that changed one failed --ff-only on a node that rebuilt it).
+# bindir keeps the folder in a fresh clone.
+/cpp/bin/*
+!/cpp/bin/README.md
+
+# Claude Code worktrees and session files (full source trees: never committed; security review S7)
+.claude/

@@ -1,0 +1,15 @@
+rc: 1
+--- stdout
+{
+ "backend": "claude_code",
+ "ok": true,
+ "skipped": "killed: owner stop",
+ "status": "skipped",
+ "why": "killed: owner stop"
+}
+
+--- stderr
+
+--- file cores/claude_ai/agent/KILL mode 0o644
+owner stop
+

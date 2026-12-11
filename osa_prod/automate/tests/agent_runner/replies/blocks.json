@@ -1,0 +1,5 @@
+{"id": "msg_fake_2", "type": "message", "role": "assistant", "model": "fake",
+ "content": [{"type": "thinking", "thinking": "", "signature": "x"},
+             {"type": "text", "text": "\n  {\"schema\": \"session_plan/1\", \"day\": \"@DAY@\", \"phase\": \"regular\", \"side\": \"long\", "},
+             {"type": "text", "text": "\"trade\": true, \"max_entries\": 3, \"reason\": \"ok\", \"context\": \"@CONTEXT@\"}\n\n"}],
+ "stop_reason": "end_turn", "usage": {"input_tokens": 10, "output_tokens": 10}}

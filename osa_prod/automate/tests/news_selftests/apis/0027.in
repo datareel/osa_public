@@ -1,0 +1,1 @@
+{"api": "sec_filings", "symbols": ["XRX", "ZZZZ"], "since": 1790884800.0, "data": "@T31d@", "settings": {"user_agent": "Test Operator ops@example.com"}, "responses": [{"match": "company_tickers.json", "body_file": "@FX@/sec_tickers.json"}, {"match": "data.sec.gov/submissions/CIK0009770450", "body_file": "@FX@/sec_submissions.json"}], "fake_now": 1793390400.0}

@@ -1,0 +1,5 @@
+Number,Timestamp,Type,Tags,Detail,Source,URL
+1,2026-09-29 12:14:23,Analyst,Analyst,Rosenblatt: main Buy -> Buy,Rosenblatt,
+2,2026-10-01 10:34:36,Analyst,Analyst,Cantor Fitzgerald: reit Overweight -> Overweight,Cantor Fitzgerald,
+3,2026-10-22 09:50:43,Analyst,Analyst,Needham: reit Buy -> Buy,Needham,
+4,2026-11-17 00:00:00,Earnings (upcoming),Earnings,Next earnings report 2026-11-17,yfinance calendar,

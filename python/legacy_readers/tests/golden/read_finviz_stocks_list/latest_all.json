@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--latest",
+  "--table=all",
+  "--data_dir=in/latest"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - No valuation table in in/latest\n"
+}

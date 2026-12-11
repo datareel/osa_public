@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":1,"error":null,"urls":["https://www.alphavantage.co/query?function=NEWS_SENTIMENT&tickers=BOOM&sort=LATEST&limit=50&time_from=20261027T2000&apikey=SECRETtoken12345"],"headers":[{"Accept":"application/json"}],"available":"daily budget of 2 requests spent"}

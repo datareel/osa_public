@@ -1,0 +1,2 @@
+{"ticket": {"ticker": "QRST", "side": "BUY", "tranches": [{"price": null, "shares": 10}], "order_type": "MARKET", "stop": null, "targets": [], "extended": false, "duration": "day", "note": "market buy", "mode": "paper", "id": "b10003", "created": "2026-11-20T08:00:00", "warnings": []}, "lines": [{"time": "2026-11-20T08:00:05", "event": "warning", "ticket": "b10003", "warnings": ["outside 9:30-16:00"]}]}
+rc=0

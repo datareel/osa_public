@@ -1,0 +1,3 @@
+Date,Time,Timezone,Open,High,Low,Close,Volume,PSAR,SAR_Trend,MACD,MACD_Signal,MACD_Hist,RSI_14,ADX_14,Score,Raw_Trend,Trend,Trend_Change,Trend_Age,Action
+2026-11-02,00:00:00,America/New_York,10,11,9.5,10.5,1200000,9.1,1,0.2,0.1,0.1,55,25,3,1,Bullish,0,4,HOLD
+2026-11-03,00:00:00,America/New_York,10.5,11,10,10.2,1300000,11.2,-1,0.05,0.1,-0.05,48,24,-1,-1,Bullish,0,5,HOLD

@@ -1,0 +1,10 @@
+{
+ "args": [
+  "--version"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "\nRead Finviz Data File version 3.00\nProduced by: DataReel Software Development\n\n",
+ "stderr": ""
+}

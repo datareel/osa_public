@@ -1,0 +1,108 @@
+<p class="lead">Every OSA log lives in <code>~/osa_data/logs</code> (<code>$OSAlogs</code>). Logs are never uploaded to
+the web site. This page lists each file, its format, how long it is kept and how to search it.</p>
+
+<h2>Three layers of logs</h2>
+<pre class="flow" title="Which log a line ends up in">
+[s] cron line
+Cron log: &lt;job&gt;_cron.log :: overwritten by every run; shows only that the wrapper started and its console output
+Wrapper log: &lt;wrapper&gt;_&lt;stamp&gt;.log :: one per run; everything the wrapper and the analyzer print (tee)
+Python run log: osa_&lt;model&gt;_run_&lt;stamp&gt;.log (TAM: run_&lt;stamp&gt;.log) | Rotating model log: osa_&lt;model&gt;.log :: DEBUG level, every run
+</pre>
+<ul>
+<li>The <b>cron log</b> answers "did cron start it?" Each cron line redirects with <code>&amp;&gt;</code>, so it holds
+the last run only.</li>
+<li>The <b>wrapper log</b> answers "what happened in this run, start to upload?" It has the start and finish times,
+the analyzer output, the exit code meaning and the upload result.</li>
+<li>The <b>Python logs</b> have DEBUG detail for every ticker. The console (and so the wrapper log) shows INFO and
+above, or what <code>--log-level</code> asks for.</li>
+</ul>
+
+<h2>Log files</h2>
+<table class="sortable">
+<thead><tr><th>File</th><th>Written by</th><th>Kept</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>osa_sip.log</code> (+ <code>.1</code> to <code>.10</code>)</td><td>SIP analyzer</td><td>rotates at 10 MB, 10 files</td><td>Every SIP run, DEBUG.</td></tr>
+<tr><td><code>osa_sip_run_&lt;stamp&gt;.log</code></td><td>SIP analyzer</td><td>newest max(10 x keep-runs, 30) files</td><td>One SIP run, DEBUG.</td></tr>
+<tr><td><code>osa_sip_screener_&lt;stamp&gt;.log</code></td><td><code>osa_sip_screener.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>One SIP wrapper run including the upload.</td></tr>
+<tr><td><code>run_osa_sip_model_mgr_&lt;stamp&gt;.log</code></td><td>SIP manager</td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>The console output of one manager-started run.</td></tr>
+<tr><td><code>osa_sip_manager.log</code></td><td>SIP manager, supervisor</td><td>rotating</td><td>Planning decisions, launches, preemptions, restarts.</td></tr>
+<tr><td><code>osa_sip_validate_&lt;stamp&gt;.log</code></td><td><code>osa_sip_validate.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>Validation and confidence run.</td></tr>
+<tr><td><code>osa_tam.log</code> (+ rotations)</td><td>TAM analyzer</td><td>10 MB x 10</td><td>Every TAM run, DEBUG.</td></tr>
+<tr><td><code>run_&lt;stamp&gt;.log</code></td><td>TAM analyzer</td><td>newest max(10 x keep-runs, 30)</td><td>One TAM run.</td></tr>
+<tr><td><code>run_osa_tam_model_&lt;stamp&gt;.log</code></td><td><code>run_osa_tam_model.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>TAM wrapper, update time and uploads.</td></tr>
+<tr><td><code>osa_tam_watchlists_&lt;stamp&gt;.log</code></td><td><code>osa_tam_watchlists.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>Watch lists read, run statistics, reports written.</td></tr>
+<tr><td><code>osa_tam_runtimes.csv</code></td><td><code>osa_tam_watchlists.sh</code></td><td>forever (one line per run)</td><td>Run time history for trend tracking.</td></tr>
+<tr><td><code>osa_fam.log</code> (+ rotations)</td><td>FAM analyzer</td><td>10 MB x 10</td><td>Every FAM run, DEBUG.</td></tr>
+<tr><td><code>osa_fam_run_&lt;stamp&gt;.log</code></td><td>FAM analyzer</td><td>newest max(10 x keep-runs, 30)</td><td>One FAM run.</td></tr>
+<tr><td><code>osa_fam_watchlists_&lt;stamp&gt;.log</code></td><td><code>osa_fam_watchlists.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>FAM wrapper run and upload.</td></tr>
+<tr><td><code>osa_archive_&lt;stamp&gt;.log</code></td><td><code>osa_archive.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>Files archived and logs purged.</td></tr>
+<tr><td><code>osa_update_&lt;stamp&gt;.log</code></td><td><code>osa_update.sh</code></td><td><code>OSA_LOG_KEEP_DAYS</code></td><td>Paused lines, stopped and restarted jobs, pulls.</td></tr>
+<tr><td><code>*_cron.log</code></td><td>cron redirection</td><td>last run only</td><td>See <a href="automation.html#the-production-crontab">the crontab table</a>.</td></tr>
+<tr><td><code>~/osa_data/trading/webull/&lt;mode&gt;/&lt;date&gt;.jsonl</code></td><td>SIP trader</td><td>forever</td><td>The trading ledger: every decision, order and fill (not in <code>logs/</code>).</td></tr>
+</tbody>
+</table>
+
+<h2>Line format</h2>
+<p>The Python logs use one format:</p>
+<pre><code>2026-10-23 09:30:41 INFO    [osa_sip.ticker] NVDA: SIP score 64, Bullish LONG WATCH, volume 2.3x, change +3.1%
+2026-10-23 09:30:44 WARNING [osa_sip.ticker] XYZ: news unavailable: ...
+2026-10-23 09:31:02 ERROR   [osa_sip.pipeline] ABC: skipped - only 12 bars returned, need at least 60</code></pre>
+<p>Time, level, logger name in brackets, and for per-ticker lines the ticker first. The wrapper scripts add plain
+lines such as <code>WARNING - Done, but some tickers could not be analyzed</code> and
+<code>ERROR - Upload failed (rsync exit codes 12 and 1), the website shows the previous data</code>.</p>
+<p>yfinance's own "404 / no data found / possibly delisted" noise for symbols with no data is filtered out, so
+<code>grep -i error</code> finds only failures that matter. Rate limit messages (<code>429</code>,
+<code>Too Many Requests</code>) are kept.</p>
+
+<h2>Useful searches</h2>
+<pre><code>cd ~/osa_data/logs
+ls -t | head                                              # newest logs first
+grep -h "finished:" osa_sip_run_*.log | tail              # SIP runs: analyzed / failed counts
+grep -E "ERROR|Traceback" osa_sip_screener_$(date +%Y%m%d)_*.log
+grep -c "price history .* retry" osa_sip.log              # Yahoo rate limiting
+grep -h "Upload failed" *_$(date +%Y%m%d)_*.log           # uploads that failed today
+grep -h "gainers screen" osa_sip.log | tail -3            # what the gainers screen added
+tail -f osa_sip_manager.log                               # follow the SIP manager
+column -s, -t &lt; osa_tam_runtimes.csv | tail              # TAM run times</code></pre>
+
+<h2 id="log-rotate-and-purge">Log rotate and purge</h2>
+<p><code>automate/osa_log_rotate.sh</code> keeps the log folder clean: every SIP run (every 5 minutes on a busy day),
+TAM, FAM, validate, trader and update run writes its own stamped log, so the folder gains hundreds of files a day.
+Only bash, coreutils, findutils, gzip and <code>flock</code> are needed (RHEL 8, 9, 10; no root, no logrotate config).
+Notes: <code>docs/automation/osa_log_rotate.md</code>.</p>
+<pre class="flow" title="osa_log_rotate.sh rotate (01:10) and purge (01:40)">
+[s] cron 01:10 rotate, 01:40 purge (one shared lock: logs/.osa_log_rotate.lock)
+[d] A *.log with a _YYYYmmdd_HHMMSS stamp from before today?
+Move to logs/archive/YYYYmmdd/ and gzip :: skipped: open by a process, changed in the last 60 min, osa_sip/tam/fam/manager.log
+[d] An un-stamped log (e.g. *_cron.log) over OSA_LOG_ROTATE_MB?
+Move to logs/archive/&lt;today&gt;/&lt;name&gt;.&lt;stamp&gt;.log.gz
+purge: delete archive day folders older than OSA_LOG_KEEP_DAYS; optional size cap OSA_LOG_ARCHIVE_MAX_MB
+[o] osa_log_rotate_&lt;stamp&gt;.log :: last line: Finished at ...: N rotated, N error(s), N warning(s)
+</pre>
+<table>
+<thead><tr><th>Command</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>rotate</code></td><td>Per-run logs from before today into <code>logs/archive/YYYYmmdd/</code> (the day in the name), gzipped; big un-stamped logs too.</td></tr>
+<tr><td><code>purge</code></td><td>Deletes archive day folders older than <code>OSA_LOG_KEEP_DAYS</code> and any per-run log at the top level past that age (a warning: rotate is not running). With <code>OSA_LOG_ARCHIVE_MAX_MB</code>, also the oldest days until the archive fits (today and yesterday always kept).</td></tr>
+<tr><td><code>status</code></td><td>Folder size, file counts, archive days, settings, free disk, the last result line.</td></tr>
+<tr><td><code>all</code></td><td><code>rotate</code>, then <code>purge</code>.</td></tr>
+</tbody>
+</table>
+<p>Options: <code>--dry-run</code> (change nothing), <code>-h</code>. Exit codes: 0 done, 1 something failed, 64 bad
+options, 75 another run holds the lock. Only files under <code>$OSAlogs</code> are ever deleted; anything that is not a
+<code>*.log</code> (for example <code>osa_tam_runtimes.csv</code>) is left alone.</p>
+<pre><code>osa_log_rotate.sh status
+osa_log_rotate.sh all --dry-run
+zcat ~/osa_data/logs/archive/20261022/osa_sip_run_20261022_093000.log.gz | less</code></pre>
+
+<h2>Retention</h2>
+<ul>
+<li>Per-run logs are kept <code>OSA_LOG_KEEP_DAYS</code> (30) days: today's at the top level, older days gzipped in
+<code>logs/archive/YYYYmmdd/</code> (see above).</li>
+<li>The rotating <code>osa_&lt;model&gt;.log</code> files are bounded by size (10 MB x 10) and are never deleted by the
+archiver.</li>
+<li>Each analyzer keeps its newest max(10 x <code>--keep-runs</code>, 30) Python run logs and deletes older ones at
+the end of a run.</li>
+<li><code>automate/osa_archive.sh</code> deletes per-run logs (<code>run_*.log</code> and <code>*_&lt;digits&gt;*.log</code>)
+older than <code>OSA_LOG_KEEP_DAYS</code> (30) every evening; with the rotate job running there are none left for it. See <a href="archiving.html">Data archiving</a>.</li>
+</ul>

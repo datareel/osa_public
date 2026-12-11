@@ -1,0 +1,8 @@
+# NAME:AI and Computer Hardware Stocks
+# PROC:YES
+APPL
+DELL
+HPE
+RXT
+STX
+WYFI

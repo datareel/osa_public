@@ -1,0 +1,1 @@
+{"api": "finnhub", "symbols": ["XRX"], "since": 1793217600.0, "data": "@T17d@", "settings": {}, "responses": [{"match": "finnhub.io", "body_file": "@FX@/finnhub.json"}], "fake_now": 1793390400.0}

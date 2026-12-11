@@ -1,0 +1,207 @@
+{
+ "updated": "2026-11-01T20:09:01Z",
+ "items": [
+  {
+   "key": "7e29ee958a48e9c6:RKLB",
+   "id": "7e29ee958a48e9c6",
+   "symbol": "RKLB",
+   "rating": "up_lot",
+   "rule": "surge",
+   "conf": 0.5,
+   "score": 2,
+   "title": "Orbital Acme (RKLB) stock soars toward a record high on launch backlog",
+   "url": "https://example.com/news/orbital-acme-stock-soars",
+   "publisher": "Example Wire",
+   "apis": [
+    "nasdaq"
+   ],
+   "kind": "news",
+   "tags": [],
+   "published": "2026-11-01T11:53:21Z",
+   "seen": "2026-11-01T12:53:21Z",
+   "rated": "2026-11-01T12:59:51Z",
+   "liquidity": "ok",
+   "price": 54.73,
+   "avg_volume": 19340490.0,
+   "float_shares": 589340000.0,
+   "market_cap": 32753700000.0,
+   "check": {
+    "verdict": "downgrade",
+    "rating_after": "up_little",
+    "points": -2,
+    "reasons": [
+     "trend: under the 20 and 50 day averages",
+     "-1 price under VWAP 55.10 against the news",
+     "-1 recent offering / shelf: 2026-11-01 Orbital Acme (RKLB) files a shelf registration"
+    ],
+    "quote": {
+     "last": 55.0,
+     "vwap": 55.10414703354205,
+     "volume": 14807479.0,
+     "time": "2026-10-30T23:59:00Z"
+    },
+    "facts": {
+     "price": 54.73,
+     "avg_volume": 19340490.0,
+     "float_shares": 589340000.0,
+     "short_float": 0.07690000000000001,
+     "market_cap": 32753700000.0,
+     "runway_months": 124.2,
+     "rsi": 39.97,
+     "atr": 4.02
+    },
+    "checked": "2026-11-01T12:59:52Z",
+    "seconds": 0.83
+   },
+   "rating_after": "up_little"
+  },
+  {
+   "key": "61888e962f3fce92:PLTR",
+   "id": "61888e962f3fce92",
+   "symbol": "PLTR",
+   "rating": "up_lot",
+   "rule": "surge",
+   "conf": 0.5,
+   "score": 2,
+   "title": "Zeta Analytics (PLTR) shares surge as lab supply prices jump",
+   "url": "https://example.com/news/zeta-analytics-shares-surge",
+   "publisher": "Example News",
+   "apis": [
+    "finnhub"
+   ],
+   "kind": "news",
+   "tags": [],
+   "published": "2026-11-01T11:30:00Z",
+   "seen": "2026-11-01T13:55:23Z",
+   "rated": "2026-11-01T13:55:54Z",
+   "liquidity": "ok",
+   "price": 184.11,
+   "avg_volume": 31100660.0,
+   "float_shares": 2209790000.0,
+   "market_cap": 442427060000.0,
+   "check": {
+    "verdict": "downgrade",
+    "rating_after": "up_little",
+    "points": -2,
+    "reasons": [
+     "trend: under the 20 and 50 day averages",
+     "-1 price under VWAP 187.26 against the news",
+     "-1 recent offering / shelf: 2026-10-30 Zeta Analytics (PLTR) prices an at-the-market offering"
+    ],
+    "quote": {
+     "last": 184.7832,
+     "vwap": 187.26071372258326,
+     "volume": 39855970.0,
+     "time": "2026-10-30T23:57:00Z"
+    },
+    "facts": {
+     "price": 184.11,
+     "avg_volume": 31100660.0,
+     "float_shares": 2209790000.0,
+     "short_float": 0.0254,
+     "market_cap": 442427060000.0,
+     "rsi": 41.86,
+     "atr": 8.28
+    },
+    "checked": "2026-11-01T13:55:54Z",
+    "seconds": 0.33
+   },
+   "rating_after": "up_little"
+  },
+  {
+   "key": "5af36e5208e20128:ZQWD",
+   "id": "5af36e5208e20128",
+   "symbol": "ZQWD",
+   "rating": "dumped",
+   "rule": "bankruptcy",
+   "conf": 0.9,
+   "score": -3,
+   "title": "Quillwood Widgets Plc (ZQWD) Files for Bankruptcy",
+   "url": "https://example.com/news/quillwood-widgets-files-for-bankruptcy",
+   "publisher": "Sample Newswire",
+   "apis": [
+    "alpaca_stream",
+    "alpaca"
+   ],
+   "kind": "news",
+   "tags": [
+    "Legal"
+   ],
+   "published": "2026-11-01T07:01:58Z",
+   "seen": "2026-11-01T07:03:20Z",
+   "rated": "2026-11-01T07:23:01Z",
+   "liquidity": "unknown",
+   "price": null,
+   "avg_volume": null,
+   "float_shares": null,
+   "market_cap": null,
+   "check": {
+    "verdict": "confirm",
+    "rating_after": "dumped",
+    "points": 0,
+    "reasons": [],
+    "quote": {},
+    "facts": {},
+    "checked": "2026-11-01T07:23:02Z",
+    "seconds": 1.11
+   },
+   "rating_after": "dumped"
+  },
+  {
+   "key": "3aa51159c2bfa0e8:MSFT",
+   "id": "3aa51159c2bfa0e8",
+   "symbol": "MSFT",
+   "rating": "up_lot",
+   "rule": "big deal",
+   "conf": 0.6,
+   "score": 2,
+   "title": "Acme Software (MSFT) Lands $25 Billion Cloud Contract",
+   "url": "https://example.com/news/acme-software-lands-contract",
+   "publisher": "Example News",
+   "apis": [
+    "finnhub"
+   ],
+   "kind": "news",
+   "tags": [
+    "Product"
+   ],
+   "published": "2026-11-01T01:10:21Z",
+   "seen": "2026-11-01T04:52:55Z",
+   "rated": "2026-11-01T04:54:29Z",
+   "liquidity": "ok",
+   "price": 521.91,
+   "avg_volume": 25512070.0,
+   "float_shares": 7311520000.0,
+   "market_cap": 3875804880000.0,
+   "check": {
+    "verdict": "confirm",
+    "rating_after": "up_lot",
+    "points": 1,
+    "reasons": [
+     "trend mixed",
+     "+1 price over VWAP 521.84",
+     "+1 volume 2.1x the daily average already",
+     "-1 recent offering / shelf: 2026-10-31 Acme Software (MSFT) files a shelf registration"
+    ],
+    "quote": {
+     "last": 522.992,
+     "vwap": 521.8363205078966,
+     "volume": 54333227.0,
+     "time": "2026-10-30T23:59:00Z"
+    },
+    "facts": {
+     "price": 521.91,
+     "avg_volume": 25512070.0,
+     "float_shares": 7311520000.0,
+     "short_float": 0.009000000000000001,
+     "market_cap": 3875804880000.0,
+     "rsi": 49.02,
+     "atr": 11.88
+    },
+    "checked": "2026-11-01T04:54:30Z",
+    "seconds": 0.24
+   },
+   "rating_after": "up_lot"
+  }
+ ]
+}

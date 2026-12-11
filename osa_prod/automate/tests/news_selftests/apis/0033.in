@@ -1,0 +1,1 @@
+{"api": "google", "symbols": ["QZS"], "since": 0, "data": "@T37d@", "settings": {}, "responses": [{"match": "news.google.com", "body_file": "@FX@/google.xml"}], "fake_now": 1793390400.0}

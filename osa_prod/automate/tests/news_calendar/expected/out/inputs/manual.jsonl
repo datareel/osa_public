@@ -1,0 +1,6 @@
+{"action":"actual","actual":0.4,"at":"2026-11-13T15:30:00Z","day":"2026-11-13","kind":"macro_release","name":"CPI","note":"a person's number","symbol":"","to_day":"","to_time":""}
+{"action":"moved","actual":null,"at":"2026-11-13T15:40:00Z","day":"2026-12-04","kind":"macro_release","name":"Employment Situation","note":"","symbol":"","to_day":"2026-12-11","to_time":"10:00"}
+{"action":"postponed","actual":null,"at":"2026-11-13T15:41:00Z","day":"2026-12-09","kind":"central_bank","name":"FOMC rate decision","note":"","symbol":"","to_day":"","to_time":""}
+{"action":"cancelled","actual":null,"at":"2026-11-13T15:42:00Z","day":"2026-11-12","kind":"earnings","name":"ACMR earnings","note":"","symbol":"ACMR","to_day":"","to_time":""}
+{"action":"clear","actual":null,"at":"2026-11-13T15:43:00Z","day":"2026-12-09","kind":"central_bank","name":"FOMC rate decision","note":"","symbol":"","to_day":"","to_time":""}
+{"action":"cancelled","actual":null,"at":"2026-11-13T15:44:00Z","day":"2026-11-30","kind":"macro_release","name":"Quarterly Services Survey","note":"","symbol":"","to_day":"","to_time":""}

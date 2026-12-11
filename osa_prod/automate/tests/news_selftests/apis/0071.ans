@@ -1,0 +1,1 @@
+{"available":"not implemented (framework only)","settings":{"enabled":false,"poll_sec":300,"slow_poll_sec":3600,"rate_per_min":40,"batch_size":1,"max_symbols":150,"timeout_sec":20,"lookback_hours":72,"sip_direct":false,"max_requests_per_day":0},"kind":"per_symbol","title":"Yahoo Finance news (removed 11/20: no yfinance news)","implemented":false}

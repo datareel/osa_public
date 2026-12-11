@@ -1,0 +1,21 @@
+Usage: read_trend_forecast [args] [folder or summary CSV ...]
+Reads every *squeeze_trend_forecast_summary_YYYYMMDD_HHMMSS.csv file in the given
+folders (default: current folder) and lists the newest forecast for every ticker,
+most bullish first.
+args: 
+     --help                Print help message and exit
+     --version             Print version number and exit
+     --debug               Enable debug mode default level --debug=1
+     --verbose             Turn on verbose messaging to stderr
+     --csv                 Output CSV instead of a text table
+     --all                 List every row of every file, not only the newest per ticker
+     --sortby=COLUMN       Sort by any CSV column (default Bullish_Score, descending)
+     --ascending           Sort ascending instead of descending
+     --top=N               Only list the first N rows
+     --html                Rebuild each run's HTML report (same as trend_report.py)
+     --html_latest[=NAME]  Write one HTML report of the newest forecast per ticker
+                           (default name trend_report_latest.html)
+     --outdir=DIR          Folder for the HTML reports (default: the CSV folder);
+                           charts are copied there
+     --table_url=URL       Link to the sortable table page (default trend_table.html)
+

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--table",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The table switch requires an input argument\n",
+ "stderr": ""
+}

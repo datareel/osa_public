@@ -1,0 +1,4 @@
+﻿Generated,Ticker,Close,Bullish_Score,Trend,Squeeze_Final_Action,Sell_Target_1,Buy_Target_1,Stop,Extra_Column
+2026-10-28 09:31:00,quot,123.45,33.3,Bullish,BUY,131.05,118.2,109.5,"x,y"
+2026-10-28 09:31:00,NEW1,123.45,88.88,Bullish,BUY,131.05,118.2,109.5,
+2026-10-28 09:31:00,,123.45,99,Bullish,BUY,131.05,118.2,109.5,

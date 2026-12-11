@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "id": "public_AAA_0941",
+ "day": "2026-11-18",
+ "account": "paper",
+ "core": "public",
+ "entry_type": "plan_limit",
+ "ticker": "AAA",
+ "result": "Win",
+ "net": 20.0,
+ "net_pct": 0.1,
+ "shares": 100,
+ "avg_buy": 2.0,
+ "avg_sell": 2.2,
+ "plan": {
+  "Buy_Start": 2.0,
+  "Add_Price": 2.0,
+  "Stop_Exit": 1.9,
+  "Sell_Target_1": 2.2,
+  "Sell_Target_2": 2.2,
+  "Reward_Risk": 2.5
+ },
+ "fills": [
+  {
+   "time": "2026-11-18T09:41:05",
+   "client_order_id": "osa261118AAAb1",
+   "leg": "b1",
+   "side": "BUY",
+   "order_type": "LIMIT",
+   "qty": 100.0,
+   "price": 2.0
+  },
+  {
+   "time": "2026-11-18T10:15:20",
+   "client_order_id": "osa261118AAAx1",
+   "leg": "x1",
+   "side": "SELL",
+   "order_type": "LIMIT",
+   "qty": 100.0,
+   "price": 2.2
+  }
+ ],
+ "exits": [
+  {
+   "time": "2026-11-18T10:14:59",
+   "event": "plan_exit",
+   "reason": "target 1 reached & held <2.2>",
+   "stop": null
+  }
+ ],
+ "events": [
+  {
+   "time": "2026-11-18T09:40:02",
+   "event": "entry_levels",
+   "ticker": "AAA",
+   "levels": {
+    "Buy_Start": 2.0,
+    "Add_Price": 2.0,
+    "Stop_Exit": 1.9,
+    "Sell_Target_1": 2.2,
+    "Sell_Target_2": 2.2,
+    "Reward_Risk": 2.5,
+    "Direction": "Bullish",
+    "Exit_Plan": null
+   },
+   "entry_type": "plan_limit"
+  },
+  {
+   "time": "2026-11-18T09:40:02",
+   "event": "placed",
+   "intent": {
+    "ticker": "AAA",
+    "leg": "b1",
+    "side": "BUY",
+    "order_type": "LIMIT",
+    "quantity": 100,
+    "client_order_id": "osa261118AAAb1",
+    "limit_price": 2.0,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "entry",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118AAAb1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T09:40:30",
+   "event": "status",
+   "client_order_id": "osa261118AAAb1",
+   "ticker": "AAA",
+   "status": "SUBMITTED",
+   "filled_qty": 0,
+   "filled_price": null,
+   "order_id": "VIRT-osa261118AAAb1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T09:41:05",
+   "event": "status",
+   "client_order_id": "osa261118AAAb1",
+   "ticker": "AAA",
+   "status": "FILLED",
+   "filled_qty": 100.0,
+   "filled_price": 2.0,
+   "order_id": "VIRT-osa261118AAAb1",
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T09:41:10",
+   "event": "placed",
+   "intent": {
+    "ticker": "AAA",
+    "leg": "x1",
+    "side": "SELL",
+    "order_type": "LIMIT",
+    "quantity": 100,
+    "client_order_id": "osa261118AAAx1",
+    "limit_price": 2.2,
+    "stop_price": null,
+    "combo_type": "NORMAL",
+    "combo_id": "",
+    "purpose": "exit",
+    "session": "ALL"
+   },
+   "order_id": "VIRT-osa261118AAAx1",
+   "combo_order_id": null,
+   "version": 1,
+   "slot": "regular"
+  },
+  {
+   "time": "2026-11-18T10:14:59",
+   "event": "plan_exit",
+   "ticker": "AAA",
+   "reason": "target 1 reached & held <2.2>"
+  },
+  {
+   "time": "2026-11-18T10:15:20",
+   "event": "status",
+   "client_order_id": "osa261118AAAx1",
+   "ticker": "AAA",
+   "status": "FILLED",
+   "filled_qty": 100.0,
+   "filled_price": 2.2,
+   "order_id": "VIRT-osa261118AAAx1",
+   "slot": "regular"
+  }
+ ],
+ "settings": {
+  "source": "current",
+  "path": "DATA/trading/trade_settings_paper.json",
+  "settings": {
+   "max_open_positions": 5,
+   "extended_hours": false,
+   "stop_pct": 3.5
+  }
+ },
+ "git_commit": "",
+ "bars_1m": [
+  {
+   "t": "2026-11-18T14:40:00Z",
+   "o": 2.0,
+   "h": 2.01,
+   "l": 1.99,
+   "c": 2.0,
+   "v": 1200
+  }
+ ],
+ "review": {},
+ "htf": {},
+ "mtf": {},
+ "likely_cause": null,
+ "notes": "good one",
+ "internal": "news headlines and trade data: never publish"
+}

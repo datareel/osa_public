@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/troubleshooting.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html" class="here" aria-current="page">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>Troubleshooting</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#first-checks">First checks</a></li><li><a href="#common-problems">Common problems</a></li><li><a href="#run-a-model-by-hand-to-reproduce">Run a model by hand to reproduce</a></li></ol></details>
+<p class="lead">A checklist for "the site looks stale" or "a run failed", then the common problems by symptom.
+Each model page has a model specific troubleshooting section too.</p>
+
+<h2 id="first-checks">First checks<a class="anchor" href="#first-checks" aria-label="Link to this section">#</a></h2>
+<figure class="diagram"><svg class="flow" viewBox="0 0 820 482" role="img" aria-label="Where to look first" xmlns="http://www.w3.org/2000/svg"><defs><marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="fl-head" d="M0,0 L10,5 L0,10 z"/></marker></defs><path class="fl-line" d="M300.0,46 V61.0 H300.0 V74" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,116 V131.0 H300.0 V144" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,218 V233.0 H300.0 V246" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,304 V319.0 H300.0 V332" marker-end="url(#fl-arrow)"/><path class="fl-line" d="M300.0,390 V405.0 H300.0 V418" marker-end="url(#fl-arrow)"/><rect class="fl-start" x="20.0" y="14" width="560.0" height="32" rx="16.0"/><text class="fl-t" x="300.0" y="34.0" text-anchor="middle">Something looks wrong on the site</text><polygon class="fl-dec" points="32.0,76 568.0,76 580.0,96.0 568.0,116 32.0,116 20.0,96.0"/><text class="fl-t" x="300.0" y="100.0" text-anchor="middle">Is the update time on the data status page old?</text><line class="fl-dash" x1="582" y1="96.0" x2="598" y2="96.0"/><text class="fl-n" x="602" y="92.0">the update time is only</text><text class="fl-n" x="602" y="108.0">written for exit 0 or 2</text><polygon class="fl-dec" points="32.0,146 568.0,146 580.0,182.0 568.0,218 32.0,218 20.0,182.0"/><text class="fl-t" x="300.0" y="186.0" text-anchor="middle">Did cron start the job?</text><line class="fl-dash" x1="582" y1="182.0" x2="598" y2="182.0"/><text class="fl-n" x="602" y="162.0">crontab -l, the</text><text class="fl-n" x="602" y="178.0">&lt;job&gt;_cron.log time stamp,</text><text class="fl-n" x="602" y="194.0">osa_update.sh status</text><text class="fl-n" x="602" y="210.0">(paused?)</text><polygon class="fl-dec" points="32.0,248 568.0,248 580.0,276.0 568.0,304 32.0,304 20.0,276.0"/><text class="fl-t" x="300.0" y="280.0" text-anchor="middle">Did the run finish?</text><line class="fl-dash" x1="582" y1="276.0" x2="598" y2="276.0"/><text class="fl-n" x="602" y="264.0">wrapper log: exit code</text><text class="fl-n" x="602" y="280.0">line; Python run log: &quot;run</text><text class="fl-n" x="602" y="296.0">... finished&quot;</text><polygon class="fl-dec" points="32.0,334 568.0,334 580.0,362.0 568.0,390 32.0,390 20.0,362.0"/><text class="fl-t" x="300.0" y="366.0" text-anchor="middle">Did the upload work?</text><line class="fl-dash" x1="582" y1="362.0" x2="598" y2="362.0"/><text class="fl-n" x="602" y="350.0">&quot;Upload failed&quot; in the</text><text class="fl-n" x="602" y="366.0">wrapper log, ssh key,</text><text class="fl-n" x="602" y="382.0">OSA_UPLOAD</text><rect class="fl-start" x="20.0" y="420" width="560.0" height="48" rx="24.0"/><text class="fl-t" x="300.0" y="440.0" text-anchor="middle">Data on the host but the page is wrong: check the websites repository and the</text><text class="fl-t" x="300.0" y="456.0" text-anchor="middle">PHP data path</text></svg><figcaption>Where to look first</figcaption></figure>
+<pre><code>~/git/osa_public/automate/osa_update.sh status        # is cron paused? jobs waiting for a restart?
+~/git/osa_public/automate/osa_sip_manager.sh status   # is the SIP manager running, what is the current run doing?
+crontab -l | grep -n OSA_PAUSED                       # paused lines left behind
+ls -lt ~/osa_data/logs | head -20                     # newest logs
+for f in ~/osa_data/all_stocks/osa_*_last_update.txt; do echo "$f $(date -d @$(cat $f))"; done</code></pre>
+
+<h2 id="common-problems">Common problems<a class="anchor" href="#common-problems" aria-label="Link to this section">#</a></h2>
+<table class="sortable">
+<thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>Every job stopped running</td><td>An <code>osa_update.sh stop</code> was not followed by <code>start</code>; lines still carry <code>#OSA_PAUSED#</code></td><td><code>osa_update.sh start</code> (add <code>--crontab FILE</code> to install the repo schedule).</td></tr>
+<tr><td>The OCA (crypto) jobs disappeared</td><td>Someone ran a plain <code>crontab FILE</code></td><td>Restore from <code>~/osa_data/var/osa_update</code> backup or re-merge both blocks with each project's update script.</td></tr>
+<tr><td>Exit 3, "another run is active"</td><td>A run of the same model still holds the lock</td><td>Normal if a run is going. If no process is running, the lock is released when the file handle closes; check <code>ps -ef | grep osa_</code>.</td></tr>
+<tr><td>SIP "no table returned" for every Finviz table</td><td>No token, so the free scraper hit the Cloudflare wall</td><td><code>source ~/.finviz_auth</code>; check <code>FINVIZ_AUTH_TOKEN</code> is set in the cron line's environment.</td></tr>
+<tr><td>SIP universe source shows Nasdaq or Yahoo</td><td>The Finviz Elite export failed (token expired, network)</td><td>Test the token with <code>python/get_market_data/finvizelite/get_finvizelite_stock_table.py</code>.</td></tr>
+<tr><td>Many <code>price history ... retry</code> lines</td><td>Yahoo rate limiting</td><td>Fewer SIP candidates (<code>fast</code> profile), lower cadence, larger <code>--request-delay</code>, keep TAM out of SIP windows.</td></tr>
+<tr><td>"Upload failed (rsync exit codes 255 ...)"</td><td>ssh key not found from cron, host key unknown, host down</td><td>Set <code>OSA_UPLOAD_KEY</code> in the crontab; run the ssh command by hand once.</td></tr>
+<tr><td>Upload exit 12 or 30 / 35</td><td>Network stall or timeout</td><td>Retries handle short outages; check the host.</td></tr>
+<tr><td>Pre-market picks still showing after 9:30</td><td>The 9:30 open run did not run or failed</td><td><code>osa_sip_manager.sh history</code>; look for a preempted or failed open run.</td></tr>
+<tr><td>SIP manager status: heartbeat stale</td><td>Manager hung; the supervisor restarts it after 120 s, cron <code>ensure</code> after 90 s more</td><td>Wait a minute; else <code>stop</code> then <code>start</code>, and read <code>osa_sip_manager.log</code>.</td></tr>
+<tr><td>Validation: "no list for the day"</td><td>No archived day trade list at or before 9:30 that day (holiday, no pre-open run)</td><td>Expected on holidays; otherwise check the pre-open run in <code>history</code>.</td></tr>
+<tr><td>Trader did nothing all day</td><td>Kill switch tripped, <code>OSA_TRADING_DISABLED</code> set, or the plan file is old</td><td><code>osa_trader.sh status --mode dry_run</code>; the ledger shows the reason.</td></tr>
+<tr><td>Disk full</td><td>Archive history and quotes grow forever</td><td>See <a href="archiving.html#checking-disk-use">Checking disk use</a>; set <code>OSA_ARCHIVE_KEEP_DAYS</code> if needed.</td></tr>
+<tr><td>TAM page missing a ticker</td><td>The ticker failed (no history) or its watch list has <code># PROC:NO</code></td><td><code>osa_tam_watchlists.sh -n</code> lists what would run; the run log names failed tickers.</td></tr>
+<tr><td>FAM rating "Limited data"</td><td>Under half of the score points had data (thin Yahoo profile, no Elite token)</td><td>Run with the Finviz Elite token.</td></tr>
+</tbody>
+</table>
+
+<h2 id="run-a-model-by-hand-to-reproduce">Run a model by hand to reproduce<a class="anchor" href="#run-a-model-by-hand-to-reproduce" aria-label="Link to this section">#</a></h2>
+<pre><code>. ~/.finviz_auth
+cd ~/git/osa_public/python/osa_sip
+OSA_UPLOAD=0 ./osa_sip_analyzer.py --source none --log-level DEBUG AAPL   # one ticker, full detail
+cd ../osa_tam && ./osa_tam_analyzer.py --log-level DEBUG AAPL
+cd ../osa_fam && ./osa_fam_analyzer.py --log-level DEBUG AAPL</code></pre>
+<p>Running the analyzer directly never uploads and never writes the update time, so it is safe to try. It does write
+to <code>~/osa_data</code>; add <code>--data-dir /tmp/osa_test</code> to keep production files untouched.</p>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="process_check.html">&larr; SIP process checker</a><a class="next" href="bash.html">BASH scripts &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

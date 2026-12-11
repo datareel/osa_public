@@ -1,0 +1,112 @@
+{
+ "generated": "2026-11-18T10:15:00",
+ "picks": [
+  {
+   "id": "20261118094000-MANP-000000",
+   "ticker": "MANP",
+   "side": "long",
+   "reason": "watch it",
+   "source": "manual:tester",
+   "created": "2026-11-18T09:40:00",
+   "expires": "day",
+   "expires_at": "2026-11-18T20:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "pre",
+    "regular",
+    "post"
+   ],
+   "priority": 5,
+   "action": "add"
+  },
+  {
+   "id": "20261118094000-KEEPR-000002",
+   "ticker": "KEEPR",
+   "side": "long",
+   "reason": "Finviz gainers #3",
+   "source": "finviz:gainers",
+   "created": "2026-11-18T09:40:00",
+   "expires": "regular",
+   "expires_at": "2026-11-18T16:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "regular"
+   ],
+   "priority": 1,
+   "action": "add"
+  },
+  {
+   "id": "20261118101500-GAINA-d99d8d",
+   "ticker": "GAINA",
+   "side": "long",
+   "reason": "Finviz gainers #2: +45.1%, volume 30,000,000, $4.20",
+   "source": "finviz:gainers",
+   "created": "2026-11-18T10:15:00",
+   "expires": "regular",
+   "expires_at": "2026-11-18T16:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "regular"
+   ],
+   "priority": 1,
+   "action": "add"
+  },
+  {
+   "id": "20261118101500-GAINB-6bdd7f",
+   "ticker": "GAINB",
+   "side": "long",
+   "reason": "Finviz gainers #7: +18.0%, volume 6,000,000, $22.50",
+   "source": "finviz:gainers",
+   "created": "2026-11-18T10:15:00",
+   "expires": "regular",
+   "expires_at": "2026-11-18T16:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "regular"
+   ],
+   "priority": 1,
+   "action": "add"
+  },
+  {
+   "id": "20261118101500-GAINC-96f944",
+   "ticker": "GAINC",
+   "side": "long",
+   "reason": "Finviz gainers #10: +11.0%, volume 2,500,000, $7.75",
+   "source": "finviz:gainers",
+   "created": "2026-11-18T10:15:00",
+   "expires": "regular",
+   "expires_at": "2026-11-18T16:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "regular"
+   ],
+   "priority": 1,
+   "action": "add"
+  },
+  {
+   "id": "20261118101500-GAIND-11da6a",
+   "ticker": "GAIND",
+   "side": "long",
+   "reason": "Finviz gainers #11: +10.5%, volume 1,200,000, $18.20",
+   "source": "finviz:gainers",
+   "created": "2026-11-18T10:15:00",
+   "expires": "regular",
+   "expires_at": "2026-11-18T16:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "regular"
+   ],
+   "priority": 1,
+   "action": "add"
+  }
+ ],
+ "blocked": {
+  "BLKD": "2026-11-18T20:00:00"
+ },
+ "counts": {
+  "active": 6,
+  "manual": 1,
+  "feed": 5,
+  "requests": 9
+ }
+}

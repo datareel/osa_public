@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--upper_volume=abc",
+  "in/ties_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "ERROR - The upper_volume switch requires an input argument\n",
+ "stderr": ""
+}

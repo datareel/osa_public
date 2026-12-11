@@ -1,0 +1,9 @@
+rc: 2
+--- stdout
+
+--- stderr
+usage: osa_core_agent run [-h] --core CORE --point
+                          {session_plan,pick_review,sizing,exits,nightly_tune,trade_plan}
+                          [--key KEY]
+osa_core_agent run: error: the following arguments are required: --point
+

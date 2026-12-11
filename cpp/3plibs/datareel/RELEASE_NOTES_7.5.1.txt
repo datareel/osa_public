@@ -1,0 +1,45 @@
+DataReel 7.5.1 Release Notes, 12/05/2026
+DataReel Copyright (c) 2001-2026 DataReel Software Development
+
+DataReel 7.5.1 is a bug fix release of 7.5 (11/26/2026) and the
+current DataReel release. It has the fixes of 7.5.1 alpha 1 and beta 1
+(below) and nothing else; upgrading from 7.5 needs no code change, only
+a rebuild of every program that links DataReel. Please report problems
+through https://datareel.com/contact.php.
+
+No change touches the on-disk format, the gxStream or gxObjRepl wire
+formats, the gxDatabaseError values or a public header (other than the
+version). Files and nodes of 7.5 and 7.5.1 work together.
+
+FIXES IN 7.5.1 BETA 1 (tag 7.5.1-beta1)
+--------------------------------------
+- gxObjRepl memory (found on a large replication hub): each node held
+  four in-memory maps over all its objects (address by id, id by
+  address, version, tombstones), about 196 bytes of heap per object; a
+  hub with ~20 million objects held 3.4 GB in them. They are now one
+  map entry per object (address, version, tombstone flag), about 67
+  bytes per object measured on 2 million objects. Address-to-id lookups
+  (link fields, IdAt()) read the record's header and check it against
+  the map. Forwarding stubs are kept by id, so moving or purging an
+  object no longer visits every stub of its database. Ids() and IdAt()
+  are faster (315 ms to 177 ms on the benchmark). The file formats and
+  the wire are unchanged.
+
+FIXES IN 7.5.1 ALPHA 1 (tag 7.5.1-alpha1)
+----------------------------------------
+Found by the DataReel Desktop 2.0.0 pre-release scan (GCC 13, ASan and
+UBSan):
+
+- gxVectorIndex: the element type and metric in a .vix header are
+  checked as numbers before they become enum values. A damaged header
+  with a value outside the enums was undefined behavior; it now gives
+  gxv_UNSUPPORTED or gxv_BAD_FILE, as the later checks always meant.
+- gxObjectService::Request(): a zero-length object is refused before
+  its buffer is made (no GCC 13 -Wfree-nonheap-object warning; same
+  behavior).
+- Tests: journal_salt_test frees its journal (LeakSanitizer);
+  journal_test keys are 15 digits by construction (no
+  -Wformat-truncation); mock_servers.py listens on IPv4 on a host with
+  no IPv6, and run_tests.sh reports the two ::1 checks as SKIP there;
+  imap_container is a SKIP, not a FAIL, on a host with no podman. The
+  summary line counts the skips.

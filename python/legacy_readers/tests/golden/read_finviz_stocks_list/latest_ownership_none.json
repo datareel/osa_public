@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--latest",
+  "--table=ownership",
+  "--data_dir=in/latest"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "ERROR - No ownership table in in/latest\n"
+}

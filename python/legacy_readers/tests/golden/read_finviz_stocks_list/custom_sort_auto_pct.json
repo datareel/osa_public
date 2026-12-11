@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--sortby=baz_",
+  "--descending",
+  "--csv",
+  "in/custom.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Baz%,Foo Bar\nBBB,2.5,-\nCCC,,3\nAAA,x,1\n",
+ "stderr": "Opening file in/custom.csv\nINFO - Reading CSV file in/custom.csv\nINFO - in/custom.csv: custom table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

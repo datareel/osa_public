@@ -1,0 +1,374 @@
+<p class="lead">OSA SIP (Stocks In Play) finds the stocks traders are watching right now and writes a <b>day trade top
+10</b>: each pick with a start price, a cost-remediation add price, a stop, four sell targets, an entry style, collapse
+warnings and the time windows when the dip and the peak usually come. It runs all day, from 4:00 AM to 8:00 PM ET,
+and replays its own pre-open list every morning to measure how well it did.</p>
+
+<div class="note"><b>Code</b>: <code>python/osa_sip</code> (package <code>osa_sip</code>, script
+<code>osa_sip_analyzer.py</code>). <b>Cron / manager entry</b>: <code>automate/run_osa_sip_model.sh</code>.
+<b>Output</b>: <code>~/osa_data/screeners/sip</code>. <b>Web</b>:
+<a href="https://ocacore.com/stocks/sip/">ocacore.com/stocks/sip</a>. Not financial advice: every number is a
+rules based estimate from public and subscription market data.</div>
+
+<h2>The model in one picture</h2>
+<pre class="flow" title="One SIP run">
+[s] run starts (manager or cron) :: the plan is for TODAY before 16:00 on a weekday, else the NEXT weekday
+[x] Main universe: Finviz Elite, 4 views, avg volume over 2M | [x] Movers screen: avg vol over 300K, rel vol 1.5x+ | [x] Gainers screen: whole market, up 2%+, by change
+Pre-screen: drop ETFs, price under $1, avg volume under 1M (movers exempt); rank by Pre_Score
+Full analysis of the best 50 + the top 10 gainers + any tickers you name :: one year of daily bars, profile, news per stock
+SIP score 0-100 and direction for every analyzed stock
+Pick the bar pool: best 25 by first score + 10 most active movers + every top gainer :: 5 minute bars with pre-market and after hours
+Day trade score, collapse warnings, levels, entry style :: then keep the best 10 scoring 30+
+[d] Pre-market or after hours? :: up to 5 spots held for the session's biggest gainers
+Intraday timing and trend cycle for the 10 picks
+[o] sip_daytrade_top10.csv, report page, charts, watch list | [o] gainers list of this session phase | [o] archive copies
+</pre>
+
+<h2>When it runs</h2>
+<p>The SIP process manager starts the runs (see <a href="automation.html#the-sip-process-manager">Automation</a>). A
+full run takes about 6 to 8 minutes; the open run uses the faster profile so the regular-session list is up within
+about 6 minutes of 9:30.</p>
+<div data-diagram="sip-day"></div>
+<p>The model is time aware:</p>
+<ul>
+<li><b>Before 16:00 on a weekday</b> it plans <b>today</b>; after 16:00 (and on weekends) it plans the <b>next
+weekday</b>. It does not know market holidays (the manager's <code>holidays</code> list stops runs on those days).</li>
+<li>The <b>session phase</b> decides which gainers list a run writes: <code>pre</code> before 9:30,
+<code>regular</code> 9:30 to 16:00, <code>post</code> from 16:00.</li>
+<li>The <b>reference price</b> for the levels is the latest pre-market price, else the latest after-hours price, else
+the last close, so each run re-anchors the plan to the live price.</li>
+</ul>
+
+<h2>Step 1: the candidate list</h2>
+<h3>Sources</h3>
+<table>
+<thead><tr><th><code>--source</code></th><th>Uses</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td><code>auto</code> (default)</td><td>Finviz, then Nasdaq, then Yahoo: the first that works</td><td>The usual production setting.</td></tr>
+<tr><td><code>finviz</code></td><td>Finviz only: the Elite CSV export with a token, else the scraper</td><td>The scraper is often blocked by Cloudflare.</td></tr>
+<tr><td><code>nasdaq</code></td><td>Free Nasdaq stock screener API (price, change, volume, market cap)</td><td>No gap, ATR, RSI, float or short interest at this stage.</td></tr>
+<tr><td><code>yahoo</code></td><td>Yahoo most active, day gainers, day losers, small cap gainers</td><td>Last resort.</td></tr>
+<tr><td><code>seed</code></td><td>A fixed watch list (<code>--seed-file</code>, default <code>watchlists/sip_seed.txt</code>)</td><td>Every ticker in it is analyzed.</td></tr>
+<tr><td><code>none</code></td><td>Only the tickers on the command line</td><td>Good for testing one stock.</td></tr>
+</tbody>
+</table>
+<p>With Finviz the <b>overview</b>, <b>technical</b>, <b>performance</b> and <b>ownership</b> views are downloaded per
+exchange (NASDAQ, NYSE, AMEX) and joined by ticker, giving price, change, gap, volume, relative volume, ATR, RSI,
+distance from the moving averages, float and short interest. A table younger than <code>--finviz-max-age</code> hours
+is reused (production uses 0.5, so each run is fresh).</p>
+
+<h3>The movers screen</h3>
+<p>A stock that is only busy <i>today</i> (a pre-market gapper, a news runner) often averages under 2M shares a day and
+would never pass the main screen. A second Finviz pass with a lower floor (<code>--movers-avg-volume</code>, Over 300K)
+and a relative volume bar (<code>--movers-min-rel-volume</code>, 1.5x) adds today's active names. Movers skip the
+main average volume floor in the pre-screen but keep a price floor (<code>--movers-min-price</code>, $1). Before the
+open relative volume is near zero, so this list is often empty pre-market. Off with <code>--no-movers</code>.</p>
+
+<h3>The gainers screen</h3>
+<p>A dedicated Finviz Elite pass over the <i>whole market</i> for the session's gainers: up at least
+<code>--movers-min-change</code> (2%), average volume over <code>--gainers-avg-volume</code> (100K), price over
+<code>--gainers-min-price</code> ($1), sorted by change (Finviz filter <code>ta_change_u2</code>, order
+<code>-change</code>). It feeds two things:</p>
+<ul>
+<li>the top <code>--daytrade-gainers</code> (10) by change are analyzed and get intraday bars, so a pre-market runner
+can make the day trade list even with no volume history;</li>
+<li>the dedicated <b>gainers list</b> of the current phase (the Pre-market / Intraday / After-hours gainers tabs on
+the site), the top <code>--movers-top</code> (25), biggest gainer first, no scoring.</li>
+</ul>
+<p>Off with <code>--no-gainers</code>: the lists then rank the pre-screened universe by change.</p>
+<div class="warn"><b>Open validation item.</b> Before 9:30 the Finviz Change is the live pre-market move. After 16:00 it
+may still be the regular-session day move. If the after-hours gainers look like the day's winners rather than
+post-close movers, that phase needs a true from-close source (Nasdaq's extended-hours endpoint). The day trade list
+already guards against this: an after-hours gainer slot uses the move measured from the stock's own 5 minute bars,
+and a stock with no after-hours trade does not get one.</div>
+
+<h3>The pre-screen</h3>
+<p>Drops ETFs (unless <code>--include-etfs</code>), stocks under <code>--min-price</code> ($1), over
+<code>--max-price</code> (0 = no limit) and averaging under <code>--min-avg-volume</code> (1M; movers exempt). The
+rest are ranked by the <b>pre-screen score</b> (0-100, from the screener table alone):</p>
+<table>
+<thead><tr><th>Part</th><th class="num">Points</th><th>Full points at</th></tr></thead>
+<tbody>
+<tr><td>Relative volume</td><td class="num">40</td><td>5x average or more (linear below)</td></tr>
+<tr><td>Price change (either way)</td><td class="num">30</td><td>15% or more</td></tr>
+<tr><td>Opening gap (either way)</td><td class="num">15</td><td>10% or more</td></tr>
+<tr><td>ATR as % of price</td><td class="num">15</td><td>10% or more</td></tr>
+</tbody>
+</table>
+<p>The best <code>--candidates</code> (50) get the full analysis, plus the top gainers and any tickers named on the
+command line (always analyzed).</p>
+
+<h2>Step 2: the full analysis and the SIP score</h2>
+<p>Each analyzed stock costs three data requests: one year of daily bars (at least 60 needed), the company profile and
+recent news. The indicators are computed from the daily bars:</p>
+<table>
+<thead><tr><th>Indicator</th><th>Settings</th><th>Used for</th></tr></thead>
+<tbody>
+<tr><td>Parabolic SAR</td><td>Wilder, AF 0.02 step 0.02 max 0.2</td><td>Direction vote, fresh flip, swing stop</td></tr>
+<tr><td>MACD</td><td>12, 26, 9 (histogram)</td><td>Direction vote, fresh cross, rising histogram</td></tr>
+<tr><td>EMA 9 / EMA 20</td><td>exponential</td><td>Direction vote</td></tr>
+<tr><td>VWAP</td><td>rolling 20 day on daily bars; session VWAP on intraday bars</td><td>Direction vote, intraday cycle</td></tr>
+<tr><td>RSI 14</td><td>Wilder smoothing</td><td>Direction vote (vs 50), overbought warning</td></tr>
+<tr><td>ADX 14, +DI, -DI</td><td>Wilder smoothing</td><td>Trend strength, direction vote</td></tr>
+<tr><td>ATR 14</td><td>Wilder smoothing</td><td>Range, stops, level spacing</td></tr>
+<tr><td>Relative volume</td><td>today / prior 20 day average</td><td>Activity</td></tr>
+<tr><td>20 day high / low</td><td>prior 20 bars</td><td>Breakout</td></tr>
+<tr><td>SMA 50 / 200</td><td>simple</td><td>Computed; used by TAM's votes, not SIP's</td></tr>
+</tbody>
+</table>
+
+<h3>SIP score (0-100)</h3>
+<table class="sortable">
+<thead><tr><th>Part</th><th class="num">Points</th><th>Steps</th></tr></thead>
+<tbody>
+<tr><td>Relative volume</td><td class="num">25</td><td>4x 25, 3x 21, 2x 16, 1.5x 10, 1.2x 5</td></tr>
+<tr><td>Move (bigger of change and gap)</td><td class="num">15</td><td>10% 15, 6% 12, 3% 8, 1.5% 4</td></tr>
+<tr><td>Range (ATR % of price)</td><td class="num">10</td><td>6% 10, 4% 7, 2.5% 4, 1.5% 2</td></tr>
+<tr><td>Catalyst</td><td class="num">10</td><td>tagged news (earnings, FDA, M&amp;A, ...) in 3 days 10, other news 6</td></tr>
+<tr><td>Parabolic SAR</td><td class="num">10</td><td>on the stock's side and flipped within 5 days 10, on its side 4</td></tr>
+<tr><td>MACD</td><td class="num">10</td><td>crossed within 5 days 10, histogram growing 6, on its side 3</td></tr>
+<tr><td>Trend strength</td><td class="num">8</td><td>ADX 25+ with DI agreeing 8, ADX 20+ agreeing 5, ADX 20+ 2</td></tr>
+<tr><td>Breakout</td><td class="num">8</td><td>close beyond the prior 20 day high (long) / low (short) 8, within 2% 3</td></tr>
+<tr><td>Squeeze</td><td class="num">4</td><td>short interest 20% of float 4, 10% 2; float under 20M adds 2 (max 4)</td></tr>
+</tbody>
+</table>
+<p><b>Direction</b> is the sum of seven votes of +1 / -1: SAR side, MACD vs signal, EMA 9 vs 20, close vs VWAP, RSI vs
+50, +DI vs -DI and today's change. +2 or more is <b>Bullish</b>, -2 or less <b>Bearish</b>, else Mixed. A bullish
+stock scoring <code>--min-score</code> (50) or more is LONG WATCH, a bearish one SHORT WATCH. The swing plan (shown with
+<code>--show-swing-lists</code>) enters on a break of today's high (long) or low, stops at the SAR when it is within
+1.5 ATR, else 1.5 ATR away, and targets 1x and 2x that risk.</p>
+
+<h2>Step 3: the day trade top 10</h2>
+<h3>Which stocks get intraday bars</h3>
+<p>A <b>first score</b> (the day trade score without the extended-hours move) ranks every analyzed stock priced at
+<code>--min-price</code> or more. Intraday 5 minute bars (5 days, with pre-market and after hours) are downloaded for:
+the best <code>--daytrade-candidates</code> (25), the <code>--daytrade-mover-bars</code> (10) most active movers by
+relative volume, and every top gainer. The first score cannot see a pre-market gap, so without the last two groups a
+fresh gapper would be cut before its move was measured.</p>
+<p>Bars come from Yahoo; with <code>--bars-source auto</code> (default) the Finviz tick store is the hot backup, and
+<code>finviz</code> uses the ticks only (bars marked extrapolated). See
+<a href="#intraday-bars-and-the-quote-poller">the quote poller</a>.</p>
+
+<h3>How the levels are set</h3>
+<p>Each stock's own behaviour on its recent <b>busy days</b> (volume 1.5x its 20 day average or more, within the last
+<code>--daytrade-lookback</code> 60 days; all 60 days when there are fewer than 12 busy ones) measured from the open:
+<b>run-up</b> = high / open - 1 and <b>dip</b> = 1 - low / open. With P = the reference price:</p>
+<table>
+<thead><tr><th>Level</th><th>Price</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Start position (Buy_Start)</td><td>P x (1 - 40th percentile dip)</td><td>The usual first dip after the open: where you buy</td></tr>
+<tr><td>Add (cost remediation)</td><td>P x (1 - 75th percentile dip), at least 0.1 ATR under the start</td><td>A deeper dip to add a chunk into</td></tr>
+<tr><td>Stop / exit</td><td>P x (1 - 90th percentile dip), at least 0.25 ATR under the add</td><td>Get out, no exceptions</td></tr>
+<tr><td>Target 1 / 2 / 3</td><td>P x (1 + 50th / 70th / 85th percentile run-up)</td><td>Sell a quarter at each</td></tr>
+<tr><td>Target 4 (peak)</td><td>P x (1 + 95th percentile run-up)</td><td>Where the run usually stops: sell the rest</td></tr>
+</tbody>
+</table>
+<p>Target 1 is kept at least 0.25 ATR above the start and each target 0.1 ATR above the one before.
+<b>Average entry</b> is the midpoint of start and add; <b>reward / risk</b> is (Target 2 - average) / (average - stop).
+After Target 2 the stop moves up to the blended cost. A recent 20 day high, 52 week high or pre-market high between
+Target 1 and Target 4 is shown as <b>resistance</b>.</p>
+
+<h3>Day trade score (0-100, long only)</h3>
+<table class="sortable">
+<thead><tr><th>Part</th><th class="num">Points</th><th>Steps</th></tr></thead>
+<tbody>
+<tr><td>Expected move (70th pct run-up)</td><td class="num">25</td><td>12% 25, 8% 20, 5% 14, 3% 8, else 3</td></tr>
+<tr><td>Volume (relative)</td><td class="num">15</td><td>5x 15, 3x 12, 2x 9, 1.5x 5</td></tr>
+<tr><td>Catalyst</td><td class="num">15</td><td>tagged news 15, other news 8; earnings in the plan's session adds 10 (max 15)</td></tr>
+<tr><td>Momentum</td><td class="num">15</td><td>pre-market / after-hours move 5%+ 15, 2%+ 10, up at all 5; else close in the top 20% of the day's range 8, top 40% 4</td></tr>
+<tr><td>Setup</td><td class="num">10</td><td>the SIP setup points (SAR, MACD, trend, breakout, squeeze, out of 40) scaled to 10, long side only</td></tr>
+<tr><td>Squeeze</td><td class="num">10</td><td>float under 20M 5; short interest 15%+ of float 5</td></tr>
+<tr><td>Price</td><td class="num">10</td><td>$1-10 10, $10-20 7, $20-50 3: low priced stocks make bigger % moves</td></tr>
+</tbody>
+</table>
+<h3>Collapse warnings</h3>
+<table>
+<thead><tr><th>Warning</th><th class="num">Points off</th></tr></thead>
+<tbody>
+<tr><td>Overbought: RSI 85 or more</td><td class="num">8</td></tr>
+<tr><td>Extended-hours gap more than two average daily ranges (gap and fade risk)</td><td class="num">8</td></tr>
+<tr><td>Fading after hours (-3% or worse) after an up day</td><td class="num">15</td></tr>
+<tr><td>Offering / dilution news (offering, dilution, warrant, reverse split, shelf, ATM, private placement)</td><td class="num">15</td></tr>
+<tr><td>Bearish daily direction</td><td class="num">10</td></tr>
+</tbody>
+</table>
+<p>Collapse risk is <b>High</b> with two or more warnings or 15+ points off, <b>Moderate</b> with one, else <b>Low</b>.
+Picks scoring <code>--daytrade-min-score</code> (30) or more are ranked and the best <code>--daytrade-top</code> (10)
+kept.</p>
+
+<h3>Session labels</h3>
+<ul>
+<li><b>Pre-market</b>: an extended-hours move of 2%+, or earnings before the open / after yesterday's close.</li>
+<li><b>Market hours</b>: a long side stock with relative volume 1.5x+, an upside breakout, earnings during the session,
+or no other label.</li>
+<li><b>After hours</b>: earnings after the close (exit by 7:55 PM instead of 3:55 PM).</li>
+</ul>
+
+<h3>Gainer slots (pre-market and after hours only)</h3>
+<p>The day trade score leans on history, so a stock gapping 25% before the open can score below yesterday's busy
+names. Before 9:30 and from 16:00, up to <code>--daytrade-gainer-slots</code> (5) spots go to the session's
+<b>biggest</b> gainers: stocks with a plan whose session move (measured pre-market or after-hours move from their own
+bars, else the gainers screen change) is at least 2%, ranked by that move. Each one missing from the list replaces the
+lowest scored pick that is not a top gainer; the list then stays ordered by score and the card shows a "Top
+pre-market gainer" badge. Regular hours are purely score ranked. <code>0</code> turns it off.</p>
+
+<h2>How the day trade works: full size and chunked buy-in</h2>
+<p>A day trader never averages down a full position on a high risk play. SIP picks one of two disciplined ways to work
+the dip, per stock:</p>
+<table>
+<thead><tr><th>Entry style</th><th>When</th><th>How</th></tr></thead>
+<tbody>
+<tr><td><b>Full size</b></td><td>High conviction bounce: collapse risk Low, day trade score 55+, daily direction not Bearish, reward / risk 1.5+ (or the live cycle says "Bounce likely")</td><td>Take the whole planned size at the start price in one order. If it loses the stop, exit in full; re-enter lower only on a fresh bounce. Never add to a loser.</td></tr>
+<tr><td><b>Scale in</b> (chunked)</td><td>Everything else: uncertain bounce, price still trending down</td><td>About a third at the start price, a third at the add price, a third kept for a flush toward the stop. The whole position exits at the stop.</td></tr>
+<tr><td><b>Hold off</b></td><td>The live cycle says the sell-off is "Exhausted"</td><td>Do not start a position; wait for sellers to dry up and a VWAP reclaim, or move on.</td></tr>
+</tbody>
+</table>
+<pre class="flow" title="Working a pick through the day">
+[s] Pick on the day trade list
+[d] Entry style? :: Full size, Scale in or Hold off
+Full size: one buy at Buy_Start | Scale in: 1/3 at Buy_Start, 1/3 at Add_Price, 1/3 toward the stop | Hold off: no entry
+[d] Trades below Stop_Exit? :: exit everything, no exceptions
+Sell 25% at Target 1, 25% at Target 2
+After Target 2: move the stop up to the blended cost :: a winner never turns into a loss
+Sell 25% at Target 3, the rest at Target 4 (peak) or into resistance
+[s] Flat by 3:55 PM (7:55 PM for an after-hours trade), win or lose
+</pre>
+<h3>A worked example</h3>
+<p>Reference price $10.00, dips (40 / 75 / 90th pct) 2% / 5% / 8%, run-ups (50 / 70 / 85 / 95th) 4% / 7% / 10% /
+15%, ATR $0.60:</p>
+<table>
+<thead><tr><th>Level</th><th class="num">Price</th><th>Full size, 300 shares</th><th>Scale in, 300 shares planned</th></tr></thead>
+<tbody>
+<tr><td>Start</td><td class="num">9.80</td><td>buy 300</td><td>buy 100</td></tr>
+<tr><td>Add</td><td class="num">9.50</td><td>-</td><td>buy 100 (average 9.65)</td></tr>
+<tr><td>Flush</td><td class="num">~9.35</td><td>-</td><td>buy 100 if it flushes (average ~9.55)</td></tr>
+<tr><td>Stop</td><td class="num">9.20</td><td>loss 0.60 x 300 = $180</td><td>loss ~0.35 x 300 = ~$105 with all filled</td></tr>
+<tr><td>Target 1</td><td class="num">10.40</td><td>sell 75</td><td>sell a quarter of the shares held</td></tr>
+<tr><td>Target 2</td><td class="num">10.70</td><td>sell 75, stop to 9.80</td><td>sell a quarter, stop to the average cost</td></tr>
+<tr><td>Target 4</td><td class="num">11.50</td><td>sell the rest</td><td>sell the rest</td></tr>
+</tbody>
+</table>
+<p>(The 75th percentile dip gives 9.50; the stop is the lower of 9.20 and the add minus 0.25 ATR, 9.35, so 9.20.) Full
+size makes the most when the bounce comes straight from the start; scale in buys cheaper shares and loses less when the
+dip keeps going, at the cost of a smaller position on a sharp bounce. The confidence model reports which worked
+better.</p>
+
+<h2>Intraday timing and the trend cycle</h2>
+<p>For the 10 picks, from the same 5 minute bars:</p>
+<ul>
+<li><b>Time windows</b> (last <code>intraday_lookback_days</code> = 10 sessions): <b>Entry window</b>, when the
+session low usually forms (buy the dip); <b>Peak window</b>, when the session high usually forms (take profit);
+<b>Bounce window</b>, a second afternoon high after the morning peak, when it happens on at least half the days. Each
+is the middle 50% (25th to 75th percentile) of the clock times.</li>
+<li><b>Entry state</b> right now: Below stop, Add zone, Buy window, Entry still ok (under the chase line), Chasing, or
+Missed (at Target 4). The <b>chase line</b> (<code>--chase-mode</code>) is halfway from start to Target 1 (default),
+Target 1 itself, or one ATR above the start.</li>
+<li><b>Trend cycle</b>: the intraday trend (the TAM vote method on 5 minute bars), whether the <b>peak is broken</b>
+(1%+ off the session high with at least 3 of 4 bearish signals: SAR above, EMA 9 under EMA 20, close under VWAP, MACD
+histogram negative) and the sell-off type: <b>Bounce likely</b> (volume fading under 70% of the session average, RSI
+under 40, holding VWAP or a higher low) upgrades the pick to Full size; <b>Exhausted</b> (rising volume below VWAP, no
+higher low) makes it Hold off; otherwise <b>Holding</b>.</li>
+</ul>
+<p>Charts: <code>reports/charts/&lt;TICKER&gt;_intraday.png</code> (price, VWAP, EMAs, buy band, targets, stop, time
+windows) and <code>sip_daytrade_summary.png</code> (the whole list on one timeline). Off with <code>--no-charts</code>;
+timing off with <code>--no-intraday-timing</code>; all intraday bars off with <code>--no-intraday</code>.</p>
+
+<h2 id="intraday-bars-and-the-quote-poller">Intraday bars and the quote poller</h2>
+<p><code>automate/osa_sip_quote_poller.sh</code> runs every 5 minutes, 4:00 to 20:55. Finviz cannot export single
+tickers, so it downloads a Finviz Elite snapshot narrowed by a price band around the current top 10 (lowest price less
+25% to highest plus 25%), falling back to the broad screen when a ticker is missing, and appends one tick per pick to
+<code>quotes/&lt;date&gt;.csv</code> (Time, Ticker, Price, Volume; 15 days kept). The next SIP run builds 5 minute
+OHLC bars from the ticks when Yahoo fails.</p>
+
+<h2>Outputs</h2>
+<table>
+<thead><tr><th>File (under <code>screeners/sip</code>)</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>reports/sip_daytrade_top10.csv</code></td><td>The list (read by the site, the trader and validation). Key columns: DT_Rank, Session_Day, Ticker, Day_Trade_Score, Sessions, Collapse_Risk, Reference_Price, Entry_Style, Buy_Start, Add_Price, Stop_Exit, Sell_Target_1..4, Reward_Risk, Warnings, Exit_Rules, Entry_State, Entry/Peak/Bounce_Window, Selloff_Type, Direction, ATR_14.</td></tr>
+<tr><td><code>reports/sip_report.inc.html</code>, <code>.html</code></td><td>The page: a card per pick (levels, entry style note, warnings in red, exit rules, chart), every analyzed stock in a sortable table.</td></tr>
+<tr><td><code>reports/sip_movers_{pre,regular,post}.*</code></td><td>The gainers list per phase. Each run rewrites only its own phase.</td></tr>
+<tr><td><code>reports/sip_candidates.csv</code></td><td>Every measure and score of every analyzed stock.</td></tr>
+<tr><td><code>watchlists/sip_daytrade_top10.txt</code></td><td>Tickers with levels as a watch list.</td></tr>
+<tr><td><code>reports/archive/</code></td><td>Per-run copies (60 runs in production, older in <code>history/</code>).</td></tr>
+<tr><td><code>validation/</code></td><td>Validation results, learning database, confidence model.</td></tr>
+</tbody>
+</table>
+
+<h2>Validation and the confidence model</h2>
+<p>Every morning at 5:32 <code>osa_sip_validate.sh</code> replays the <b>pre-open</b> list of the previous weekday (the
+last run at or before 9:30 ET, so intraday reruns never add hindsight) against that day's 5 minute bars.</p>
+<pre class="flow" title="Validation of one pick (validate.simulate)">
+[s] pick from the archived pre-open sip_daytrade_top10 CSV
+Walk the regular session bars in order :: fills at the plan price, or the bar open if it gapped through
+Buy half at Buy_Start, half at Add_Price (1000 shares by default)
+[d] Bar touches the stop and a target? :: counted as the stop (pessimistic)
+Sell a quarter of the filled shares at each target; stop to break-even after Target 2
+Close what is left at the bell
+[o] Outcome: Win, Loss, Loss (stopped), Breakeven or No entry; net % and $, and why | [o] one line appended to learning.jsonl
+</pre>
+<p>No fees or slippage are included. The <b>confidence model</b> (<code>--confidence</code>, run after every validation)
+reads the learning database and reports:</p>
+<ul>
+<li><b>Confidence level 0-100</b>: win rate up to 55 points (60%+ full), expectancy up to 30 (+1.5% per trade full),
+calibration up to 15 (the top score band wins more than the bottom). Scaled down and marked provisional under 20
+results. High 70+, Moderate 45+, Low 20+, else Very low. A net result above +0.2% is a win.</li>
+<li><b>Score calibration</b> by day trade score band (0-40, 40-55, 55-70, 70+).</li>
+<li><b>Patterns</b>: win rate by collapse risk, warnings, session and earnings.</li>
+<li><b>Plans</b>: plain statements such as "High collapse-risk picks won only 30%: raise their penalty".</li>
+</ul>
+
+<h2>How to run</h2>
+<pre><code>. ~/.finviz_auth
+~/git/osa_public/automate/osa_sip_manager.sh run          # production style, via the manager
+~/git/osa_public/automate/run_osa_sip_model.sh            # production style, by hand (uploads)
+cd ~/git/osa_public/python/osa_sip
+./osa_sip_analyzer.py --source none AMC GME               # only these
+./osa_sip_analyzer.py --validate 2026-10-16               # replay a day
+./osa_sip_analyzer.py --confidence                        # rebuild the confidence model</code></pre>
+
+<h2>Manual testing</h2>
+<ol>
+<li><b>Unit tests</b> (offline): <code>cd python/osa_sip &amp;&amp; python3 -m unittest discover -s tests</code>.</li>
+<li><b>One stock, scratch folder</b>:
+<code>./osa_sip_analyzer.py --data-dir /tmp/sip_test --source none --log-level DEBUG NVDA</code>. Check the log line
+<code>SIP score ..., Bullish LONG WATCH ...</code> and the <code>day trade 1 NVDA ...</code> line with its levels.</li>
+<li><b>Check the levels by hand</b>: open <code>/tmp/sip_test/screeners/sip/reports/sip_daytrade_top10.csv</code>,
+take Reference_Price and the Dip / Runup percentile columns, and recompute Buy_Start, Add_Price, Stop_Exit and the
+targets with the formulas above.</li>
+<li><b>Full screen, no upload</b>: <code>OSA_UPLOAD=0 OSAdata=/tmp/sip_test ../../automate/run_osa_sip_model.sh</code>,
+then open <code>sip_report.html</code> from disk.</li>
+<li><b>Validation of a known day</b>: <code>./osa_sip_analyzer.py --validate YYYY-MM-DD</code> and read
+<code>validation/sip_validation_YYYY-MM-DD.csv</code>; each row's <code>Why</code> column explains the outcome.</li>
+</ol>
+
+<h2>Validate that a production run was right</h2>
+<ul>
+<li>The log shows the <b>source</b> and the counts:
+<code>run ...: N stocks pass the pre-screen (Finviz ...), analyzing M</code> and <code>run ... finished: M analyzed, K failed</code>.
+A source other than Finviz means the Elite export failed.</li>
+<li>The <b>gainers</b> line: <code>gainers screen (pre): analyzing the top 10 gainers, n not already in the run</code>, and
+<code>gainers list (pre): N stocks up &gt;= 2.0%</code>.</li>
+<li>In extended hours, <code>... gainer XYZ (+25.0%, score 41.0) holds a spot on the day trade list</code>.</li>
+<li>The profile the manager chose and the run time: <code>osa_sip_manager.sh history</code>.</li>
+<li>The update time on the site's data status page matches the run; the 9:30 and 16:00 runs started on the second.</li>
+</ul>
+
+<h2>Troubleshooting</h2>
+<table>
+<thead><tr><th>Symptom</th><th>Cause and fix</th></tr></thead>
+<tbody>
+<tr><td>No pre-market runners on the list</td><td>Gainers screen off or failing (no token). Check the <code>gainers screen</code> log line and <code>--daytrade-gainer-slots</code>.</td></tr>
+<tr><td>Levels look far from the price</td><td>The reference price is the last close when no extended-hours bars came back (Reference_Source column). If it opens far away, shift every level by the same percentage.</td></tr>
+<tr><td>Runs take much longer than 8 minutes</td><td>Yahoo throttling (<code>retry</code> lines). The manager will pick fast / slim; lower <code>--candidates</code> or raise <code>--request-delay</code>.</td></tr>
+<tr><td>Exit 1, "no stock could be analyzed"</td><td>No price history for any candidate: Yahoo down or blocked. Try later; check network.</td></tr>
+<tr><td>Validation "No entry" for every pick</td><td>The day gapped above every start price, or the archived list was not the pre-open one. Check the archive for a run before 9:30.</td></tr>
+<tr><td>Charts missing</td><td>No bars for that pick (log: <code>no intraday bars</code>) or matplotlib missing.</td></tr>
+</tbody>
+</table>
+
+<h2 id="all-start-up-options">All start-up options</h2>
+<p><code>osa_sip_analyzer.py --help</code> prints the same list. Options given to
+<code>run_osa_sip_model.sh</code> pass through; it adds <code>--finviz-max-age 0.5 --keep-runs 60</code> first, and the
+manager's profiles add their own (fast: <code>--candidates 30 --daytrade-candidates 15 --daytrade-mover-bars 5</code>;
+slim: <code>--candidates 15 --daytrade-candidates 10 --daytrade-mover-bars 3 --daytrade-gainers 5</code>).</p>
+<div data-options="osa_sip"></div>
+<p>Exit codes: 0 done, 2 some tickers failed, 1 nothing analyzed, 3 another run active, 64 bad options.</p>

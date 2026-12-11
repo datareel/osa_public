@@ -1,0 +1,20 @@
+Ticker,Company,Price,Change,Volume,Market_Cap,Sector,Industry,Source,Pre_Score
+ANT,Anthropic PBC Class A Common Stock,97.17,0.17071999999999998,857312347.0,1271631975862.0,Technology,Computer Software: Prepackaged Software,Nasdaq,30.0
+BIGMV,Big Mover Corp,12.5,-0.225,8100000.0,250000000.0,Technology,Software,Nasdaq,30.0
+MPU,Mega Matrix Inc. Class A Ordinary Shares,4.76,0.67606,2389152.0,16285350.0,Consumer Discretionary,Movies/Entertainment,Nasdaq,30.0
+SEAT,Vivid Seats Inc. Class A Common Stock,2.09,0.63281,125941427.0,23948215.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,Nasdaq,30.0
+OPEN,Opendoor Technologies Inc Common Stock,1.46,0.14961,69026830.0,1358148822.0,Finance,Real Estate,Nasdaq,29.9
+AMD,Advanced Micro Devices Inc. Common Stock,489.19,-0.07724,71660692.0,809641527656.0,Technology,Semiconductors,Nasdaq,15.4
+GRAB,Grab Holdings Limited Class A Ordinary Shares,2.93,-0.06688,101480030.0,12014411624.0,Consumer Discretionary,Business Services,Nasdaq,13.4
+CRWV,CoreWeave Inc. Class A Common Stock,44.91,-0.06105000000000001,78247390.0,24975606265.0,Technology,Computer Software: Prepackaged Software,Nasdaq,12.2
+IREN,IREN Limited Ordinary Shares,14.41,-0.05446,121697113.0,6114989889.0,Finance,Finance: Consumer Services,Nasdaq,10.9
+AADX,Applied Aerospace & Defense Inc. Common Stock,6.44,-0.051550000000000006,2189838.0,1110214256.0,Industrials,Military/Government/Technical,Nasdaq,10.3
+SPCX,Space Exploration Technologies Corp. Class A Common Stock,138.43,-0.03533,119613372.0,1880026649237.0,Technology,Computer Software: Programming Data Processing,Nasdaq,7.1
+NVDA,NVIDIA Corporation Common Stock,145.98,-0.03299,322940099.0,3518118000000.0,Technology,Semiconductors,Nasdaq,6.6
+AAOI,Applied Optoelectronics Inc. Common Stock,39.46,-0.03261,11228870.0,3581843627.0,Technology,Semiconductors,Nasdaq,6.5
+AA,Alcoa Corporation Common Stock,35.265,-0.030379999999999997,3943000.0,9308897607.0,Industrials,Aluminum,Nasdaq,6.1
+AAL,American Airlines Group Inc. Common Stock,12.72,-0.02229,57604761.0,8428506480.0,Consumer Discretionary,Air Freight/Delivery Services,Nasdaq,4.5
+AAP,Advance Auto Parts Inc.,45.245,-0.02109,1280708.0,2732798000.0,Consumer Discretionary,Auto & Home Supply Stores,Nasdaq,4.2
+INTC,Intel Corporation Common Stock,55.72,0.01921,133949069.0,296151800000.0,Technology,Semiconductors,Nasdaq,3.8
+A,Agilent Technologies Inc. Common Stock,175.43,-0.010709999999999999,2152882.0,49458778857.0,Industrials,Biotechnology: Laboratory Analytical Instruments,Nasdaq,2.1
+AAPL,Apple Inc. Common Stock,349.21,-0.00919,40906860.0,5074783276220.0,Technology,Computer Manufacturing,Nasdaq,1.8

@@ -1,0 +1,3 @@
+DATA/journal/packets/2026-11-18/public_BBB_1100.json
+OUTPUT DATA/journal/packets/2026-11-18
+rc=0

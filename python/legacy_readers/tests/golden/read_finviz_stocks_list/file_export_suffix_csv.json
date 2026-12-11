@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/export_suffix.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Market Cap,Price,Change,Volume\nAAA,1500000000,10,1,100\nBBB,200,20,-1,300\n",
+ "stderr": "Opening file in/export_suffix.csv\nINFO - Reading CSV file in/export_suffix.csv\nINFO - in/export_suffix.csv: custom table, finviz format\nINFO - CSV file read complete, 2 stocks\n"
+}

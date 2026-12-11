@@ -1,0 +1,1 @@
+{"ok": true, "lists": 78, "trades": [], "total": {"Day": "2026-11-11", "Trades": 0, "Wins": 0, "Win_Rate": null, "Net": 0, "Goal": null, "Goal_Pct": null, "Orders": 0, "Note": "flattened"}, "refused": {"CHSN": "china_timing: no 1 minute bars", "STAK": "china_timing: no 1 minute bars"}, "unfilled": [], "missing": [], "cycles": 192}

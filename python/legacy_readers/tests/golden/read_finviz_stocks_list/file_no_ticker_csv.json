@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--csv",
+  "in/no_ticker.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in/no_ticker.csv\nINFO - Reading CSV file in/no_ticker.csv\nERROR - No Ticker column in in/no_ticker.csv: not a Finviz table\n"
+}

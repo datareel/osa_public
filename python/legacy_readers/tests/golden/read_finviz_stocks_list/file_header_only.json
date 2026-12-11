@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in/header_only.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "",
+ "stderr": "Opening file in/header_only.csv\nINFO - Reading CSV file in/header_only.csv\nINFO - in/header_only.csv: custom table, elite format\nINFO - CSV file read complete, 0 stocks\n"
+}

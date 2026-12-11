@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--html",
+  "--csv",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Volume,Change,Price,Market Cap,P/E,Country,Company,Sector,Industry\nAA,7373563,5.88,49.36,9180000000,13.19,USA,Alcoa Corporation,Basic Materials,Aluminum\nAAAU,476139,-0.07,15.68,,,USA,Goldman Sachs Physical Gold ETF,Financial,Exchange Traded Fund\nAAC,1004,-0.1,11.99,1340000000,90.98,USA,Ares Acquisition Corporation,Financial,Shell Companies\nAACG,4959,4.19,1.12,31660000,,China,\"ATA, Creativity, Global\",\"Consumer,,,,, Defensive\",Education & Training Services\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

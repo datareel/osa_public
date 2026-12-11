@@ -1,0 +1,10 @@
+{
+ "args": [
+  "ex/elite_export_financial.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, \"Price = $335.76\", Change = 0.64%, Volume = 7.08M, Market Cap = 4.9T, Dividend = 0.45%, ROA = 28.5%, ROE = 150.2%, ROI = 60.1%, Curr R = 0.87, Quick R = 0.83, LTDebt/Eq = 1.21, Debt/Eq = 1.45, Gross M = 46.2%, Oper M = 31.5%, Profit M = 24.3%, Earnings = Oct 30/a\nSNDL, \"Price = $1.95\", Change = -3.47%, Volume = 2.5M, Market Cap = 512.3M, Dividend = -, ROA = -12.4%, ROE = -15.2%, ROI = -14.8%, Curr R = 6.10, Quick R = 4.20, LTDebt/Eq = 0.02, Debt/Eq = 0.05, Gross M = 22.1%, Oper M = -18.3%, Profit M = -25.6%, Earnings = Nov 06/b\n",
+ "stderr": "Opening file ex/elite_export_financial.csv\nINFO - Reading CSV file ex/elite_export_financial.csv\nINFO - ex/elite_export_financial.csv: financial table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

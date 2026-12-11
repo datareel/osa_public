@@ -1,0 +1,18 @@
+20261116_080001 pre     picks in: -
+    feed added: AAAA, BBBB, FFFF; removed: -
+20261116_080502 pre     picks in: AAAA, BBBB, FFFF
+    pre list: XXXX, YYYY, AAAA   pick spots: AAAA;  day list pick spots: AAAA   replay == recorded run: {'day_match': True, 'session_match': True}
+      AAAA   listed: pre, day
+      BBBB   technical gate: under VWAP with a falling 5 minute trend
+      FFFF   not recorded: the production run did not analyze it, so the snapshot has no bars to replay it with (a live run fetches them)
+    feed added: HHHH; removed: FFFF
+20261116_081000 pre     picks in: AAAA, BBBB, HHHH
+    pre list: XXXX, YYYY, AAAA   pick spots: AAAA;  day list pick spots: AAAA   replay == recorded run: {'day_match': True, 'session_match': True}
+      AAAA   listed: pre, day
+      BBBB   technical gate: under VWAP
+      HHHH   not in the list pool (no plan: price floor, too few bars or no session trade)
+    feed added: -; removed: -
+20261116_160502 post    picks in: -
+    feed added: IIII; removed: -
+work folder: @W@/w1
+rc 0

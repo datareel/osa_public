@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--columns=company",
+  "--sortby=volume",
+  "finviz_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAC, Company = Ares Acquisition Corporation\nAACG, Company = ATA, Creativity, Global\nAAAU, Company = Goldman Sachs Physical Gold ETF\nAA, Company = Alcoa Corporation\n",
+ "stderr": "Opening file finviz_stocks_list_example.csv\nINFO - Reading CSV file finviz_stocks_list_example.csv\nINFO - finviz_stocks_list_example.csv: overview table, finviz format\nINFO - CSV file read complete, 4 stocks\n"
+}

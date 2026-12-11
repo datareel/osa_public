@@ -1,0 +1,24 @@
+{"time": "T", "event": "start", "want": {"NTHI": 100, "MTRI": 36}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0, "MTRI": 36.0}, "sell": {"NTHI": 100, "MTRI": 36}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 100, "bid": 4.71, "limit": 4.57, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "MTRI", "client_order_id": "osam261113MTRIfl1", "qty": 36, "bid": 16.0, "limit": 15.52, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 100, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "FILLED", "filled": 36.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "NTHI", "bid": 4.71, "old": 4.57, "new": 4.47, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "FILLED", "filled": 100.0, "of": 100, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 100, "filled": 100.0, "status": "FILLED", "limit": 4.47}, "MTRI": {"qty": 36, "filled": 36.0, "status": "FILLED", "limit": 15.52}}, "no_bid": [], "unfilled": {}, "dry_run": true}
+OSA manual paper flatten 2026-11-13 (done):
+  NTHI 100/100 filled, status FILLED, last limit 4.47, fill price 4.47
+  MTRI 36/36 filled, status FILLED, last limit 15.52, fill price 15.52
+rc=0
+{"time": "T", "event": "start", "want": {"NTHI": 100, "MTRI": 36}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0, "MTRI": 36.0}, "sell": {"NTHI": 100, "MTRI": 36}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 100, "bid": 4.71, "limit": 4.57, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "MTRI", "client_order_id": "osam261113MTRIfl1", "qty": 36, "bid": 16.0, "limit": 15.52, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 100, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "MTRI", "status": "FILLED", "filled": 36.0, "of": 36, "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "NTHI", "bid": 4.71, "old": 4.57, "new": 4.47, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "FILLED", "filled": 100.0, "of": 100, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 100, "filled": 100.0, "status": "FILLED", "limit": 4.47}, "MTRI": {"qty": 36, "filled": 36.0, "status": "FILLED", "limit": 15.52}}, "no_bid": [], "unfilled": {}, "dry_run": true}

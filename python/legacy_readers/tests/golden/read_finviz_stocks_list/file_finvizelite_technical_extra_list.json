@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "in/finvizelite_technical_extra.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: technical\nStocks: 3\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 3\n  rsi, RSI, number, 3\n  sma20, SMA20, percent, 3\n  high_50d, 50D High, percent, 2\n  range_52w, 52W Range, text, 2\n  volume, Volume, shares, 3\n",
+ "stderr": "Opening file in/finvizelite_technical_extra.csv\nINFO - Reading CSV file in/finvizelite_technical_extra.csv\nINFO - in/finvizelite_technical_extra.csv: technical table, elite format\nINFO - CSV file read complete, 3 stocks\n"
+}

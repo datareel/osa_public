@@ -1,0 +1,12 @@
+#!/bin/bash
+# SPDX-License-Identifier: GPL-3.0-or-later
+# A made-up stand-in for a cloud CLI in the osa_keystore kms tests (test_keys_cli.sh): no network, no account.
+# Each call appends its arguments to $FAKE_LOG (the tests check the password never appears there); values live
+# in $FAKE_STORE.
+# vault kv put PATH FIELD=- (standard input) / vault kv get -field=FIELD PATH
+echo "vault $*" >> "$FAKE_LOG"
+case "$2" in
+  put) k=$(printf '%s' "$3_${4%%=*}" | tr '/' '_'); cat > "$FAKE_STORE/vault_$k" ;;
+  get) fld=${3#-field=}; k=$(printf '%s' "$4_$fld" | tr '/' '_'); cat "$FAKE_STORE/vault_$k" ;;
+  *) exit 2 ;;
+esac

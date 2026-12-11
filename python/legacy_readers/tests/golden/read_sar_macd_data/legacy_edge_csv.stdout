@@ -1,0 +1,8 @@
+Ticker,Date,Time,Close,Change_Pct,Volume,Open,High,Low,PSAR,SAR_Trend,SAR_Signal,SAR_Buy_Date,SAR_Buy_Days,SAR_Buy_Bars,SAR_Sell_Date,SAR_Sell_Days,SAR_Sell_Bars,MACD,MACD_Signal,MACD_Hist,MACD_Cross,MACD_Cross_Date,MACD_Cross_Days,MACD_Cross_Bars,Combined_Signal,RSI_14,ADX_14,Score,Trend,Trend_Age,Action,Open_Close_Pct,High_Low_Pct,Open_High_Pct,Source_File
+AAA,07/29/2022,,11,,1500,10,12,9,,-1,Sell,07/01/2022,28,28,07/20/2022,9,9,0.5,0.4,0.1,,,,,Mixed,,,,,,,10,25,16.66666667,legacy_edge.txt
+BBB,07/29/2022,,,,,,,,,,Neutral,07/01/2022,5,5,07/20/2022,5,5,-0.5,-0.3,-0.2,,,,,Mixed,,,,,,,,,,legacy_edge.txt
+CCC,07/30/2022,,5,,1e+12,0,0,4,,,Neutral,07/02/2022,0,0,,,,,,0.1,,,,,Mixed,,,,,,,,,,legacy_edge.txt
+"GG,G",07/29/2022,,,,,,,,,1,Buy,07/28/2022,1,1,07/01/2022,28,28,,,,,,,,Mixed,,,,,,,,,,legacy_edge.txt
+HHH,07/29/2022,,0.6,,999,0.5,0.7,0.4,,,Neutral,07/29/2022,0,0,07/29/2022,0,0,0.001,0.0005,0.0005,,,,,Mixed,,,,,,,20,42.85714286,28.57142857,legacy_edge.txt
+III,07/29/2022,,1,,100,0,1,1,,,Neutral,,,,,,,2,2,0,,,,,Mixed,,,,,,,,0,100,legacy_edge.txt
+SAR_CSV1:FFF,07/29/2022,,,,,,,,,1,Buy,07/28/2022,1,1,07/01/2022,28,28,,,,,,,,Mixed,,,,,,,,,,legacy_edge.txt

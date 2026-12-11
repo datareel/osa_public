@@ -1,0 +1,1 @@
+{"available":"","settings":{"enabled":true,"poll_sec":900,"slow_poll_sec":7200,"rate_per_min":10,"batch_size":20,"max_symbols":40,"timeout_sec":20,"lookback_hours":48,"sip_direct":false,"max_requests_per_day":90},"kind":"batch","title":"Marketaux news","implemented":true}

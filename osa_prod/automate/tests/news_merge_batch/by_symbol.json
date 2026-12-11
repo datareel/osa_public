@@ -1,0 +1,197 @@
+{
+ "TA.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "A",
+   "kind": "news",
+   "publishers": [
+    "P2"
+   ],
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "A summary",
+   "symbols_n": 4,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title A"
+  }
+ ],
+ "UB.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "B",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "B summary",
+   "symbols_n": 3,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title B"
+  }
+ ],
+ "VB.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "B",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "B summary",
+   "symbols_n": 3,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title B"
+  }
+ ],
+ "WA.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "A",
+   "kind": "news",
+   "publishers": [
+    "P2"
+   ],
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "A summary",
+   "symbols_n": 4,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title A"
+  }
+ ],
+ "XA.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "A",
+   "kind": "news",
+   "publishers": [
+    "P2"
+   ],
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "A summary",
+   "symbols_n": 4,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title A"
+  }
+ ],
+ "XB.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "B",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "B summary",
+   "symbols_n": 3,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title B"
+  }
+ ],
+ "XC.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "C",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "symbols_n": 2,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title C"
+  }
+ ],
+ "XD.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "D",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "symbols_n": 2,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title D"
+  }
+ ],
+ "YC.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "C",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "symbols_n": 2,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title C"
+  }
+ ],
+ "YD.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "D",
+   "kind": "news",
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "symbols_n": 2,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title D"
+  }
+ ],
+ "ZA.json": [
+  {
+   "apis": [
+    "nasdaq"
+   ],
+   "id": "A",
+   "kind": "news",
+   "publishers": [
+    "P2"
+   ],
+   "rating": "up_little",
+   "rating_conf": 0.1,
+   "rating_rule": "no rule (neutral)",
+   "subjects": [],
+   "summary": "A summary",
+   "symbols_n": 4,
+   "time": "2026-11-20T15:00:00Z",
+   "title": "Title A"
+  }
+ ]
+}

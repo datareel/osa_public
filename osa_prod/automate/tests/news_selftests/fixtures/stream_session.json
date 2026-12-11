@@ -1,0 +1,108 @@
+{
+ "key": "KEYID",
+ "secret": "SECRETX",
+ "start": 1793541600.25,
+ "ping_sec": 30,
+ "backoff_sec": 5,
+ "backoff_max_sec": 120,
+ "stable_sec": 60,
+ "sessions": [
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 1,
+    "recv": "[{\"T\": \"n\", \"id\": 24900001, \"headline\": \"Runco wins FDA approval for its lead drug\", \"summary\": \"big\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/1\", \"content\": \"\", \"symbols\": [\"RUNC\"], \"source\": \"benzinga\"}, {\"T\": \"n\", \"id\": 24900002, \"headline\": \"Acme &amp; Co. prices $25 million registered direct offering\", \"summary\": \"\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/2\", \"content\": \"\", \"symbols\": [\"ACME\", \"acme\", \"ACM.W\"], \"source\": \"globenewswire\"}, {\"T\": \"n\", \"id\": 24900003, \"headline\": \"  Zeta  Corp  <b>beats</b> estimates;  raises  FY guidance \", \"summary\": \"<p>Q3 EPS $0.41 vs $0.35</p>\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/3\", \"content\": \"\", \"symbols\": [\"RUNC\"], \"source\": \"Reuters\"}]"
+   },
+   {
+    "dt": 5,
+    "timeout": true
+   },
+   {
+    "dt": 5,
+    "timeout": true
+   },
+   {
+    "dt": 10,
+    "timeout": true
+   },
+   {
+    "dt": 11,
+    "timeout": true
+   },
+   {
+    "dt": 2,
+    "recv": "not json {"
+   },
+   {
+    "dt": 1,
+    "recv": "[{\"T\": \"n\", \"id\": 24900009, \"headline\": \"Café Holdings unveils new contract with NASA — shares jump 45%\", \"summary\": \"\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/9\", \"content\": \"\", \"symbols\": [\"CAFE\"], \"source\": \"  benzinga pro  \"}, {\"T\": \"n\", \"id\": 24900010, \"headline\": \"Fraud charges filed against Omega\", \"summary\": \"\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": null, \"content\": \"\", \"symbols\": [\"RUNC\"], \"source\": null}, {\"T\": \"n\", \"id\": 24900011, \"headline\": \"Bankruptcy: Delta Ltd files for Chapter 11\", \"summary\": \"\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/11\", \"content\": \"\", \"symbols\": [\"DLT\", \"BRK/B\"], \"source\": \"BENZINGA\"}, {\"T\": \"n\", \"id\": 24900012, \"headline\": \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\", \"summary\": \"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T13:59:58Z\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/12\", \"content\": \"\", \"symbols\": [\"LONG\"], \"source\": \"benzinga\"}]"
+   },
+   {
+    "dt": 30,
+    "timeout": true
+   },
+   {
+    "dt": 1,
+    "timeout": true
+   },
+   {
+    "dt": 1,
+    "recv": "[{\"T\": \"error\", \"code\": 406, \"msg\": \"connection limit exceeded\"}]"
+   }
+  ],
+  {
+   "connect_error": "no answer from stream.example.test/v1beta1/news: [Errno 111] Connection refused KEYID"
+  },
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"error\",\"code\":402,\"msg\":\"auth failed for SECRETX\"}]"
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"nothing\"}]"
+   }
+  ],
+  [
+   {
+    "timeout": true
+   }
+  ],
+  [
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"connected\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"success\",\"msg\":\"authenticated\"}]"
+   },
+   {
+    "recv": "[{\"T\":\"subscription\",\"news\":[\"*\"]}]"
+   },
+   {
+    "dt": 3,
+    "recv": "[{\"T\": \"n\", \"id\": 24900013, \"headline\": \"Seconds offset\", \"summary\": \"\", \"author\": \"Benzinga Newsdesk\", \"created_at\": \"2026-10-30T09:59:58-04:00\", \"updated_at\": \"2026-10-30T13:59:59Z\", \"url\": \"https://example.test/13\", \"content\": \"\", \"symbols\": [\"RUNC\"], \"source\": \"benzinga\"}, {\"T\": \"subscription\", \"news\": [\"*\"]}, {\"T\": \"n\", \"headline\": \"minimal item\", \"created_at\": \"2026-10-30T14:00:00Z\", \"symbols\": [\"MIN\"]}]"
+   },
+   {
+    "dt": 2,
+    "drop": "closed by the server (1000) bye"
+   }
+  ]
+ ]
+}

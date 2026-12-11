@@ -1,0 +1,3 @@
+OK
+"Ticker","Company","Sector","Industry","Country","Market Cap","P/B","EPS (ttm)","Shares Outstanding","Shares Float","Short Float","Short Ratio","Average Volume","Price","Volume","Cash/sh","Employees","Prev Close","Short Interest","52-Week Range"
+"AAPL","Apple Inc","Technology","Consumer Electronics","USA",5065773.15,45.19,8.97,14532.26,14514.80,1.00%,3.41,42411.71,348.59,13145396,3.90,167000,349.21,144.79,243.42 - 360.83

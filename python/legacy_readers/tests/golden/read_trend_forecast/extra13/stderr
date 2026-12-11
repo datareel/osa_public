@@ -1,0 +1,41 @@
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AAPL_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/AAPL_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AAPL_gamma_20261029_112742.png
+WARNING - Could not copy chart data/daily/AAPL_gamma_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/TSLA_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/TSLA_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/TSLA_gamma_20261029_112742.png
+WARNING - Could not copy chart data/daily/TSLA_gamma_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AMD_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/AMD_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AMD_gamma_20261029_112742.png
+WARNING - Could not copy chart data/daily/AMD_gamma_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/SPY_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/SPY_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/SPY_gamma_20261029_112742.png
+WARNING - Could not copy chart data/daily/SPY_gamma_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/NVDA_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/NVDA_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/NVDA_gamma_20261029_112742.png
+WARNING - Could not copy chart data/daily/NVDA_gamma_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/GME_squeeze_forecast_20261029_112742.png
+WARNING - Could not copy chart data/daily/GME_squeeze_forecast_20261029_112742.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/trend_report_20261029_112742.html
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/MSFT_squeeze_forecast_20261029_112813.png
+WARNING - Could not copy chart data/daily/MSFT_squeeze_forecast_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/MSFT_gamma_20261029_112813.png
+WARNING - Could not copy chart data/daily/MSFT_gamma_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AAPL_squeeze_forecast_20261029_112813.png
+WARNING - Could not copy chart data/daily/AAPL_squeeze_forecast_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AAPL_gamma_20261029_112813.png
+WARNING - Could not copy chart data/daily/AAPL_gamma_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AMC_squeeze_forecast_20261029_112813.png
+WARNING - Could not copy chart data/daily/AMC_squeeze_forecast_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/AMC_gamma_20261029_112813.png
+WARNING - Could not copy chart data/daily/AMC_gamma_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/PLTR_squeeze_forecast_20261029_112813.png
+WARNING - Could not copy chart data/daily/PLTR_squeeze_forecast_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/PLTR_gamma_20261029_112813.png
+WARNING - Could not copy chart data/daily/PLTR_gamma_20261029_112813.png
+ERROR - Cannot create file data/daily/AAPL_gamma_20261029_112742.png/trend_report_20261029_112813.html
+Read 2 summary files

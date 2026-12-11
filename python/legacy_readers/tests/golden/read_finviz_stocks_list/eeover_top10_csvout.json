@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--top10",
+  "--csv",
+  "ex/elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Ticker,Change,Volume,Price,Market Cap,P/E,Country,Company,Sector,Industry\nAAPL,0.64,7081848,335.76,4900140000000,38.49,USA,Apple Inc,Technology,Consumer Electronics\nSNDL,-3.47,2500100,1.95,512300000,,Canada,SNDL Inc,Healthcare,Drug Manufacturers - Specialty & Generic\nTicker,Change,Volume,Price,Market Cap,P/E,Country,Company,Sector,Industry\nSNDL,-3.47,2500100,1.95,512300000,,Canada,SNDL Inc,Healthcare,Drug Manufacturers - Specialty & Generic\nAAPL,0.64,7081848,335.76,4900140000000,38.49,USA,Apple Inc,Technology,Consumer Electronics\n",
+ "stderr": "Opening file ex/elite_export_overview.csv\nINFO - Reading CSV file ex/elite_export_overview.csv\nINFO - ex/elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

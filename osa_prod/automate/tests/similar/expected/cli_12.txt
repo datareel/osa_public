@@ -1,0 +1,12 @@
+query: - 2026-11-12 23:59 (flags): session=pre, price=4, news_rating=explode, news_age_min=5
+days read: 2026-11-10, 2026-11-11; not available: sector ETF trend, vs_vwap_pct, rsi, from_high_pct, day_change_pct, toxicity, market_cap, float_pct, spy_vs_vwap_pct, spy_day_pct, employees_band, tiny_staff, tiny_lab
+
+ 1. d=0.10 (4 shared) PREX 2026-11-10 08:15 paper missed: missed; afterwards not available
+    08:15 paper: missed PREX
+    features: session=pre, price=4.1, vs_vwap_pct=1, rsi=66, from_high_pct=-3, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=explode, news_age_min=3, spy_day_pct=-0.3
+ 2. d=1.06 (4 shared) PREX 2026-11-11 08:30 paper refused: refused; afterwards +0.5% at best, ended -3.0%
+    08:30 paper: refused PREX
+    features: session=pre, price=3.9, vs_vwap_pct=-0.7, rsi=58, from_high_pct=-6, day_change_pct=10, spy_vs_vwap_pct=0, news_rating=down_little, news_age_min=45, toxicity=20, spy_day_pct=0.42, market_cap=4.5e+07, employees_band=100-499, tiny_staff=False, tiny_lab=False
+
+2 similar (pre, 2 past setups searched): taken 0: no result recorded; refused/missed 2: win rate 0/1 (0%), avg -3.0% afterwards; top labels: none
+rc=0

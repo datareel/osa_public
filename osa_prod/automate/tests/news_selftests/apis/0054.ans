@@ -1,0 +1,1 @@
+{"items":[],"errors":[],"requests":0,"error":"ApiError: finviz: every request failed, the last: HttpError: HTTP 401 Unauthorized from https://elite.finviz.com/news_export.ashx?v=3&t=XRX&auth=<redacted>","urls":["https://elite.finviz.com/news_export.ashx?v=3&t=XRX&auth=SECRETtoken12345"],"headers":[{}],"available":""}

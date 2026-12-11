@@ -1,0 +1,11 @@
+   # Ticker   Score  Action     Trend      Age      Close    Sell T1     Buy T1       Stop  Options     Gamma       Short       As of
+   1 TSLA      74.7  HOLD       Sideways    13     405.94     406.88     400.50          -  Neutral     High        Low         2026-10-29 11:15:00
+   2 MSFT      66.6  HOLD       Bullish     42     523.27     551.15     526.23     500.16  Bullish     High        Low         2026-10-29 00:00:00
+   3 AAPL      65.9  HOLD       Sideways    49     348.74     351.73     330.61          -  Neutral     High        Low         2026-10-29 00:00:00
+   4 AMC       62.2  HOLD       Sideways     8       3.10       3.20       2.70          -  Bullish     Low         Low         2026-10-29 00:00:00
+   5 PLTR      51.6  BUY        Bullish      3     195.15     212.94     195.31     179.71  Neutral     Moderate    Low         2026-10-29 00:00:00
+   6 AMD       44.1  SELL       Bearish     10     571.30     562.97     502.60     623.29  Neutral     High        Low         2026-10-29 00:00:00
+   7 SPY       34.4  SELL       Bearish      6     770.10     770.13     767.27     773.23  Bearish     High        Unavailable 2026-10-29 11:15:00
+   8 NVDA      30.1  HOLD       Sideways    49     213.85     243.37     210.18          -  Neutral     High        Low         2026-10-29 00:00:00
+   9 QQQ       27.3  SELL       Bearish      6     716.51     718.87     711.62     724.21  Bearish     High        Unavailable 2026-10-29 11:15:00
+  10 GME       26.1  HOLD       Bearish      3      23.90      24.82      22.87      26.89  Bullish     Low         Low         2026-10-29 00:00:00

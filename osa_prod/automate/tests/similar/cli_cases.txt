@@ -1,0 +1,30 @@
+# osa_similar CLI cases (run_osa_similar_tests.sh): one case a line, the arguments after the data flags
+# (--exports / --annotations / --history of fixture/ are added). expected/cli_NN.txt: osa_public's
+# `python -m osa_sip.similar` output on the same arguments (stdout, then rc=N).
+--ticker QRY --day 2026-11-12 --time 16:08
+--ticker QRY --day 2026-11-12 --time 16:08 --summary
+--ticker QRY --day 2026-11-12 --time 16:08 -k 3 --days 5
+--ticker QRY --day 2026-11-12 --time 16:08 --same-day
+--ticker QRY --day 2026-11-12 --time 16:08 --all-decisions -k 20
+--day 2026-11-12 --time 16:08 --session post --price 0.7 --rsi 88 --market_cap 30M
+--day 2026-11-13 --label dilution_offering
+--day 2026-11-13 --label news_spike_fade --days 10
+--day 2026-10-01 --session post --days 3
+--day 2026-11-12 --session regular -k 10
+--ticker EARLY --day 2026-11-12 --time 09:40 --same-day
+--day 2026-11-12 --session pre --news_rating explode --news_age_min 5 --price 4
+--day 2026-11-11 --days 7 --session regular --vs_vwap_pct -1.5 --spy_day_pct 0.4 --spy_vs_vwap_pct 0.1 --toxicity 12 --float_pct 80 --day_change_pct 12 --from_high_pct -3
+--day 2026-11-12 --label biotech_pop --rsi 70
+--ticker BIO --day 2026-11-10 --time 10:45 --same-day
+--ticker ZZLOS --day 2026-11-05 --time 23:00 --same-day
+--day 2026-11-06 --days 2 --session regular
+--day 2026-11-12 --days 3 --all-decisions --session regular
+--day 2026-11-12 --market_cap 1.2B --summary
+--day 2026-11-12 --session post -k 0
+--ticker RUN2 --day 2026-11-11 --time 11:30 --same-day -k 12 --days 8
+--day 2026-11-12 --news_age_min 30 --news_rating up_lot --days 9
+--ticker PREX --day 2026-11-12 --time 08:00 --days 3 --session pre
+--day 2026-11-12 --tox 50 --sess post --summary
+--day 2026-11-12 --time 1608 --session post
+--ticker NOPE --day 2026-11-12 --time 16:08
+--day 2026-11-12 --days x --session post

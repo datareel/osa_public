@@ -1,0 +1,48 @@
+<p class="lead">A checklist for "the site looks stale" or "a run failed", then the common problems by symptom.
+Each model page has a model specific troubleshooting section too.</p>
+
+<h2>First checks</h2>
+<pre class="flow" title="Where to look first">
+[s] Something looks wrong on the site
+[d] Is the update time on the data status page old? :: the update time is only written for exit 0 or 2
+[d] Did cron start the job? :: crontab -l, the &lt;job&gt;_cron.log time stamp, osa_update.sh status (paused?)
+[d] Did the run finish? :: wrapper log: exit code line; Python run log: "run ... finished"
+[d] Did the upload work? :: "Upload failed" in the wrapper log, ssh key, OSA_UPLOAD
+[s] Data on the host but the page is wrong: check the websites repository and the PHP data path
+</pre>
+<pre><code>~/git/osa_public/automate/osa_update.sh status        # is cron paused? jobs waiting for a restart?
+~/git/osa_public/automate/osa_sip_manager.sh status   # is the SIP manager running, what is the current run doing?
+crontab -l | grep -n OSA_PAUSED                       # paused lines left behind
+ls -lt ~/osa_data/logs | head -20                     # newest logs
+for f in ~/osa_data/all_stocks/osa_*_last_update.txt; do echo "$f $(date -d @$(cat $f))"; done</code></pre>
+
+<h2>Common problems</h2>
+<table class="sortable">
+<thead><tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr></thead>
+<tbody>
+<tr><td>Every job stopped running</td><td>An <code>osa_update.sh stop</code> was not followed by <code>start</code>; lines still carry <code>#OSA_PAUSED#</code></td><td><code>osa_update.sh start</code> (add <code>--crontab FILE</code> to install the repo schedule).</td></tr>
+<tr><td>The OCA (crypto) jobs disappeared</td><td>Someone ran a plain <code>crontab FILE</code></td><td>Restore from <code>~/osa_data/var/osa_update</code> backup or re-merge both blocks with each project's update script.</td></tr>
+<tr><td>Exit 3, "another run is active"</td><td>A run of the same model still holds the lock</td><td>Normal if a run is going. If no process is running, the lock is released when the file handle closes; check <code>ps -ef | grep osa_</code>.</td></tr>
+<tr><td>SIP "no table returned" for every Finviz table</td><td>No token, so the free scraper hit the Cloudflare wall</td><td><code>source ~/.finviz_auth</code>; check <code>FINVIZ_AUTH_TOKEN</code> is set in the cron line's environment.</td></tr>
+<tr><td>SIP universe source shows Nasdaq or Yahoo</td><td>The Finviz Elite export failed (token expired, network)</td><td>Test the token with <code>python/get_market_data/finvizelite/get_finvizelite_stock_table.py</code>.</td></tr>
+<tr><td>Many <code>price history ... retry</code> lines</td><td>Yahoo rate limiting</td><td>Fewer SIP candidates (<code>fast</code> profile), lower cadence, larger <code>--request-delay</code>, keep TAM out of SIP windows.</td></tr>
+<tr><td>"Upload failed (rsync exit codes 255 ...)"</td><td>ssh key not found from cron, host key unknown, host down</td><td>Set <code>OSA_UPLOAD_KEY</code> in the crontab; run the ssh command by hand once.</td></tr>
+<tr><td>Upload exit 12 or 30 / 35</td><td>Network stall or timeout</td><td>Retries handle short outages; check the host.</td></tr>
+<tr><td>Pre-market picks still showing after 9:30</td><td>The 9:30 open run did not run or failed</td><td><code>osa_sip_manager.sh history</code>; look for a preempted or failed open run.</td></tr>
+<tr><td>SIP manager status: heartbeat stale</td><td>Manager hung; the supervisor restarts it after 120 s, cron <code>ensure</code> after 90 s more</td><td>Wait a minute; else <code>stop</code> then <code>start</code>, and read <code>osa_sip_manager.log</code>.</td></tr>
+<tr><td>Validation: "no list for the day"</td><td>No archived day trade list at or before 9:30 that day (holiday, no pre-open run)</td><td>Expected on holidays; otherwise check the pre-open run in <code>history</code>.</td></tr>
+<tr><td>Trader did nothing all day</td><td>Kill switch tripped, <code>OSA_TRADING_DISABLED</code> set, or the plan file is old</td><td><code>osa_trader.sh status --mode dry_run</code>; the ledger shows the reason.</td></tr>
+<tr><td>Disk full</td><td>Archive history and quotes grow forever</td><td>See <a href="archiving.html#checking-disk-use">Checking disk use</a>; set <code>OSA_ARCHIVE_KEEP_DAYS</code> if needed.</td></tr>
+<tr><td>TAM page missing a ticker</td><td>The ticker failed (no history) or its watch list has <code># PROC:NO</code></td><td><code>osa_tam_watchlists.sh -n</code> lists what would run; the run log names failed tickers.</td></tr>
+<tr><td>FAM rating "Limited data"</td><td>Under half of the score points had data (thin Yahoo profile, no Elite token)</td><td>Run with the Finviz Elite token.</td></tr>
+</tbody>
+</table>
+
+<h2>Run a model by hand to reproduce</h2>
+<pre><code>. ~/.finviz_auth
+cd ~/git/osa_public/python/osa_sip
+OSA_UPLOAD=0 ./osa_sip_analyzer.py --source none --log-level DEBUG AAPL   # one ticker, full detail
+cd ../osa_tam && ./osa_tam_analyzer.py --log-level DEBUG AAPL
+cd ../osa_fam && ./osa_fam_analyzer.py --log-level DEBUG AAPL</code></pre>
+<p>Running the analyzer directly never uploads and never writes the update time, so it is safe to try. It does write
+to <code>~/osa_data</code>; add <code>--data-dir /tmp/osa_test</code> to keep production files untouched.</p>

@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in/blank_only.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in/blank_only.csv\nINFO - Reading CSV file in/blank_only.csv\nERROR - No header row in in/blank_only.csv\n"
+}

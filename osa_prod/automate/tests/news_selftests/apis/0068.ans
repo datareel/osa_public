@@ -1,0 +1,1 @@
+{"available":"no key (ALPHAVANTAGE_API_KEY)","settings":{"enabled":true,"poll_sec":3600,"slow_poll_sec":21600,"rate_per_min":5,"batch_size":1,"max_symbols":3,"timeout_sec":20,"lookback_hours":72,"sip_direct":false,"max_requests_per_day":20},"kind":"per_symbol","title":"Alpha Vantage news and sentiment","implemented":true}

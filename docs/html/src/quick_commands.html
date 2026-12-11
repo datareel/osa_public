@@ -1,0 +1,86 @@
+<p class="lead">The commands used day to day on the production workstation, in one place: the SIP process manager,
+safe code updates, reviewing and installing pull requests, checks, and the Finviz Elite URLs that reproduce each OSA
+screen. Text versions live in <code>docs/quick_commands/</code>.</p>
+
+<h2>SIP process manager</h2>
+<p>SIP runs are started by the process manager, not cron. See <a href="automation.html#the-sip-process-manager">Automation</a>.</p>
+<pre><code>~/git/osa_public/automate/osa_sip_manager.sh status        # what it is doing
+~/git/osa_public/automate/osa_sip_manager.sh plan          # today's planned runs, from learned run times
+~/git/osa_public/automate/osa_sip_manager.sh run           # a run now (after the current one)
+~/git/osa_public/automate/osa_sip_manager.sh run fast      # quicker profile: fast or slim
+~/git/osa_public/automate/osa_sip_manager.sh pause         # no new runs (use this for a long break)
+~/git/osa_public/automate/osa_sip_manager.sh resume
+~/git/osa_public/automate/osa_sip_manager.sh stop-run      # stop the current run
+~/git/osa_public/automate/osa_sip_manager.sh history       # the last runs
+~/git/osa_public/automate/osa_sip_manager.sh start
+~/git/osa_public/automate/osa_sip_manager.sh stop --wait 300   # cron's ensure starts it again within a minute</code></pre>
+<p>Change settings: copy the keys you change from the example into the config, then reload.</p>
+<pre><code>cat ~/git/osa_public/automate/osa_sip_manager.config.example.json
+vi ~/osa_data/var/osa_sip_manager/config.json
+~/git/osa_public/automate/osa_sip_manager.sh reload
+~/git/osa_public/automate/osa_sip_manager.sh plan</code></pre>
+<p>A run by hand without the manager (it skips itself when a run is already going):</p>
+<pre><code>. ~/.finviz_auth; ~/git/osa_public/automate/run_osa_sip_model.sh</code></pre>
+
+<h2>Safe code updates</h2>
+<pre><code>~/git/osa_public/automate/osa_update.sh status
+~/git/osa_public/automate/osa_update.sh stop --dry-run     # what would be stopped
+~/git/osa_public/automate/osa_update.sh update --remote server --crontab ~/git/osa_public/automate/osa_models_prod2.crontab</code></pre>
+<div class="warn"><b>Always pass the repository crontab</b>, never a copy of the live one (<code>crontab -l &gt; file</code>):
+the file given to <code>--crontab</code> becomes the OSA block, so a copy of the whole crontab would put the OCA lines in
+twice. And never install with a plain <code>crontab FILE</code>: it drops the OCA lines. Run updates between SIP runs and
+not 15:48-16:00 ET (the trader flattens at 15:55; the script refuses then unless <code>--force</code>).</div>
+
+<h2>Review and merge a pull request with plain git</h2>
+<p>The repositories live on the project's git server; GitHub is only a backup, so this applies
+only to a PR opened there. Every GitHub PR is also a git ref (<code>refs/pull/N/head</code>). Do this in a separate clone, never the live
+<code>~/git/osa_public</code> or <code>~/git/websites</code>, which cron runs from.</p>
+<pre><code>mkdir -p ~/git/review &amp;&amp; cd ~/git/review          # once
+git clone https://github.com/datareel/open_stock.git
+git clone https://github.com/datareel/websites.git
+
+git fetch origin
+git branch -r --no-merged origin/main              # open PR branches
+git fetch origin pull/N/head:pr-N                  # -f to refresh
+git log --oneline main..pr-N                       # its commits
+git diff --stat main...pr-N                        # files changed
+git diff main...pr-N                               # the changes
+git checkout main &amp;&amp; git pull origin main &amp;&amp; git merge --no-ff pr-N &amp;&amp; git push origin main</code></pre>
+<p>Merging only changes GitHub; install it on the workstation with the safe update above. With the
+<a href="https://cli.github.com">gh</a> CLI (<code>gh auth login</code> once): <code>gh pr list</code>,
+<code>gh pr view N --web</code>, <code>gh pr checks N</code>, <code>gh pr merge N --merge --delete-branch</code>.
+Install on RHEL / Fedora from GitHub's rpm repo:</p>
+<pre><code>sudo dnf install 'dnf-command(config-manager)'
+sudo dnf config-manager --add-repo https://cli.github.com/packages/rpm/gh-cli.repo   # dnf5: addrepo --from-repofile=URL
+sudo dnf install gh --repo gh-cli</code></pre>
+
+<h2>Daily checks</h2>
+<pre><code>~/git/osa_public/automate/osa_sip_process_check.sh            # is today's SIP schedule on track?
+~/git/osa_public/automate/osa_sip_process_check.sh --date yesterday
+~/git/osa_public/automate/osa_log_rotate.sh status            # log folder size and retention
+~/git/osa_public/automate/osa_trader.sh status --mode dry_run
+tail -f ~/osa_data/logs/osa_sip_manager.log
+df -h ~/osa_data</code></pre>
+<p>See <a href="process_check.html">SIP process checker</a> and <a href="logging.html">Logging</a>.</p>
+
+<h2>Finviz Elite screens in a browser</h2>
+<p>Open these logged in to Finviz Elite to compare the site with OSA. The code calls <code>export.ashx</code> with the
+same <code>v=</code>, <code>f=</code> and <code>o=</code> plus the token, once per exchange, and joins several views by
+ticker; the URLs below show all three exchanges in one view. Views: 111 overview, 121 valuation, 131 ownership,
+141 performance, 161 financial, 171 technical (change <code>v=</code> or click the view tabs).</p>
+<table>
+<thead><tr><th>Screen</th><th>Used by</th><th>URL (overview view)</th></tr></thead>
+<tbody>
+<tr><td>SIP universe: avg volume over 2M</td><td>Every SIP run; Python then keeps price &ge; $1 and avg volume &ge; 1M</td><td><code>https://elite.finviz.com/screener/stocks?v=111&amp;f=geo_usa,sh_avgvol_o2000</code></td></tr>
+<tr><td>SIP movers: avg volume over 300K, relative volume over 1.5, price over $1</td><td><code>finviz_movers()</code>; near empty before the open</td><td><code>https://elite.finviz.com/screener/stocks?v=111&amp;f=geo_usa,sh_avgvol_o300,sh_price_o1,sh_relvol_o1.5&amp;o=-relativevolume</code></td></tr>
+<tr><td>SIP gainers: up 2%+, avg volume over 100K, price over $1, biggest first</td><td><code>finviz_gainers()</code>; the pre-market / intraday / after-hours gainers lists</td><td><code>https://elite.finviz.com/screener/stocks?v=111&amp;f=geo_usa,sh_avgvol_o100,sh_price_o1,ta_change_u2&amp;o=-change</code></td></tr>
+<tr><td>Quote poller: avg volume over 2M in a price band around the top 10</td><td><code>osa_sip_quote_poller.sh</code> (example band $5-$20)</td><td><code>https://elite.finviz.com/screener/stocks?v=111&amp;f=geo_usa,sh_avgvol_o2000,sh_price_5.00to20.00</code></td></tr>
+<tr><td>FAM fundamentals: avg volume over 50K (views 111, 121, 161, 131)</td><td><code>load_elite_fundamentals()</code>, a lookup table</td><td><code>https://elite.finviz.com/screener/stocks?v=121&amp;f=geo_usa,sh_avgvol_o50</code></td></tr>
+<tr><td>Given tickers</td><td>Compare TAM / FAM tickers</td><td><code>https://elite.finviz.com/screener/stocks?v=171&amp;t=AAPL,MSFT,NVDA</code></td></tr>
+</tbody>
+</table>
+<p>Filter codes: <code>geo_usa</code> USA; <code>ind_stocksonly</code> no ETFs (site only; the code drops ETFs in Python);
+<code>exch_nasd</code> / <code>nyse</code> / <code>amex</code> one exchange; <code>sh_avgvol_oN</code> average volume over N
+thousand; <code>sh_price_oN</code> / <code>sh_price_AtoB</code> price; <code>sh_relvol_oN</code> relative volume;
+<code>ta_change_uN</code> up N%; <code>o=-change</code> sort by change. The full list with every view is in
+<code>docs/quick_commands/finviz_screens.md</code>.</p>

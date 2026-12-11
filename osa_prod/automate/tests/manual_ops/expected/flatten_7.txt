@@ -1,0 +1,29 @@
+{"time": "T", "event": "start", "want": {"NTHI": 177}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0}, "sell": {"NTHI": 177}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "bid": 1.96, "last": 1.98, "close": 4.85, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 177, "bid": 1.96, "limit": 4.7, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "NTHI", "bid": 1.96, "old": 4.7, "new": 4.61, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 177, "filled": 0.0, "status": "SUBMITTED", "limit": 4.61}}, "no_bid": [], "unfilled": {"NTHI": 177}, "dry_run": true}
+OSA manual paper flatten 2026-11-13 (done):
+  NTHI 0/177 filled, status SUBMITTED, last limit 4.61
+  JUNK BID refused, NTHI: unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85
+  STILL UNFILLED: NTHI 177
+rc=1
+{"time": "T", "event": "start", "want": {"NTHI": 177}, "first_pct": 3.0, "second_pct": 5.0, "mode": "paper", "dry_run": true}
+{"time": "T", "event": "positions", "held": {"NTHI": 177.0}, "sell": {"NTHI": 177}, "dry_run": true}
+{"time": "T", "event": "cancel_stale", "ticker": "NTHI", "client_order_id": "osa261112NTHIflv1", "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "bid": 1.96, "last": 1.98, "close": 4.85, "dry_run": true}
+{"time": "T", "event": "place", "ticker": "NTHI", "client_order_id": "osam261113NTHIfl1", "qty": 177, "bid": 1.96, "limit": 4.7, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "dry_run": true}
+{"time": "T", "event": "reprice", "ticker": "NTHI", "bid": 1.96, "old": 4.7, "new": 4.61, "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "bid_refused", "ticker": "NTHI", "reason": "unconfirmed extreme drop: the last trade 1.98 is 59% under 4.85 (no SIP trade near it): held at the floor 4.37, sell by hand if real; bid 1.96 is 60% under 4.85 (band 10.0%): priced from the anchor (max of last trade, prior close) 4.85", "dry_run": true}
+{"time": "T", "event": "sync", "ticker": "NTHI", "status": "SUBMITTED", "filled": 0.0, "of": 177, "dry_run": true}
+{"time": "T", "event": "report", "orders": {"NTHI": {"qty": 177, "filled": 0.0, "status": "SUBMITTED", "limit": 4.61}}, "no_bid": [], "unfilled": {"NTHI": 177}, "dry_run": true}

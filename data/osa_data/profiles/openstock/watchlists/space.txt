@@ -1,0 +1,8 @@
+# NAME:Space Exploration Stocks
+# PROC:YES
+ASTS
+LUNR
+PL
+RKLB
+SIDU
+SPCX

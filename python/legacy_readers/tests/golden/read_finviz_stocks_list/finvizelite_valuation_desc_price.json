@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--sortby=price",
+  "--descending",
+  "ex/finvizelite_valuation.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, \"Price = $335.76\", Change = 0.64%, Volume = 7.08M, Market Cap = 4.9T, P/E = 38.49, Fwd P/E = 33.10, PEG = 3.02, P/S = 11.85, P/B = 52.10, P/C = 75.30, P/FCF = 42.20, EPS this Y = 10.25%, EPS next Y = 9.8%, EPS past 5Y = 15.4%, EPS next 5Y = 12.75%, Sales past 5Y = 8.7%\nSNDL, \"Price = $1.95\", Change = -3.47%, Volume = 2.5M, Market Cap = 512.3M, P/E = -, Fwd P/E = -, PEG = -, P/S = 0.80, P/B = 0.55, P/C = 2.10, P/FCF = -, EPS this Y = -120%, EPS next Y = -, EPS past 5Y = -, EPS next 5Y = -, Sales past 5Y = 45.1%\n",
+ "stderr": "Opening file ex/finvizelite_valuation.csv\nINFO - Reading CSV file ex/finvizelite_valuation.csv\nINFO - ex/finvizelite_valuation.csv: valuation table, elite format\nINFO - CSV file read complete, 2 stocks\n"
+}

@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--list_columns",
+  "finvizfinance_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "Tables: overview\nStocks: 6\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 6\n  company, Company, text, 6\n  sector, Sector, text, 6\n  industry, Industry, text, 6\n  country, Country, text, 6\n  market_cap, Market Cap, dollars, 5\n  pe, P/E, number, 2\n  price, Price, price, 6\n  change, Change, percent, 6\n  volume, Volume, shares, 6\n",
+ "stderr": "Opening file finvizfinance_stocks_list_example.csv\nINFO - Reading CSV file finvizfinance_stocks_list_example.csv\nINFO - finvizfinance_stocks_list_example.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 6 stocks\n"
+}

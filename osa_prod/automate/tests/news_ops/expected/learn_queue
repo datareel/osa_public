@@ -1,0 +1,1809 @@
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": null, "key": "closed:i00:S0", "market_cap": 100000000.0, "moved": 0, "n_stories": 0, "offering": true, "opinion": true, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 0, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i01:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 1, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i02:S2", "market_cap": null, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 2, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i03:S3", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 3, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i04:S4", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S4", "title": "Item 4, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i05:S5", "market_cap": 5000000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 1, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S5", "title": "Item 5, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i06:S6", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S6", "title": "Item 6, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i07:S7", "market_cap": 20000000.0, "moved": 1, "n_stories": 2, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 1, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S7", "title": "Item 7, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i08:S8", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S8", "title": "Item 8, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i09:S0", "market_cap": 5000000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S0", "title": "Item 9, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i010:S1", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S1", "title": "Item 10, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i011:S2", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": true, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S2", "title": "Item 11, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i012:S3", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S3", "title": "Item 12, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i013:S4", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S4", "title": "Item 13, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": 15000000.0, "key": "closed:i014:S5", "market_cap": null, "moved": 1, "n_stories": 4, "offering": true, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S5", "title": "Item 14, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i015:S6", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 1, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S6", "title": "Item 15, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i016:S7", "market_cap": 100000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S7", "title": "Item 16, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i017:S8", "market_cap": 5000000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S8", "title": "Item 17, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i018:S0", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S0", "title": "Item 18, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i019:S1", "market_cap": 20000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S1", "title": "Item 19, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i020:S2", "market_cap": 100000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S2", "title": "Item 20, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i021:S3", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": true, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 1, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S3", "title": "Item 21, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i022:S4", "market_cap": null, "moved": 1, "n_stories": 2, "offering": false, "opinion": true, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S4", "title": "Item 22, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i023:S5", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S5", "title": "Item 23, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i024:S6", "market_cap": 100000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S6", "title": "Item 24, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i025:S7", "market_cap": 5000000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S7", "title": "Item 25, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i026:S8", "market_cap": null, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S8", "title": "Item 26, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i027:S0", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S0", "title": "Item 27, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i028:S1", "market_cap": 100000000.0, "moved": 1, "n_stories": 3, "offering": true, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S1", "title": "Item 28, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i029:S2", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S2", "title": "Item 29, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i030:S3", "market_cap": null, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S3", "title": "Item 30, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i031:S4", "market_cap": 20000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S4", "title": "Item 31, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i032:S5", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S5", "title": "Item 32, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i033:S6", "market_cap": 5000000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": true, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 1, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S6", "title": "Item 33, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i034:S7", "market_cap": null, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S7", "title": "Item 34, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i035:S8", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S8", "title": "Item 35, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": null, "key": "closed:i036:S0", "market_cap": 100000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 36, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i037:S1", "market_cap": 5000000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 37, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i038:S2", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 38, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-10", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i039:S3", "market_cap": 20000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 39, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": null, "key": "closed:i10:S0", "market_cap": 100000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": true, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 0, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i11:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 1, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i12:S2", "market_cap": null, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 2, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i13:S3", "market_cap": 20000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 3, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i14:S4", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S4", "title": "Item 4, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i15:S5", "market_cap": 5000000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S5", "title": "Item 5, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i16:S6", "market_cap": null, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S6", "title": "Item 6, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i17:S7", "market_cap": 20000000.0, "moved": 1, "n_stories": 2, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S7", "title": "Item 7, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i18:S8", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S8", "title": "Item 8, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i19:S0", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S0", "title": "Item 9, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i110:S1", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S1", "title": "Item 10, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i111:S2", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": true, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S2", "title": "Item 11, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i112:S3", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 1, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S3", "title": "Item 12, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i113:S4", "market_cap": 5000000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S4", "title": "Item 13, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 15000000.0, "key": "closed:i114:S5", "market_cap": null, "moved": 1, "n_stories": 4, "offering": true, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S5", "title": "Item 14, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i115:S6", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 1, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S6", "title": "Item 15, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i116:S7", "market_cap": 100000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S7", "title": "Item 16, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i117:S8", "market_cap": 5000000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S8", "title": "Item 17, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 15000000.0, "key": "closed:i118:S0", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S0", "title": "Item 18, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i119:S1", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S1", "title": "Item 19, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i120:S2", "market_cap": 100000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S2", "title": "Item 20, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i121:S3", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": true, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S3", "title": "Item 21, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i122:S4", "market_cap": null, "moved": 0, "n_stories": 2, "offering": false, "opinion": true, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S4", "title": "Item 22, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i123:S5", "market_cap": 20000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S5", "title": "Item 23, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i124:S6", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 1, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S6", "title": "Item 24, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i125:S7", "market_cap": 5000000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S7", "title": "Item 25, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 1, "float_shares": 15000000.0, "key": "closed:i126:S8", "market_cap": null, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S8", "title": "Item 26, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i127:S0", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S0", "title": "Item 27, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i128:S1", "market_cap": 100000000.0, "moved": 1, "n_stories": 3, "offering": true, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S1", "title": "Item 28, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i129:S2", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S2", "title": "Item 29, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i130:S3", "market_cap": null, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S3", "title": "Item 30, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i131:S4", "market_cap": 20000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S4", "title": "Item 31, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i132:S5", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S5", "title": "Item 32, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i133:S6", "market_cap": 5000000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": true, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S6", "title": "Item 33, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i134:S7", "market_cap": null, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S7", "title": "Item 34, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i135:S8", "market_cap": 20000000.0, "moved": 0, "n_stories": 0, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S8", "title": "Item 35, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": null, "key": "closed:i136:S0", "market_cap": 100000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 36, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i137:S1", "market_cap": 5000000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 37, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i138:S2", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 38, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-11", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i139:S3", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 1, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 39, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i20:S0", "market_cap": 100000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": true, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 1, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 0, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i21:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 1, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i22:S2", "market_cap": null, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 2, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i23:S3", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 3, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i24:S4", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S4", "title": "Item 4, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i25:S5", "market_cap": 5000000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S5", "title": "Item 5, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i26:S6", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S6", "title": "Item 6, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i27:S7", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S7", "title": "Item 7, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i28:S8", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S8", "title": "Item 8, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i29:S0", "market_cap": 5000000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S0", "title": "Item 9, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i210:S1", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S1", "title": "Item 10, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i211:S2", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": true, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S2", "title": "Item 11, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i212:S3", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S3", "title": "Item 12, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i213:S4", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S4", "title": "Item 13, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i214:S5", "market_cap": null, "moved": 1, "n_stories": 4, "offering": true, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S5", "title": "Item 14, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i215:S6", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 1, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S6", "title": "Item 15, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i216:S7", "market_cap": 100000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S7", "title": "Item 16, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i217:S8", "market_cap": 5000000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S8", "title": "Item 17, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i218:S0", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S0", "title": "Item 18, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i219:S1", "market_cap": 20000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S1", "title": "Item 19, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i220:S2", "market_cap": 100000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S2", "title": "Item 20, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i221:S3", "market_cap": 5000000000.0, "moved": 0, "n_stories": 1, "offering": true, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S3", "title": "Item 21, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i222:S4", "market_cap": null, "moved": 0, "n_stories": 2, "offering": false, "opinion": true, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S4", "title": "Item 22, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i223:S5", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S5", "title": "Item 23, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 1, "float_shares": null, "key": "closed:i224:S6", "market_cap": 100000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S6", "title": "Item 24, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i225:S7", "market_cap": 5000000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S7", "title": "Item 25, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i226:S8", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S8", "title": "Item 26, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i227:S0", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S0", "title": "Item 27, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i228:S1", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": true, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S1", "title": "Item 28, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i229:S2", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S2", "title": "Item 29, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i230:S3", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 1, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S3", "title": "Item 30, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i231:S4", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S4", "title": "Item 31, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i232:S5", "market_cap": 100000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S5", "title": "Item 32, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i233:S6", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": true, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S6", "title": "Item 33, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i234:S7", "market_cap": null, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S7", "title": "Item 34, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i235:S8", "market_cap": 20000000.0, "moved": 0, "n_stories": 0, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S8", "title": "Item 35, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": null, "key": "closed:i236:S0", "market_cap": 100000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 36, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i237:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 37, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i238:S2", "market_cap": null, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 38, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-12", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i239:S3", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 1, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 39, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i30:S0", "market_cap": 100000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": true, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 1, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 0, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i31:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 1, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i32:S2", "market_cap": null, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 2, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i33:S3", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 3, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i34:S4", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S4", "title": "Item 4, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i35:S5", "market_cap": 5000000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S5", "title": "Item 5, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i36:S6", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S6", "title": "Item 6, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i37:S7", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S7", "title": "Item 7, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i38:S8", "market_cap": 100000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S8", "title": "Item 8, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i39:S0", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S0", "title": "Item 9, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i310:S1", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S1", "title": "Item 10, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i311:S2", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": true, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S2", "title": "Item 11, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i312:S3", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S3", "title": "Item 12, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i313:S4", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S4", "title": "Item 13, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i314:S5", "market_cap": null, "moved": 1, "n_stories": 4, "offering": true, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S5", "title": "Item 14, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i315:S6", "market_cap": 20000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S6", "title": "Item 15, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i316:S7", "market_cap": 100000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S7", "title": "Item 16, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i317:S8", "market_cap": 5000000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S8", "title": "Item 17, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 1, "float_shares": 15000000.0, "key": "closed:i318:S0", "market_cap": null, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S0", "title": "Item 18, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i319:S1", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S1", "title": "Item 19, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i320:S2", "market_cap": 100000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S2", "title": "Item 20, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i321:S3", "market_cap": 5000000000.0, "moved": 0, "n_stories": 1, "offering": true, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S3", "title": "Item 21, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i322:S4", "market_cap": null, "moved": 1, "n_stories": 2, "offering": false, "opinion": true, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 1, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S4", "title": "Item 22, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i323:S5", "market_cap": 20000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S5", "title": "Item 23, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i324:S6", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S6", "title": "Item 24, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i325:S7", "market_cap": 5000000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S7", "title": "Item 25, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i326:S8", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 1, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S8", "title": "Item 26, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i327:S0", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S0", "title": "Item 27, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i328:S1", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": true, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S1", "title": "Item 28, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i329:S2", "market_cap": 5000000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S2", "title": "Item 29, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i330:S3", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 0, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S3", "title": "Item 30, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i331:S4", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 1, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S4", "title": "Item 31, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": null, "key": "closed:i332:S5", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S5", "title": "Item 32, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i333:S6", "market_cap": 5000000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": true, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 1, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S6", "title": "Item 33, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i334:S7", "market_cap": null, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S7", "title": "Item 34, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i335:S8", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S8", "title": "Item 35, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 1, "float_shares": null, "key": "closed:i336:S0", "market_cap": 100000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 36, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i337:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 1, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 37, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i338:S2", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 38, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-13", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i339:S3", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 39, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i40:S0", "market_cap": 100000000.0, "moved": 0, "n_stories": 0, "offering": true, "opinion": true, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 0, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i41:S1", "market_cap": 5000000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 1, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i42:S2", "market_cap": null, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 2, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i43:S3", "market_cap": 20000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 3, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i44:S4", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S4", "title": "Item 4, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i45:S5", "market_cap": 5000000000.0, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 1, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S5", "title": "Item 5, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i46:S6", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 1, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S6", "title": "Item 6, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i47:S7", "market_cap": 20000000.0, "moved": 1, "n_stories": 2, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S7", "title": "Item 7, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i48:S8", "market_cap": 100000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S8", "title": "Item 8, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i49:S0", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S0", "title": "Item 9, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i410:S1", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S1", "title": "Item 10, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i411:S2", "market_cap": 20000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": true, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S2", "title": "Item 11, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i412:S3", "market_cap": 100000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S3", "title": "Item 12, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i413:S4", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S4", "title": "Item 13, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i414:S5", "market_cap": null, "moved": 1, "n_stories": 4, "offering": true, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S5", "title": "Item 14, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i415:S6", "market_cap": 20000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S6", "title": "Item 15, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i416:S7", "market_cap": 100000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 1, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S7", "title": "Item 16, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i417:S8", "market_cap": 5000000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S8", "title": "Item 17, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i418:S0", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 1, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S0", "title": "Item 18, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 1, "float_shares": 200000000.0, "key": "closed:i419:S1", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 0, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S1", "title": "Item 19, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i420:S2", "market_cap": 100000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S2", "title": "Item 20, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i421:S3", "market_cap": 5000000000.0, "moved": 0, "n_stories": 1, "offering": true, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S3", "title": "Item 21, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i422:S4", "market_cap": null, "moved": 0, "n_stories": 2, "offering": false, "opinion": true, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S4", "title": "Item 22, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i423:S5", "market_cap": 20000000.0, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S5", "title": "Item 23, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i424:S6", "market_cap": 100000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S6", "title": "Item 24, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i425:S7", "market_cap": 5000000000.0, "moved": 0, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S7", "title": "Item 25, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i426:S8", "market_cap": null, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S8", "title": "Item 26, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i427:S0", "market_cap": 20000000.0, "moved": 0, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S0", "title": "Item 27, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i428:S1", "market_cap": 100000000.0, "moved": 0, "n_stories": 3, "offering": true, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "overnight", "ran": 0, "rating": "up_lot", "rule": "no rule (neutral)", "short_float": 0.02, "symbol": "S1", "title": "Item 28, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i429:S2", "market_cap": 5000000000.0, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "weekend/holiday", "ran": 0, "rating": "explode", "rule": "merger", "short_float": 0.1, "symbol": "S2", "title": "Item 29, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i430:S3", "market_cap": null, "moved": 1, "n_stories": 0, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "evening", "ran": 1, "rating": "down_lot", "rule": "fda approval", "short_float": 0.3, "symbol": "S3", "title": "Item 30, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i431:S4", "market_cap": 20000000.0, "moved": 1, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "overnight", "ran": 1, "rating": "up_little", "rule": "offering", "short_float": null, "symbol": "S4", "title": "Item 31, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i432:S5", "market_cap": 100000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "weekend/holiday", "ran": 1, "rating": "up_lot", "rule": "earnings beat", "short_float": 0.02, "symbol": "S5", "title": "Item 32, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 1, "float_shares": 3000000.0, "key": "closed:i433:S6", "market_cap": 5000000000.0, "moved": 0, "n_stories": 3, "offering": false, "opinion": true, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "evening", "ran": 0, "rating": "explode", "rule": "contract", "short_float": 0.1, "symbol": "S6", "title": "Item 33, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i434:S7", "market_cap": null, "moved": 0, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "overnight", "ran": 0, "rating": "down_lot", "rule": "no rule (neutral)", "short_float": 0.3, "symbol": "S7", "title": "Item 34, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i435:S8", "market_cap": 20000000.0, "moved": 1, "n_stories": 0, "offering": true, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "weekend/holiday", "ran": 0, "rating": "up_little", "rule": "merger", "short_float": null, "symbol": "S8", "title": "Item 35, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": null, "key": "closed:i436:S0", "market_cap": 100000000.0, "moved": 0, "n_stories": 1, "offering": false, "opinion": false, "price_bucket": "<1", "prior_move_pct": null, "pub_slot": "evening", "ran": 0, "rating": "up_lot", "rule": "fda approval", "short_float": 0.02, "symbol": "S0", "title": "Item 36, with \"quotes\"; tickers", "traded_pre": 0, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 3000000.0, "key": "closed:i437:S1", "market_cap": 5000000000.0, "moved": 1, "n_stories": 2, "offering": false, "opinion": false, "price_bucket": "1-5", "prior_move_pct": -8.0, "pub_slot": "overnight", "ran": 0, "rating": "explode", "rule": "offering", "short_float": 0.1, "symbol": "S1", "title": "Item 37, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 15000000.0, "key": "closed:i438:S2", "market_cap": null, "moved": 1, "n_stories": 3, "offering": false, "opinion": false, "price_bucket": "5-20", "prior_move_pct": 1.5, "pub_slot": "weekend/holiday", "ran": 0, "rating": "down_lot", "rule": "earnings beat", "short_float": 0.3, "symbol": "S2", "title": "Item 38, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+closed_market.jsonl: {"day": "2026-11-16", "dumped": 0, "float_shares": 200000000.0, "key": "closed:i439:S3", "market_cap": 20000000.0, "moved": 1, "n_stories": 4, "offering": false, "opinion": false, "price_bucket": ">=20", "prior_move_pct": 12.25, "pub_slot": "evening", "ran": 0, "rating": "up_little", "rule": "contract", "short_float": null, "symbol": "S3", "title": "Item 39, with \"quotes\"; tickers", "traded_pre": 1, "type": "closed_item"}
+priors.json: {
+priors.json:  "backtest": {
+priors.json:   "nights": [],
+priors.json:   "ran": 0,
+priors.json:   "recall_note": "precision of the top-N symbols per night; random_rate = the night base rate x N",
+priors.json:   "results": {
+priors.json:    "top10": {
+priors.json:     "random_rate": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "rating": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "score": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     }
+priors.json:    },
+priors.json:    "top3": {
+priors.json:     "random_rate": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "rating": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "score": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     }
+priors.json:    },
+priors.json:    "top5": {
+priors.json:     "random_rate": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "rating": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     },
+priors.json:     "score": {
+priors.json:      "hits": 0,
+priors.json:      "picks": 0,
+priors.json:      "precision": null
+priors.json:     }
+priors.json:    }
+priors.json:   },
+priors.json:   "symbols": 0
+priors.json:  },
+priors.json:  "base": {
+priors.json:   "dumped": 0.1091,
+priors.json:   "moved": 0.5576,
+priors.json:   "ran": 0.2909
+priors.json:  },
+priors.json:  "dumped": {
+priors.json:   "conf_cal": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.07,
+priors.json:      0.166
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.1091,
+priors.json:     "raw": 0.1091
+priors.json:    }
+priors.json:   },
+priors.json:   "flags": {
+priors.json:    "none": {
+priors.json:     "ci": [
+priors.json:      0.05,
+priors.json:      0.151
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 125,
+priors.json:     "p": 0.0909,
+priors.json:     "raw": 0.088
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.064,
+priors.json:      0.347
+priors.json:     ],
+priors.json:     "k": 4,
+priors.json:     "lift": 1.26,
+priors.json:     "n": 25,
+priors.json:     "p": 0.1374,
+priors.json:     "raw": 0.16
+priors.json:    },
+priors.json:    "opinion": {
+priors.json:     "ci": [
+priors.json:      0.07,
+priors.json:      0.452
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 1.36,
+priors.json:     "n": 15,
+priors.json:     "p": 0.1481,
+priors.json:     "raw": 0.2
+priors.json:    }
+priors.json:   },
+priors.json:   "float": {
+priors.json:    "5-20M": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "<5M": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    ">=100M": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    }
+priors.json:   },
+priors.json:   "mcap": {
+priors.json:    "50-300M": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    },
+priors.json:    "<50M": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    },
+priors.json:    ">=2B": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    }
+priors.json:   },
+priors.json:   "n_sources": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.07,
+priors.json:      0.166
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.1091,
+priors.json:     "raw": 0.1091
+priors.json:    }
+priors.json:   },
+priors.json:   "n_stories": {
+priors.json:    "1": {
+priors.json:     "ci": [
+priors.json:      0.058,
+priors.json:      0.222
+priors.json:     ],
+priors.json:     "k": 7,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 60,
+priors.json:     "p": 0.1148,
+priors.json:     "raw": 0.1167
+priors.json:    },
+priors.json:    "2-3": {
+priors.json:     "ci": [
+priors.json:      0.059,
+priors.json:      0.21
+priors.json:     ],
+priors.json:     "k": 8,
+priors.json:     "lift": 1.04,
+priors.json:     "n": 70,
+priors.json:     "p": 0.1131,
+priors.json:     "raw": 0.1143
+priors.json:    },
+priors.json:    "4+": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    }
+priors.json:   },
+priors.json:   "price_bucket": {
+priors.json:    "1-5": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    "5-20": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "<1": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    },
+priors.json:    ">=20": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    }
+priors.json:   },
+priors.json:   "prior_move": {
+priors.json:    "-5..5%": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "<=-5%": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    ">=5%": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    }
+priors.json:   },
+priors.json:   "pub_slot": {
+priors.json:    "evening": {
+priors.json:     "ci": [
+priors.json:      0.063,
+priors.json:      0.294
+priors.json:     ],
+priors.json:     "k": 5,
+priors.json:     "lift": 1.2,
+priors.json:     "n": 35,
+priors.json:     "p": 0.1306,
+priors.json:     "raw": 0.1429
+priors.json:    },
+priors.json:    "overnight": {
+priors.json:     "ci": [
+priors.json:      0.016,
+priors.json:      0.127
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.56,
+priors.json:     "n": 65,
+priors.json:     "p": 0.061,
+priors.json:     "raw": 0.0462
+priors.json:    },
+priors.json:    "weekend/holiday": {
+priors.json:     "ci": [
+priors.json:      0.086,
+priors.json:      0.261
+priors.json:     ],
+priors.json:     "k": 10,
+priors.json:     "lift": 1.31,
+priors.json:     "n": 65,
+priors.json:     "p": 0.1433,
+priors.json:     "raw": 0.1538
+priors.json:    }
+priors.json:   },
+priors.json:   "rating": {
+priors.json:    "down_lot": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "explode": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    "up_little": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    },
+priors.json:    "up_lot": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    }
+priors.json:   },
+priors.json:   "rule": {
+priors.json:    "contract": {
+priors.json:     "ci": [
+priors.json:      0.063,
+priors.json:      0.294
+priors.json:     ],
+priors.json:     "k": 5,
+priors.json:     "lift": 1.2,
+priors.json:     "n": 35,
+priors.json:     "p": 0.1306,
+priors.json:     "raw": 0.1429
+priors.json:    },
+priors.json:    "earnings beat": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "merger": {
+priors.json:     "ci": [
+priors.json:      0.118,
+priors.json:      0.409
+priors.json:     ],
+priors.json:     "k": 7,
+priors.json:     "lift": 1.68,
+priors.json:     "n": 30,
+priors.json:     "p": 0.1836,
+priors.json:     "raw": 0.2333
+priors.json:    },
+priors.json:    "no rule (neutral)": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    }
+priors.json:   },
+priors.json:   "short": {
+priors.json:    "5-15%": {
+priors.json:     "ci": [
+priors.json:      0.056,
+priors.json:      0.238
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 1.07,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1169,
+priors.json:     "raw": 0.12
+priors.json:    },
+priors.json:    "<5%": {
+priors.json:     "ci": [
+priors.json:      -0.0,
+priors.json:      0.114
+priors.json:     ],
+priors.json:     "k": 0,
+priors.json:     "lift": 0.4,
+priors.json:     "n": 30,
+priors.json:     "p": 0.0436,
+priors.json:     "raw": 0.0
+priors.json:    },
+priors.json:    ">=15%": {
+priors.json:     "ci": [
+priors.json:      0.03,
+priors.json:      0.224
+priors.json:     ],
+priors.json:     "k": 3,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.0942,
+priors.json:     "raw": 0.0857
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.098,
+priors.json:      0.308
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.46,
+priors.json:     "n": 50,
+priors.json:     "p": 0.1597,
+priors.json:     "raw": 0.18
+priors.json:    }
+priors.json:   },
+priors.json:   "source": {
+priors.json:    "?": {
+priors.json:     "ci": [
+priors.json:      0.07,
+priors.json:      0.166
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.1091,
+priors.json:     "raw": 0.1091
+priors.json:    }
+priors.json:   }
+priors.json:  },
+priors.json:  "items": 200,
+priors.json:  "moved": {
+priors.json:   "conf_cal": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.481,
+priors.json:      0.631
+priors.json:     ],
+priors.json:     "k": 92,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.5576,
+priors.json:     "raw": 0.5576
+priors.json:    }
+priors.json:   },
+priors.json:   "flags": {
+priors.json:    "none": {
+priors.json:     "ci": [
+priors.json:      0.457,
+priors.json:      0.629
+priors.json:     ],
+priors.json:     "k": 68,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 125,
+priors.json:     "p": 0.5459,
+priors.json:     "raw": 0.544
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.407,
+priors.json:      0.766
+priors.json:     ],
+priors.json:     "k": 15,
+priors.json:     "lift": 1.04,
+priors.json:     "n": 25,
+priors.json:     "p": 0.5811,
+priors.json:     "raw": 0.6
+priors.json:    },
+priors.json:    "opinion": {
+priors.json:     "ci": [
+priors.json:      0.357,
+priors.json:      0.802
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 1.03,
+priors.json:     "n": 15,
+priors.json:     "p": 0.5758,
+priors.json:     "raw": 0.6
+priors.json:    }
+priors.json:   },
+priors.json:   "float": {
+priors.json:    "5-20M": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    },
+priors.json:    "<5M": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    ">=100M": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    }
+priors.json:   },
+priors.json:   "mcap": {
+priors.json:    "50-300M": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    },
+priors.json:    "<50M": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    },
+priors.json:    ">=2B": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    }
+priors.json:   },
+priors.json:   "n_sources": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.481,
+priors.json:      0.631
+priors.json:     ],
+priors.json:     "k": 92,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.5576,
+priors.json:     "raw": 0.5576
+priors.json:    }
+priors.json:   },
+priors.json:   "n_stories": {
+priors.json:    "1": {
+priors.json:     "ci": [
+priors.json:      0.49,
+priors.json:      0.729
+priors.json:     ],
+priors.json:     "k": 37,
+priors.json:     "lift": 1.08,
+priors.json:     "n": 60,
+priors.json:     "p": 0.6019,
+priors.json:     "raw": 0.6167
+priors.json:    },
+priors.json:    "2-3": {
+priors.json:     "ci": [
+priors.json:      0.359,
+priors.json:      0.587
+priors.json:     ],
+priors.json:     "k": 33,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 70,
+priors.json:     "p": 0.4906,
+priors.json:     "raw": 0.4714
+priors.json:    },
+priors.json:    "4+": {
+priors.json:     "ci": [
+priors.json:      0.463,
+priors.json:      0.768
+priors.json:     ],
+priors.json:     "k": 22,
+priors.json:     "lift": 1.08,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6028,
+priors.json:     "raw": 0.6286
+priors.json:    }
+priors.json:   },
+priors.json:   "price_bucket": {
+priors.json:    "1-5": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    "5-20": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    },
+priors.json:    "<1": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    },
+priors.json:    ">=20": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    }
+priors.json:   },
+priors.json:   "prior_move": {
+priors.json:    "-5..5%": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    },
+priors.json:    "<=-5%": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    ">=5%": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    }
+priors.json:   },
+priors.json:   "pub_slot": {
+priors.json:    "evening": {
+priors.json:     "ci": [
+priors.json:      0.28,
+priors.json:      0.591
+priors.json:     ],
+priors.json:     "k": 15,
+priors.json:     "lift": 0.85,
+priors.json:     "n": 35,
+priors.json:     "p": 0.4755,
+priors.json:     "raw": 0.4286
+priors.json:    },
+priors.json:    "overnight": {
+priors.json:     "ci": [
+priors.json:      0.463,
+priors.json:      0.696
+priors.json:     ],
+priors.json:     "k": 38,
+priors.json:     "lift": 1.04,
+priors.json:     "n": 65,
+priors.json:     "p": 0.5783,
+priors.json:     "raw": 0.5846
+priors.json:    },
+priors.json:    "weekend/holiday": {
+priors.json:     "ci": [
+priors.json:      0.479,
+priors.json:      0.71
+priors.json:     ],
+priors.json:     "k": 39,
+priors.json:     "lift": 1.06,
+priors.json:     "n": 65,
+priors.json:     "p": 0.59,
+priors.json:     "raw": 0.6
+priors.json:    }
+priors.json:   },
+priors.json:   "rating": {
+priors.json:    "down_lot": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    },
+priors.json:    "explode": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    "up_little": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    },
+priors.json:    "up_lot": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    }
+priors.json:   },
+priors.json:   "rule": {
+priors.json:    "contract": {
+priors.json:     "ci": [
+priors.json:      0.28,
+priors.json:      0.591
+priors.json:     ],
+priors.json:     "k": 15,
+priors.json:     "lift": 0.85,
+priors.json:     "n": 35,
+priors.json:     "p": 0.4755,
+priors.json:     "raw": 0.4286
+priors.json:    },
+priors.json:    "earnings beat": {
+priors.json:     "ci": [
+priors.json:      0.492,
+priors.json:      0.792
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6209,
+priors.json:     "raw": 0.6571
+priors.json:    },
+priors.json:    "merger": {
+priors.json:     "ci": [
+priors.json:      0.361,
+priors.json:      0.698
+priors.json:     ],
+priors.json:     "k": 16,
+priors.json:     "lift": 0.97,
+priors.json:     "n": 30,
+priors.json:     "p": 0.543,
+priors.json:     "raw": 0.5333
+priors.json:    },
+priors.json:    "no rule (neutral)": {
+priors.json:     "ci": [
+priors.json:      0.455,
+priors.json:      0.781
+priors.json:     ],
+priors.json:     "k": 19,
+priors.json:     "lift": 1.08,
+priors.json:     "n": 30,
+priors.json:     "p": 0.603,
+priors.json:     "raw": 0.6333
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.382,
+priors.json:      0.695
+priors.json:     ],
+priors.json:     "k": 19,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 35,
+priors.json:     "p": 0.5482,
+priors.json:     "raw": 0.5429
+priors.json:    }
+priors.json:   },
+priors.json:   "short": {
+priors.json:    "5-15%": {
+priors.json:     "ci": [
+priors.json:      0.33,
+priors.json:      0.596
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.4879,
+priors.json:     "raw": 0.46
+priors.json:    },
+priors.json:    "<5%": {
+priors.json:     "ci": [
+priors.json:      0.423,
+priors.json:      0.754
+priors.json:     ],
+priors.json:     "k": 18,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 30,
+priors.json:     "p": 0.583,
+priors.json:     "raw": 0.6
+priors.json:    },
+priors.json:    ">=15%": {
+priors.json:     "ci": [
+priors.json:      0.52,
+priors.json:      0.814
+priors.json:     ],
+priors.json:     "k": 24,
+priors.json:     "lift": 1.15,
+priors.json:     "n": 35,
+priors.json:     "p": 0.6391,
+priors.json:     "raw": 0.6857
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.404,
+priors.json:      0.67
+priors.json:     ],
+priors.json:     "k": 27,
+priors.json:     "lift": 0.98,
+priors.json:     "n": 50,
+priors.json:     "p": 0.545,
+priors.json:     "raw": 0.54
+priors.json:    }
+priors.json:   },
+priors.json:   "source": {
+priors.json:    "?": {
+priors.json:     "ci": [
+priors.json:      0.481,
+priors.json:      0.631
+priors.json:     ],
+priors.json:     "k": 92,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.5576,
+priors.json:     "raw": 0.5576
+priors.json:    }
+priors.json:   }
+priors.json:  },
+priors.json:  "nights": 5,
+priors.json:  "prior_weight": 20.0,
+priors.json:  "ran": {
+priors.json:   "conf_cal": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.227,
+priors.json:      0.364
+priors.json:     ],
+priors.json:     "k": 48,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.2909,
+priors.json:     "raw": 0.2909
+priors.json:    }
+priors.json:   },
+priors.json:   "flags": {
+priors.json:    "none": {
+priors.json:     "ci": [
+priors.json:      0.237,
+priors.json:      0.398
+priors.json:     ],
+priors.json:     "k": 39,
+priors.json:     "lift": 1.06,
+priors.json:     "n": 125,
+priors.json:     "p": 0.3091,
+priors.json:     "raw": 0.312
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.064,
+priors.json:      0.347
+priors.json:     ],
+priors.json:     "k": 4,
+priors.json:     "lift": 0.75,
+priors.json:     "n": 25,
+priors.json:     "p": 0.2182,
+priors.json:     "raw": 0.16
+priors.json:    },
+priors.json:    "opinion": {
+priors.json:     "ci": [
+priors.json:      0.152,
+priors.json:      0.583
+priors.json:     ],
+priors.json:     "k": 5,
+priors.json:     "lift": 1.06,
+priors.json:     "n": 15,
+priors.json:     "p": 0.3091,
+priors.json:     "raw": 0.3333
+priors.json:    }
+priors.json:   },
+priors.json:   "float": {
+priors.json:    "5-20M": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    },
+priors.json:    "<5M": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    ">=100M": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    }
+priors.json:   },
+priors.json:   "mcap": {
+priors.json:    "50-300M": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    },
+priors.json:    "<50M": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    },
+priors.json:    ">=2B": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    }
+priors.json:   },
+priors.json:   "n_sources": {
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.227,
+priors.json:      0.364
+priors.json:     ],
+priors.json:     "k": 48,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.2909,
+priors.json:     "raw": 0.2909
+priors.json:    }
+priors.json:   },
+priors.json:   "n_stories": {
+priors.json:    "1": {
+priors.json:     "ci": [
+priors.json:      0.271,
+priors.json:      0.51
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 1.24,
+priors.json:     "n": 60,
+priors.json:     "p": 0.3602,
+priors.json:     "raw": 0.3833
+priors.json:    },
+priors.json:    "2-3": {
+priors.json:     "ci": [
+priors.json:      0.146,
+priors.json:      0.34
+priors.json:     ],
+priors.json:     "k": 16,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 70,
+priors.json:     "p": 0.2424,
+priors.json:     "raw": 0.2286
+priors.json:    },
+priors.json:    "4+": {
+priors.json:     "ci": [
+priors.json:      0.142,
+priors.json:      0.421
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 0.93,
+priors.json:     "n": 35,
+priors.json:     "p": 0.2694,
+priors.json:     "raw": 0.2571
+priors.json:    }
+priors.json:   },
+priors.json:   "price_bucket": {
+priors.json:    "1-5": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    "5-20": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    },
+priors.json:    "<1": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    },
+priors.json:    ">=20": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    }
+priors.json:   },
+priors.json:   "prior_move": {
+priors.json:    "-5..5%": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    },
+priors.json:    "<=-5%": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    ">=5%": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    }
+priors.json:   },
+priors.json:   "pub_slot": {
+priors.json:    "evening": {
+priors.json:     "ci": [
+priors.json:      0.121,
+priors.json:      0.39
+priors.json:     ],
+priors.json:     "k": 8,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.2512,
+priors.json:     "raw": 0.2286
+priors.json:    },
+priors.json:    "overnight": {
+priors.json:     "ci": [
+priors.json:      0.249,
+priors.json:      0.475
+priors.json:     ],
+priors.json:     "k": 23,
+priors.json:     "lift": 1.17,
+priors.json:     "n": 65,
+priors.json:     "p": 0.339,
+priors.json:     "raw": 0.3538
+priors.json:    },
+priors.json:    "weekend/holiday": {
+priors.json:     "ci": [
+priors.json:      0.17,
+priors.json:      0.38
+priors.json:     ],
+priors.json:     "k": 17,
+priors.json:     "lift": 0.92,
+priors.json:     "n": 65,
+priors.json:     "p": 0.2684,
+priors.json:     "raw": 0.2615
+priors.json:    }
+priors.json:   },
+priors.json:   "rating": {
+priors.json:    "down_lot": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    },
+priors.json:    "explode": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    "up_little": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    },
+priors.json:    "up_lot": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    }
+priors.json:   },
+priors.json:   "rule": {
+priors.json:    "contract": {
+priors.json:     "ci": [
+priors.json:      0.121,
+priors.json:      0.39
+priors.json:     ],
+priors.json:     "k": 8,
+priors.json:     "lift": 0.86,
+priors.json:     "n": 35,
+priors.json:     "p": 0.2512,
+priors.json:     "raw": 0.2286
+priors.json:    },
+priors.json:    "earnings beat": {
+priors.json:     "ci": [
+priors.json:      0.186,
+priors.json:      0.48
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 1.05,
+priors.json:     "n": 35,
+priors.json:     "p": 0.3058,
+priors.json:     "raw": 0.3143
+priors.json:    },
+priors.json:    "merger": {
+priors.json:     "ci": [
+priors.json:      0.095,
+priors.json:      0.373
+priors.json:     ],
+priors.json:     "k": 6,
+priors.json:     "lift": 0.81,
+priors.json:     "n": 30,
+priors.json:     "p": 0.2364,
+priors.json:     "raw": 0.2
+priors.json:    },
+priors.json:    "no rule (neutral)": {
+priors.json:     "ci": [
+priors.json:      0.302,
+priors.json:      0.639
+priors.json:     ],
+priors.json:     "k": 14,
+priors.json:     "lift": 1.36,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3964,
+priors.json:     "raw": 0.4667
+priors.json:    },
+priors.json:    "offering": {
+priors.json:     "ci": [
+priors.json:      0.142,
+priors.json:      0.421
+priors.json:     ],
+priors.json:     "k": 9,
+priors.json:     "lift": 0.93,
+priors.json:     "n": 35,
+priors.json:     "p": 0.2694,
+priors.json:     "raw": 0.2571
+priors.json:    }
+priors.json:   },
+priors.json:   "short": {
+priors.json:    "5-15%": {
+priors.json:     "ci": [
+priors.json:      0.128,
+priors.json:      0.352
+priors.json:     ],
+priors.json:     "k": 11,
+priors.json:     "lift": 0.83,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2403,
+priors.json:     "raw": 0.22
+priors.json:    },
+priors.json:    "<5%": {
+priors.json:     "ci": [
+priors.json:      0.274,
+priors.json:      0.608
+priors.json:     ],
+priors.json:     "k": 13,
+priors.json:     "lift": 1.29,
+priors.json:     "n": 30,
+priors.json:     "p": 0.3764,
+priors.json:     "raw": 0.4333
+priors.json:    },
+priors.json:    ">=15%": {
+priors.json:     "ci": [
+priors.json:      0.208,
+priors.json:      0.508
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 1.11,
+priors.json:     "n": 35,
+priors.json:     "p": 0.324,
+priors.json:     "raw": 0.3429
+priors.json:    },
+priors.json:    "unknown": {
+priors.json:     "ci": [
+priors.json:      0.143,
+priors.json:      0.374
+priors.json:     ],
+priors.json:     "k": 12,
+priors.json:     "lift": 0.88,
+priors.json:     "n": 50,
+priors.json:     "p": 0.2545,
+priors.json:     "raw": 0.24
+priors.json:    }
+priors.json:   },
+priors.json:   "source": {
+priors.json:    "?": {
+priors.json:     "ci": [
+priors.json:      0.227,
+priors.json:      0.364
+priors.json:     ],
+priors.json:     "k": 48,
+priors.json:     "lift": 1.0,
+priors.json:     "n": 165,
+priors.json:     "p": 0.2909,
+priors.json:     "raw": 0.2909
+priors.json:    }
+priors.json:   }
+priors.json:  },
+priors.json:  "shrink": 0.5,
+priors.json:  "updated":"-",
+priors.json:  "with_premarket_trading": 165
+priors.json: }queue_2026-11-18.json: [
+queue_2026-11-18.json:  {
+queue_2026-11-18.json:   "all_cash": false,
+queue_2026-11-18.json:   "conf": 0.2,
+queue_2026-11-18.json:   "conf_cal": null,
+queue_2026-11-18.json:   "day": "2026-11-18",
+queue_2026-11-18.json:   "float_shares": null,
+queue_2026-11-18.json:   "item": "2707403a27141c96",
+queue_2026-11-18.json:   "key": "closed:2707403a27141c96:XYZQ",
+queue_2026-11-18.json:   "market_cap": null,
+queue_2026-11-18.json:   "n_sources": 1,
+queue_2026-11-18.json:   "n_stories": 2,
+queue_2026-11-18.json:   "offering": false,
+queue_2026-11-18.json:   "opinion": true,
+queue_2026-11-18.json:   "p_run": 0.3501,
+queue_2026-11-18.json:   "pending": true,
+queue_2026-11-18.json:   "prev_close": 0.8,
+queue_2026-11-18.json:   "price_bucket": "<1",
+queue_2026-11-18.json:   "prior_move_pct": -10.0,
+queue_2026-11-18.json:   "pub_hour_et": 1,
+queue_2026-11-18.json:   "pub_slot": "overnight",
+queue_2026-11-18.json:   "pub_weekday": "Wed",
+queue_2026-11-18.json:   "published": "2026-11-18T06:00:00Z",
+queue_2026-11-18.json:   "publisher": "Example Fool",
+queue_2026-11-18.json:   "quote_page": false,
+queue_2026-11-18.json:   "rating": "up_little",
+queue_2026-11-18.json:   "reverse_split": false,
+queue_2026-11-18.json:   "rule": "good words",
+queue_2026-11-18.json:   "short_float": null,
+queue_2026-11-18.json:   "source": "finviz",
+queue_2026-11-18.json:   "symbol": "XYZQ",
+queue_2026-11-18.json:   "title": "Is XYZQ stock a buy? Here's why",
+queue_2026-11-18.json:   "type": "closed_item"
+queue_2026-11-18.json:  },
+queue_2026-11-18.json:  {
+queue_2026-11-18.json:   "all_cash": false,
+queue_2026-11-18.json:   "conf": 0.7,
+queue_2026-11-18.json:   "conf_cal": null,
+queue_2026-11-18.json:   "day": "2026-11-18",
+queue_2026-11-18.json:   "float_shares": null,
+queue_2026-11-18.json:   "item": "4360665af496b7d2",
+queue_2026-11-18.json:   "key": "closed:4360665af496b7d2:XYZQ",
+queue_2026-11-18.json:   "market_cap": null,
+queue_2026-11-18.json:   "n_sources": 1,
+queue_2026-11-18.json:   "n_stories": 2,
+queue_2026-11-18.json:   "offering": false,
+queue_2026-11-18.json:   "opinion": false,
+queue_2026-11-18.json:   "p_run": 0.3404,
+queue_2026-11-18.json:   "pending": true,
+queue_2026-11-18.json:   "prev_close": 0.8,
+queue_2026-11-18.json:   "price_bucket": "<1",
+queue_2026-11-18.json:   "prior_move_pct": -10.0,
+queue_2026-11-18.json:   "pub_hour_et": 2,
+queue_2026-11-18.json:   "pub_slot": "overnight",
+queue_2026-11-18.json:   "pub_weekday": "Wed",
+queue_2026-11-18.json:   "published": "2026-11-18T07:15:00Z",
+queue_2026-11-18.json:   "publisher": "GlobeNewswire",
+queue_2026-11-18.json:   "quote_page": false,
+queue_2026-11-18.json:   "rating": "down_lot",
+queue_2026-11-18.json:   "reverse_split": true,
+queue_2026-11-18.json:   "rule": "delisting / going concern",
+queue_2026-11-18.json:   "short_float": null,
+queue_2026-11-18.json:   "source": "finviz",
+queue_2026-11-18.json:   "symbol": "XYZQ",
+queue_2026-11-18.json:   "title": "XYZQ Announces 1-for-20 Reverse Stock Split",
+queue_2026-11-18.json:   "type": "closed_item"
+queue_2026-11-18.json:  },
+queue_2026-11-18.json:  {
+queue_2026-11-18.json:   "all_cash": false,
+queue_2026-11-18.json:   "conf": 0.4,
+queue_2026-11-18.json:   "conf_cal": null,
+queue_2026-11-18.json:   "day": "2026-11-18",
+queue_2026-11-18.json:   "float_shares": null,
+queue_2026-11-18.json:   "item": "ecae105a582fcbe6",
+queue_2026-11-18.json:   "key": "closed:ecae105a582fcbe6:ABCD",
+queue_2026-11-18.json:   "market_cap": null,
+queue_2026-11-18.json:   "n_sources": 1,
+queue_2026-11-18.json:   "n_stories": 1,
+queue_2026-11-18.json:   "offering": false,
+queue_2026-11-18.json:   "opinion": false,
+queue_2026-11-18.json:   "p_run": 0.303,
+queue_2026-11-18.json:   "pending": true,
+queue_2026-11-18.json:   "prev_close": 4.4,
+queue_2026-11-18.json:   "price_bucket": "1-5",
+queue_2026-11-18.json:   "prior_move_pct": 10.23,
+queue_2026-11-18.json:   "pub_hour_et": 21,
+queue_2026-11-18.json:   "pub_slot": "evening",
+queue_2026-11-18.json:   "pub_weekday": "Tue",
+queue_2026-11-18.json:   "published": "2026-11-18T02:30:00Z",
+queue_2026-11-18.json:   "publisher": "PR Newswire",
+queue_2026-11-18.json:   "quote_page": false,
+queue_2026-11-18.json:   "rating": "up_little",
+queue_2026-11-18.json:   "reverse_split": false,
+queue_2026-11-18.json:   "rule": "contract / launch",
+queue_2026-11-18.json:   "short_float": null,
+queue_2026-11-18.json:   "source": "finviz",
+queue_2026-11-18.json:   "symbol": "ABCD",
+queue_2026-11-18.json:   "title": "ABCD Wins $40 Million Government Contract",
+queue_2026-11-18.json:   "type": "closed_item"
+queue_2026-11-18.json:  }
+queue_2026-11-18.json: ]

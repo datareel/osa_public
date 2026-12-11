@@ -1,0 +1,289 @@
+alpaca/api_settings.json: {
+alpaca/api_settings.json:  "_about": "Alpaca news API (batch). Needs APCA_API_KEY_ID and APCA_API_SECRET_KEY.",
+alpaca/api_settings.json:  "enabled": true,
+alpaca/api_settings.json:  "poll_sec": 60,
+alpaca/api_settings.json:  "slow_poll_sec": 900,
+alpaca/api_settings.json:  "rate_per_min": 60,
+alpaca/api_settings.json:  "batch_size": 30,
+alpaca/api_settings.json:  "max_symbols": 500,
+alpaca/api_settings.json:  "timeout_sec": 20,
+alpaca/api_settings.json:  "lookback_hours": 72,
+alpaca/api_settings.json:  "sip_direct": true,
+alpaca/api_settings.json:  "max_requests_per_day": 0,
+alpaca/api_settings.json:  "pages": 2
+alpaca/api_settings.json: }
+alphavantage/api_settings.json: {
+alphavantage/api_settings.json:  "_about": "Alpha Vantage news and sentiment (per_symbol). Needs ALPHAVANTAGE_API_KEY. Free tier: 25 requests a day (max_requests_per_day 20).",
+alphavantage/api_settings.json:  "enabled": true,
+alphavantage/api_settings.json:  "poll_sec": 3600,
+alphavantage/api_settings.json:  "slow_poll_sec": 21600,
+alphavantage/api_settings.json:  "rate_per_min": 5,
+alphavantage/api_settings.json:  "batch_size": 1,
+alphavantage/api_settings.json:  "max_symbols": 3,
+alphavantage/api_settings.json:  "timeout_sec": 20,
+alphavantage/api_settings.json:  "lookback_hours": 72,
+alphavantage/api_settings.json:  "sip_direct": false,
+alphavantage/api_settings.json:  "max_requests_per_day": 20
+alphavantage/api_settings.json: }
+benzinga/api_settings.json: {
+benzinga/api_settings.json:  "_about": "Benzinga news API (batch). Needs BENZINGA_API_KEY.",
+benzinga/api_settings.json:  "enabled": true,
+benzinga/api_settings.json:  "poll_sec": 60,
+benzinga/api_settings.json:  "slow_poll_sec": 900,
+benzinga/api_settings.json:  "rate_per_min": 30,
+benzinga/api_settings.json:  "batch_size": 50,
+benzinga/api_settings.json:  "max_symbols": 500,
+benzinga/api_settings.json:  "timeout_sec": 20,
+benzinga/api_settings.json:  "lookback_hours": 72,
+benzinga/api_settings.json:  "sip_direct": true,
+benzinga/api_settings.json:  "max_requests_per_day": 0
+benzinga/api_settings.json: }
+email/api_settings.json: {
+email/api_settings.json:  "_about": "E-mail (IMAP, Gmail by default): the messages of the from / subject rules (market_wide). Needs OSA_GMAIL_USER and OSA_GMAIL_APP_PASSWORD (a Gmail app password; drsecrets alerts/gmail) and \"rules\" in its api_settings.json: [{\"name\", \"from\", \"subject\", \"kind\", \"symbols\"}]. mark_seen / processed_mailbox: each processed message is marked read and moved (else read only).",
+email/api_settings.json:  "enabled": false,
+email/api_settings.json:  "poll_sec": 120,
+email/api_settings.json:  "slow_poll_sec": 900,
+email/api_settings.json:  "rate_per_min": 30,
+email/api_settings.json:  "batch_size": 1,
+email/api_settings.json:  "max_symbols": 50,
+email/api_settings.json:  "timeout_sec": 30,
+email/api_settings.json:  "lookback_hours": 48,
+email/api_settings.json:  "sip_direct": false,
+email/api_settings.json:  "max_requests_per_day": 0,
+email/api_settings.json:  "host": "imap.gmail.com",
+email/api_settings.json:  "port": 993,
+email/api_settings.json:  "mailbox": "INBOX",
+email/api_settings.json:  "max_messages": 2000,
+email/api_settings.json:  "keep_days": 30,
+email/api_settings.json:  "screen_inbox": true,
+email/api_settings.json:  "mark_seen": false,
+email/api_settings.json:  "processed_mailbox": "",
+email/api_settings.json:  "rules": []
+email/api_settings.json: }
+finnhub/api_settings.json: {
+finnhub/api_settings.json:  "_about": "Finnhub company news (per_symbol). Needs FINNHUB_API_KEY (free tier 60 requests a minute).",
+finnhub/api_settings.json:  "enabled": true,
+finnhub/api_settings.json:  "poll_sec": 600,
+finnhub/api_settings.json:  "slow_poll_sec": 3600,
+finnhub/api_settings.json:  "rate_per_min": 50,
+finnhub/api_settings.json:  "batch_size": 1,
+finnhub/api_settings.json:  "max_symbols": 150,
+finnhub/api_settings.json:  "timeout_sec": 20,
+finnhub/api_settings.json:  "lookback_hours": 72,
+finnhub/api_settings.json:  "sip_direct": true,
+finnhub/api_settings.json:  "max_requests_per_day": 0
+finnhub/api_settings.json: }
+finviz/api_settings.json: {
+finviz/api_settings.json:  "_about": "Finviz Elite news export (batch). Needs FINVIZ_AUTH_TOKEN (Finviz Elite).",
+finviz/api_settings.json:  "enabled": true,
+finviz/api_settings.json:  "poll_sec": 60,
+finviz/api_settings.json:  "slow_poll_sec": 1800,
+finviz/api_settings.json:  "rate_per_min": 30,
+finviz/api_settings.json:  "batch_size": 10,
+finviz/api_settings.json:  "max_symbols": 400,
+finviz/api_settings.json:  "timeout_sec": 30,
+finviz/api_settings.json:  "lookback_hours": 72,
+finviz/api_settings.json:  "sip_direct": true,
+finviz/api_settings.json:  "max_requests_per_day": 0
+finviz/api_settings.json: }
+google/api_settings.json: {
+google/api_settings.json:  "_about": "Google News RSS search (symbols nothing else covered) (per_symbol).",
+google/api_settings.json:  "enabled": true,
+google/api_settings.json:  "poll_sec": 1800,
+google/api_settings.json:  "slow_poll_sec": 21600,
+google/api_settings.json:  "rate_per_min": 10,
+google/api_settings.json:  "batch_size": 1,
+google/api_settings.json:  "max_symbols": 40,
+google/api_settings.json:  "timeout_sec": 20,
+google/api_settings.json:  "lookback_hours": 72,
+google/api_settings.json:  "sip_direct": false,
+google/api_settings.json:  "max_requests_per_day": 0,
+google/api_settings.json:  "only_uncovered_hours": 72,
+google/api_settings.json:  "when_days": 7,
+google/api_settings.json:  "require_symbol": true
+google/api_settings.json: }
+hot/events.jsonl: {"event": "hot", "key": "38bdf895c8851d61:ABCD", "symbol": "ABCD", "rating": "explode", "rule": "FDA approval", "published": "2026-11-18T13:05:00Z", "seen": "2026-11-18T15:00:00Z", "rated": "2026-11-18T15:00:00Z", "seen_sec": 6900.0, "rated_sec": 6900.0}
+hot/events.jsonl: {"event": "hot", "key": "8dc655e90b93f309:XYZQ", "symbol": "XYZQ", "rating": "down_lot", "rule": "offering", "published": "2026-11-18T12:30:00Z", "seen": "2026-11-18T15:00:00Z", "rated": "2026-11-18T15:00:00Z", "seen_sec": 9000.0, "rated_sec": 9000.0}
+hot/events.jsonl: {"event": "story_copy", "key": "3be59f3110c4cca4:XYZQ", "symbol": "XYZQ", "of": "8dc655e90b93f309:XYZQ", "rating": "down_lot", "published": "2026-11-18T12:30:00Z", "title": "XYZQ Prices $5 Million Registered Direct Offering"}
+hot/hot_list.json: {
+hot/hot_list.json:  "updated":"-",
+hot/hot_list.json:  "items": [
+hot/hot_list.json:   {
+hot/hot_list.json:    "key": "38bdf895c8851d61:ABCD",
+hot/hot_list.json:    "id": "38bdf895c8851d61",
+hot/hot_list.json:    "symbol": "ABCD",
+hot/hot_list.json:    "rating": "explode",
+hot/hot_list.json:    "rule": "FDA approval",
+hot/hot_list.json:    "conf": 0.8,
+hot/hot_list.json:    "score": 3,
+hot/hot_list.json:    "title": "ABCD Announces FDA Approval of Its Lead Drug",
+hot/hot_list.json:    "url": "https://example.com/a1",
+hot/hot_list.json:    "publisher": "GlobeNewswire",
+hot/hot_list.json:    "apis": [
+hot/hot_list.json:     "finviz"
+hot/hot_list.json:    ],
+hot/hot_list.json:    "kind": "press_release",
+hot/hot_list.json:    "tags": [
+hot/hot_list.json:     "Regulatory"
+hot/hot_list.json:    ],
+hot/hot_list.json:    "published": "2026-11-18T13:05:00Z",
+hot/hot_list.json:    "seen": "2026-11-18T15:00:00Z",
+hot/hot_list.json:    "rated": "2026-11-18T15:00:00Z",
+hot/hot_list.json:    "liquidity": "unknown",
+hot/hot_list.json:    "price": null,
+hot/hot_list.json:    "avg_volume": null,
+hot/hot_list.json:    "float_shares": null,
+hot/hot_list.json:    "market_cap": null,
+hot/hot_list.json:    "check": null
+hot/hot_list.json:   },
+hot/hot_list.json:   {
+hot/hot_list.json:    "key": "8dc655e90b93f309:XYZQ",
+hot/hot_list.json:    "id": "8dc655e90b93f309",
+hot/hot_list.json:    "symbol": "XYZQ",
+hot/hot_list.json:    "rating": "down_lot",
+hot/hot_list.json:    "rule": "offering",
+hot/hot_list.json:    "conf": 0.7,
+hot/hot_list.json:    "score": -2,
+hot/hot_list.json:    "title": "XYZQ Prices $5 Million Registered Direct Offering, Priced At-the-Market",
+hot/hot_list.json:    "url": "https://example.com/x1",
+hot/hot_list.json:    "publisher": "Accesswire",
+hot/hot_list.json:    "apis": [
+hot/hot_list.json:     "finviz",
+hot/hot_list.json:     "google"
+hot/hot_list.json:    ],
+hot/hot_list.json:    "kind": "press_release",
+hot/hot_list.json:    "tags": [
+hot/hot_list.json:     "Capital",
+hot/hot_list.json:     "Offering"
+hot/hot_list.json:    ],
+hot/hot_list.json:    "published": "2026-11-18T12:30:00Z",
+hot/hot_list.json:    "seen": "2026-11-18T15:00:00Z",
+hot/hot_list.json:    "rated": "2026-11-18T15:00:00Z",
+hot/hot_list.json:    "liquidity": "unknown",
+hot/hot_list.json:    "price": null,
+hot/hot_list.json:    "avg_volume": null,
+hot/hot_list.json:    "float_shares": null,
+hot/hot_list.json:    "market_cap": null,
+hot/hot_list.json:    "check": null,
+hot/hot_list.json:    "copy_keys": [
+hot/hot_list.json:     "3be59f3110c4cca4:XYZQ"
+hot/hot_list.json:    ],
+hot/hot_list.json:    "copies": 1
+hot/hot_list.json:   }
+hot/hot_list.json:  ]
+hot/hot_list.json: }marketaux/api_settings.json: {
+marketaux/api_settings.json:  "_about": "Marketaux news (batch). Needs MARKETAUX_API_TOKEN. Free tier: 100 requests a day (max_requests_per_day 90), 3 articles a request.",
+marketaux/api_settings.json:  "enabled": true,
+marketaux/api_settings.json:  "poll_sec": 900,
+marketaux/api_settings.json:  "slow_poll_sec": 7200,
+marketaux/api_settings.json:  "rate_per_min": 10,
+marketaux/api_settings.json:  "batch_size": 20,
+marketaux/api_settings.json:  "max_symbols": 40,
+marketaux/api_settings.json:  "timeout_sec": 20,
+marketaux/api_settings.json:  "lookback_hours": 48,
+marketaux/api_settings.json:  "sip_direct": false,
+marketaux/api_settings.json:  "max_requests_per_day": 90
+marketaux/api_settings.json: }
+massive/api_settings.json: {
+massive/api_settings.json:  "_about": "Massive news (ticker news; Benzinga news with the add-on) (per_symbol). Needs MASSIVE_API_KEY. sources: news (ticker news), benzinga (the Benzinga add-on).",
+massive/api_settings.json:  "enabled": true,
+massive/api_settings.json:  "poll_sec": 600,
+massive/api_settings.json:  "slow_poll_sec": 3600,
+massive/api_settings.json:  "rate_per_min": 5,
+massive/api_settings.json:  "batch_size": 1,
+massive/api_settings.json:  "max_symbols": 25,
+massive/api_settings.json:  "timeout_sec": 20,
+massive/api_settings.json:  "lookback_hours": 72,
+massive/api_settings.json:  "sip_direct": false,
+massive/api_settings.json:  "max_requests_per_day": 0,
+massive/api_settings.json:  "sources": [
+massive/api_settings.json:   "news"
+massive/api_settings.json:  ]
+massive/api_settings.json: }
+nasdaq/api_settings.json: {
+nasdaq/api_settings.json:  "_about": "Nasdaq.com news (per_symbol).",
+nasdaq/api_settings.json:  "enabled": true,
+nasdaq/api_settings.json:  "poll_sec": 600,
+nasdaq/api_settings.json:  "slow_poll_sec": 3600,
+nasdaq/api_settings.json:  "rate_per_min": 20,
+nasdaq/api_settings.json:  "batch_size": 1,
+nasdaq/api_settings.json:  "max_symbols": 100,
+nasdaq/api_settings.json:  "timeout_sec": 20,
+nasdaq/api_settings.json:  "lookback_hours": 72,
+nasdaq/api_settings.json:  "sip_direct": false,
+nasdaq/api_settings.json:  "max_requests_per_day": 0,
+nasdaq/api_settings.json:  "limit": 20
+nasdaq/api_settings.json: }
+nasdaq_halts/api_settings.json: {
+nasdaq_halts/api_settings.json:  "_about": "Nasdaq Trader trading halts (market_wide).",
+nasdaq_halts/api_settings.json:  "enabled": true,
+nasdaq_halts/api_settings.json:  "poll_sec": 20,
+nasdaq_halts/api_settings.json:  "slow_poll_sec": 900,
+nasdaq_halts/api_settings.json:  "rate_per_min": 10,
+nasdaq_halts/api_settings.json:  "batch_size": 1,
+nasdaq_halts/api_settings.json:  "max_symbols": 50,
+nasdaq_halts/api_settings.json:  "timeout_sec": 20,
+nasdaq_halts/api_settings.json:  "lookback_hours": 72,
+nasdaq_halts/api_settings.json:  "sip_direct": false,
+nasdaq_halts/api_settings.json:  "max_requests_per_day": 0,
+nasdaq_halts/api_settings.json:  "backoff_max_sec": 20,
+nasdaq_halts/api_settings.json:  "alert_after_failures": 2
+nasdaq_halts/api_settings.json: }
+sec/api_settings.json: {
+sec/api_settings.json:  "_about": "SEC EDGAR latest filings (market wide) (market_wide). user_agent: 'Name contact@example.com' (required by the SEC).",
+sec/api_settings.json:  "enabled": true,
+sec/api_settings.json:  "poll_sec": 30,
+sec/api_settings.json:  "slow_poll_sec": 900,
+sec/api_settings.json:  "rate_per_min": 120,
+sec/api_settings.json:  "batch_size": 1,
+sec/api_settings.json:  "max_symbols": 50,
+sec/api_settings.json:  "timeout_sec": 30,
+sec/api_settings.json:  "lookback_hours": 72,
+sec/api_settings.json:  "sip_direct": false,
+sec/api_settings.json:  "max_requests_per_day": 0,
+sec/api_settings.json:  "user_agent": "",
+sec/api_settings.json:  "forms": [
+sec/api_settings.json:   "8-K",
+sec/api_settings.json:   "6-K",
+sec/api_settings.json:   "S-1",
+sec/api_settings.json:   "S-3",
+sec/api_settings.json:   "424B",
+sec/api_settings.json:   "SC 13D",
+sec/api_settings.json:   "SC 13G"
+sec/api_settings.json:  ],
+sec/api_settings.json:  "count": 100
+sec/api_settings.json: }
+sec_filings/api_settings.json: {
+sec_filings/api_settings.json:  "_about": "SEC EDGAR company filings (per symbol) (per_symbol). user_agent: 'Name contact@example.com' (required by the SEC).",
+sec_filings/api_settings.json:  "enabled": true,
+sec_filings/api_settings.json:  "poll_sec": 1800,
+sec_filings/api_settings.json:  "slow_poll_sec": 21600,
+sec_filings/api_settings.json:  "rate_per_min": 300,
+sec_filings/api_settings.json:  "batch_size": 1,
+sec_filings/api_settings.json:  "max_symbols": 300,
+sec_filings/api_settings.json:  "timeout_sec": 30,
+sec_filings/api_settings.json:  "lookback_hours": 168,
+sec_filings/api_settings.json:  "sip_direct": false,
+sec_filings/api_settings.json:  "max_requests_per_day": 0,
+sec_filings/api_settings.json:  "user_agent": ""
+sec_filings/api_settings.json: }
+wires/api_settings.json: {
+wires/api_settings.json:  "_about": "Press release wires (PR Newswire, Business Wire, GlobeNewswire, Accesswire) (market_wide).",
+wires/api_settings.json:  "enabled": true,
+wires/api_settings.json:  "poll_sec": 30,
+wires/api_settings.json:  "slow_poll_sec": 900,
+wires/api_settings.json:  "rate_per_min": 30,
+wires/api_settings.json:  "batch_size": 1,
+wires/api_settings.json:  "max_symbols": 50,
+wires/api_settings.json:  "timeout_sec": 20,
+wires/api_settings.json:  "lookback_hours": 72,
+wires/api_settings.json:  "sip_direct": false,
+wires/api_settings.json:  "max_requests_per_day": 0,
+wires/api_settings.json:  "blocked_feed_sec": 21600,
+wires/api_settings.json:  "feeds": {
+wires/api_settings.json:   "PR Newswire": "https://www.prnewswire.com/rss/news-releases-list.rss",
+wires/api_settings.json:   "Business Wire": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtRWA==",
+wires/api_settings.json:   "GlobeNewswire": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
+wires/api_settings.json:   "Accesswire": ""
+wires/api_settings.json:  }
+wires/api_settings.json: }

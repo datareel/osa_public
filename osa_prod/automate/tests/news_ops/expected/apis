@@ -1,0 +1,21 @@
+API           kind         impl  keys                                   usable
+finviz        batch        yes   FINVIZ_AUTH_TOKEN                      yes
+benzinga      batch        yes   BENZINGA_API_KEY                       no key (BENZINGA_API_KEY)
+alpaca        batch        yes   APCA_API_KEY_ID, APCA_API_SECRET_KEY   no key (APCA_API_KEY_ID, APCA_API_SECRET_KEY)
+massive       per_symbol   yes   MASSIVE_API_KEY                        no key (MASSIVE_API_KEY)
+finnhub       per_symbol   yes   FINNHUB_API_KEY                        no key (FINNHUB_API_KEY)
+marketaux     batch        yes   MARKETAUX_API_TOKEN                    no key (MARKETAUX_API_TOKEN)
+alphavantage  per_symbol   yes   ALPHAVANTAGE_API_KEY                   no key (ALPHAVANTAGE_API_KEY)
+yahoo         per_symbol   no    OSA_YAHOO_NEWS_REMOVED                 not implemented (framework only)
+nasdaq        per_symbol   yes   -                                      yes
+sec           market_wide  yes   -                                      no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json
+sec_filings   per_symbol   yes   -                                      no user_agent with a contact e-mail (the SEC requires one): set it in api_settings.json
+wires         market_wide  yes   -                                      yes
+nasdaq_halts  market_wide  yes   -                                      yes
+google        per_symbol   yes   -                                      yes
+polygon       per_symbol   no    POLYGON_API_KEY                        not implemented (framework only)
+tiingo        batch        no    TIINGO_API_KEY                         not implemented (framework only)
+webull        per_symbol   no    -                                      not implemented (framework only)
+stocktwits    per_symbol   no    -                                      not implemented (framework only)
+email         market_wide  yes   OSA_GMAIL_USER, OSA_GMAIL_APP_PASSWORD disabled in its api_settings.json
+rc=0

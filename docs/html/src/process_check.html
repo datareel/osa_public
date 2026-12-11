@@ -1,0 +1,102 @@
+<p class="lead"><code>automate/osa_sip_process_check.sh</code> checks that a day's SIP processing ran the way the schedule
+says it should, and says what went wrong when it did not. It only reads what the SIP jobs leave behind (the process
+manager's history and config, the run logs, the cron logs, the archive folders and the crontab), so it is safe to run
+at any time, by hand or from cron.</p>
+
+<div class="note"><b>Code</b>: <code>python/osa_sip/osa_sip/proc_check.py</code> (standard library, Python 3.6+, RHEL 8,
+9 and 10), wrapper <code>automate/osa_sip_process_check.sh</code>, upload <code>automate/osa_admin_upload.sh</code>.
+Notes: <code>docs/automation/osa_sip_process_check.md</code>. The PNG needs matplotlib, so the wrapper uses
+<code>OSA_PYTHON</code> when it is set; with the plain system <code>python3</code> everything but the PNG works.</div>
+
+<h2>How it works</h2>
+<pre class="flow" title="One process check">
+[s] cron :07 every hour 04-23, and 02:07 for yesterday + today
+[x] manager history + config | [x] run logs (live or logs/archive/*.gz) | [x] cron logs + crontab | [x] archive folders
+Rebuild the day: every SIP run, every cron job, every anchor and cadence window
+Check manager, schedule, runs, run logs, cron, archive, logs :: each row: date, time, category, check, status, detail
+[d] Worst of FAIL / ERROR / WARN?
+[o] report .txt + .csv + runs .csv + timeline .png + index .json
+osa_admin_upload.sh: proc/admin -&gt; the web host, outside the web root (admin page only)
+</pre>
+
+<h2>Running it</h2>
+<pre><code>osa_sip_process_check.sh                      # today, so far (what is not due yet is INFO)
+osa_sip_process_check.sh --date yesterday     # a whole past day
+osa_sip_process_check.sh --date 2026-10-23 --days 5
+osa_sip_process_check.sh --quiet --upload     # one line per day, then upload for the website</code></pre>
+<table>
+<thead><tr><th>Option</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>--date D</code></td><td>The (last) day to check: <code>YYYY-MM-DD</code>, <code>today</code> (default) or <code>yesterday</code></td></tr>
+<tr><td><code>--days N</code></td><td>Check N days ending with <code>--date</code></td></tr>
+<tr><td><code>--quiet</code></td><td>One summary line per day instead of the full report</td></tr>
+<tr><td><code>--no-png</code></td><td>Skip the PNG</td></tr>
+<tr><td><code>--color auto|always|never</code></td><td>Terminal colors (auto: only on a terminal; <code>NO_COLOR</code> turns them off)</td></tr>
+<tr><td><code>--out DIR</code></td><td>Output folder (default <code>$OSAproc/admin/osa_process_checking/sip</code>)</td></tr>
+<tr><td><code>--keep-days N</code></td><td>Days of output files kept (default 90)</td></tr>
+<tr><td><code>--crontab FILE</code></td><td>Read the crontab from a file instead of <code>crontab -l</code></td></tr>
+<tr><td><code>--upload</code></td><td>Afterwards upload <code>~/osa_data/proc/admin</code> to the website (<code>osa_admin_upload.sh</code>)</td></tr>
+</tbody>
+</table>
+<p>Exit codes: 0 no FAIL or ERROR (warnings allowed), 1 a FAIL or ERROR was found or the upload failed, 64 bad options.</p>
+
+<h2>Status colors</h2>
+<table>
+<thead><tr><th>Status</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><span class="badge ok">PASS</span></td><td>The check passed.</td></tr>
+<tr><td><span class="badge bad">FAIL</span></td><td>The schedule or a requirement was not met: a missing or late anchor run, a job that did not run.</td></tr>
+<tr><td><span class="badge bad">ERROR</span></td><td>A processing error: a failed run, a traceback, a failed upload, a job that logged errors.</td></tr>
+<tr><td><span class="badge warn">WARN</span></td><td>Worth a look, the data was still produced: a slow run, a missed cadence slot, a rate limit.</td></tr>
+<tr><td><span class="badge">NO IMPACT</span></td><td>Went wrong but was recovered: an upload retried, a ticker skipped, a run stopped for an anchor as designed.</td></tr>
+<tr><td><span class="badge">INFO</span></td><td>Facts (counts, sizes) and checks that are not due yet.</td></tr>
+</tbody>
+</table>
+<p>The day's overall status is the worst of FAIL, ERROR and WARN; NO IMPACT and INFO leave it a PASS.</p>
+
+<h2>The checks</h2>
+<p>The report is ordered by time: each row carries the time of the run, job or anchor it checks; day-level checks come
+last. A cron job checks as FAIL when it has not run 30 minutes after its time (times come from the crontab, or the
+production times for past days).</p>
+<table>
+<thead><tr><th>Category</th><th>Checks</th></tr></thead>
+<tbody>
+<tr><td>manager</td><td>(today) the manager and its supervisor are running, the heartbeat is fresh, it is not paused or draining; the day's manager log has no crashes, hangs or errors.</td></tr>
+<tr><td>schedule</td><td>The open run started at 9:30:00, the close run at 16:00:00 and the after-hours close at 20:00 (WARN after 60 s, FAIL after <code>late_minutes</code>); the open run published within <code>publish_within_min</code>; nothing held the run lock at 9:30 / 16:00; the pre-open / pre-close runs finished by 9:29:30 / 15:59:30 (and not more than 15 min before); every cadence window was served; no two runs overlapped; (today) a run within the last 45 min inside a window.</td></tr>
+<tr><td>runs</td><td>The day's runs by result and profile; failed runs (ERROR), lock-busy runs (NO IMPACT), stopped runs (NO IMPACT for an anchor, ERROR for <code>max_run_minutes</code>); runs over 1.5x their expected time.</td></tr>
+<tr><td>run log</td><td>Every run log is found; the Finviz token was set; the universe came from Finviz; the stocks analyzed match the run's profile options; the gainers screen ran for the right session (pre, regular, post); tracebacks, ERROR lines, rate limits (429), failed or retried uploads, an empty day trade list.</td></tr>
+<tr><td>cron</td><td>(today) the crontab has the manager <code>ensure</code> lines and no old <code>run_osa_sip_model.sh</code> lines, and has validate, archive, log rotate and purge; validate ran at 5:32 without errors; (today) the quote poller ran in the last 15 min and the trader's 15:55 flatten ran.</td></tr>
+<tr><td>archive</td><td>Every good run has its archived report set; no more than <code>--keep-runs</code> (60) runs; <code>osa_archive.sh</code> ran at 20:30 without errors; (today) the website update stamp matches the last good run; the size of <code>screeners/sip</code> and free disk (WARN under 10%, ERROR under 5%).</td></tr>
+<tr><td>logs</td><td>Log rotate (01:10) and purge (01:40) ran with 0 errors; log folder size; <code>osa_sip.log</code> / <code>osa_sip_manager.log</code> within their rotation size; nothing older than <code>OSA_LOG_KEEP_DAYS</code>; no unrotated per-run logs from before yesterday.</td></tr>
+</tbody>
+</table>
+
+<h2>Output files</h2>
+<p>All in <code>~/osa_data/proc/admin/osa_process_checking/sip</code> (or <code>--out</code>); files older than
+<code>--keep-days</code> are deleted.</p>
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.csv</code></td><td>The check rows: <code>date,time,category,check,status,detail</code></td></tr>
+<tr><td><code>sip_process_runs_&lt;YYYYmmdd&gt;.csv</code></td><td>One row per SIP run: start, end, minutes, expected, profile, kind, result, exit code, stocks analyzed, gainers, list size, source, errors, log</td></tr>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.txt</code></td><td>The terminal report without colors</td></tr>
+<tr><td><code>sip_process_check_&lt;YYYYmmdd&gt;.png</code></td><td>The day's timeline (runs by profile and result, cron jobs, cadence windows, anchors), run times against estimates, checks by category</td></tr>
+<tr><td><code>sip_process_check_index.json</code></td><td>The days checked, newest first, with their status and counts (read by the website)</td></tr>
+</tbody>
+</table>
+
+<h2>Admin upload</h2>
+<p><code>osa_admin_upload.sh [FOLDER ...]</code> is the shared upload for everything under
+<code>~/osa_data/proc/admin</code> (the SIP checker now; TAM and FAM checkers can use it later). It calls
+<code>osa_upload.sh</code> (rsync over ssh with timeouts and retries, the <code>OSA_UPLOAD_*</code> settings) with
+<code>--relative</code>, so the server gets <code>osa_data/proc/admin/&lt;FOLDER&gt;</code>, <b>outside the web root</b>.
+The website shows it only on its admin pages, to the admin user. Two uploads wait for each other (flock);
+<code>OSA_UPLOAD=0</code> skips it. Exit codes: 0 uploaded or nothing to do, 1 an upload failed, 64 bad options.</p>
+<pre><code>osa_admin_upload.sh                            # all of proc/admin
+osa_admin_upload.sh osa_process_checking/sip   # one folder</code></pre>
+
+<h2>Testing</h2>
+<pre><code>cd python/osa_sip &amp;&amp; python3 -m unittest tests.test_proc_check</code></pre>
+<p>The tests build a fake <code>osa_data</code> with a day of runs simulated by the manager's own planner, then break
+it: a late open run, a missed window, a failed run, a profile mismatch, a traceback, a missing token, the wrong
+gainers session, missing jobs and archive sets, rotated gzipped logs.</p>

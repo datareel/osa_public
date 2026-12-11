@@ -1,0 +1,1 @@
+{"api": "massive", "symbols": ["XRX", "BOOM"], "since": 1790884800.0, "data": "@T24d@", "settings": {}, "responses": [{"match": "/v2/reference/news", "body_file": "@FX@/massive_news.json"}], "fake_now": 1793390400.0}

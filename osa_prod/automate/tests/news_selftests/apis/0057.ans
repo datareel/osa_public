@@ -1,0 +1,1 @@
+{"available":"","settings":{"enabled":true,"poll_sec":60,"slow_poll_sec":1800,"rate_per_min":30,"batch_size":10,"max_symbols":400,"timeout_sec":30,"lookback_hours":72,"sip_direct":true,"max_requests_per_day":0},"kind":"batch","title":"Finviz Elite news export","implemented":true}

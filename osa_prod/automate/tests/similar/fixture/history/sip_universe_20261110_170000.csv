@@ -1,0 +1,4 @@
+Ticker,Sector,Industry,Market_Cap,Outstanding,Float,Employees
+SKIP,Healthcare,Biotechnology,12.5M,10000000,4000000,4.0
+BIO,Healthcare,"Drug Manufacturers - Specialty & Generic",80M,20000000,15000000,40
+FADE,Technology,Software,"1,250,000",nan,-,

@@ -1,0 +1,57 @@
+{
+ "day": "2026-11-18",
+ "at": "2026-11-18T10:15:00",
+ "stamp": "20261118_101000",
+ "phase": "regular",
+ "counts": {
+  "gainer": {
+   "listed": 2,
+   "analyzed-not-listed": 1,
+   "screened-not-analyzed": 2,
+   "missed": 7
+  },
+  "loser": {
+   "listed": 1,
+   "analyzed-not-listed": 1,
+   "screened-not-analyzed": 0,
+   "missed": 1
+  }
+ },
+ "missing_top10": [
+  "GAINA",
+  "BLKD",
+  "KEEPR",
+  "GAINC"
+ ],
+ "miss_runs": {
+  "GAINA": 1,
+  "BLKD": 1,
+  "KEEPR": 1,
+  "GAINC": 1
+ },
+ "warn": [],
+ "requests": 2,
+ "errors": [],
+ "feed": {
+  "written": [
+   "GAINA",
+   "GAINB",
+   "GAINC",
+   "GAIND"
+  ],
+  "removed": [
+   "OLDF"
+  ],
+  "kept": [
+   "KEEPR"
+  ],
+  "skipped": {
+   "CHEAP": "price 0.5 under 1.00",
+   "MANP": "already a hot pick (manual:tester)",
+   "BLKD": "removed by hand",
+   "DOWNN": "down_lot news",
+   "THIN": "dollar volume 300,000 under 1,000,000",
+   "SOXL": "ETF not on the fast 3x list"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+# Apache settings for https://ocacore.com/stocks/ (ignored by other web servers)
+Options -Indexes
+DirectoryIndex index.php trend_table.html
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "same-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+</IfModule>

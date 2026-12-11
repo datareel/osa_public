@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Production data sets - OSA Documentation</title>
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/osa_icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/osa_docs.css">
+</head>
+<body>
+<!-- Built by docs/html/build_docs.py from docs/html/src/data_sets.html. Edit the source, then rebuild. -->
+<header class="top">
+<button class="menu-btn" type="button" aria-label="Show the menu" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img class="logo" src="assets/osa_icon.svg" width="30" height="30" alt="OSA"> Open Stock Analysis <span class="sub">documentation</span></a>
+<span class="ver">version 2026.206-beta1</span>
+</header>
+<div class="layout">
+<nav class="side" aria-label="Documentation"><div class="side-inner"><input class="nav-filter" type="search" placeholder="Filter pages" aria-label="Filter pages"><p class="nav-sec">Start</p><ul><li><a href="index.html">Overview</a></li><li><a href="quick_start.html">Quick start</a></li><li><a href="quick_commands.html">Quick commands</a></li></ul><p class="nav-sec">Operations</p><ul><li><a href="environment.html">Environment variables</a></li><li><a href="automation.html">Automation</a></li><li><a href="running_models.html">How to run the models</a></li><li><a href="logging.html">Logging</a></li><li><a href="data_sets.html" class="here" aria-current="page">Production data sets</a></li><li><a href="archiving.html">Data archiving</a></li><li><a href="process_check.html">SIP process checker</a></li><li><a href="troubleshooting.html">Troubleshooting</a></li></ul><p class="nav-sec">Code</p><ul><li><a href="bash.html">BASH scripts</a></li><li><a href="cpp.html">C++ build and programs</a></li><li><a href="python.html">Python programs</a></li></ul><p class="nav-sec">Models</p><ul><li><a href="sip.html">SIP model</a></li><li><a href="sip_trader.html">SIP trader</a></li><li><a href="tam.html">TAM model</a></li><li><a href="fam.html">FAM model</a></li></ul><p class="nav-sec">Elsewhere</p><ul><li><a href="https://ocacore.com/stocks/">OSA web site</a></li><li><a href="../../cpp/3plibs/datareel/docs/index.html">DataReel C++ library docs</a></li></ul></div></nav>
+<main id="main">
+<article>
+<h1>Production data sets</h1>
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#folder-map">Folder map</a></li><li><a href="#production-data-sets-by-model">Production data sets by model</a></li><li><a href="#watch-lists">Watch lists</a></li><li><a href="#conventions-every-data-set-follows">Conventions every data set follows</a></li><li><a href="#what-is-uploaded">What is uploaded</a></li></ol></details>
+<p class="lead">The production data lives in <code>~/osa_data</code> (<code>$OSAdata</code>) on the workstation. The
+web site gets a copy of the public parts under <code>/home/USER/osa_data</code> on the web host. This page maps
+every folder and file the models write, who writes it and who reads it.</p>
+
+<h2 id="folder-map">Folder map<a class="anchor" href="#folder-map" aria-label="Link to this section">#</a></h2>
+<pre class="tree"><code>~/osa_data/
+  etc/                       profiles.dat (profile listing)
+  var/
+    osa_sip_manager/         SIP manager state: manager.lock, state.json, history.jsonl, config.json, control/, heartbeat
+    osa_update/              osa_update.sh: crontab backup, paused flag, jobs to restart
+  logs/                      every log (see Logging); never uploaded
+    archive/YYYYmmdd/        older per-run logs, gzipped (osa_log_rotate.sh)
+  proc/
+    stock_market_data/       downloaded Finviz tables (finvizfinance_&lt;table&gt;_stock_table_&lt;stamp&gt;_&lt;epoch&gt;.csv), reused for --finviz-max-age hours
+    admin/osa_process_checking/sip/  SIP process checker: sip_process_check_&lt;day&gt;.csv/.txt/.png, runs CSV, index.json (uploaded outside the web root)
+    osa_tam/                 osa_tam_tickers_&lt;stamp&gt;.txt, osa_tam_tickers.txt (TAM run ticker lists)
+  profiles/
+    openstock/
+      watchlists/            *.txt watch lists (input of TAM and FAM); archive/ is skipped
+      reports/               TAM watch list reports: &lt;list&gt;.html / .inc.html, index.html / index.inc.html
+      public/
+  all_stocks/                TAM output (uploaded)
+    &lt;TICKER&gt;/                &lt;T&gt;.html, &lt;T&gt;.inc.html, &lt;T&gt;_&lt;kind&gt;_&lt;stamp&gt;.csv/.png/.html, archive/
+    summary_reports/         all_stocks_summary.csv/.html/.inc.html, all_stocks_summary_&lt;stamp&gt;.csv
+    css/                     osa_trend.css
+    osa_sip_last_update.txt  osa_tam_last_update.txt  osa_fam_last_update.txt  osa_sip_validate_last_update.txt
+  screeners/
+    sip/                     SIP output (uploaded, archive excluded)
+      reports/               sip_report.*, sip_daytrade_top10.csv, sip_candidates.csv, sip_movers_{pre,regular,post}.*
+        charts/              &lt;TICKER&gt;_intraday.png, sip_daytrade_summary.png
+        archive/             per-run copies (+ charts/, history/)
+      watchlists/            sip_daytrade_top10.txt, sip_top10.txt, sip_seed.txt (optional), archive/
+      validation/            sip_validation_*, learning.jsonl, sip_confidence.*, archive/
+      quotes/                &lt;date&gt;.csv Finviz 5 minute ticks (quote poller)
+      css/                   osa_sip.css
+    top10/                   legacy 2022 top 10 screener folders
+  fam/                       FAM output (uploaded)
+    &lt;TICKER&gt;/                &lt;T&gt;.html, &lt;T&gt;.inc.html, _fundamentals_/_checks_/_swing_trade_analysis_ files, archive/
+    summary_reports/         fam_summary.csv/.html/.inc.html
+    css/                     osa_fam.css
+  trading/                   SIP trader (never uploaded)
+    trade_settings.json      limits; KILL (kill switch); trader.lock
+    webull/&lt;mode&gt;/           &lt;date&gt;.jsonl ledgers, token/ (2FA token, mode 700)</code></pre>
+
+<p>The earlier layout drawing is still in the repository:</p>
+<figure class="diagram"><img src="../osa_data/OSA_Data_Layout.svg" alt="OSA data layout drawing">
+<figcaption>docs/osa_data/OSA_Data_Layout.svg (also as PDF)</figcaption></figure>
+
+<h2 id="production-data-sets-by-model">Production data sets by model<a class="anchor" href="#production-data-sets-by-model" aria-label="Link to this section">#</a></h2>
+<h3 id="sip-screeners-sip">SIP: <code>screeners/sip</code><a class="anchor" href="#sip-screeners-sip" aria-label="Link to this section">#</a></h3>
+<table class="sortable">
+<thead><tr><th>File</th><th>Rewritten</th><th>Read by</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>reports/sip_daytrade_top10.csv</code></td><td>every run</td><td>web site, SIP trader, validation</td><td>The day trade list: rank, levels, scores, warnings, exit rules, intraday timing and trend cycle (about 80 columns).</td></tr>
+<tr><td><code>reports/sip_report.inc.html</code> / <code>.html</code></td><td>every run</td><td>web site / from disk</td><td>The stocks in play page.</td></tr>
+<tr><td><code>reports/sip_movers_{pre,regular,post}.inc.html</code> / <code>.csv</code></td><td>runs in that session phase</td><td>web site gainers tabs</td><td>Gainers list of the phase, biggest gainer first.</td></tr>
+<tr><td><code>reports/sip_candidates.csv</code></td><td>every run</td><td>analysis</td><td>Every analyzed stock with every measure and score.</td></tr>
+<tr><td><code>reports/sip_top10.csv</code></td><td>with <code>--show-swing-lists</code></td><td>analysis</td><td>Top 10 long and short swing lists.</td></tr>
+<tr><td><code>reports/charts/*.png</code></td><td>every run</td><td>web site</td><td>Intraday chart per pick and the summary timeline.</td></tr>
+<tr><td><code>reports/archive/sip_&lt;kind&gt;_&lt;stamp&gt;.*</code></td><td>every run</td><td>validation (pre-open list), history</td><td>Per-run copies of the report, candidates, day trade list and universe. The newest <code>--keep-runs</code> stay, older move to <code>archive/history/</code>.</td></tr>
+<tr><td><code>watchlists/sip_daytrade_top10.txt</code></td><td>every run</td><td>people, TAM if placed in a profile</td><td>Tickers with buy / add / stop / targets, <code># PROC:YES</code>; the old one goes to <code>archive/</code> with <code># PROC:NO</code>.</td></tr>
+<tr><td><code>validation/sip_validation_&lt;day&gt;.csv</code> / <code>.inc.html</code></td><td>05:32 daily</td><td>web site</td><td>Each pick's simulated result for that day.</td></tr>
+<tr><td><code>validation/learning.jsonl</code></td><td>appended daily</td><td>confidence model</td><td>The learning database: one line per past pick with features and real result.</td></tr>
+<tr><td><code>validation/sip_confidence.json</code> / <code>.inc.html</code></td><td>daily</td><td>web site</td><td>Confidence level, calibration, patterns, plans.</td></tr>
+<tr><td><code>quotes/&lt;date&gt;.csv</code></td><td>every 5 min</td><td>SIP bars (<code>--bars-source auto/finviz</code>)</td><td>Time, Ticker, Price, Volume ticks; kept 15 days.</td></tr>
+</tbody>
+</table>
+
+<h3 id="tam-all-stocks-and-profile-reports">TAM: <code>all_stocks</code> and profile reports<a class="anchor" href="#tam-all-stocks-and-profile-reports" aria-label="Link to this section">#</a></h3>
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;.html</code>, <code>&lt;T&gt;.inc.html</code></td><td>Latest report (stand-alone, include fragment).</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_summary_&lt;stamp&gt;.csv</code></td><td>One row: action, targets, projection and every check.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_bars_&lt;stamp&gt;.csv</code></td><td>Every bar with indicators, votes, trend and action.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_options_&lt;stamp&gt;.csv</code>, <code>_gamma_by_strike_</code></td><td>Option contracts with gamma; open interest, volume and gamma exposure by strike.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_catalysts_&lt;stamp&gt;.csv</code></td><td>News, analyst actions, earnings and dividend dates.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_trend_&lt;stamp&gt;.png</code>, <code>_gamma_</code></td><td>Charts.</td></tr>
+<tr><td><code>summary_reports/all_stocks_summary.*</code></td><td>Newest row of every ticker, most bullish first.</td></tr>
+<tr><td><code>profiles/&lt;p&gt;/reports/&lt;list&gt;.html</code>, <code>index.html</code></td><td>Watch list reports and the profile index.</td></tr>
+</tbody>
+</table>
+
+<h3 id="fam-fam">FAM: <code>fam</code><a class="anchor" href="#fam-fam" aria-label="Link to this section">#</a></h3>
+<table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;.html</code>, <code>.inc.html</code></td><td>Report: FAM score, every check, key numbers, the original swing trade analysis.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_fundamentals_&lt;stamp&gt;.csv</code>, <code>_checks_&lt;stamp&gt;.csv</code></td><td>Every number and every check.</td></tr>
+<tr><td><code>&lt;T&gt;/&lt;T&gt;_swing_trade_analysis_&lt;stamp&gt;.txt</code></td><td>The original analysis text (<code>sts_csv1</code> / <code>sts_csv2</code> lines for the BASH queries).</td></tr>
+<tr><td><code>summary_reports/fam_summary.*</code></td><td>Sortable summary, strongest first.</td></tr>
+</tbody>
+</table>
+
+<h2 id="watch-lists">Watch lists<a class="anchor" href="#watch-lists" aria-label="Link to this section">#</a></h2>
+<p>Watch lists drive TAM and FAM. They are plain text files under
+<code>~/osa_data/profiles/&lt;profile&gt;/watchlists</code> (subfolders allowed, <code>archive</code> folders skipped).
+The repository keeps a seed copy in <code>osa_data/profiles/openstock/watchlists</code> (biotech_pharma, crypto, etf,
+ev, evtol, hardware, semiconductors, software, space, speculation, toxic_assets).</p>
+<pre><code># NAME:Space Exploration Stocks
+# PROC:YES
+ASTS   # comments after a ticker are fine
+LUNR, RKLB</code></pre>
+<ul>
+<li><code># NAME:</code> is the title on the web site (the file name is used without it).</li>
+<li>A file with a <code># PROC:NO</code> line is skipped completely.</li>
+<li>Several tickers may share a line, separated by spaces or commas. Invalid symbols are skipped with a warning.</li>
+<li>A ticker in several lists is analyzed once per run.</li>
+</ul>
+
+<h2 id="conventions-every-data-set-follows">Conventions every data set follows<a class="anchor" href="#conventions-every-data-set-follows" aria-label="Link to this section">#</a></h2>
+<ul>
+<li><b>Stamps.</b> Run files carry <code>_YYYYmmdd_HHMMSS</code> (US Eastern run time). The archiver ages files by this
+stamp, not by the file's modification time, so copies keep their age.</li>
+<li><b>Atomic writes.</b> Every file is written to a temporary name and renamed, so the web pages never read half a
+file.</li>
+<li><b>Two HTML forms.</b> <code>.inc.html</code> is an include fragment (one <code>&lt;div class="osa"&gt;</code>) for the
+PHP pages; <code>.html</code> is a stand-alone page for opening from disk.</li>
+<li><b>Run locks.</b> <code>screeners/sip/.osa_sip.lock</code>, <code>~/osa_data/.osa_tam.lock</code> and
+<code>fam/.osa_fam.lock</code> stop two runs of a model writing at once.</li>
+<li><b>Permissions.</b> Files are mode 644 so the web server can read them on the host. Trading files and tokens are
+owner only.</li>
+<li><b>Vendor names.</b> Public pages and charts name the kind of feed, not the vendor; the vendor appears in the logs
+only.</li>
+</ul>
+
+<h2 id="what-is-uploaded">What is uploaded<a class="anchor" href="#what-is-uploaded" aria-label="Link to this section">#</a></h2>
+<table>
+<thead><tr><th>Local</th><th>On the web host (<code>$OSA_UPLOAD_DEST</code>)</th><th>Uploaded by</th></tr></thead>
+<tbody>
+<tr><td><code>screeners/</code> (archive excluded)</td><td><code>screeners/</code></td><td>SIP wrapper, SIP validation, TAM wrapper</td></tr>
+<tr><td><code>all_stocks/</code> (archive excluded)</td><td><code>all_stocks/</code></td><td>TAM wrapper; the SIP / FAM / validation update time files</td></tr>
+<tr><td><code>profiles/</code> (archive excluded)</td><td><code>profiles/</code></td><td>TAM wrapper</td></tr>
+<tr><td><code>fam/</code> (archive excluded)</td><td><code>fam/</code></td><td>FAM wrapper</td></tr>
+<tr><td><code>logs/</code>, <code>var/</code>, <code>proc/</code>, <code>trading/</code></td><td>never</td><td>-</td></tr>
+</tbody>
+</table>
+</article>
+<nav class="pn" aria-label="Previous and next page"><a class="prev" href="logging.html">&larr; Logging</a><a class="next" href="archiving.html">Data archiving &rarr;</a></nav>
+<footer class="foot">OSA (Open Stock Analysis) by DataReel Software Development. Output of the models is a rules based
+estimate from public and subscription market data. It is not financial advice.</footer>
+</main>
+</div>
+<script src="assets/osa_docs.js"></script>
+</body>
+</html>

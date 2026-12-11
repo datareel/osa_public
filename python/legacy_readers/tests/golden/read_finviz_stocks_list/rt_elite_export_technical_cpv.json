@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--csv",
+  "--columns=price,change,volume",
+  "elite_export_technical.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Ticker,Price,Change,Volume\nAAPL,335.76,0.64,7081848\nSNDL,1.95,-3.47,2500100\n",
+ "stderr": "Opening file elite_export_technical.csv\nINFO - Reading CSV file elite_export_technical.csv\nINFO - elite_export_technical.csv: technical table, finviz format\nINFO - CSV file read complete, 2 stocks\n"
+}

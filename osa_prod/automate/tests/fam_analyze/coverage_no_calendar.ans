@@ -1,0 +1,35 @@
+rc 0
+INFO    [osa_fam] OSA FAM 1.0.0, log ROOT/logs/osa_fam_run_STAMP.log
+INFO    [osa_fam.pipeline] run STAMP: 3 tickers, data in ROOT/fam
+WARNING [osa_fam.pipeline] Finviz Elite token not set (FINVIZ_AUTH_TOKEN): using the Yahoo company profile only for fundamentals, which is less reliable. Load the token from the secrets database (`. automate/osa_keys.sh finviz`) for the Elite fundamentals source.
+INFO    [osa_fam.ticker] ACB: FAM score 27.8 (Poor)
+INFO    [osa_fam.ticker] PARTIAL: FAM score 100.0 (Limited data)
+INFO    [osa_fam.ticker] WEAK: FAM score 0.0 (Poor)
+INFO    [osa_fam.pipeline]   PARTIAL  FAM 100.0 Limited data
+INFO    [osa_fam.pipeline]   ACB      FAM  27.8 Poor
+INFO    [osa_fam.pipeline]   WEAK     FAM   0.0 Poor
+INFO    [osa_fam.pipeline] run STAMP finished: 3 ok, 0 failed, 0 ETFs/funds skipped, 0 toxic
+INFO    [osa_fam] summary page: ROOT/fam/summary_reports/fam_summary.html
+./ACB/ACB.html 3ed1035aef4b07ef
+./ACB/ACB.inc.html 82aaabcc224e0b59
+./ACB/ACB_checks_STAMP.csv e68e1dc28dc80364
+./ACB/ACB_fundamentals_STAMP.csv 46d233b67b3ea71e
+./ACB/ACB_report_STAMP.html 3ed1035aef4b07ef
+./ACB/ACB_toxic_STAMP.csv d35a46574fa38a68
+./PARTIAL/PARTIAL.html b40006052f3b6eb9
+./PARTIAL/PARTIAL.inc.html 64b7f1e957ce26a4
+./PARTIAL/PARTIAL_checks_STAMP.csv 41b7b8c2567f79f9
+./PARTIAL/PARTIAL_fundamentals_STAMP.csv c697f832ee9d1002
+./PARTIAL/PARTIAL_report_STAMP.html b40006052f3b6eb9
+./PARTIAL/PARTIAL_toxic_STAMP.csv c992ad65098c9fd9
+./WEAK/WEAK.html cf7141a1e6a91ad5
+./WEAK/WEAK.inc.html 7185eea5dbf9d96b
+./WEAK/WEAK_checks_STAMP.csv 7135184ea9d27e93
+./WEAK/WEAK_fundamentals_STAMP.csv c370e0c0af47ea8a
+./WEAK/WEAK_report_STAMP.html cf7141a1e6a91ad5
+./WEAK/WEAK_toxic_STAMP.csv 67079218dcd55e79
+./css/osa_fam.css edbcd961c104ff57
+./summary_reports/fam_summary.csv 99be8d81520a4f97
+./summary_reports/fam_summary.html e8d97b4adca48e2d
+./summary_reports/fam_summary.inc.html d149fb727ee1c565
+./summary_reports/fam_summary_STAMP.csv 6a86d4c4b2485876

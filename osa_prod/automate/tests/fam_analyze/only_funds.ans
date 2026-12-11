@@ -1,0 +1,8 @@
+rc 0
+INFO    [osa_fam] OSA FAM 1.0.0, log ROOT/logs/osa_fam_run_STAMP.log
+INFO    [osa_fam.pipeline] run STAMP: 1 tickers, data in ROOT/fam
+WARNING [osa_fam.pipeline] Finviz Elite token not set (FINVIZ_AUTH_TOKEN): using the Yahoo company profile only for fundamentals, which is less reliable. Load the token from the secrets database (`. automate/osa_keys.sh finviz`) for the Elite fundamentals source.
+INFO    [osa_fam.toxic] Nasdaq split calendar: 2 reverse splits
+INFO    [osa_fam.pipeline] SPY: skipped - ETF or fund
+INFO    [osa_fam.pipeline] run STAMP finished: 0 ok, 0 failed, 1 ETFs/funds skipped, 0 toxic
+./css/osa_fam.css edbcd961c104ff57

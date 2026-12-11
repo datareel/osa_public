@@ -1,0 +1,6 @@
+{"point": "session_plan", "key": "pre", "status": "applied", "why": "valid", "notes": ["max_entries 99 -> 10 (the trade settings' cap)"], "path": "@ROOT@/agent/2026-10-30/session_plan_pre.json", "side": "long", "time": "2026-10-30T19:10:00"}
+{"point": "session_plan", "key": "regular", "status": "applied", "why": "valid", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_regular.json", "side": "long", "time": "2026-10-30T19:10:00"}
+{"point": "session_plan", "key": "post", "status": "fallback", "why": "missing", "notes": [], "path": "@ROOT@/agent/2026-10-30/session_plan_post.json", "side": "long", "time": "2026-10-30T19:10:00"}
+{"point": "pick_review", "key": "20261030_190500", "status": "applied", "why": "valid", "notes": ["not on the list, ignored: ZZZ"], "path": "@ROOT@/agent/2026-10-30/pick_review_20261030_190500.json", "side": "long", "time": "2026-10-30T19:10:00"}
+{"point": "sizing", "key": "20261030_190600", "status": "applied", "why": "valid", "notes": ["AAA size_factor 0.05 -> 0.1", "ddd size_factor 2 -> 1"], "path": "@ROOT@/agent/2026-10-30/sizing_20261030_190600.json", "side": "long", "time": "2026-10-30T19:10:00"}
+{"point": "exits", "key": "20261030_190700", "status": "applied", "why": "valid", "notes": [], "path": "@ROOT@/agent/2026-10-30/exits_20261030_190700.json", "side": "long", "time": "2026-10-30T19:10:00"}

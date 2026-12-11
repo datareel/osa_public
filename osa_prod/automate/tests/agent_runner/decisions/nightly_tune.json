@@ -1,0 +1,2 @@
+{"schema": "nightly_tune/1", "day": "@DAY@", "side": "long",
+ "proposals": [{"setting": "goal_trades_pre", "value": 1, "reason": "pre-market losses — 3 of 4"}], "reason": "r", "context": "@CONTEXT@"}

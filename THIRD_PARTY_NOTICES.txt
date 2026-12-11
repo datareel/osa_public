@@ -1,0 +1,51 @@
+Open Stock Analysis (OSA) development (osa_public) - third-party notices
+Verify the versions at each release.
+
+OSA is distributed as source code only: no binaries are released. The
+components below are either vendored in this source tree or installed by
+the user (system packages, pip).
+
+C++ (cpp/) - vendored in this source tree (cpp/3plibs/)
+Component              Version    License                         Where
+---------------------  ---------  ------------------------------  -----------------------------------
+DataReel               7.5.2      GNU LGPL v3 or later            cpp/3plibs/datareel (LICENSE;
+                                                                  also COPYING.LESSER)
+SQLite                 3.54.1     public domain                   cpp/3plibs/sqlite
+nlohmann/json          3.11.3     MIT                             cpp/3plibs/third_party/nlohmann
+
+C++ - installed by the user
+zlib (zlib-ng compat)  system     zlib license                    system library
+EPDB (encrypted        current    GNU GPL v3 or later             separate program (epdb_auth_tool,
+ password database)                                               fcrypt / fdecrypt); called, not linked
+
+Python (python/, automate/) - installed by the user with pip
+Component              Version    License                         How used
+---------------------  ---------  ------------------------------  -----------------------------------
+Python (CPython)       3.9+       PSF License                     runtime (tkinter: Tcl/Tk, BSD-style)
+pandas                 3.0.6      BSD 3-Clause                    data frames (most packages)
+NumPy                  1.26.4     BSD 3-Clause (+ bundled)        numerics
+matplotlib             3.9.1      Matplotlib License (PSF-based)  charts and reports
+yfinance               1.7.0      Apache License 2.0              Yahoo market data
+finvizfinance          1.5.0      MIT                             Finviz screens and profiles
+finviz                 2.0.0      MIT                             Finviz screens (legacy readers)
+pandas-ta              0.4.71b0   MIT                             technical indicators
+requests               2.32.4     Apache License 2.0              HTTP (example readers)
+Pillow                 11.0.0     MIT-CMU (HPND)                  window icons (Tk windows)
+webull-openapi-        3.0.4      Apache License 2.0              the Webull broker API
+ python-sdk
+anthropic (SDK)        any        MIT                             optional AI core runner
+plotly                 any        MIT                             optional (one chart example)
+humanize               any        MIT                             optional (one example script)
+
+Notes
+- All licenses above are compatible with GNU GPL v3.
+- DataReel (LGPL) is statically linked when a user builds the C++
+  programs; the full OSA source is published, so the LGPL relinking
+  requirement is met. The LGPL text is in COPYING.LESSER
+  and cpp/3plibs/datareel/LICENSE.
+- The license texts of the vendored MIT and public domain code are in
+  licenses/.
+- "any" means the package is optional and not installed on the build
+  workstation; the version is whatever pip installs.
+- The osa_prod/ folder is a staging copy of the osa_prod repo and carries
+  osa_prod's own notices.

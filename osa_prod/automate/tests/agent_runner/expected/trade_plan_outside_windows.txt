@@ -1,0 +1,12 @@
+rc: 1
+--- stdout
+{
+ "backend": "claude_code",
+ "ok": true,
+ "skipped": "outside the agent windows (07:30-08:30, 09:30-10:30) at 11:40",
+ "status": "skipped",
+ "why": "outside the agent windows (07:30-08:30, 09:30-10:30) at 11:40"
+}
+
+--- stderr
+

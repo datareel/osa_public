@@ -1,0 +1,13 @@
+# NAME:AI and Computer Software Stocks
+# PROC:YES
+AI
+APLD
+BBAI
+CXAI
+FIG
+GTLB
+LHAI
+META
+MSFT
+PINS
+SOUN

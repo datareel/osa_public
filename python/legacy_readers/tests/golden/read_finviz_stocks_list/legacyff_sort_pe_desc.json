@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--sortby=pe",
+  "--descending",
+  "finvizfinance_stocks_list_example.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "ABNB, P/E = 43.27, Volume = 405.08K, Change = -0.72%, \"Price = $122.06\", Market Cap = 85.39B, Country = USA, Company = Airbnb Inc, Sector = Consumer Cyclical, Industry = Travel Services\nAAPL, P/E = 39.15, Volume = 5.63M, Change = 0.81%, \"Price = $298.97\", Market Cap = 5.33T, Country = USA, Company = Apple Inc, Sector = Technology, Industry = Consumer Electronics\nAAL, P/E = -, Volume = 9.88M, Change = -1.85%, \"Price = $11.47\", Market Cap = 9.53B, Country = USA, Company = American Airlines Group Inc, Sector = Industrials, Industry = Airlines\nAAOI, P/E = -, Volume = 3.18M, Change = -7.92%, \"Price = $108.23\", Market Cap = 10.27B, Country = USA, Company = Applied Optoelectronics Inc, Sector = Technology, Industry = Communication Equipment\nAAPD, P/E = -, Volume = 2.2M, Change = -0.49%, \"Price = $7.75\", Market Cap = -, Country = USA, Company = Direxion Daily AAPL Bear 1X ETF, Sector = Financial, Industry = Exchange Traded Fund\nABAT, P/E = -, Volume = 934.43K, Change = -1.74%, \"Price = $1.84\", Market Cap = 285.11M, Country = USA, Company = American Battery Technology Company, Sector = Industrials, Industry = Waste Management\n",
+ "stderr": "Opening file finvizfinance_stocks_list_example.csv\nINFO - Reading CSV file finvizfinance_stocks_list_example.csv\nINFO - finvizfinance_stocks_list_example.csv: overview table, finvizfinance format\nINFO - CSV file read complete, 6 stocks\n"
+}

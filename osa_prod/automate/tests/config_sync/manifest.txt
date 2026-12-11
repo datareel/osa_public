@@ -1,0 +1,46 @@
+# osa_config_sync.manifest - the files a node needs to run OSA/OCA that neither the DRCM 2-way rsync
+# (sync_osa.sh / sync_oca.sh: osa_data minus var/ proc/ logs/ tokens locks, oca_data minus logs/) nor the
+# database replication copies. automate/osa_config_sync.sh (cpp/bin/osa_config_sync) diff|sync reads it.
+# Paths are relative to $HOME, the same on both nodes. Globs (*) expand on the source node.
+#   file  PATH            one file
+#   pair  PATH1 PATH2     files that must change together (staged together, renamed back to back)
+#   never PATH            node-specific: refused even if a file/pair line or a glob matches it
+#
+# Encrypted secrets database (one way: workstation -> backup; each node opens it with its own slot)
+pair  .drsecrets/drtrade_secrets.ehx .drsecrets/drtrade_secrets.ehd
+file  .drsecrets/upload_key.enc
+file  .drsecrets/upload_key.pub
+# Key loader files (one-line drsecrets loaders, no values) and alert settings
+# .finviz_auth: legacy loader, workstation only (the owner 11/11: removed from backup); live jobs use osa_keys.sh
+file  .config/osa/webull.env
+file  .config/osa/news_keys.env
+file  .config/osa/alerts.env
+# Unmirrored run settings in $OSAvar (osa_data/var is excluded from the rsync)
+file  osa_data/var/osa_sip_manager/config.json
+file  osa_data/etc/osa_sip_manager/config.json
+file  osa_data/etc/osa_news_manager/config.json
+file  osa_data/var/osa_core_engine/*/params.json
+file  osa_data/var/osa_sip_run_cpp/*.public
+file  osa_data/var/osa_sip_run_cpp/*.on
+file  osa_data/var/osa_sip_run_cpp/*.off
+file  osa_data/var/osa_regression_cpp/fit.*
+file  osa_data/var/osa_regression_cpp/*.off
+file  osa_data/var/osa_regression/config.json
+#
+# Node-specific: never mirrored
+never .drsecrets/drsecrets.conf
+never .drsecrets/host_key.kms
+never .drsecrets/locked
+never .drsecrets/aws-osa.pub
+never .config/drsecrets/master.key
+never .config/gxrepl/gxrepl.conf
+never .config/gxrepl/trial.conf
+never .config/osa_ready/install_record.json
+never .config/osa/alert_drsecrets/drsecrets.conf
+never .config/osa/alert_drsecrets/drsecrets.map
+never .config/osa/msmtp.log
+never .msmtprc
+never .finviz_auth
+never osa_data/var/osa_manager/*.choice
+never osa_data/var/osa_manager/*.fallback
+never osa_data/var/osa_regression/placement.json

@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--top10",
+  "--lower_price=10",
+  "--columns=change",
+  "elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "SNDL, Change = -3.47%\nSNDL, Change = -3.47%\n",
+ "stderr": "Opening file elite_export_overview.csv\nINFO - Reading CSV file elite_export_overview.csv\nINFO - elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

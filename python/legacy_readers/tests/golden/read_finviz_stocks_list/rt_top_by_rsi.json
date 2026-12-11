@@ -1,0 +1,13 @@
+{
+ "args": [
+  "--top=1",
+  "--top_by=rsi",
+  "--columns=rsi",
+  "finvizfinance_technical.csv"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "AAPL, RSI = 61.25\nSNDL, RSI = 34.80\n",
+ "stderr": "Opening file finvizfinance_technical.csv\nINFO - Reading CSV file finvizfinance_technical.csv\nINFO - finvizfinance_technical.csv: technical table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

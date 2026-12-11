@@ -1,0 +1,10 @@
+Number,Timestamp,Type,Tags,Detail,Source,URL
+1,2026-09-29 12:16:19,Analyst,Analyst,Rosenblatt: main Buy -> Buy,Rosenblatt,
+2,2026-09-29 13:37:31,Analyst,Analyst,StoneX: reit Buy -> Buy,StoneX,
+3,2026-10-05 11:05:28,Analyst,Analyst,Stifel: main Buy -> Buy,Stifel,
+4,2026-10-06 12:51:20,Analyst,Analyst,Mizuho: main Outperform -> Outperform,Mizuho,
+5,2026-10-06 18:00:15,Analyst,Analyst,Citigroup: main Buy -> Buy,Citigroup,
+6,2026-10-20 12:36:25,Analyst,Analyst,Wedbush: reit Outperform -> Outperform,Wedbush,
+7,2026-10-21 12:41:06,Analyst,Analyst,Susquehanna: main Positive -> Positive,Susquehanna,
+8,2026-10-28 12:19:01,Analyst,Analyst,Susquehanna: main Positive -> Positive,Susquehanna,
+9,2026-11-03 00:00:00,Earnings (upcoming),Earnings,Next earnings report 2026-11-03,yfinance calendar,

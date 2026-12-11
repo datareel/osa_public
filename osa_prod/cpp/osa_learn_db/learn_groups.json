@@ -1,0 +1,11 @@
+{
+ "_comment": "osa_learn_db tag lists: crowded / leveraged groups (crowded:<group>, leveraged:3x|2x tags on picks, decisions and trades). Tags only label what happened; nothing is filtered by them. leveraged_3x is the SIP's etf_pool_3x (model_params.py); a fund whose list Company name says 3X / UltraPro (2X / Ultra) is tagged too.",
+ "crowded": {
+  "semis": ["NVDA", "AMD", "AVGO", "MU", "SMCI", "ARM", "ALAB", "TSM", "INTC", "QCOM", "MRVL", "AMAT", "LRCX", "KLAC", "ON", "TXN", "ASML", "CRDO", "WOLF", "SOXX", "SMH"],
+  "ai": ["PLTR", "NVDA", "SMCI", "ALAB", "ARM", "AI", "SOUN", "BBAI", "IONQ", "RGTI", "QBTS", "CRWV", "NBIS", "TEM", "APP", "META", "MSFT", "GOOGL", "ORCL", "VRT"],
+  "crypto": ["COIN", "MSTR", "MARA", "RIOT", "CLSK", "HUT", "BITF", "CIFR", "WULF", "IREN", "HOOD", "GLXY", "BTBT", "SBET", "BMNR", "IBIT", "ETHA"],
+  "premium": ["PLTR", "ALAB", "NVDA", "AMD", "AVGO", "TSLA", "META", "MU", "SMCI", "ARM", "COIN", "MSTR"]
+ },
+ "leveraged_3x": ["SOXL", "SOXS", "TECL", "TECS", "TQQQ", "SQQQ", "SPXL", "SPXS", "UPRO", "SPXU", "UDOW", "SDOW", "TNA", "TZA", "URTY", "SRTY", "LABU", "LABD", "FNGU", "FNGD", "BULZ", "BERZ", "GDXU", "GDXD", "YINN", "YANG", "OILU", "OILD", "NRGU", "WTID", "FAS", "FAZ", "DPST", "EDC", "EDZ", "TMF", "TMV", "DRN", "DRV", "CURE", "PILL", "NAIL", "RETL", "KORU", "WEBL", "DFEN", "SHNY", "HIBS", "UTSL", "JETD"],
+ "leveraged_2x": ["NVDL", "NVDU", "TSLL", "TSLT", "AMDL", "MSTU", "MSTX", "CONL", "PLTU", "SSO", "QLD", "USD", "ROM", "BITX", "BITU", "ETHU", "SMCX", "MUU", "AVL", "ARMG", "SDS", "QID"]
+}

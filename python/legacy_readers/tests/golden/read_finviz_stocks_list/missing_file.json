@@ -1,0 +1,10 @@
+{
+ "args": [
+  "in/no_such_file.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 1,
+ "stdout": "",
+ "stderr": "Opening file in/no_such_file.csv\nERROR - Cannot open file in/no_such_file.csv\n"
+}

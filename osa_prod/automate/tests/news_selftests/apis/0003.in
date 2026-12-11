@@ -1,0 +1,1 @@
+{"api": "finviz", "symbols": ["XRX"], "since": 1790884800.0, "data": "@T7d@", "settings": {}, "responses": [{"match": "news_export.ashx", "body_file": "@FX@/finviz.csv"}], "fake_now": 1793390400.0}

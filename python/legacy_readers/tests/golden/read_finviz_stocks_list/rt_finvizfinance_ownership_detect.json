@@ -1,0 +1,12 @@
+{
+ "args": [
+  "--list_columns",
+  "finvizfinance_ownership.csv",
+  "--table=ownership"
+ ],
+ "env": {},
+ "cwd": "ex",
+ "exit": 0,
+ "stdout": "Tables: ownership\nStocks: 2\nColumns (key, label, type, rows with a value):\n  ticker, Ticker, text, 2\n  market_cap, Market Cap, dollars, 2\n  outstanding, Outstanding, shares, 2\n  float, Float, shares, 2\n  insider_own, Insider Own, percent, 2\n  insider_trans, Insider Trans, percent, 2\n  inst_own, Inst Own, percent, 2\n  inst_trans, Inst Trans, percent, 2\n  short_float, Short Float, percent, 2\n  short_ratio, Short Ratio, number, 2\n  avg_volume, Avg Volume, shares, 2\n  price, Price, price, 2\n  change, Change, percent, 2\n  volume, Volume, shares, 2\n",
+ "stderr": "Opening file finvizfinance_ownership.csv\nINFO - Reading CSV file finvizfinance_ownership.csv\nINFO - finvizfinance_ownership.csv: ownership table, finvizfinance format\nINFO - CSV file read complete, 2 stocks\n"
+}

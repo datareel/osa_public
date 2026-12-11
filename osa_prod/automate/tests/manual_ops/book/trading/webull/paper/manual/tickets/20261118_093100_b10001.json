@@ -1,0 +1,29 @@
+{
+  "ticker": "ABCD",
+  "side": "BUY",
+  "tranches": [
+    {
+      "price": 2.5,
+      "shares": 100
+    },
+    {
+      "price": 2.45,
+      "shares": 100
+    }
+  ],
+  "order_type": "LIMIT",
+  "stop": 2.2,
+  "targets": [
+    {
+      "price": 2.9,
+      "shares": 200
+    }
+  ],
+  "extended": false,
+  "duration": "day",
+  "note": "first try",
+  "mode": "paper",
+  "id": "b10001",
+  "created": "2026-11-18T09:31:00",
+  "warnings": []
+}

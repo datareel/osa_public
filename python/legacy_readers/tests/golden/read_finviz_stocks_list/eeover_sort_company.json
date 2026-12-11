@@ -1,0 +1,11 @@
+{
+ "args": [
+  "--sortby=company",
+  "ex/elite_export_overview.csv"
+ ],
+ "env": {},
+ "cwd": ".",
+ "exit": 0,
+ "stdout": "AAPL, Company = Apple Inc, Volume = 7.08M, Change = 0.64%, \"Price = $335.76\", Market Cap = 4.9T, P/E = 38.49, Country = USA, Sector = Technology, Industry = Consumer Electronics\nSNDL, Company = SNDL Inc, Volume = 2.5M, Change = -3.47%, \"Price = $1.95\", Market Cap = 512.3M, P/E = -, Country = Canada, Sector = Healthcare, Industry = Drug Manufacturers - Specialty & Generic\n",
+ "stderr": "Opening file ex/elite_export_overview.csv\nINFO - Reading CSV file ex/elite_export_overview.csv\nINFO - ex/elite_export_overview.csv: overview table, elite_export format\nINFO - CSV file read complete, 2 stocks\n"
+}

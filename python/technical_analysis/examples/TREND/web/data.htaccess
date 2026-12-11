@@ -1,0 +1,12 @@
+# Apache settings for https://ocacore.com/stocks/data/ (copied there as .htaccess)
+# No directory listing, and no PHP or other scripts run from the data folder.
+Options -Indexes -ExecCGI
+<FilesMatch "\.(php|phtml|phar|cgi|pl|py|sh)$">
+  Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  <FilesMatch "\.(png|csv)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>

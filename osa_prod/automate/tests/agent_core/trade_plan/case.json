@@ -1,0 +1,12 @@
+{
+ "root": "@ROOT@",
+ "now": "2026-10-30T11:10:00",
+ "manifest": {"agent": {"enabled": true, "backend": "claude_code", "auth": "cli", "own_trades": true,
+                        "windows": [["07:30", "08:30"], ["09:30", "10:30"]]}},
+ "limits": {"entries": {"pre": 10, "regular": 20, "post": 5}, "tickers": []},
+ "phase": "regular",
+ "human": {"pause_entries": [], "pause_reason": "", "tickers": {}},
+ "settings": {"goal_trades_pre": 10, "goal_trades_regular": 20, "goal_trades_post": 5, "max_open_positions": 4},
+ "own_rows": [{"Ticker": "AAA", "Day_Trade_Score": 81.5, "Buy_Start": 9.0, "Reasons": "volume 3x"},
+              {"Ticker": "ZZZ", "Day_Trade_Score": 70}]
+}
