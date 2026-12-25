@@ -1,0 +1,11 @@
+Ticker,Company,Sector,Industry,Price,Change,Volume,Avg_Volume,Market_Cap,Source
+QGAB,"Ashbrook Turbines",Industrials,Specialty Machinery,14.2,0.1270,4800000,"2100000","355000000",Nasdaq screener
+QGAC,"Corvale Genomics",Healthcare,Biotechnology,"6.35","0.2451",22000000,3500000,158750000,Nasdaq screener
+QGAD,"Dunmere Logistics",Industrials,Trucking,41.8,"0.0170","1900000","",1044999999,Nasdaq screener
+"QGAE",Elmscar Software,Technology,Software - Application,"88.5","0.1062",6100000,2500000,"2212500000",Nasdaq screener
+"QGAF","Fenwold Mining",Basic Materials,"Gold",3.05,0.1296,9000000,1200000,76250000,Nasdaq screener
+"QGAG",Galloway Pharma,Healthcare,"Drug Manufacturers",1.4,"0.2727","30000000",5000000,35000000,Nasdaq screener
+QGAH,Hartvale Retail,"Consumer Cyclical","Department Stores",172.0,"0.0238",2500000,2200000,4300000000,Nasdaq screener
+QGAJ,Jessamy Solar,Technology,Solar,23.4,0.1584,7600000,1800000,585000000,Nasdaq screener
+QGAK,Kestrow Banks,Financial,Banks - Regional,"32.1",-0.0093,900000,1500000,"802500000",Nasdaq screener
+,Nameless,,,1,0,1,1,1,Nasdaq screener

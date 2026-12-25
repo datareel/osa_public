@@ -1,0 +1,9 @@
+{
+ "inputs": "@TMP@/out_c/var/osa_sip_run_cpp/driver/20261208_164005/inputs",
+ "ok": true,
+ "symbols": 13,
+ "entries": 13,
+ "pool": 15,
+ "screens": "PASS",
+ "bars": "PASS"
+}

@@ -1,0 +1,59 @@
+[
+ {
+  "id": 61000001,
+  "author": "Example Desk",
+  "created": "Fri, 11 Dec 2026 09:35:00 -0500",
+  "updated": "Fri, 11 Dec 2026 09:36:00 -0500",
+  "title": "ABCD Quarterly Sales Top Forecasts As Orders Climb",
+  "teaser": "ABCD said quarterly sales came in above forecasts.",
+  "url": "https://www.example.com/news/abcd-sales",
+  "channels": [{"name": "News"}, {"name": "Earnings"}],
+  "stocks": [{"name": "ABCD"}],
+  "tags": []
+ },
+ {
+  "id": 61000002,
+  "author": "Example Desk",
+  "created": "Fri, 11 Dec 2026 08:05:00 -0500",
+  "updated": "Fri, 11 Dec 2026 08:05:00 -0500",
+  "title": "Example Research Lifts EFGH Price Target To $25",
+  "teaser": "The research desk keeps its outperform view.",
+  "url": "https://www.example.com/news/efgh-target",
+  "channels": [{"name": "Analyst Ratings"}, {"name": "Price Target"}],
+  "stocks": [{"name": "EFGH"}, {"name": "ZZZZ"}],
+  "tags": []
+ },
+ {
+  "id": 61000003,
+  "author": "Example Wire",
+  "created": "Fri, 11 Dec 2026 07:00:00 -0500",
+  "updated": "Fri, 11 Dec 2026 07:00:00 -0500",
+  "title": "IJKL Announces Pricing Of Public Offering Of Common Stock",
+  "teaser": "IJKL set the price of its share offering.",
+  "url": "https://www.example.com/news/ijkl-offering",
+  "channels": [{"name": "Press Releases"}],
+  "stocks": [{"name": "IJKL"}],
+  "tags": []
+ },
+ {
+  "id": 61000004,
+  "author": "Example Desk",
+  "created": "Fri, 11 Dec 2026 10:15:00 -0500",
+  "updated": "Fri, 11 Dec 2026 10:15:00 -0500",
+  "title": "Midday Roundup: Example Index Little Changed",
+  "teaser": "Only names outside the batch.",
+  "url": "https://www.example.com/news/midday",
+  "channels": [{"name": "Markets"}],
+  "stocks": [{"name": "ZZZZ"}],
+  "tags": []
+ },
+ {
+  "id": 61000005,
+  "author": "Example Desk",
+  "created": "",
+  "title": "An example story with no time",
+  "url": "https://www.example.com/news/no-time",
+  "channels": [],
+  "stocks": [{"name": "ABCD"}]
+ }
+]

@@ -1,0 +1,1 @@
+{"picks": 5, "wrote": 3, "requests": 6, "note": "wrote 3 of 5 top-10 ticks at 10:00", "missing": "NAN, QZMZ"}

@@ -1,0 +1,9 @@
+{
+ "_comment": "The news hot picks (A197, docs/lists.md \"Hot picks\"): osa_services news hot list --live makes an explode / up_lot hot list entry a hot pick for the day by the old OSA's wake rules. wake_pick: on; wake_max_age_min: at most this old (news of the closed market is aged from fast_from); wake_enrich_apis: an item seen only from these per-symbol sources picks nothing; fast_from / fast_to: the window on a trading day (fast_to moves back with an early close). recheck (off): the hot list checks a reaction watch again each pass on the market feed's 1 minute bars and makes it up_lot when the stock rose recheck_min_move (0.03) on recheck_min_dollars (50000) and recheck_volume_ratio (2.0) times its volume pace before the news, at most recheck_max (20) a pass; the window over without that keeps it up_little, marked confirmed (docs/news_service.md \"The hot list\"). $OSA_PROD_DATA/etc/news_hot.json replaces this file.",
+ "wake_pick": true,
+ "wake_max_age_min": 45,
+ "wake_enrich_apis": ["finnhub"],
+ "fast_from": "04:00",
+ "fast_to": "20:00",
+ "recheck": false
+}

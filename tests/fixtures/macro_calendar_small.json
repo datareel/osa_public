@@ -1,0 +1,4 @@
+{"schema": "macro_calendar/1", "events": [
+  {"date": "2026-12-11", "time": "14:00", "name": "FOMC decision", "major": true},
+  {"date": "2026-12-11", "time": "08:30", "name": "PPI", "major": false},
+  {"date": "2026-12-12", "time": "10:00", "name": "Other day", "major": true}]}

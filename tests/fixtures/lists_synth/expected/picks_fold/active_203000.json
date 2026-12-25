@@ -1,0 +1,48 @@
+{
+ "generated": "2026-12-14T20:30:00",
+ "picks": [
+  {
+   "id": "20261214130000-QZN1-000010",
+   "ticker": "QZN1",
+   "side": "long",
+   "reason": "caf\u00e9 r\u00e9sum\u00e9",
+   "source": "manual:tester",
+   "created": "2026-12-14T13:00:00",
+   "expires": "day",
+   "expires_at": "2026-12-15T09:30:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "pre",
+    "regular",
+    "post"
+   ],
+   "priority": 5,
+   "action": "add"
+  },
+  {
+   "id": "20261214120000-QZG1-000009",
+   "ticker": "QZG1",
+   "side": "long",
+   "reason": "",
+   "source": "finviz:gainers",
+   "created": "2026-12-14T12:00:00",
+   "expires": "day",
+   "expires_at": "2026-12-15T20:00:00",
+   "size_factor": 1.5,
+   "sessions": [
+    "pre",
+    "regular",
+    "post"
+   ],
+   "priority": 7,
+   "action": "add"
+  }
+ ],
+ "blocked": {},
+ "counts": {
+  "active": 2,
+  "manual": 1,
+  "feed": 1,
+  "requests": 11
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "universe": 12,
+ "gainers": 12,
+ "source": "auto",
+ "log": [
+  "movers + gainers: one export (12 requests): 9 movers, 11 gainers",
+  "finviz overview: finvizelite_overview_stock_table_20261208_101500_1796742900.csv",
+  "finviz technical: finvizelite_technical_stock_table_20261208_101500_1796742900.csv",
+  "finviz performance: finvizelite_performance_stock_table_20261208_101500_1796742900.csv",
+  "finviz ownership: finvizelite_ownership_stock_table_20261208_101500_1796742900.csv",
+  "movers screen added 2 new ticker(s) to the Finviz universe",
+  "Finviz list: 16 stocks",
+  "alpaca gainers: 2 rows from the gainers scan"
+ ]
+}

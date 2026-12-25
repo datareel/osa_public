@@ -1,0 +1,1 @@
+{"file": "{prod_root}/market/hourly/picks/2026-12-23/1000.json", "requests": 1, "universe": 8, "picks": 1, "rate_limited": 0}

@@ -1,0 +1,10 @@
+Ticker,Company,Price,Change,Volume,AH_Change,AH_Close,AH_Volume,Day_Change,Day_Close,Source
+QGAB,Ashbrook Turbines,15.67,0.1033,4800000.0,0.1033,15.67,88209.0,0.127,14.2,Finviz after-hours gainers
+QGAE,Elmscar Software,96.74,0.0931,6100000.0,0.0931,96.74,10895.0,0.10619999999999999,88.5,Finviz after-hours gainers
+QGAH,Hartvale Retail,186.22,0.0827,2500000.0,0.0827,186.22,20312.0,0.023799999999999998,172.0,Finviz after-hours gainers
+QGAJ,Jessamy Solar,25.3,0.08109999999999999,7600000.0,0.08109999999999999,25.3,67547.0,0.1584,23.4,Finviz after-hours gainers
+QGGO,Goswick Therapeutics,5.81,0.0562,6400000.0,0.0562,5.81,60574.0,0.3095,5.5,Finviz after-hours gainers
+QGAG,Galloway Pharma,1.47,0.050499999999999996,30000000.0,0.050499999999999996,1.47,24672.0,0.2727,1.4,Finviz after-hours gainers
+QGAN,Northollow Foods,10.26,0.047,1100000.0,0.047,10.26,78841.0,0.0051,9.8,Finviz after-hours gainers
+QGSH,Shortwell Labs,4.71,0.023700000000000002,8800000.0,0.023700000000000002,4.71,87346.0,0.1795,4.6,Finviz after-hours gainers
+QGAF,Fenwold Mining,3.12,0.0222,9000000.0,0.0222,3.12,29018.0,0.12960000000000002,3.05,Finviz after-hours gainers

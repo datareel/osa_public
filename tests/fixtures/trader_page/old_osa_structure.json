@@ -1,0 +1,195 @@
+{
+ "source": "osa_prod screeners/sip/trader/sip_trader.inc.html of 2026-12-14 (structure only: no data)",
+ "first_line": "<!-- OSA SIP report (trader), Datareel Software Development. Include file: style with osa_sip.css; see https://ocacore.com/stocks/ -->",
+ "headings": [
+  "Goal",
+  "Today",
+  "Since the start",
+  "Net P&amp;L against the goal",
+  "Holding now",
+  "Open orders",
+  "Week by week",
+  "Day by day",
+  "Fill check",
+  "Every trade"
+ ],
+ "tables": [
+  {
+   "id": "osa-trader-held",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Ticker",
+    "Shares",
+    "Avg_Buy",
+    "Cost",
+    "Stop"
+   ],
+   "num": [
+    "Shares",
+    "Avg_Buy",
+    "Cost",
+    "Stop"
+   ]
+  },
+  {
+   "id": "osa-trader-open",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Ticker",
+    "What",
+    "Shares",
+    "Limit",
+    "Stop",
+    "Status"
+   ],
+   "num": [
+    "Shares",
+    "Limit",
+    "Stop"
+   ]
+  },
+  {
+   "id": "osa-trader-weeks",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Week",
+    "Days",
+    "Trades",
+    "Wins",
+    "Net",
+    "Goal",
+    "Goal_Pct"
+   ],
+   "num": [
+    "Days",
+    "Trades",
+    "Wins",
+    "Net",
+    "Goal",
+    "Goal_Pct"
+   ]
+  },
+  {
+   "id": "osa-trader-days",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Day",
+    "Trades",
+    "Wins",
+    "Win_Rate",
+    "Net",
+    "Goal",
+    "Goal_Pct",
+    "Cumulative",
+    "Orders",
+    "Note"
+   ],
+   "num": [
+    "Trades",
+    "Wins",
+    "Win_Rate",
+    "Net",
+    "Goal",
+    "Goal_Pct",
+    "Cumulative",
+    "Orders"
+   ]
+  },
+  {
+   "id": "osa-trader-fills",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Day",
+    "Ticker",
+    "Leg",
+    "Session",
+    "Placed",
+    "Seen",
+    "Shares",
+    "Order_Price",
+    "Fill_Price",
+    "Bar_Low",
+    "Bar_High",
+    "Minutes_Late",
+    "Gap_Dollars",
+    "Flags"
+   ],
+   "num": [
+    "Shares",
+    "Order_Price",
+    "Fill_Price",
+    "Bar_Low",
+    "Bar_High",
+    "Minutes_Late",
+    "Gap_Dollars"
+   ]
+  },
+  {
+   "id": "osa-trader-trades",
+   "class": "osa-sum osa-sortable",
+   "keys": [
+    "Day",
+    "Ticker",
+    "Session",
+    "Entry",
+    "Exit_Mode",
+    "Result",
+    "Net",
+    "Net_Pct",
+    "Shares",
+    "Cost",
+    "Avg_Buy",
+    "Avg_Sell",
+    "Exits"
+   ],
+   "num": [
+    "Net",
+    "Net_Pct",
+    "Shares",
+    "Cost",
+    "Avg_Buy",
+    "Avg_Sell"
+   ]
+  }
+ ],
+ "classes": [
+  "osa",
+  "osa-badge",
+  "osa-badges",
+  "osa-buy",
+  "osa-card",
+  "osa-crumbs",
+  "osa-down",
+  "osa-dt-total",
+  "osa-eq",
+  "osa-eq-dot",
+  "osa-eq-grid",
+  "osa-eq-key",
+  "osa-eq-key-goal",
+  "osa-eq-key-pnl",
+  "osa-eq-label",
+  "osa-eq-pnl",
+  "osa-eq-zero",
+  "osa-footer",
+  "osa-grid",
+  "osa-hero",
+  "osa-hero-side",
+  "osa-hold",
+  "osa-kv",
+  "osa-muted",
+  "osa-note",
+  "osa-num",
+  "osa-sell",
+  "osa-small",
+  "osa-sortable",
+  "osa-sum",
+  "osa-table-wrap",
+  "osa-tick",
+  "osa-toolbar",
+  "osa-trader",
+  "osa-up",
+  "osa-why",
+  "osa-wide"
+ ],
+ "script": "<script>\n(function () {\n  'use strict';\n  function val(td, numeric) {\n    var v = td ? td.getAttribute('data-v') : '';\n    if (v === null || v === '') return null;\n    return numeric ? Number(v) : v.toLowerCase();\n  }\n  document.querySelectorAll('table.osa-sortable').forEach(function (table) {\n    if (table.dataset.osaSortReady) return;   // a page can include several fragments, each with this\n    table.dataset.osaSortReady = '1';         // script: bind every table only once\n    var tbody = table.tBodies[0];\n    table.tHead.addEventListener('click', function (e) {\n      var th = e.target.closest('th'); if (!th) return;\n      var ths = Array.prototype.slice.call(th.parentNode.children), i = ths.indexOf(th);\n      var numeric = th.className.indexOf('osa-num') >= 0;\n      var dir = th.getAttribute('aria-sort') === 'descending' ? 1 : th.getAttribute('aria-sort') === 'ascending' ? -1 : (numeric ? -1 : 1);\n      ths.forEach(function (h) { h.setAttribute('aria-sort', 'none'); });\n      th.setAttribute('aria-sort', dir < 0 ? 'descending' : 'ascending');\n      var groups = [];   // a row and its detail line (tr.osa-detail) move together\n      Array.prototype.forEach.call(tbody.rows, function (r) {\n        if (r.className.indexOf('osa-detail') >= 0 && groups.length) groups[groups.length - 1].push(r);\n        else groups.push([r]);\n      });\n      groups.sort(function (a, b) {\n        var x = val(a[0].cells[i], numeric), y = val(b[0].cells[i], numeric);\n        if (x === null || y === null) return x === y ? 0 : x === null ? 1 : -1;   // blanks last\n        return (numeric ? x - y : x.localeCompare(y, undefined, {numeric: true})) * dir;\n      });\n      groups.forEach(function (g) { g.forEach(function (r) { tbody.appendChild(r); }); });\n    });\n  });\n  document.querySelectorAll('input[data-osa-filter]').forEach(function (input) {\n    if (input.dataset.osaFilterReady) return;\n    input.dataset.osaFilterReady = '1';\n    var id = input.getAttribute('data-osa-filter'), table = document.getElementById(id);\n    var count = document.querySelector('[data-osa-count=\"' + id + '\"]');\n    input.addEventListener('input', function () {\n      var q = input.value.trim().toLowerCase(), shown = 0, total = 0, rows = table.tBodies[0].rows, hit = true;\n      for (var i = 0; i < rows.length; i++) {\n        if (rows[i].className.indexOf('osa-detail') >= 0) { rows[i].hidden = !hit; continue; }\n        var next = rows[i + 1], text = rows[i].textContent;\n        if (next && next.className.indexOf('osa-detail') >= 0) text += ' ' + next.textContent;\n        hit = !q || text.toLowerCase().indexOf(q) >= 0;\n        rows[i].hidden = !hit; total++; if (hit) shown++;\n      }\n      if (count) count.textContent = shown + ' of ' + total + ' tickers';\n    });\n  });\n})();\n</script>"
+}

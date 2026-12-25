@@ -1,0 +1,9 @@
+Ticker,Company,Price,Change,Volume,Market_Cap,Sector,Industry,Source
+QZMA,Quillmoor Robotics,12.34,0.1425925925925926,5300000.0,2597570000.0,,,Yahoo most_actives
+QZMB,"Marrowind Labs, Inc.",3.405,0.09838709677419356,12000000.0,716752500.0,,,Yahoo most_actives
+QZMC,Tessgrove Energy,47.5,-0.04809619238476948,2100000.0,9998750000.0,,,Yahoo most_actives
+QZMD,Ottercliff Foods,8.02,0.09863013698630141,900000.0,1688210000.0,,,Yahoo most_actives
+QZME,Brindlemark Bio,1.12,-0.22758620689655162,30000000.0,235760000.0,,,Yahoo most_actives
+QZMF,Saltfen Mining,22.0,0.002277904328018332,450000.0,4631000000.0,,Exchange Traded Fund,Yahoo most_actives
+QZMG,Harrowgate Retail,66.75,0.11064891846921787,3300000.0,14050875000.0,,,Yahoo most_actives
+QZEE,Emberquay Semis,128.0,0.011857707509881354,7000000.0,26944000000.0,,,Yahoo most_actives

@@ -1,0 +1,2 @@
+rc 0
+asset names: 3 names from fallback: var/osa_sip/cache/alpaca_assets.json (2) over the old file -> @TMP@/assets_cache/prod_root/staging/osa_data/var/osa_sip_run_cpp/asset_names.json

@@ -1,0 +1,38 @@
+{
+  "name": "fam_public",
+  "description": "FAM long holds: the main FAM plan book, averaging down, a wide disaster stop 30% under the last average-down level; 10 plans.",
+  "enabled": true,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "fam_rules",
+  "hold": {
+    "virtual_cash": 100000,
+    "plan_dollars": 10000,
+    "max_open_plans": 10,
+    "max_exposure": 100000,
+    "min_price": 1,
+    "buy_pad_pct": 1,
+    "sell_pad_pct": 1,
+    "start_day": "",
+    "open_at": "09:40",
+    "close_delay_min": 40,
+    "sell_on_drop": true,
+    "average_down": true,
+    "stop_rule": "disaster",
+    "disaster_stop_pct": 30
+  },
+  "memory": {
+    "enabled": true,
+    "mode": "shadow",
+    "lookback_days": 730,
+    "min_samples": 10,
+    "min_win_rate": 0.35,
+    "min_avg_r": 0.0,
+    "action": "skip",
+    "keys": [
+      "model",
+      "setup",
+      "price_band"
+    ]
+  }
+}

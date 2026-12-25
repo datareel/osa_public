@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+*.swp
+# a maintainer's plain private terms (python/tests/guards/scan.py): never committed
+python/tests/guards/private_terms.local
+# real-data parity fixtures kept on a maintainer's machine only (tests skip without them)
+tests/local_fixtures/
+
+# the C++ build, from inside osa_prod/ (cmake -S cpp -B cpp/build), and the programs it writes to cpp/bin
+/osa_prod/cpp/build/
+/osa_prod/cpp/bin/
+# the last production commit a sync ported (tools/sync/prod_diff.py --mark): local only
+tools/sync/last_synced.local
+# the twin sync running notes (what will not make Sunday, and why): local only
+tools/sync/twin_status.local.md
+
+# local scratch folders (never committed)
+scratchpad/

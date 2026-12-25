@@ -1,0 +1,37 @@
+{
+ "picks": [
+  {
+   "ticker": "QGPK",
+   "side": "long",
+   "sessions": [
+    "pre",
+    "regular",
+    "post"
+   ],
+   "priority": 2,
+   "created": "2026-12-08T07:00:00",
+   "expires_at": "2026-12-08T20:00:00",
+   "source": "feed"
+  },
+  {
+   "ticker": "QGAK",
+   "side": "long",
+   "priority": 1,
+   "created": "2026-12-08T06:00:00",
+   "expires_at": "2026-12-08T12:00:00",
+   "source": "manual:desk"
+  },
+  {
+   "ticker": "QGSHT",
+   "side": "short",
+   "created": "2026-12-08T06:00:00",
+   "expires_at": "2026-12-09T00:00:00"
+  },
+  {
+   "ticker": "QGEXP",
+   "side": "long",
+   "created": "2026-12-07T06:00:00",
+   "expires_at": "2026-12-07T20:00:00"
+  }
+ ]
+}

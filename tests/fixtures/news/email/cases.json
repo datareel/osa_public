@@ -1,0 +1,89 @@
+{
+ "cases": [
+  {
+   "file": "01.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797025486
+  },
+  {
+   "file": "02.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796919732
+  },
+  {
+   "file": "03.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797001460
+  },
+  {
+   "file": "04.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797253906
+  },
+  {
+   "file": "05.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796913084
+  },
+  {
+   "file": "06.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796930242
+  },
+  {
+   "file": "07.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797240347
+  },
+  {
+   "file": "08.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797106893
+  },
+  {
+   "file": "09.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796917313
+  },
+  {
+   "file": "10.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1797003147
+  },
+  {
+   "file": "11.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796906626
+  },
+  {
+   "file": "12.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796906605
+  },
+  {
+   "file": "13.eml",
+   "mailbox": "Benzinga_Alerts",
+   "now": 1796906626
+  },
+  {
+   "file": "14.eml",
+   "mailbox": "Wallstreet Bets",
+   "now": 1797264286
+  },
+  {
+   "file": "15.eml",
+   "mailbox": "Wallstreet Bets",
+   "now": 1796923348
+  },
+  {
+   "file": "16.eml",
+   "mailbox": "Wallstreet Bets",
+   "now": 1796977188
+  },
+  {
+   "file": "17.eml",
+   "mailbox": "Wallstreet Bets",
+   "now": 1797263322
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "schema": "providers/1",
+ "description": "The provider chain of each data type (docs/data_providers.md). Owner rule: the paid providers are the primary data, free sources the backup; a fallback from a paid primary is a FAIL with an alert. Provider names only, never a host or a key. Nothing fetches until the takeover: every fetch job is disabled and etc/feeds_owner.json must say osa_prod.",
+ "services": {
+  "quotes": {
+   "description": "Quotes and bars (intraday and daily). No osa_prod fetcher yet: osa_prod reads the old OSA's bar files until the takeover.",
+   "chain": [
+    {
+     "name": "alpaca_sip",
+     "title": "Alpaca market data, SIP feed",
+     "paid": true
+    },
+    {
+     "name": "yfinance",
+     "title": "yfinance (Yahoo Finance)",
+     "paid": false
+    },
+    {
+     "name": "alpaca_iex",
+     "title": "Alpaca market data, IEX feed",
+     "paid": false,
+     "note": "prices only: partial volume, refused by the volume rules"
+    }
+   ],
+   "probe_sec": 60,
+   "probe_cap_sec": 300
+  },
+  "screener": {
+   "description": "The screener tables. No osa_prod fetcher yet.",
+   "chain": [
+    {
+     "name": "finviz_elite",
+     "title": "Finviz Elite export screener",
+     "paid": true
+    },
+    {
+     "name": "nasdaq_screener",
+     "title": "Nasdaq screener",
+     "paid": false
+    },
+    {
+     "name": "yfinance_screens",
+     "title": "yfinance predefined screens",
+     "paid": false
+    }
+   ],
+   "probe_sec": 300,
+   "probe_cap_sec": 900
+  },
+  "fundamentals": {
+   "description": "Float, short interest, market cap, earnings and the other per-symbol facts: the fundamentals cache (market fundamentals) and the FAM company fundamentals (market fam-fundamentals, service fundamentals_fam). Supplements: sec_edgar (statements and trailing 12 month cash flows), nasdaq_splits (the split calendar, no paid alternative). The nightly facts cache (osa_services news facts, status fundamentals_facts) reads the Finviz Elite table the market data service keeps.",
+   "chain": [
+    {
+     "name": "finviz_elite",
+     "title": "Finviz Elite export",
+     "paid": true
+    },
+    {
+     "name": "yfinance",
+     "title": "yfinance info",
+     "paid": false
+    }
+   ],
+   "supplements": [
+    "sec_edgar",
+    "nasdaq_splits"
+   ],
+   "probe_sec": 300,
+   "probe_cap_sec": 900
+  },
+  "news": {
+   "description": "Company news (cpp/src/data/news). The chain is the two paid sources; the free company news sources (finnhub, nasdaq, google) and the market-wide sources with no paid alternative are supplements: each polled every cycle by its own job (D46).",
+   "chain": [
+    {
+     "name": "finviz",
+     "title": "Finviz Elite news export",
+     "paid": true
+    },
+    {
+     "name": "alpaca",
+     "title": "Alpaca news",
+     "paid": true,
+     "note": "with the paid market data plan"
+    }
+   ],
+   "supplements": [
+    "nasdaq_halts",
+    "sec",
+    "wires",
+    "finnhub",
+    "nasdaq",
+    "google"
+   ],
+   "probe_sec": 60,
+   "probe_cap_sec": 300
+  },
+  "options": {
+   "description": "Options chains and flow, read from the OOA project's shared options files (OOA is the one options poller). No osa_prod reader yet.",
+   "chain": [
+    {
+     "name": "ooa_opra",
+     "title": "OOA shared options files (paid OPRA feed)",
+     "paid": true
+    },
+    {
+     "name": "yfinance_options",
+     "title": "yfinance option chains (open interest)",
+     "paid": false
+    }
+   ],
+   "probe_sec": 60,
+   "probe_cap_sec": 600
+  },
+  "calendar": {
+   "description": "The economic and earnings calendar (osa_services news calendar, job news_calendar): the calendar API is the chain; the official schedules (Federal Reserve, BEA, Census, a saved BLS schedule, FRED) have no paid alternative and are polled beside it. No paid calendar provider today (the economic calendar endpoint of the current API plan is premium and not on the plan): a paid provider added first becomes the primary, and a fallback from it is a FAIL.",
+   "chain": [
+    {
+     "name": "finnhub",
+     "title": "Finnhub earnings and economic calendars",
+     "paid": false
+    }
+   ],
+   "supplements": [
+    "fomc",
+    "bea",
+    "census",
+    "bls_file",
+    "fred"
+   ],
+   "probe_sec": 300,
+   "probe_cap_sec": 900
+  }
+ }
+}

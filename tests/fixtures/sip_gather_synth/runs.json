@@ -1,0 +1,54 @@
+[
+ {
+  "prod_root": "prod_root",
+  "state": "a",
+  "out": "out_a",
+  "settings": "settings.json",
+  "argv": [
+   "--now",
+   "1796743820"
+  ]
+ },
+ {
+  "prod_root": "prod_root_backup",
+  "state": "b",
+  "out": "out_b",
+  "settings": "settings_backup.json",
+  "argv": [
+   "--now",
+   "1796754600"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "state": "c",
+  "out": "out_c",
+  "settings": "settings.json",
+  "argv": [
+   "--now",
+   "1796766005"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "state": "d",
+  "out": "out_d",
+  "settings": "settings_sep.json",
+  "argv": [
+   "--now",
+   "1796734800",
+   "--no-pool"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "state": "e",
+  "out": "out_e",
+  "settings": "settings.json",
+  "argv": [
+   "--now",
+   "1796743820",
+   "--run"
+  ]
+ }
+]

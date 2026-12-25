@@ -1,0 +1,49 @@
+Content-Type: multipart/alternative;
+ boundary="===============4537204586608440553=="
+MIME-Version: 1.0
+From: Benzinga Alerts <alerts@alerts.example.com>
+Subject: PreMarket Summary On Your Watchlist, Sample List A
+Date: Thu, 10 Dec 2026 12:42:46 +0000 (UTC)
+Message-ID: <Synth11MsgIdxxxxxxxxxx@mail.example.invalid>
+
+--===============4537204586608440553==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+    =20
+
+BENZINGA PreMarket Summary
+
+PreMarket Summary On Your Watchlist, Sample List A
+
+7:42 am ET, December 10, 2026
+
+ MCRQ ( https://benzinga.com/quote/MCRQ )  -3.30%  Sample premarket note
+ NVRQ ( https://benzinga.com/quote/NVRQ )  -2.20%  Sample premarket note
+ SMRQ ( https://benzinga.com/quote/SMRQ )  -1.10%  Sample premarket note
+
+
+Reply back and let us know how we can make your investing life easier. ( ht=
+tps://example.com/support )
+
+Update your email preferences ( https://example.com/preferences )   | Unsub=
+scribe ( https://example.com/removed )=20
+
+--===============4537204586608440553==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html><head><meta charset=3D"UTF-8"><title>Benzinga Alert</title></head><bo=
+dy>
+<h2>PreMarket Summary On Your Watchlist, Sample List A</h2>
+<p>7:42 am ET, December 10, 2026</p>
+<p><a href=3D"https://benzinga.com/quote/MCRQ">MCRQ</a> <a href=3D"https://=
+benzinga.com/quote/NVRQ">NVRQ</a> <a href=3D"https://benzinga.com/quote/SMR=
+Q">SMRQ</a></p>
+<p><a href=3D"https://example.com/removed">Unsubscribe</a></p>
+</body></html>
+
+--===============4537204586608440553==--

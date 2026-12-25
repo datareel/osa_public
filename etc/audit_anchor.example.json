@@ -1,0 +1,27 @@
+{
+ "schema": "audit_anchor/1",
+ "description": "Daily anchoring of the audit trail's day seals. Copy to $OSA_PUBLIC_DATA/etc/audit_anchor.json and set enabled to true to use it. Only one line per day is kept: the day, its seal hash, its record count and the previous day's seal hash (no trade data). Each method is optional: remove the ones not wanted. In the public twin only the site method writes anything by itself: opentimestamps and git run outside programs, which the twin never starts (they run only through a runner the caller passes in).",
+ "enabled": false,
+ "methods": {
+  "opentimestamps": {
+   "description": "ots stamp of the day's seal file (the proof is pending until a later run's ots upgrade completes it). Needs the OpenTimestamps client.",
+   "command": "ots",
+   "timeout_sec": 120
+  },
+  "site": {
+   "description": "website/staging/ocacore/audit/seals.json (audit_seals/1) and the seal and proof files beside it."
+  },
+  "git": {
+   "description": "A git repo of your own for the anchor lines: the line appended to audit_seals.txt, the proofs under proofs/, one commit a day, SSH-signed (gpg.format=ssh) when signing_key names a key file (its path only; the key is never read here). push stays false; the remotes are set up in the repo by hand.",
+   "repo": "~/audit_anchors",
+   "file": "audit_seals.txt",
+   "signing_key": "~/.ssh/audit_signing",
+   "push": false,
+   "remotes": [
+    "origin",
+    "backup"
+   ],
+   "timeout_sec": 60
+  }
+ }
+}

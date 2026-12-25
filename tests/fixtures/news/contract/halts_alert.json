@@ -1,0 +1,5 @@
+{
+ "at": 1797262407.4,
+ "local": "2026-12-14T10:33:27",
+ "reason": "the news feed nasdaq_halts failed 2 polls in a row in market hours: ApiError: nasdaq_halts: every request failed, the last: HttpError: HTTP 403 Forbidden from nasdaq_halts:/rss.aspx"
+}

@@ -1,0 +1,8 @@
+rc 0
+1 active hot pick(s) at 2026-12-14T21:15:00 (@TMP@/picks_cli/prod_root/staging/osa_data/picks):
+  QZB1   manual:tester          until 12-15 20:00 [pre,post] p7 size x2 short (recorded, not traded)    (20261214210100-QZB1-abc123)
+kept out of the feeds (manual remove): QZA1 until 20:00
+today's requests:
+  21:00:00 add    QZA1   manual:tester hot news
+  21:01:00 add    QZB1   manual:tester 
+  21:10:00 remove QZA1   manual:tester 

@@ -1,0 +1,103 @@
+Open Stock Analysis (OSA), part of ocacore: the Python code base (python/osa/) and
+the C++ engine (osa_prod/cpp/)
+Copyright (C) 2026 DataReel Software Development
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the
+Free Software Foundation, either version 3 of the License, or (at your
+option) any later version. The full license text is in the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License for more details.
+
+SCOPE OF THIS LICENSE
+---------------------
+Only the source code that DataReel Software Development publishes in
+the official ocacore source distribution is open source: each
+project's public repository (oca_public, osa_public, ooa_public, ...),
+including the cleaned copy of the production source it holds, at a
+published release, with their build files. That code, and only that
+code, is licensed under the GNU GPL. The production repositories
+themselves are private and are not distributed.
+
+Nothing else is licensed, published or made open source by this
+distribution. In particular, the following are not part of the Program,
+are not distributed with it, and remain private to DataReel Software
+Development (ocacore):
+  - market, news and account data from exchanges and other data
+    providers (each provider's own terms apply);
+  - model core rules, settings, policies, parameters and other
+    configuration kept outside this source distribution;
+  - algorithmic code, models and tools derived from the Program that
+    are not in this source distribution;
+  - databases and their content, reports, logs, trade records and
+    results;
+  - keys, credentials and account details.
+
+Forks, user builds and derived work. Anyone may use, study and modify
+this source code under the GNU GPL. The data, rules, settings, trading
+methods and strategies that a user or another entity creates or uses
+with it are not part of the Program, are not covered by this license,
+and remain private to the entity that created them. The GNU GPL does
+not require anyone to publish changes they keep and use privately. A
+modified version of this source code that is conveyed to others is
+governed by the GNU GPL, as the GNU GPL itself requires.
+
+This section explains what the license covers; it adds no restriction
+to the rights the GNU GPL grants for the Program.
+
+ADDITIONAL TERMS UNDER SECTION 7 OF THE GNU GPL VERSION 3
+---------------------------------------------------------
+The following terms supplement the GNU GPL version 3 as permitted by its
+section 7. They do not restrict any right granted by the GNU GPL.
+
+7(a) Additional disclaimer - not financial advice.
+Any program included in this distribution is only for data analysis.
+Output data should never be interpreted as any kind of financial advice.
+By using this software you are assuming the entire risk of interpreting
+the output data and agree that any financial loss or gain you incur is
+exclusively based on your interpretation and implementation. The authors
+and copyright holders cannot be held accountable for your financial loss
+or be given credit for your financial gain. Before making any financial
+decisions please consult a professional financial advisor, broker, or
+other licensed financial professional. This disclaimer is in addition to,
+and does not limit, sections 15 and 16 of the GNU GPL.
+
+7(b) Preservation of notices.
+Each copy of this program, in source or object code form, must keep this
+NOTICE file (or an equivalent "Legal Notices" display in an interactive
+user interface) intact, including the disclaimer in 7(a).
+
+7(c) Modified versions.
+A modified version must be marked in reasonable ways as different from
+the original version and must not be presented as an official ocacore,
+OCA, OSA, OOA or OTT release.
+
+7(e) Names and logos.
+Under section 7(e), this License grants no right to use the names
+"ocacore", "Open Crypto Analysis", "OCA", "Open Stock Analysis", "OSA",
+"Open Options Analysis", "OOA", "Open Trading Tools", "OTT", "DataReel" or
+"EPDB" (whether or not registered), or their logos, to name, endorse or
+promote a modified version, except as needed to describe the origin of
+the work and to reproduce the content of this NOTICE file. These names
+are not registered trademarks.
+
+THIRD-PARTY COMPONENTS
+----------------------
+This distribution contains or links to software under other licenses.
+See THIRD_PARTY_NOTICES.txt. In short:
+  - cpp/3plibs/datareel: the DataReel library 7.5.2, under the GNU Lesser
+    General Public License version 3 (cpp/3plibs/datareel/LICENSE; the
+    same text is COPYING.LESSER at the top of this tree);
+  - cpp/3plibs/third_party/nlohmann: JSON for Modern C++ 3.11.3, under the
+    MIT license (cpp/3plibs/third_party/nlohmann/LICENSE.MIT);
+  - the C++ engine links to system libraries it does not include
+    (OpenSSL, libcurl, PCRE2, Expat, cairo, Pango, zlib, and wxWidgets
+    for the optional windows), each under its own license.
+
+Font metrics: python/osa/charts/font_metrics.py holds advance widths derived
+from the DejaVu Sans fonts (based on Bitstream Vera, Copyright (c) 2003 by
+Bitstream, Inc.; Bitstream Vera is a trademark of Bitstream, Inc.), used
+under the Bitstream Vera Fonts license. No font data is included.

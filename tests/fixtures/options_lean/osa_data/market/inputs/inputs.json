@@ -1,0 +1,13 @@
+{
+ "updated": "2026-12-10T23:17:32",
+ "symbols": {
+  "AAA": {
+   "shortPercentOfFloat": 0.2345,
+   "shortRatio": 3.456,
+   "floatShares": 12000000
+  },
+  "BBB": {
+   "floatShares": 5000000
+  }
+ }
+}

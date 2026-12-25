@@ -1,0 +1,54 @@
+{
+ "schema": "rate_limits/1",
+ "description": "The shared rate limits of the rate-limited providers (docs/data_providers.md \"Rate limits\"). One entry per provider, named by its domain label (provider names only, never a host or a key). Every osa_prod process that calls the provider takes its slot from one state file under $OSA_PROD_DATA/var/rate_limits/, so the news jobs, the screener, the fundamentals, the info table, the quote tables and the SIP gather share the spacing; after an HTTP 429 every caller waits until the block ends (Retry-After, else backoff_base_sec doubled per 429 in a row, at most backoff_cap_sec). A copy in $OSA_PROD_DATA/etc/ overrides this file.",
+ "providers": {
+  "finviz": {
+   "rate_per_min": 30,
+   "backoff_base_sec": 60,
+   "backoff_cap_sec": 900,
+   "retries_after_block": 3,
+   "max_wait_sec": 900,
+   "note": "Finviz Elite (the news export and the screener / fundamentals / info table exports): the old OSA's news source rate_per_min 30 and its 2 s finviz_sleep between exports; 3 retries after a 60 s wait doubled, as the old OSA's finviz_retries / finviz_retry_wait"
+  },
+  "benzinga": {
+   "rate_per_min": 30,
+   "backoff_base_sec": 60,
+   "backoff_cap_sec": 900,
+   "retries_after_block": 1,
+   "max_wait_sec": 300,
+   "note": "the Benzinga news API (paid): the old OSA's news source rate_per_min 30 (2 s between the 10 requests of a 500 symbol poll)"
+  },
+  "finnhub": {
+   "rate_per_min": 50,
+   "backoff_base_sec": 60,
+   "backoff_cap_sec": 600,
+   "retries_after_block": 1,
+   "max_wait_sec": 300,
+   "note": "company news and the calendar: the old OSA's news source rate_per_min 50 (the plan allows 60 a minute)"
+  },
+  "massive": {
+   "rate_per_min": 5,
+   "backoff_base_sec": 60,
+   "backoff_cap_sec": 1800,
+   "retries_after_block": 0,
+   "max_wait_sec": 60,
+   "note": "ticker news (free plan): the old OSA's news source rate_per_min 5"
+  },
+  "marketaux": {
+   "rate_per_min": 10,
+   "backoff_base_sec": 600,
+   "backoff_cap_sec": 7200,
+   "retries_after_block": 0,
+   "max_wait_sec": 60,
+   "note": "news (free plan, 25 requests a day): the old OSA's news source rate_per_min 10. The day's budget is the source's own (max_requests_per_day 24: one request every 30 minutes 04:00-15:00 US Eastern, 22 a day and 2 spare, nothing outside those hours); an HTTP 402 means the plan's day is used up: one WARN (news_quota_marketaux), no request until 04:00 the next day"
+  },
+  "alpaca-data": {
+   "rate_per_min": 150,
+   "backoff_base_sec": 60,
+   "backoff_cap_sec": 900,
+   "retries_after_block": 1,
+   "max_wait_sec": 300,
+   "note": "the hourly volume work's own share of the Alpaca market data API (the bar store fill and the hourly-volume list's 5 minute bars, docs/market_data.md \"Hourly market volume\"): not a domain label, so no other request takes it; it stays far below the plan's limit, so the trading, snapshot and bar requests keep their pace"
+  }
+ }
+}

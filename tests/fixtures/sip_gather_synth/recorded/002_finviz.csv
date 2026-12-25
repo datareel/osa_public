@@ -1,0 +1,6 @@
+﻿No.,Ticker,Company,"Sector",Industry,Country,Market Cap,P/E,Price,"Change","Volume"
+1,QGAD,"Dunmere Logistics",Industrials,Trucking,USA,1045.00,12.13,41.8,1.70%,"1900000"
+2,"QGAG",Galloway Pharma,Healthcare,"Drug Manufacturers",USA,35.00,-,1.4,"27.27%","30000000"
+"3",QGAH,Hartvale Retail,"Consumer Cyclical","Department Stores",USA,4300.00,"38.17",172.0,2.38%,2500000
+4,QGAK,Kestrow Banks,Financial,Banks - Regional,USA,802.50,-,"32.1",-0.93%,900000
+5,QGAN,"Northollow Foods",Consumer Defensive,"Packaged Foods",USA,245.00,39.62,9.8,0.51%,1100000

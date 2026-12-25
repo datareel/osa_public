@@ -1,0 +1,5 @@
+{
+ "schema": "sip_plan/1",
+ "comment": "The SIP plan's file layout (docs/sip_plan.md). legacy_columns true: the scale-in columns (Add_Price, Entry_Style, Entry_Style_Note) and texts, byte for byte (the parity tests). false: one entry per position. A data root's own etc/sip_plan.json wins over this file.",
+ "legacy_columns": true
+}

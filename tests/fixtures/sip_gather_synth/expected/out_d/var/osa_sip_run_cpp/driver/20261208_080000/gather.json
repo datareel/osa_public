@@ -1,0 +1,61 @@
+{
+ "hot": 2,
+ "hot_from": "@TMP@/in/news/hot/hot_list.json",
+ "picks": 3,
+ "symbols": 15,
+ "bar_lines": 646,
+ "bars_by_source": {
+  "alpaca_sip": 1
+ },
+ "profile_table": "@TMP@/in/var/stock_market_data/finvizelite_profile_stock_table_20261208_101500_1796742900.csv",
+ "profile_status": "ok",
+ "profile_age_min": -135,
+ "entries": 15,
+ "no_profile": [
+  "QGXL",
+  "QGXS",
+  "QGPR",
+  "QGGO",
+  "QGSC",
+  "QGPK"
+ ],
+ "profile_coverage": {
+  "checked": 14,
+  "with": 8,
+  "without": 6,
+  "pct": 57.1
+ },
+ "no_daily_bars": [],
+ "short_daily_bars": [
+  "QGSH"
+ ],
+ "news_symbols": 1,
+ "news_ties": 0,
+ "news_subjects": {
+  "about": 1,
+  "context": 0,
+  "no_subjects": 0
+ },
+ "corrections": "none (osa_prod applies no regression corrections)",
+ "stamp": "20261208_080000",
+ "phase": "pre",
+ "screens": {
+  "level": "PASS",
+  "provider": "finviz_elite",
+  "event": "",
+  "log": [
+   "finviz overview: finvizelite_overview_stock_table_20261208_101500_1796742900.csv",
+   "finviz technical: finvizelite_technical_stock_table_20261208_101500_1796742900.csv",
+   "finviz performance: finvizelite_performance_stock_table_20261208_101500_1796742900.csv",
+   "finviz ownership: finvizelite_ownership_stock_table_20261208_101500_1796742900.csv",
+   "movers screen added 2 new ticker(s) to the Finviz universe",
+   "Finviz list: 16 stocks",
+   "alpaca gainers: 2 rows from the gainers scan"
+  ]
+ },
+ "bars_chain": {
+  "level": "PASS",
+  "provider": "alpaca_sip",
+  "event": ""
+ }
+}

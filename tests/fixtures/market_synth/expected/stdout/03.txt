@@ -1,0 +1,1 @@
+{"file": "{out}/var/osa_market_reader/finviz_info.csv", "rows": 6}

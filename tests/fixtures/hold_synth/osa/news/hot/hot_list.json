@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "id": "synth0001",
+   "symbol": "QZC0",
+   "rating": "up_lot",
+   "published": "2026-12-14T19:00:00-05:00"
+  },
+  {
+   "id": "synth0002",
+   "symbol": "QZN0",
+   "rating": "down_lot",
+   "published": "2026-12-15T11:00:00-05:00"
+  },
+  {
+   "id": "synth0003",
+   "symbol": "QZW0",
+   "rating": "dumped",
+   "published": "2026-12-15T13:00:00-05:00"
+  }
+ ]
+}

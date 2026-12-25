@@ -1,0 +1,24 @@
+{
+ "core": "ai_trader",
+ "day": "2026-12-16",
+ "fills": 6,
+ "losses": 1,
+ "realized": 120.55,
+ "refusals": 0,
+ "round_trips": 3,
+ "trades": [
+  {
+   "pnl": -37.72,
+   "symbol": "QZAB"
+  },
+  {
+   "pnl": 93.0,
+   "symbol": "QZAA"
+  },
+  {
+   "pnl": 65.27,
+   "symbol": "QZIX"
+  }
+ ],
+ "wins": 2
+}

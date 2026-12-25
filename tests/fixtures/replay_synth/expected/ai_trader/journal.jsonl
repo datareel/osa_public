@@ -1,0 +1,19 @@
+{"id":1,"limit":52000,"origin":"replay","otype":"LIMIT","placed":1797431940,"purpose":"entry","qty":300,"risk_stop":49800,"side":"BUY","stop":0,"symbol":"QZAA","tag":"b1","time":"2026-12-16T09:39:00","type":"order"}
+{"id":2,"limit":121400,"origin":"replay","otype":"LIMIT","placed":1797431940,"purpose":"entry","qty":164,"risk_stop":119000,"side":"BUY","stop":0,"symbol":"QZAB","tag":"b1","time":"2026-12-16T09:39:00","type":"order"}
+{"id":1,"origin":"replay","price":51900,"purpose":"entry","qty":300,"side":"BUY","symbol":"QZAA","t":1797431940,"tag":"b1","time":"2026-12-16T09:40:00","type":"fill"}
+{"id":3,"limit":0,"origin":"replay","otype":"STOP","placed":1797432000,"purpose":"stop","qty":300,"risk_stop":0,"side":"SELL","stop":49800,"symbol":"QZAA","tag":"sl","time":"2026-12-16T09:40:00","type":"order"}
+{"id":4,"limit":55000,"origin":"replay","otype":"LIMIT","placed":1797432000,"purpose":"target","qty":300,"risk_stop":0,"side":"SELL","stop":0,"symbol":"QZAA","tag":"t1","time":"2026-12-16T09:40:00","type":"order"}
+{"id":2,"origin":"replay","price":121300,"purpose":"entry","qty":164,"side":"BUY","symbol":"QZAB","t":1797431940,"tag":"b1","time":"2026-12-16T09:40:00","type":"fill"}
+{"id":5,"limit":0,"origin":"replay","otype":"STOP","placed":1797432000,"purpose":"stop","qty":164,"risk_stop":0,"side":"SELL","stop":119000,"symbol":"QZAB","tag":"sl","time":"2026-12-16T09:40:00","type":"order"}
+{"id":6,"limit":127000,"origin":"replay","otype":"LIMIT","placed":1797432000,"purpose":"target","qty":164,"risk_stop":0,"side":"SELL","stop":0,"symbol":"QZAB","tag":"t1","time":"2026-12-16T09:40:00","type":"order"}
+{"id":5,"origin":"replay","price":119000,"purpose":"stop","qty":164,"side":"SELL","symbol":"QZAB","t":1797432960,"tag":"sl","time":"2026-12-16T09:57:00","type":"fill"}
+{"id":6,"origin":"replay","time":"2026-12-16T09:57:00","type":"cancel","why":"position closed"}
+{"id":4,"origin":"replay","price":55000,"purpose":"target","qty":300,"side":"SELL","symbol":"QZAA","t":1797433920,"tag":"t1","time":"2026-12-16T10:13:00","type":"fill"}
+{"id":3,"origin":"replay","time":"2026-12-16T10:13:00","type":"cancel","why":"position closed"}
+{"id":7,"limit":404700,"origin":"replay","otype":"LIMIT","placed":1797444660,"purpose":"entry","qty":61,"risk_stop":399500,"side":"BUY","stop":0,"symbol":"QZIX","tag":"b1","time":"2026-12-16T13:11:00","type":"order"}
+{"id":7,"origin":"replay","price":404300,"purpose":"entry","qty":61,"side":"BUY","symbol":"QZIX","t":1797444660,"tag":"b1","time":"2026-12-16T13:12:00","type":"fill"}
+{"id":8,"limit":0,"origin":"replay","otype":"STOP","placed":1797444720,"purpose":"stop","qty":61,"risk_stop":0,"side":"SELL","stop":399500,"symbol":"QZIX","tag":"sl","time":"2026-12-16T13:12:00","type":"order"}
+{"id":9,"limit":415000,"origin":"replay","otype":"LIMIT","placed":1797444720,"purpose":"target","qty":61,"risk_stop":0,"side":"SELL","stop":0,"symbol":"QZIX","tag":"t1","time":"2026-12-16T13:12:00","type":"order"}
+{"id":9,"origin":"replay","price":415000,"purpose":"target","qty":61,"side":"SELL","symbol":"QZIX","t":1797447780,"tag":"t1","time":"2026-12-16T14:04:00","type":"fill"}
+{"id":8,"origin":"replay","time":"2026-12-16T14:04:00","type":"cancel","why":"position closed"}
+{"cash":251205500,"closed":3,"entries":3,"losses":1,"origin":"replay","positions":{},"realized":1205500,"time":"2026-12-16T20:00:00","type":"snapshot"}

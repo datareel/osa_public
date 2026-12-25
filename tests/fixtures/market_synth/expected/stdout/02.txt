@@ -1,0 +1,1 @@
+{"1d": {"symbols": 3, "missing": 1, "failed": 0}, "60m": {"symbols": 3, "missing": 1, "failed": 0}, "file": "{out}/hold_tam_bars.json"}

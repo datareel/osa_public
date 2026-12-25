@@ -1,0 +1,20 @@
+{
+  "schema": "key_map/1",
+  "description": "Where each osa_prod key record comes from: a drsecrets group (the encrypted EPDB store the old OSA reads) and the variable `source drsecrets.sh <group>` exports. Names only: no key value ever goes in this file. drsecrets: the script path; empty = $OSA_DRSECRETS; with neither, no key is read. feeds: the providers (etc/feeds.json) the record serves; a record whose every feed is disabled is not loaded. Read by cpp/src/data/news/news_keys.h (docs/data_providers.md \"Keys\") and the AI cores' api backend (docs/ai_cores.md).",
+  "records": {
+    "market/alpaca": {"group": "news", "feeds": ["market/alpaca_sip", "market/alpaca_iex", "market/alpaca_contracts"], "fields": {"key_id": "APCA_API_KEY_ID", "secret_key": "APCA_API_SECRET_KEY"}, "note": "bars, snapshots, assets (Alpaca SIP); the TAM report's option contracts and option snapshots (alpaca_contracts, A231)"},
+    "lists/alpaca": {"group": "news", "feeds": ["market/alpaca_sip"], "fields": {"key_id": "APCA_API_KEY_ID", "secret_key": "APCA_API_SECRET_KEY"}},
+    "news/alpaca": {"group": "news", "feeds": ["news/alpaca"], "fields": {"id": "APCA_API_KEY_ID", "secret": "APCA_API_SECRET_KEY"}},
+    "market/finviz": {"group": "finviz", "feeds": ["market/finviz_elite"], "fields": {"auth_token": "FINVIZ_AUTH_TOKEN"}, "note": "Finviz Elite export tables"},
+    "news/finviz": {"group": "finviz", "feeds": ["news/finviz"], "fields": {"token": "FINVIZ_AUTH_TOKEN"}},
+    "news/benzinga": {"group": "news", "feeds": ["news/benzinga"], "fields": {"token": "BENZINGA_API_KEY"}, "note": "the Benzinga news API (paid)"},
+    "news/finnhub": {"group": "news", "feeds": ["news/finnhub", "market/finnhub"], "fields": {"token": "FINNHUB_API_KEY"}},
+    "news/massive": {"group": "news", "feeds": ["news/massive"], "fields": {"token": "MASSIVE_API_KEY"}},
+    "news/marketaux": {"group": "news", "feeds": ["news/marketaux"], "fields": {"token": "MARKETAUX_API_TOKEN"}},
+    "news/fred": {"group": "news", "feeds": ["market/fred"], "fields": {"api_key": "FRED_API_KEY"}, "note": "the calendar's FRED release dates (osa_services news calendar)"},
+    "news/sec": {"group": "news", "feeds": ["news/sec"], "fields": {"user_agent": "OSA_SEC_USER_AGENT"}},
+    "market/sec_edgar": {"group": "news", "feeds": ["market/sec_edgar"], "fields": {"user_agent": "OSA_SEC_USER_AGENT"}, "note": "the SEC contact header of the FAM fundamentals supplement"},
+    "alerts/gmail": {"group": "news", "feeds": ["news/email"], "fields": {"user": "OSA_GMAIL_USER", "app_password": "OSA_GMAIL_APP_PASSWORD"}, "note": "the e-mail news login"},
+    "ai/alt": {"group": "ai_alt", "fields": {"api_key": "AI_ALT_API_KEY"}, "note": "the api backend of an AI core (osa_prod/cpp/src/cores/api_live.h; core ai_alt, disabled); read only past the core's gates"}
+  }
+}

@@ -1,0 +1,10 @@
+# NAME:SIP Day Trade Top 10 2026-12-08
+# PROC:YES
+# STAMP:20261208_103020
+# Written by osa_sip_analyzer.py. Not financial advice.
+QGAC  # buy 4.39 / add 4.31, stop 4.22, targets 4.60 4.62 4.69 4.74
+QGMV  # buy 6.50 / add 6.41, stop 6.33, targets 6.81 6.87 6.95 7.01
+QGHT  # buy 13.74 / add 13.45, stop 13.19, targets 14.38 14.55 14.72 14.91
+QGAB  # buy 11.72 / add 11.46, stop 11.27, targets 12.25 12.45 12.62 12.74
+QGAK  # buy 38.19 / add 37.33, stop 36.71, targets 39.95 40.56 41.10 41.65
+QGPK  # buy 21.50 / add 21.10, stop 20.78, targets 22.36 22.67 22.90 23.18

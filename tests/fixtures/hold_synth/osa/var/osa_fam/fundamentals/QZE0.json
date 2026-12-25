@@ -1,0 +1,203 @@
+{
+ "epoch": 1797263555.75,
+ "row": {
+  "Ticker": "QZE0",
+  "Report": "QZE0/QZE0.html",
+  "FAM_Score": 62.0,
+  "FAM_Rating": "Fair",
+  "Coverage": 1.0,
+  "Score_Profitability": 62.0,
+  "Score_Valuation": 62.0,
+  "Score_Financial_health": 62.0,
+  "Score_Growth": 62.0,
+  "Score_Analyst_view": 62.0,
+  "Toxic_Status": "",
+  "Toxic_Reasons": "",
+  "Price": 82.23,
+  "Generated": "2026-12-14 10:50:00",
+  "FAM_Points": 62,
+  "FAM_Points_Available": 100,
+  "Trailing_EPS": 4.11,
+  "Forward_EPS": 4.568333333333333,
+  "Trailing_PE": 20.0,
+  "Forward_PE": 18.0,
+  "PEG": 1.1,
+  "Price_To_Book": 3.1,
+  "Book_Value": 26.53,
+  "EV_To_EBITDA": 11.0,
+  "ROE": 0.07,
+  "ROA": 0.06,
+  "Profit_Margin": 0.12,
+  "Operating_Margin": 0.18,
+  "Gross_Margin": 0.41,
+  "Revenue_Growth": 0.09,
+  "Earnings_Growth": 0.11,
+  "Free_Cash_Flow": 1000000000.0,
+  "Operating_Cash_Flow": 1500000000.0,
+  "Current_Ratio": 1.8,
+  "Total_Cash": 1250000000.0,
+  "Total_Debt": 5000000000.0,
+  "Total_Revenue": 12500000000.0,
+  "EBITDA": 2250000000.0,
+  "Enterprise_Value": 28749999999.999996,
+  "Market_Cap": 25000000000.0,
+  "Dividend_Yield": 0.012,
+  "Payout_Ratio": 0.25,
+  "Target_Mean": 97.03,
+  "Target_High": null,
+  "Target_Low": null,
+  "Analyst_Count": 12.0,
+  "High_52W": null,
+  "Low_52W": null,
+  "Float_Shares": 297944789.00644535,
+  "Short_Percent_Of_Float": 0.021,
+  "Company": "Emberfield Foods",
+  "Exchange": "NMS",
+  "Sector": "Consumer Defensive",
+  "Industry": "Packaged Foods",
+  "City": "",
+  "State": "",
+  "Country": "United States",
+  "Website": "https://www.example.com/qze0",
+  "Recommendation": "buy",
+  "Debt_To_Equity": 0.4
+ },
+ "checks": [
+  {
+   "Category": "Profitability",
+   "Check": "EPS (ttm)",
+   "Value": "0.82",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Return on equity",
+   "Value": "1.64",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Net profit margin",
+   "Value": "2.47",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Forward P/E",
+   "Value": "3.29",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Price / book",
+   "Value": "4.11",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "EV / EBITDA",
+   "Value": "4.93",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Debt / equity",
+   "Value": "5.76",
+   "Points": 6,
+   "Max": 10,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Current ratio",
+   "Value": "6.58",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Free cash flow",
+   "Value": "7.40",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Revenue growth",
+   "Value": "8.22",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Earnings growth",
+   "Value": "9.05",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Upside to mean target",
+   "Value": "9.87",
+   "Points": 4,
+   "Max": 6,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Recommendation (1 buy - 5 sell)",
+   "Value": "10.69",
+   "Points": 2,
+   "Max": 4,
+   "Verdict": "good"
+  }
+ ],
+ "signals": [
+  {
+   "Group": "Reverse split",
+   "Signal": "Reverse split in the last 12 months",
+   "Value": "none found",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Cash runway under 12 months",
+   "Value": "not burning cash",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Altman Z'' under 1.1",
+   "Value": "",
+   "Hit": null
+  },
+  {
+   "Group": "Delisting",
+   "Signal": "Price under $1 (exchange minimum bid)",
+   "Value": "82.23",
+   "Hit": false
+  },
+  {
+   "Group": "Warning sign",
+   "Signal": "Current ratio under 1",
+   "Value": "1.80",
+   "Hit": false
+  }
+ ]
+}

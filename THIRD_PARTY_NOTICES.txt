@@ -1,0 +1,53 @@
+THIRD-PARTY NOTICES
+===================
+
+Open Stock Analysis is licensed under the GNU GPL version 3 or later (LICENSE,
+with the additional terms in NOTICE). The components below keep their own
+licenses.
+
+DataReel library 7.5.2 (cpp/3plibs/datareel)
+--------------------------------------------
+Copyright (c) 2001-2026 DataReel Software Development.
+GNU Lesser General Public License, version 3 or (at your option) any later
+version (cpp/3plibs/datareel/LICENSE;
+the same text is COPYING.LESSER at the top of this tree). The LGPL v3 adds
+permissions to the GNU GPL v3, whose text is LICENSE. Vendored from release
+tag 7.5.2; see cpp/3plibs/datareel/VENDORED.txt for what was copied and
+the three comment lines that differ. The engine links it statically; its
+complete source is here, so it can be changed and the engine relinked.
+
+JSON for Modern C++ 3.11.3 (cpp/3plibs/third_party/nlohmann/json.hpp)
+----------------------------------------------------------------------
+Copyright (c) 2013-2023 Niels Lohmann (the header; LICENSE.MIT says
+2013-2022). MIT License
+(cpp/3plibs/third_party/nlohmann/LICENSE.MIT). The header keeps its
+authors' notices unchanged.
+
+System libraries (linked, not included)
+---------------------------------------
+The C++ engine is built against these libraries from the operating system;
+none of their code is in this distribution:
+  - OpenSSL (Apache License 2.0 for 3.x; the OpenSSL / SSLeay licenses
+    for 1.1.1)
+  - libcurl (the curl license, MIT style)
+  - PCRE2 (BSD 3-clause, with the PCRE2 exception for its JIT)
+  - Expat (MIT)
+  - cairo (LGPL 2.1 or MPL 1.1) and Pango (LGPL 2 or later), for the charts
+  - zlib (zlib license), used by DataReel when found
+  - wxWidgets (wxWindows Library Licence), only for the optional windows
+Each is compatible with the GNU GPL version 3.
+
+Font metrics (python/osa/charts/font_metrics.py)
+-------------------------------------------
+The SVG charts measure text with a table of advance widths derived from the
+DejaVu Sans fonts (Book, Bold, Oblique) by tools/charts/make_font_metrics.py.
+The table holds numbers only: no font file, glyph outline or other font data
+is included in this distribution.
+
+DejaVu fonts: changes by the DejaVu authors are in the public domain.
+The Bitstream Vera glyphs they are based on are
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved.
+Bitstream Vera is a trademark of Bitstream, Inc.
+They are used under the Bitstream Vera Fonts license, a permissive license
+that allows the fonts to be used, copied, modified and distributed, and asks
+that its copyright and trademark notices be kept with them.

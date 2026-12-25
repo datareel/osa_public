@@ -1,0 +1,35 @@
+{
+ "user": "openstock",
+ "model": "tam",
+ "generated": "2026-12-14 20:30:01",
+ "lists": [
+  {
+   "stem": "growth_ideas",
+   "name": "Growth ideas",
+   "tickers": [
+    "QZA0",
+    "QZB0",
+    "QZW0",
+    "QZG0",
+    "QZO0",
+    "QZS0"
+   ],
+   "generated": "2026-12-14 20:30:01",
+   "plans": 2,
+   "buys": 2
+  },
+  {
+   "stem": "turnarounds",
+   "name": "Turnarounds",
+   "tickers": [
+    "QZW1",
+    "QZJ0",
+    "QZK0",
+    "QZI0"
+   ],
+   "generated": "2026-12-14 20:30:01",
+   "plans": 0,
+   "buys": 0
+  }
+ ]
+}

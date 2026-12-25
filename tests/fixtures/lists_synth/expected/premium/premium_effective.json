@@ -1,0 +1,112 @@
+{
+ "generated": "2026-12-14T20:35:02-05:00",
+ "generated_epoch": 1797298502.5,
+ "params": {
+  "premium_allowlist": [
+   "QZS3"
+  ],
+  "premium_atr_days": 14,
+  "premium_denylist": [
+   "QZS9"
+  ],
+  "premium_max": 4,
+  "premium_max_age_hours": 84.0,
+  "premium_min_atr_usd": 4.0,
+  "premium_min_dollar_volume": 500000000.0,
+  "premium_min_market_cap": 2000000000.0,
+  "premium_min_price": 20.0,
+  "premium_seed": [
+   "QZS1",
+   "QZS2"
+  ],
+  "premium_volume_days": 20
+ },
+ "selected": [
+  "QZS1",
+  "QZS4",
+  "QZS8",
+  "QZS6"
+ ],
+ "source": "file premium_bars.jsonl; universe 20261214_160501",
+ "stocks": {
+  "QZS1": {
+   "atr_pct": 4.3375095760377045,
+   "atr_usd": 7.701035714285717,
+   "dollar_volume": 957070135.5611651,
+   "in": true,
+   "last_close": 177.5451,
+   "last_day": "2026-12-14",
+   "market_cap": 45000000000.0,
+   "rank": 1,
+   "seed": true,
+   "sessions": 30,
+   "why": "seed, ATR $7.70 (4.3%), close 177.55, $957M a day"
+  },
+  "QZS2": {
+   "atr_pct": 9.02052128927384,
+   "atr_usd": 4.934035714285715,
+   "dollar_volume": 686241240.80458,
+   "in": false,
+   "last_close": 54.6979,
+   "last_day": "2026-12-14",
+   "market_cap": 1200000000.0,
+   "rank": null,
+   "seed": true,
+   "sessions": 30,
+   "why": "market cap 1.2B under 2B"
+  },
+  "QZS3": {
+   "atr_pct": 3.990678006823315,
+   "atr_usd": 0.7830428571428573,
+   "dollar_volume": 62675081.380054995,
+   "in": false,
+   "last_close": 19.6218,
+   "last_day": "2026-12-14",
+   "market_cap": 9000000000.0,
+   "rank": null,
+   "seed": false,
+   "sessions": 30,
+   "why": "price 19.62 under 20; ATR $ 0.78 under 4; dollar volume 62675081.38 under 5e+08"
+  },
+  "QZS4": {
+   "atr_pct": 8.200154597389375,
+   "atr_usd": 7.216742857142857,
+   "dollar_volume": 872789578.910805,
+   "in": true,
+   "last_close": 88.0074,
+   "last_day": "2026-12-14",
+   "market_cap": 31000000000.0,
+   "rank": 2,
+   "seed": false,
+   "sessions": 30,
+   "why": "ATR $7.22 (8.2%), close 88.01, $873M a day"
+  },
+  "QZS6": {
+   "atr_pct": 6.140500976185359,
+   "atr_usd": 12.708657142857145,
+   "dollar_volume": 898302026.7827749,
+   "in": true,
+   "last_close": 206.9645,
+   "last_day": "2026-12-14",
+   "market_cap": null,
+   "rank": 4,
+   "seed": false,
+   "sessions": 30,
+   "why": "ATR $12.71 (6.1%), close 206.96, $898M a day"
+  },
+  "QZS8": {
+   "atr_pct": 7.101317683446597,
+   "atr_usd": 10.224242857142855,
+   "dollar_volume": 1096781523.4663548,
+   "in": true,
+   "last_close": 143.9767,
+   "last_day": "2026-12-14",
+   "market_cap": 60000000000.0,
+   "rank": 3,
+   "seed": false,
+   "sessions": 30,
+   "why": "ATR $10.22 (7.1%), close 143.98, $1,097M a day"
+  }
+ },
+ "version": 1
+}

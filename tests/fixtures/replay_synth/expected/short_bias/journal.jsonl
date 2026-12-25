@@ -1,0 +1,13 @@
+{"id":1,"limit":302500,"origin":"replay","otype":"LIMIT","placed":1797431760,"purpose":"entry","qty":272,"risk_stop":307500,"side":"SHORT","stop":0,"symbol":"QZSA","tag":"s1","time":"2026-12-16T09:36:00","type":"order"}
+{"id":1,"origin":"replay","price":302500,"purpose":"entry","qty":272,"side":"SHORT","symbol":"QZSA","t":1797431760,"tag":"s1","time":"2026-12-16T09:37:00","type":"fill"}
+{"id":2,"limit":0,"origin":"replay","otype":"STOP","placed":1797431820,"purpose":"stop","qty":272,"risk_stop":0,"side":"COVER","stop":307500,"symbol":"QZSA","tag":"sl","time":"2026-12-16T09:37:00","type":"order"}
+{"id":3,"limit":281000,"origin":"replay","otype":"LIMIT","placed":1797431820,"purpose":"target","qty":272,"risk_stop":0,"side":"COVER","stop":0,"symbol":"QZSA","tag":"t1","time":"2026-12-16T09:37:00","type":"order"}
+{"id":4,"limit":79500,"origin":"replay","otype":"LIMIT","placed":1797432060,"purpose":"entry","qty":833,"risk_stop":82500,"side":"SHORT","stop":0,"symbol":"QZSB","tag":"s1","time":"2026-12-16T09:41:00","type":"order"}
+{"id":4,"origin":"replay","price":79600,"purpose":"entry","qty":833,"side":"SHORT","symbol":"QZSB","t":1797432060,"tag":"s1","time":"2026-12-16T09:42:00","type":"fill"}
+{"id":5,"limit":0,"origin":"replay","otype":"STOP","placed":1797432120,"purpose":"stop","qty":833,"risk_stop":0,"side":"COVER","stop":82500,"symbol":"QZSB","tag":"sl","time":"2026-12-16T09:42:00","type":"order"}
+{"id":6,"limit":74000,"origin":"replay","otype":"LIMIT","placed":1797432120,"purpose":"target","qty":833,"risk_stop":0,"side":"COVER","stop":0,"symbol":"QZSB","tag":"t1","time":"2026-12-16T09:42:00","type":"order"}
+{"id":5,"origin":"replay","price":82500,"purpose":"stop","qty":833,"side":"COVER","symbol":"QZSB","t":1797433740,"tag":"sl","time":"2026-12-16T10:10:00","type":"fill"}
+{"id":6,"origin":"replay","time":"2026-12-16T10:10:00","type":"cancel","why":"position closed"}
+{"id":3,"origin":"replay","price":281000,"purpose":"target","qty":272,"side":"COVER","symbol":"QZSA","t":1797436680,"tag":"t1","time":"2026-12-16T10:59:00","type":"fill"}
+{"id":2,"origin":"replay","time":"2026-12-16T10:59:00","type":"cancel","why":"position closed"}
+{"cash":253432300,"closed":2,"entries":2,"losses":1,"origin":"replay","positions":{},"realized":3432300,"shorts":{},"time":"2026-12-16T20:00:00","type":"snapshot"}

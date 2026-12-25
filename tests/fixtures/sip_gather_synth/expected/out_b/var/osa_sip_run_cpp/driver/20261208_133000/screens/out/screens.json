@@ -1,0 +1,14 @@
+{
+ "universe": 6,
+ "gainers": 12,
+ "source": "auto",
+ "log": [
+  "finviz overview: no table file in the last 8 hours (the market_screener job saves them): left out",
+  "finviz technical: no table file in the last 8 hours (the market_screener job saves them): left out",
+  "finviz performance: no table file in the last 8 hours (the market_screener job saves them): left out",
+  "finviz ownership: no table file in the last 8 hours (the market_screener job saves them): left out",
+  "WARNING no Finviz table could be read, trying the screener chain's universe",
+  "screener chain universe: 9 stocks (Nasdaq screener)",
+  "Yahoo day_gainers (the backup): 12 gainers"
+ ]
+}

@@ -1,0 +1,1 @@
+{"symbols": 6, "backfill": 65, "recent": 0, "minutes": 95, "cached": 5, "dropped": 1, "requests": 7, "failed": 0}

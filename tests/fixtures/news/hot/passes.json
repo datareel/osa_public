@@ -1,0 +1,188 @@
+[
+{
+"kind": "minute",
+"at": 1797023400
+},
+{
+"kind": "minute",
+"at": 1797024000
+},
+{
+"kind": "minute",
+"at": 1797024600
+},
+{
+"kind": "minute",
+"at": 1797025200
+},
+{
+"kind": "minute",
+"at": 1797025800
+},
+{
+"kind": "minute",
+"at": 1797026400
+},
+{
+"kind": "minute",
+"at": 1797027000
+},
+{
+"kind": "minute",
+"at": 1797027600
+},
+{
+"kind": "minute",
+"at": 1797028200
+},
+{
+"kind": "minute",
+"at": 1797028800
+},
+{
+"kind": "minute",
+"at": 1797029400
+},
+{
+"kind": "minute",
+"at": 1797030000
+},
+{
+"kind": "minute",
+"at": 1797030600
+},
+{
+"kind": "minute",
+"at": 1797031200
+},
+{
+"kind": "minute",
+"at": 1797031800
+},
+{
+"kind": "minute",
+"at": 1797032400
+},
+{
+"kind": "minute",
+"at": 1797033000
+},
+{
+"kind": "minute",
+"at": 1797033600
+},
+{
+"kind": "minute",
+"at": 1797034200
+},
+{
+"kind": "minute",
+"at": 1797034800
+},
+{
+"kind": "minute",
+"at": 1797035400
+},
+{
+"kind": "minute",
+"at": 1797036000
+},
+{
+"kind": "minute",
+"at": 1797036600
+},
+{
+"kind": "boats",
+"at": 1797040800
+},
+{
+"kind": "boats",
+"at": 1797062400
+},
+{
+"kind": "boats",
+"at": 1797217200
+},
+{
+"kind": "boats",
+"at": 1797231600
+},
+{
+"kind": "minute",
+"at": 1797238860
+},
+{
+"kind": "minute",
+"at": 1797240060
+},
+{
+"kind": "minute",
+"at": 1797241260
+},
+{
+"kind": "minute",
+"at": 1797242460
+},
+{
+"kind": "minute",
+"at": 1797243660
+},
+{
+"kind": "minute",
+"at": 1797244860
+},
+{
+"kind": "minute",
+"at": 1797246060
+},
+{
+"kind": "minute",
+"at": 1797247260
+},
+{
+"kind": "minute",
+"at": 1797248460
+},
+{
+"kind": "minute",
+"at": 1797249660
+},
+{
+"kind": "minute",
+"at": 1797250860
+},
+{
+"kind": "minute",
+"at": 1797252060
+},
+{
+"kind": "minute",
+"at": 1797253260
+},
+{
+"kind": "minute",
+"at": 1797254460
+},
+{
+"kind": "runners",
+"at": 1797255000.0,
+"name": "runners_premarket.json"
+},
+{
+"kind": "minute",
+"at": 1797255660
+},
+{
+"kind": "minute",
+"at": 1797256860
+},
+{
+"kind": "minute",
+"at": 1797258060
+},
+{
+"kind": "runners",
+"at": 1797296368.29685,
+"name": "runners_evening.json"
+}
+]

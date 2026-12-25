@@ -1,0 +1,8 @@
+{
+  "name": "private_rules",
+  "description": "A placeholder for a private sip_rules core: its rules and settings are not published. Off.",
+  "enabled": false,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "sip_rules"
+}

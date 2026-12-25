@@ -1,0 +1,2 @@
+{"model":"ai_trader","reason":"over the premarket high on rising volume","result":"placed","symbol":"QZAG","time":"2026-12-15T09:47:00","why":"placed"}
+{"model":"ai_trader","reason":"too big","result":"refused","symbol":"QZAH","time":"2026-12-15T10:20:00","why":"over max_risk_per_trade"}

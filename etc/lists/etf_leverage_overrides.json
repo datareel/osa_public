@@ -1,0 +1,12 @@
+{
+  "_comment": "Reviewed ETF leverage overrides (etf_class.py): ticker -> {leverage, inverse, note}. Wins over the name patterns. Add a fund here when its name misleads the patterns.",
+  "RFIX": {"leverage": 1, "inverse": false, "note": "Simplify Bond Bull ETF: a bond fund, 'Bull' is not a leverage word here"},
+  "FIAT": {"leverage": 1, "inverse": true, "note": "YieldMax Short COIN Option Income: short COIN exposure through options (inverse, unleveraged)"},
+  "WNTR": {"leverage": 1, "inverse": true, "note": "YieldMax MSTR Short Option Income: short MSTR exposure through options (inverse, unleveraged)"},
+  "CRSH": {"leverage": 1, "inverse": true, "note": "YieldMax Short TSLA Option Income: short TSLA exposure through options"},
+  "DIPS": {"leverage": 1, "inverse": true, "note": "YieldMax Short NVDA Option Income: short NVDA exposure through options"},
+  "SQQQ": {"leverage": 3, "inverse": true, "note": "ProShares UltraPro Short QQQ"},
+  "TQQQ": {"leverage": 3, "inverse": false, "note": "ProShares UltraPro QQQ"},
+  "SOXL": {"leverage": 3, "inverse": false, "note": "Direxion Daily Semiconductor Bull 3X"},
+  "SOXS": {"leverage": 3, "inverse": true, "note": "Direxion Daily Semiconductor Bear 3X"}
+}

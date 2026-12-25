@@ -1,0 +1,26 @@
+{
+ "call_put_ratio": 5.0,
+ "call_volume": 4000,
+ "epoch": 1797001140,
+ "flags": [
+  "heavy_call_volume",
+  "call_buying_at_ask",
+  "near_expiry_calls",
+  "volume_over_open_interest"
+ ],
+ "near_call_volume": 3000,
+ "near_put_volume": 500,
+ "otm_call_volume": 0,
+ "otm_put_volume": 0,
+ "put_volume": 800,
+ "schema": "ooa_options_activity/1",
+ "spot": 10.0,
+ "ticker": "AAA",
+ "time": "2026-12-11T09:59:00",
+ "unusual": [],
+ "unusual_call_at_ask": 0,
+ "unusual_call_volume": 0,
+ "unusual_contracts": 0,
+ "unusual_put_at_ask": 0,
+ "unusual_put_volume": 0
+}

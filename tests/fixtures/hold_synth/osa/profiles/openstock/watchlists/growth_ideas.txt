@@ -1,0 +1,6 @@
+# NAME: Growth ideas
+# PROC: YES
+QZA0, QZB0 QZW0
+qzg0  bad$name
+# a comment line
+QZO0 QZS0

@@ -1,0 +1,13 @@
+{"id":1,"limit":60000,"otype":"LIMIT","placed":0,"purpose":"entry","qty":200,"risk_stop":57000,"side":"BUY","stop":0,"symbol":"QZAA","tag":"b1","time":"2026-12-14T09:39:00","type":"order"}
+{"id":1,"price":60000,"purpose":"entry","qty":200,"side":"BUY","symbol":"QZAA","t":0,"tag":"b1","time":"2026-12-14T09:40:00","type":"fill"}
+{"id":2,"limit":0,"otype":"STOP","placed":0,"purpose":"stop","qty":200,"risk_stop":0,"side":"SELL","stop":57000,"symbol":"QZAA","tag":"sl","time":"2026-12-14T09:40:00","type":"order"}
+{"id":3,"limit":66000,"otype":"LIMIT","placed":0,"purpose":"target","qty":100,"risk_stop":0,"side":"SELL","stop":0,"symbol":"QZAA","tag":"t1","time":"2026-12-14T09:40:00","type":"order"}
+{"id":3,"price":66000,"purpose":"target","qty":100,"side":"SELL","symbol":"QZAA","t":0,"tag":"t1","time":"2026-12-14T10:05:00","type":"fill"}
+{"id":2,"price":57000,"purpose":"stop","qty":100,"side":"SELL","symbol":"QZAA","t":0,"tag":"sl","time":"2026-12-14T11:20:00","type":"fill"}
+{"purpose":"entry","qty":10,"reason":"max_open_positions reached","side":"BUY","symbol":"QZZZ","time":"2026-12-14T10:40:00","type":"refused"}
+{"id":4,"price":35000,"purpose":"entry","qty":300,"side":"BUY","symbol":"QZAB","t":0,"tag":"b1","time":"2026-12-14T11:00:00","type":"fill"}
+{"id":5,"price":33800,"purpose":"flatten","qty":300,"side":"SELL","symbol":"QZAB","t":0,"tag":"flat","time":"2026-12-14T15:56:00","type":"fill"}
+{"id":6,"limit":250000,"otype":"LIMIT","placed":0,"purpose":"entry","qty":100,"risk_stop":256000,"side":"SHORT","stop":0,"symbol":"QZSA","tag":"s1","time":"2026-12-14T09:50:00","type":"order"}
+{"id":6,"price":250000,"purpose":"entry","qty":100,"side":"SHORT","symbol":"QZSA","t":0,"tag":"s1","time":"2026-12-14T09:52:00","type":"fill"}
+{"id":7,"price":239000,"purpose":"target","qty":100,"side":"COVER","symbol":"QZSA","t":0,"tag":"t1","time":"2026-12-14T12:15:00","type":"fill"}
+{"cash":250140000,"closed":4,"entries":3,"losses":1,"positions":{},"realized":740000,"time":"2026-12-14T20:00:00","type":"snapshot"}

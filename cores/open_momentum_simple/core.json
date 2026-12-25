@@ -1,0 +1,51 @@
+{
+  "name": "open_momentum_simple",
+  "description": "open_momentum's SIP plan traded by the shared simple_rules model. Sized from the stop: max_risk_per_trade per trade, max_position_dollars cap.",
+  "enabled": true,
+  "run_mode": "virtual",
+  "osa_core": "open_momentum",
+  "model": "simple_rules",
+  "regime": "bull",
+  "settings": {
+    "virtual_cash": 25000,
+    "max_position_dollars": 8250,
+    "max_risk_per_trade": 250,
+    "max_daily_loss": 1000,
+    "max_total_exposure": 25000,
+    "max_open_positions": 3,
+    "max_trades_per_day": 0,
+    "max_shares": 100000,
+    "max_price": 500,
+    "min_day_trade_score": 30,
+    "min_stop_pct": 0,
+    "max_stop_pct": 0,
+    "regular_entry_not_before": "09:35",
+    "entry_ttl_min": 15,
+    "entry_ttl_away_pct": 1.5,
+    "entry_ttl_hard_min": 30,
+    "missed_entry": "half",
+    "no_reentry_after_stop": true
+  },
+  "simple": {
+    "min_reward_risk": 1.5,
+    "max_target_r": 3,
+    "partial_r": 1.5,
+    "min_price": 2,
+    "last_long_entry": "14:00",
+    "max_losses_per_day": 2,
+    "breakeven_r": 0.5,
+    "flatten_at": "15:55",
+    "long_regimes": [
+      "bull"
+    ],
+    "short_regimes": [
+      "bear"
+    ],
+    "regime_mode": "enforce",
+    "max_cores_per_ticker": 0
+  },
+  "memory": {
+    "enabled": true,
+    "mode": "shadow"
+  }
+}

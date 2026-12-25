@@ -1,0 +1,1 @@
+[{"at":"11:00","day":"2026-12-21","picks":[],"schema":"hv_picks/1","slot":14,"store_days":19,"why":"the bar store has 19 days (needs 20)","x_score":{}}]

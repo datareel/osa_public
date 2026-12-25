@@ -1,0 +1,24 @@
+{
+ "call_put_ratio": 0.12,
+ "call_volume": 300,
+ "epoch": 1797001140,
+ "flags": [
+  "heavy_put_volume",
+  "near_expiry_puts"
+ ],
+ "near_call_volume": 200,
+ "near_put_volume": 1500,
+ "otm_call_volume": 0,
+ "otm_put_volume": 0,
+ "put_volume": 2500,
+ "schema": "ooa_options_activity/1",
+ "spot": 10.0,
+ "ticker": "BBB",
+ "time": "2026-12-11T09:59:00",
+ "unusual": [],
+ "unusual_call_at_ask": 0,
+ "unusual_call_volume": 0,
+ "unusual_contracts": 0,
+ "unusual_put_at_ask": 0,
+ "unusual_put_volume": 0
+}

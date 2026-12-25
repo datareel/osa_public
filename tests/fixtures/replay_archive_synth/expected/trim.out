@@ -1,0 +1,30 @@
+trim: 20251020 production: 2 sets, keep 0, remove 2 (tier 3; 0 decision times)
+  would remove 20251020/production/20251020_093000
+  would remove 20251020/production/20251020_120000
+trim: 20251020: 2 sets -> 0; 1 MB -> 0 MB unpacked
+trim: 20260918 production: 6 sets, keep 3, remove 3 (tier 2; 1 decision times)
+  would remove 20260918/production/20260918_093000
+  would remove 20260918/production/20260918_111500
+  would remove 20260918/production/20260918_120000
+trim: 20260918 qzrogue: 2 sets, keep 0, remove 2 (no osa_prod core ports qzrogue; 0 decision times)
+  would remove 20260918/qzrogue/20260918_093000
+  would remove 20260918/qzrogue/20260918_150000
+trim: 20260918: 8 sets -> 3; 1 MB -> 1 MB unpacked
+trim: 20261211 production: 14 sets, keep 8, remove 6 (tier 1; 2 decision times)
+  would remove 20261211/production/20261211_093500
+  would remove 20261211/production/20261211_094000
+  would remove 20261211/production/20261211_095000
+  would remove 20261211/production/20261211_101000
+  would remove 20261211/production/20261211_101500
+  would remove 20261211/production/20261211_102000
+trim: 20261211 qzextra: 4 sets, keep 3, remove 1 (tier 1; 0 decision times)
+  would remove 20261211/qzextra/20261211_101000
+trim: 20261211 qzrogue: 4 sets, keep 0, remove 4 (no osa_prod core ports qzrogue; 0 decision times)
+  would remove 20261211/qzrogue/20261211_093000
+  would remove 20261211/qzrogue/20261211_100000
+  would remove 20261211/qzrogue/20261211_101000
+  would remove 20261211/qzrogue/20261211_102000
+trim: 20261211 short_bias: 4 sets, keep 4, remove 0 (tier 1; 1 decision times)
+trim: 20261211 v2: 1 sets, keep 1, remove 0 (tier 1; 0 decision times)
+trim: 20261211: 27 sets -> 16; 1 MB -> 1 MB unpacked
+trim: 20261215 is not closed (today 2026-12-15, now 15:00, close_after 20:10): kept whole

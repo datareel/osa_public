@@ -1,0 +1,42 @@
+[
+ [
+  "replay",
+  "hourly-bars",
+  "--now",
+  "1797988200",
+  "--days",
+  "20"
+ ],
+ [
+  "replay",
+  "hourly-bars",
+  "--now",
+  "1798038000"
+ ],
+ [
+  "replay",
+  "hv-picks",
+  "--now",
+  "1798038090"
+ ],
+ [
+  "replay",
+  "hv-picks",
+  "--now",
+  "1798038120"
+ ],
+ [
+  "replay",
+  "tech-bars",
+  "--now",
+  "1798038300",
+  "--symbols",
+  "QZH7,bad sym"
+ ],
+ [
+  "replay",
+  "tech-bars",
+  "--now",
+  "1798038600"
+ ]
+]

@@ -1,0 +1,51 @@
+{
+ "inputs": "@ROOT@/prod_root/staging/osa_data/var/osa_sip_run_cpp/driver/20261214_200001/inputs",
+ "out_root": "@ROOT@/prod_root/staging/osa_data",
+ "config": "@ROOT@/prod_root/etc/sip_core_lists.json",
+ "provider_calls": 0,
+ "notes": [],
+ "targets": [
+  {
+   "osa_core": "private_rules",
+   "cores": [
+    "private_rules",
+    "private_rules_simple"
+   ],
+   "short_side": false
+  },
+  {
+   "osa_core": "short_bias",
+   "cores": [
+    "short_bias"
+   ],
+   "short_side": true
+  }
+ ],
+ "cores": {
+  "private_rules": {
+   "rc": 0,
+   "data": "@ROOT@/prod_root/staging/osa_data/cores/private_rules",
+   "own_settings": {
+    "daytrade_top": 3
+   },
+   "day_picks": 3,
+   "session_picks": 3,
+   "short_picks": 0,
+   "shorts_written": false,
+   "phase": "post"
+  },
+  "short_bias": {
+   "rc": 0,
+   "data": "@ROOT@/prod_root/staging/osa_data/cores/short_bias",
+   "own_settings": {
+    "short_top": 10
+   },
+   "day_picks": 10,
+   "session_picks": 10,
+   "short_picks": 2,
+   "shorts_written": true,
+   "phase": "post",
+   "note": "short_top 10: a core trades the short list and its settings set none"
+  }
+ }
+}

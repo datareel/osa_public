@@ -1,0 +1,48 @@
+# The output paths the C++ engine writes after a takeover from an older install (relative to the output root).
+# A takeover backs each one up (reflink copy) before the engine writes there; the takeover script itself is not part
+# of this source distribution (docs describe the steps).
+# Keep in step with docs/osa_outputs.md and the file contracts: a path osa_prod writes that is not here is not backed up.
+screeners/sip
+#   (covers screeners/sip/reports: the plan CSVs and the site pages sip_report.inc.html / .html, sip_daytrade_<phase>.inc.html,
+#   sip_movers_<phase>.inc.html, archive/sip_report_<stamp>.html; screeners/sip/css/osa_sip.css; screeners/sip/watchlists;
+#   docs/sip_pages.md. And screeners/sip/validation: sip_confidence.json/.inc.html/.html, sip_session_scores.json/.inc.html/
+#   _public.inc.html/.html, written by osa_services sip validate | session_scores; docs/sip_confidence.md; and the SIP
+#   per-ticker charts, screeners/sip/reports/charts and reports/archive/charts; docs/sip_charts.md. A nested
+#   line would be copied twice.)
+screeners/tam
+all_stocks
+fam
+picks
+market/feed
+news/hot
+var/internal
+var/osa_sip/cache
+var/osa_sip_run_cpp/etf_effective.json
+var/osa_sip_run_cpp/premium_effective.json
+var/osa_sip_run_cpp/asset_names.json
+var/osa_hold
+var/osa_market
+var/osa_market_reader
+ocacore
+news/bus
+news/watch.json
+db/news/store
+var/osa_news_manager/cpp_alert_feed_nasdaq_halts.json
+# the trade ledgers OTT compare reads (ledger_export.h): the production core, then each core.json osa_core folder;
+# a core with a new osa_core needs its line here
+trading/webull
+cores/private_rules/trading/webull/virtual
+cores/short_bias/trading/webull/virtual
+cores/open_momentum/trading/webull/virtual
+cores/ai_trader/trading/webull/virtual
+etc/ocacore_site.json
+var/stock_market_data
+var/osa_screener
+market/inputs/inputs.json
+var/osa_sip/scan
+market/snapshots
+var/osa_sip_run_cpp/driver
+screeners/fam
+var/osa_fam
+db/news/calendar
+news/facts

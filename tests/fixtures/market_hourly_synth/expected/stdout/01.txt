@@ -1,0 +1,1 @@
+{"day": "2026-12-22", "marked": [4, 5], "missed": [], "file": "{root}/prod_root/market/hourly/marks/2026-12-22.json"}

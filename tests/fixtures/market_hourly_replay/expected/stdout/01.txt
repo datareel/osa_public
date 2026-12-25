@@ -1,0 +1,1 @@
+{"filled": [], "failed": [], "requests": 0, "symbols": 0, "rate_limited": 0, "skipped": "the regular session (the store asks nothing from 09:25 to 5 minutes after the close)"}

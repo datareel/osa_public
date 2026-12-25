@@ -1,0 +1,6 @@
+Rank,Ticker,Company,Sector,Industry,Country,Gap,Avg_Volume,Rel_Volume,Price,Change,Volume,AH_Change,AH_Close,AH_Volume,Day_Change,Day_Close,Source,Dollar_Volume,Spread_Pct,Reference_Close,Exchange
+1,QYG9,Ivybridge Labs,Healthcare,Diagnostics & Research,USA,0.1049,3645283.0,1.23,4.74,0.1049,223707.0,,,,,,Alpaca SIP gainers,1060373.3,0.6,4.29,NASDAQ
+2,QYG5,Elmstead Bio,Healthcare,Biotechnology,USA,0.0679,2838548.0,1.25,4.09,0.0679,177143.0,,,,,,Alpaca SIP gainers,724515.7,0.6,3.83,NASDAQ
+3,QYG1,Ashgrove Therapeutics,Healthcare,Biotechnology,USA,0.039,3019502.0,1.35,3.2,0.039,203216.0,,,,,,Alpaca SIP gainers,650292.6,0.6,3.08,NASDAQ
+4,QYH3,Larchmont Devices,Technology,Computer Hardware,USA,0.0341,4378847.0,1.23,13.05,0.0341,268871.0,,,,,,Alpaca SIP gainers,3508771.1,0.6,12.62,NASDAQ
+5,QYG7,Glenrock Semis,Technology,Semiconductors,USA,0.0239,5640661.0,1.26,23.13,0.0239,355873.0,,,,,,Alpaca SIP gainers,8231364.5,0.6,22.59,NASDAQ

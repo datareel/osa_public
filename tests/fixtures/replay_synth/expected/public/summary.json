@@ -1,0 +1,28 @@
+{
+ "core": "public",
+ "day": "2026-12-16",
+ "fills": 8,
+ "losses": 1,
+ "realized": 23.5,
+ "refusals": 1,
+ "round_trips": 4,
+ "trades": [
+  {
+   "pnl": 1.0,
+   "symbol": "QZAA"
+  },
+  {
+   "pnl": -24.0,
+   "symbol": "QZAB"
+  },
+  {
+   "pnl": 38.0,
+   "symbol": "QZAE"
+  },
+  {
+   "pnl": 8.5,
+   "symbol": "QZAF"
+  }
+ ],
+ "wins": 3
+}

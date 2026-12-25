@@ -1,0 +1,62 @@
+{
+  "name": "short_bias_simple",
+  "description": "short_bias's SIP short list traded by the shared simple_rules model, mirrored for shorts, with its own stop and target (ATR(14), the day's high, supports). Sized from the cover stop: max_risk_per_trade per trade, max_position_dollars cap.",
+  "enabled": true,
+  "run_mode": "virtual",
+  "osa_core": "short_bias",
+  "model": "simple_rules",
+  "regime": "bear",
+  "settings": {
+    "plan_side": "short",
+    "allow_short": true,
+    "short_max_positions": 3,
+    "short_min_score": 40,
+    "short_size_factor": 1.0,
+    "short_margin_pct": 150,
+    "hard_to_borrow": [],
+    "virtual_cash": 25000,
+    "max_position_dollars": 8250,
+    "max_risk_per_trade": 250,
+    "max_daily_loss": 1000,
+    "max_total_exposure": 25000,
+    "max_open_positions": 3,
+    "max_trades_per_day": 0,
+    "max_shares": 100000,
+    "max_price": 100000,
+    "min_day_trade_score": 0,
+    "min_stop_pct": 0,
+    "max_stop_pct": 0,
+    "regular_entry_not_before": "09:35",
+    "entry_ttl_min": 0,
+    "entry_ttl_away_pct": 0,
+    "entry_ttl_hard_min": 0,
+    "missed_entry": "full",
+    "no_reentry_after_stop": false
+  },
+  "simple": {
+    "min_reward_risk": 1.5,
+    "max_target_r": 3,
+    "partial_r": 1.5,
+    "min_price": 2,
+    "last_long_entry": "14:00",
+    "max_losses_per_day": 2,
+    "breakeven_r": 0.5,
+    "flatten_at": "15:55",
+    "long_regimes": [
+      "bull"
+    ],
+    "short_regimes": [
+      "bear"
+    ],
+    "regime_mode": "enforce",
+    "max_cores_per_ticker": 0,
+    "short_levels": "own",
+    "stop_atr_mult": 1.0,
+    "stop_over_day_high": true,
+    "stop_high_buffer_atr": 0.25,
+    "target_atr_mult": 2.0,
+    "short_min_stop_pct": 5,
+    "short_low_price": 5,
+    "short_low_price_size": 0.5
+  }
+}

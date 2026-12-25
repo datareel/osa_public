@@ -1,0 +1,19 @@
+rc 0
+4 active hot pick(s) at 2026-12-14T16:30:00 (@TMP@/picks_fold/prod_root/staging/osa_data/picks):
+  QZC1   manual:tester          until 12-14 20:00 p5  watch the open  (20261214081000-QZC1-000003)
+  QZN1   manual:tester          until 12-15 09:30 p5  café résumé  (20261214130000-QZN1-000010)
+  QZG1   finviz:gainers         until 12-15 20:00 p7 size x1.5    (20261214120000-QZG1-000009)
+  QZD1   finviz:afterhours_gainers until 12-14 20:00 p3 short (recorded, not traded)    (20261214100500-QZD1-000006)
+kept out of the feeds (manual remove): QZB1 until 20:00
+today's requests:
+  08:00:00 add    QZA1   finviz:gainers 
+  08:01:00 add    QZB1   finviz:gainers 
+  08:10:00 add    QZC1   manual:tester watch the open
+  09:00:00 remove QZA1   manual:tester 
+  10:00:00 add    QZA1   finviz:gainers 
+  10:05:00 add    QZD1   finviz:afterhours_gainers 
+  10:10:00 remove 20261214080100-QZB1-000002 manual:tester 
+  11:00:00 add    QZE1   manual:other 
+  12:00:00 add    QZG1   finviz:gainers 
+  12:00:00 add    QZG1   finviz:gainers 
+  13:00:00 add    QZN1   manual:tester café résumé

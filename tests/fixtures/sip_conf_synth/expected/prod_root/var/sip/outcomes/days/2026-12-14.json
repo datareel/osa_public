@@ -1,0 +1,55 @@
+{
+ "day": "2026-12-14",
+ "schema": "sip_outcomes/1",
+ "sessions": {
+  "night": {
+   "list_time": "",
+   "missing": [],
+   "phase": "night",
+   "picks": 0,
+   "records": [],
+   "source": "osa",
+   "status": "no list",
+   "updated": "2026-12-14 20:00"
+  },
+  "post": {
+   "list_time": "",
+   "missing": [],
+   "phase": "post",
+   "picks": 0,
+   "records": [],
+   "source": "osa",
+   "status": "live",
+   "updated": "2026-12-14 20:00"
+  },
+  "pre": {
+   "list_time": "",
+   "missing": [],
+   "phase": "pre",
+   "picks": 0,
+   "records": [],
+   "source": "osa",
+   "status": "no list",
+   "updated": "2026-12-14 20:00"
+  },
+  "regular": {
+   "list_time": "09:30",
+   "missing": [
+    "QWA1",
+    "QWA2",
+    "QWB1",
+    "QWB2",
+    "QWC1",
+    "QWC2",
+    "QWD1",
+    "QWD2"
+   ],
+   "phase": "regular",
+   "picks": 8,
+   "records": [],
+   "source": "osa",
+   "status": "final",
+   "updated": "2026-12-14 20:00"
+  }
+ }
+}

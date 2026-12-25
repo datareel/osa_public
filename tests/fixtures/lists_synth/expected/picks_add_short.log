@@ -1,0 +1,4 @@
+rc 0
+added QZB1 (manual:tester, until 2026-12-15T20:00:00, id 20261214210100-QZB1-abc123)
+note: a size factor above 1 is capped by the trade setting pick_size_factor_max (default 1)
+note: short picks are recorded but not traded yet

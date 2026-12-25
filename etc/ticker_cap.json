@@ -1,0 +1,6 @@
+{
+  "description": "The per-ticker exposure cap across cores (docs/ticker_cap.md). Re-read every manager cycle; unknown keys are refused. shadow: logs a ticker_cap decision and counts it in status, never changes an order; enforce: refuses the rules core's entry; off: no check. AI cores are never checked, and what they hold never counts toward the rules cores' cap (each group counts only its own).",
+  "mode": "shadow",
+  "max_dollars_per_ticker": 16500,
+  "max_cores_per_ticker": 2
+}

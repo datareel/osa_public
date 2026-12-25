@@ -1,0 +1,9 @@
+DataReel 7.5.2 (the current release), vendored for the C++ engine (the OODB store of trade_memory and the AI memory).
+Source: the DataReel repository (https://github.com/datareel/datareel), release tag 7.5.2 -> 1de75470f6d563549fb83871c84eea5e9ed367e7  public-endpoint: GitHub
+Copied: CMakeLists.txt, LICENSE, version.txt, include/, src/.
+include/ and src/ match tag 7.5.2 except three comment lines, where a personal name became "the author"
+(include/gxcsv.h, include/gxproclock.h, include/strutil.h); no code differs.
+Not copied: README.md, README.txt, the release notes, examples/, utils/, tests/, docs/, build/, env/, python/
+(the engine builds only the library, with DATAREEL_BUILD_EXAMPLES OFF).
+License: LGPL-3.0 (LICENSE here; COPYING.LESSER at the repository root). Update only to a newer DataReel release tag,
+never to a branch or beta.

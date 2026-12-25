@@ -1,0 +1,4 @@
+note: public 2026-12-12: replay records (origin "replay"), not a recorded day: never published (left out)
+note: public 2026-12-14: summary.json realized 74.0 differs from the journal's 104.0 (the journal is used)
+note: tam_ai: core tam_ai has no good core.json (left out)
+note: fam_ai: core fam_ai has no good core.json (left out)

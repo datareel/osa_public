@@ -1,0 +1,28 @@
+{
+ "schema": "sip_core_lists/1",
+ "_comment": "Each core's own SIP list settings (docs/sip_plan.md \"Each core's own lists\"; osa_prod/cpp/src/data/sip/sip_core_lists.h): the keys laid over the production run's settings record for the lists under <output root>/cores/<osa_core>/, as the old OSA's per-core shadow runs did (core.json sip_settings and lists of 2026-12-16: private_rules --no-tech-gate, short_bias --short-top 10, open_momentum none). A core not named gets production's settings. Keys and kinds are those of etc/sip_gather.json; records and model_params stay production's. public_hv (12/24): the hourly volume picks alone (sel_universe hourly_volume, docs/sip_plan.md \"Hourly volume universe\"): no gainer, news, pick or fixed ticker names, the top 50, no minimum score, ranked by the hourly volume growth.",
+ "cores": {
+  "open_momentum": {},
+  "short_bias": {
+   "short_top": 10
+  },
+  "public_hv": {
+   "sel_universe": "hourly_volume",
+   "sel_hv_x_score": true,
+   "sel_tickers": false,
+   "sel_gainers": false,
+   "sel_news": false,
+   "sel_picks_owner": false,
+   "sel_picks_news": false,
+   "sel_picks_premarket": false,
+   "sel_picks_gap": false,
+   "sel_picks_finviz": false,
+   "news_hot_all": false,
+   "daytrade_top": 50,
+   "daytrade_min_score": 0.0,
+   "session_min_score": 0.0,
+   "news_hot_min_score": 0.0,
+   "news_hot_block_down": false
+  }
+ }
+}

@@ -1,0 +1,14 @@
+Category,Check,Value,Points,Max,Verdict
+Profitability,EPS (ttm),1.12,3,5,good
+Profitability,Return on equity,2.24,5,8,good
+Profitability,Net profit margin,3.36,4,7,good
+Valuation,Forward P/E,4.47,5,8,good
+Valuation,Price / book,5.59,3,5,good
+Valuation,EV / EBITDA,6.71,3,5,good
+Financial health,Debt / equity,7.83,6,10,good
+Financial health,Current ratio,8.95,4,7,good
+Financial health,Free cash flow,10.07,5,8,good
+Growth,Revenue growth,11.18,5,8,good
+Growth,Earnings growth,12.30,4,7,good
+Analyst view,Upside to mean target,13.42,4,6,good
+Analyst view,Recommendation (1 buy - 5 sell),14.54,2,4,good

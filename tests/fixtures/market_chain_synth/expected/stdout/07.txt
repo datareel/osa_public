@@ -1,0 +1,1 @@
+{"chain": {"level": "PASS", "provider": "yfinance", "event": "", "tried": ["yfinance: ok"]}, "feed": "sip", "symbols": 8, "file": "{out}/market/snapshots/sip/1796742090.json"}

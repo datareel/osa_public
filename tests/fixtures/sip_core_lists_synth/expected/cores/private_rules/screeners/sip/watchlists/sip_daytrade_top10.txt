@@ -1,0 +1,7 @@
+# NAME:SIP Day Trade Top 10 2026-12-15
+# PROC:YES
+# STAMP:20261214_200001
+# Written by osa_sip_analyzer.py. Not financial advice.
+QYG9  # buy 7.49 / add 7.20, stop 7.06, targets 8.10 8.29 8.49 8.70
+QYG1  # buy 4.85 / add 4.71, stop 4.60, targets 5.17 5.27 5.37 5.48
+QYG5  # buy 5.89 / add 5.72, stop 5.54, targets 6.31 6.38 6.56 6.83

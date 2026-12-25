@@ -1,0 +1,203 @@
+{
+ "epoch": 1797263555.75,
+ "row": {
+  "Ticker": "QZN0",
+  "Report": "QZN0/QZN0.html",
+  "FAM_Score": 31.0,
+  "FAM_Rating": "Weak",
+  "Coverage": 1.0,
+  "Score_Profitability": 31.0,
+  "Score_Valuation": 31.0,
+  "Score_Financial_health": 31.0,
+  "Score_Growth": 31.0,
+  "Score_Analyst_view": 31.0,
+  "Toxic_Status": "",
+  "Toxic_Reasons": "",
+  "Price": 18.79,
+  "Generated": "2026-12-14 10:50:00",
+  "FAM_Points": 31,
+  "FAM_Points_Available": 100,
+  "Trailing_EPS": 0.94,
+  "Forward_EPS": 1.0438888888888889,
+  "Trailing_PE": 20.0,
+  "Forward_PE": 18.0,
+  "PEG": 1.1,
+  "Price_To_Book": 3.1,
+  "Book_Value": 6.06,
+  "EV_To_EBITDA": 11.0,
+  "ROE": 0.07,
+  "ROA": 0.06,
+  "Profit_Margin": 0.12,
+  "Operating_Margin": 0.18,
+  "Gross_Margin": 0.41,
+  "Revenue_Growth": 0.09,
+  "Earnings_Growth": 0.11,
+  "Free_Cash_Flow": 320000000.0,
+  "Operating_Cash_Flow": 480000000.0,
+  "Current_Ratio": 1.8,
+  "Total_Cash": 400000000.0,
+  "Total_Debt": 1600000000.0,
+  "Total_Revenue": 4000000000.0,
+  "EBITDA": 720000000.0,
+  "Enterprise_Value": 9200000000.0,
+  "Market_Cap": 8000000000.0,
+  "Dividend_Yield": 0.012,
+  "Payout_Ratio": 0.25,
+  "Target_Mean": 22.17,
+  "Target_High": null,
+  "Target_Low": null,
+  "Analyst_Count": 12.0,
+  "High_52W": null,
+  "Low_52W": null,
+  "Float_Shares": 417243214.475785,
+  "Short_Percent_Of_Float": 0.021,
+  "Company": "Northwind Air",
+  "Exchange": "NMS",
+  "Sector": "Industrials",
+  "Industry": "Airlines",
+  "City": "",
+  "State": "",
+  "Country": "United States",
+  "Website": "https://www.example.com/qzn0",
+  "Recommendation": "buy",
+  "Debt_To_Equity": 0.4
+ },
+ "checks": [
+  {
+   "Category": "Profitability",
+   "Check": "EPS (ttm)",
+   "Value": "0.19",
+   "Points": 1,
+   "Max": 5,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Return on equity",
+   "Value": "0.38",
+   "Points": 2,
+   "Max": 8,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Net profit margin",
+   "Value": "0.56",
+   "Points": 2,
+   "Max": 7,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Forward P/E",
+   "Value": "0.75",
+   "Points": 2,
+   "Max": 8,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Price / book",
+   "Value": "0.94",
+   "Points": 1,
+   "Max": 5,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "EV / EBITDA",
+   "Value": "1.13",
+   "Points": 1,
+   "Max": 5,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Debt / equity",
+   "Value": "1.32",
+   "Points": 2,
+   "Max": 10,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Current ratio",
+   "Value": "1.50",
+   "Points": 2,
+   "Max": 7,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Free cash flow",
+   "Value": "1.69",
+   "Points": 2,
+   "Max": 8,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Revenue growth",
+   "Value": "1.88",
+   "Points": 2,
+   "Max": 8,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Earnings growth",
+   "Value": "2.07",
+   "Points": 2,
+   "Max": 7,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Upside to mean target",
+   "Value": "2.25",
+   "Points": 2,
+   "Max": 6,
+   "Verdict": "weak"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Recommendation (1 buy - 5 sell)",
+   "Value": "2.44",
+   "Points": 1,
+   "Max": 4,
+   "Verdict": "weak"
+  }
+ ],
+ "signals": [
+  {
+   "Group": "Reverse split",
+   "Signal": "Reverse split in the last 12 months",
+   "Value": "none found",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Cash runway under 12 months",
+   "Value": "not burning cash",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Altman Z'' under 1.1",
+   "Value": "",
+   "Hit": null
+  },
+  {
+   "Group": "Delisting",
+   "Signal": "Price under $1 (exchange minimum bid)",
+   "Value": "18.79",
+   "Hit": false
+  },
+  {
+   "Group": "Warning sign",
+   "Signal": "Current ratio under 1",
+   "Value": "1.80",
+   "Hit": false
+  }
+ ]
+}

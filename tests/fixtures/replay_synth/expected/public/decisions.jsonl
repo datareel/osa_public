@@ -1,0 +1,41 @@
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T04:06:00","why":"the last price is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAB","time":"2026-12-16T04:06:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAC","time":"2026-12-16T04:06:00","why":"placed"}
+{"action":"entry_expired","age_min":15,"origin":"replay","symbol":"QZAC","time":"2026-12-16T04:21:00"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:19:00","why":"the last bar's low is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:28:00","why":"the last price is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:34:00","why":"the last bar's low is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAA","time":"2026-12-16T06:46:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAD","time":"2026-12-16T09:32:00","why":"outside the entry window (regular)"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAD","time":"2026-12-16T09:35:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAE","time":"2026-12-16T09:37:00","why":"placed"}
+{"action":"entry_expired","age_min":15,"origin":"replay","symbol":"QZAD","time":"2026-12-16T09:50:00"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAF","time":"2026-12-16T10:02:00","why":"placed"}
+{"action":"trail_on","high":78200,"origin":"replay","symbol":"QZAE","time":"2026-12-16T11:01:00"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:01:00","to":76300,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:02:00","to":76500,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:07:00","to":76600,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:11:00","to":76700,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:13:00","to":76800,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:19:00","to":76900,"why":"trailing stop"}
+{"action":"trail_on","high":201800,"origin":"replay","symbol":"QZAF","time":"2026-12-16T11:23:00"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T11:23:00","to":199300,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T11:25:00","to":199400,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:26:00","to":77100,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:34:00","to":77200,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:41:00","to":77300,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T11:44:00","to":199500,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:46:00","to":77400,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:48:00","to":77500,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T11:54:00","to":77700,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T11:56:00","to":199600,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAE","time":"2026-12-16T12:03:00","to":77800,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T12:13:00","to":199700,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T12:31:00","to":199800,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T12:36:00","to":199900,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T12:44:00","to":200000,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T12:56:00","to":200100,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T13:07:00","to":200300,"why":"trailing stop"}
+{"action":"stop_moved","origin":"replay","symbol":"QZAF","time":"2026-12-16T13:14:00","to":200400,"why":"trailing stop"}
+{"action":"exit","origin":"replay","symbol":"QZAE","time":"2026-12-16T13:20:00","why":"2 5m closes under the EMA9"}
+{"action":"exit","origin":"replay","symbol":"QZAF","time":"2026-12-16T13:35:00","why":"2 5m closes under the EMA9"}

@@ -1,0 +1,203 @@
+{
+ "epoch": 1797263555.75,
+ "row": {
+  "Ticker": "QZS0",
+  "Report": "QZS0/QZS0.html",
+  "FAM_Score": 62.0,
+  "FAM_Rating": "Fair",
+  "Coverage": 1.0,
+  "Score_Profitability": 62.0,
+  "Score_Valuation": 62.0,
+  "Score_Financial_health": 62.0,
+  "Score_Growth": 62.0,
+  "Score_Analyst_view": 62.0,
+  "Toxic_Status": "",
+  "Toxic_Reasons": "",
+  "Price": 32.13,
+  "Generated": "2026-12-14 10:50:00",
+  "FAM_Points": 62,
+  "FAM_Points_Available": 100,
+  "Trailing_EPS": 1.61,
+  "Forward_EPS": 1.7850000000000001,
+  "Trailing_PE": 20.0,
+  "Forward_PE": 18.0,
+  "PEG": 1.1,
+  "Price_To_Book": 3.1,
+  "Book_Value": 10.36,
+  "EV_To_EBITDA": 11.0,
+  "ROE": 0.07,
+  "ROA": 0.06,
+  "Profit_Margin": 0.12,
+  "Operating_Margin": 0.18,
+  "Gross_Margin": 0.41,
+  "Revenue_Growth": 0.09,
+  "Earnings_Growth": 0.11,
+  "Free_Cash_Flow": 560000000.0,
+  "Operating_Cash_Flow": 840000000.0,
+  "Current_Ratio": 1.8,
+  "Total_Cash": 700000000.0,
+  "Total_Debt": 2800000000.0,
+  "Total_Revenue": 7000000000.0,
+  "EBITDA": 1260000000.0,
+  "Enterprise_Value": 16099999999.999998,
+  "Market_Cap": 14000000000.0,
+  "Dividend_Yield": 0.012,
+  "Payout_Ratio": 0.25,
+  "Target_Mean": 37.91,
+  "Target_High": null,
+  "Target_Low": null,
+  "Analyst_Count": 12.0,
+  "High_52W": null,
+  "Low_52W": null,
+  "Float_Shares": 427015250.54466224,
+  "Short_Percent_Of_Float": 0.021,
+  "Company": "Saltmarsh Robotics",
+  "Exchange": "NMS",
+  "Sector": "Technology",
+  "Industry": "Computer Hardware",
+  "City": "",
+  "State": "",
+  "Country": "United States",
+  "Website": "https://www.example.com/qzs0",
+  "Recommendation": "buy",
+  "Debt_To_Equity": 0.4
+ },
+ "checks": [
+  {
+   "Category": "Profitability",
+   "Check": "EPS (ttm)",
+   "Value": "0.32",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Return on equity",
+   "Value": "0.64",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Net profit margin",
+   "Value": "0.96",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Forward P/E",
+   "Value": "1.29",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Price / book",
+   "Value": "1.61",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "EV / EBITDA",
+   "Value": "1.93",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Debt / equity",
+   "Value": "2.25",
+   "Points": 6,
+   "Max": 10,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Current ratio",
+   "Value": "2.57",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Free cash flow",
+   "Value": "2.89",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Revenue growth",
+   "Value": "3.21",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Earnings growth",
+   "Value": "3.53",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Upside to mean target",
+   "Value": "3.86",
+   "Points": 4,
+   "Max": 6,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Recommendation (1 buy - 5 sell)",
+   "Value": "4.18",
+   "Points": 2,
+   "Max": 4,
+   "Verdict": "good"
+  }
+ ],
+ "signals": [
+  {
+   "Group": "Reverse split",
+   "Signal": "Reverse split in the last 12 months",
+   "Value": "none found",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Cash runway under 12 months",
+   "Value": "not burning cash",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Altman Z'' under 1.1",
+   "Value": "",
+   "Hit": null
+  },
+  {
+   "Group": "Delisting",
+   "Signal": "Price under $1 (exchange minimum bid)",
+   "Value": "32.13",
+   "Hit": false
+  },
+  {
+   "Group": "Warning sign",
+   "Signal": "Current ratio under 1",
+   "Value": "1.80",
+   "Hit": false
+  }
+ ]
+}

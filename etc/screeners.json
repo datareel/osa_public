@@ -1,0 +1,12 @@
+{
+ "schema": "screeners/1",
+ "description": "The screeners and the ONE active one (the owner 12/23: one active screener; our rules screener or any AI agent screener). active names the screener in use; edit that one value to switch (hot, read at every check; $OSA_PROD_DATA/etc/screeners.json wins over this file). Only the active screener may send screener requests (the lease, var/screeners/lease.json). An agent screener writes screen/1 (screeners/<name>/screen.json); when it has no usable screen for today, or it is older than stale_min during the session, the rules screener is used and the manager alerts. Keys are named by their key record only (etc/key_map.json), never stored here. docs/engine/screeners.md.",
+ "active": "rules",
+ "screeners": [
+  {"name": "rules", "kind": "rules", "note": "our screener: sip_gather's screens stage (the shared Finviz movers / gainers export and the Yahoo screens) and the SIP plan"},
+  {"name": "ai_trader", "kind": "agent", "agent": "ai", "call": "core", "core": "ai_trader", "timeout_sec": 300, "stale_min": 30, "note": "ai_trader's own screen, written from its decisions (trade_plan/1 \"screen\")"},
+  {"name": "tam_ai", "kind": "agent", "agent": "ai", "call": "core", "core": "tam_ai", "stale_min": 1440, "note": "tam_ai's screen (hold plans)"},
+  {"name": "fam_ai", "kind": "agent", "agent": "ai", "call": "core", "core": "fam_ai", "stale_min": 1440, "note": "fam_ai's screen (hold plans)"},
+  {"name": "ai_alt", "kind": "agent", "agent": "api", "call": "api", "key": "ai/api", "timeout_sec": 120, "stale_min": 30, "note": "an API-key AI screener; set its key record before making it active"}
+ ]
+}

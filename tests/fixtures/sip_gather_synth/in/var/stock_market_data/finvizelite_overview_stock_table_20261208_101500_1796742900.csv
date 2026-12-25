@@ -1,0 +1,15 @@
+﻿No.,Ticker,Company,"Sector",Industry,Country,Market Cap,P/E,Price,"Change","Volume"
+1,QGAB,"Ashbrook Turbines",Industrials,Specialty Machinery,USA,355000000.00,42.66,14.2,"12.70%",4800000
+2,QGAC,"Corvale Genomics",Healthcare,Biotechnology,USA,"158750000.00","9.53","6.35",24.51%,22000000
+"3",QGAD,"Dunmere Logistics",Industrials,Trucking,USA,1045000000.00,12.13,41.8,1.70%,"1900000"
+4,"QGAE",Elmscar Software,Technology,Software - Application,USA,2212500000.00,"8.65","88.5","10.62%",6100000
+5,"QGAF","Fenwold Mining",Basic Materials,"Gold",USA,76250000.00,14.19,3.05,12.96%,9000000
+6,"QGAG",Galloway Pharma,Healthcare,"Drug Manufacturers",USA,"35000000.00",-,1.4,"27.27%","30000000"
+"7",QGAH,Hartvale Retail,"Consumer Cyclical","Department Stores",USA,4300000000.00,"38.17",172.0,2.38%,2500000
+8,QGAJ,Jessamy Solar,Technology,Solar,USA,"585000000.00","8.02",23.4,15.84%,7600000
+"9",QGAK,Kestrow Banks,Financial,Banks - Regional,USA,802500000.00,-,"32.1",-0.93%,900000
+10,QGAL,"Lindqvist Leveraged Tech ETF",Financial,Exchange Traded Fund,USA,1375000000.00,-,"55.0",7.84%,12000000
+"11","QGAM","Morrowfield Semis",Technology,Semiconductors,USA,"1525000000.00","33.91",61.0,6.09%,3100000
+"12",QGAN,"Northollow Foods",Consumer Defensive,"Packaged Foods",USA,245000000.00,39.62,9.8,0.51%,1100000
+13,"QGSH",Shortwell Labs,Healthcare,Diagnostics,USA,115000000.00,-,"4.6",17.95%,8800000
+14,QGNB,Nobarwick Holdings,Industrials,Conglomerates,USA,300000000.00,43.69,12.0,"9.09%",2600000

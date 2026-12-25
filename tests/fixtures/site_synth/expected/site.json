@@ -1,0 +1,447 @@
+{
+ "cores": [
+  {
+   "code_name": "phobos",
+   "currency": "USD",
+   "days": [
+    {
+     "date": "2026-12-14",
+     "equity": 25104.0,
+     "pnl": 104.0,
+     "realized": 104.0,
+     "trades": 3
+    },
+    {
+     "date": "2026-12-15",
+     "equity": 30225.5,
+     "pnl": 121.5,
+     "realized": 75.0,
+     "trades": 1
+    }
+   ],
+   "deposits": [
+    {
+     "amount": 5000.0,
+     "date": "2026-12-15"
+    }
+   ],
+   "description": "Fixed rules, no AI: trades the SIP day trade top 10 on a virtual account with an entry, a stop and targets on every trade, flat by the end of the day.",
+   "key": "sip_rules",
+   "kind": "rules",
+   "label": "SIP Rule Based Trader",
+   "link": "/stocks/sip/trader.php",
+   "mode": "virtual",
+   "model": "SIP",
+   "positions": [
+    {
+     "entry": 12.5,
+     "mark": 12.65,
+     "opened": "2026-12-15T10:20:00",
+     "qty": 160,
+     "side": "long",
+     "stop": 11.9,
+     "symbol": "QZAD",
+     "targets": [
+      13.4,
+      14.0
+     ],
+     "unrealized": 24.0,
+     "unrealized_pct": 1.2
+    },
+    {
+     "entry": 9.5,
+     "mark": 9.68,
+     "opened": "2026-12-16T10:30:00",
+     "qty": 120,
+     "side": "long",
+     "stop": 9.1,
+     "symbol": "QZAF",
+     "targets": [
+      10.4
+     ],
+     "unrealized": 21.6,
+     "unrealized_pct": 1.89
+    }
+   ],
+   "running": true,
+   "score": {
+    "closes": 5,
+    "entries": 7,
+    "equity": 30424.6,
+    "fees": 0,
+    "losses": 1,
+    "max_drawdown": 0.0,
+    "pnl": 424.6,
+    "realized": 379.0,
+    "return_pct": 1.49,
+    "today_pnl": 199.1,
+    "unrealized": 45.6,
+    "win_rate": 80.0,
+    "wins": 4
+   },
+   "started": "2026-12-14T04:00:00",
+   "starting_cash": 25000.0,
+   "status": "active",
+   "trades": [
+    {
+     "closed": "2026-12-14T11:20:00",
+     "entry": 6.0,
+     "exit": 6.15,
+     "exit_reason": "target 1, then stop",
+     "opened": "2026-12-14T09:40:00",
+     "pnl": 30.0,
+     "pnl_pct": 2.5,
+     "qty": 200,
+     "reason": "SIP plan entry",
+     "side": "long",
+     "symbol": "QZAA"
+    },
+    {
+     "closed": "2026-12-14T12:15:00",
+     "entry": 25.0,
+     "exit": 23.9,
+     "exit_reason": "target 1",
+     "opened": "2026-12-14T09:52:00",
+     "pnl": 110.0,
+     "pnl_pct": 4.4,
+     "qty": 100,
+     "reason": "SIP plan entry",
+     "side": "short",
+     "symbol": "QZSA"
+    },
+    {
+     "closed": "2026-12-14T15:56:00",
+     "entry": 3.5,
+     "exit": 3.38,
+     "exit_reason": "flatten",
+     "opened": "2026-12-14T11:00:00",
+     "pnl": -36.0,
+     "pnl_pct": -3.43,
+     "qty": 300,
+     "reason": "SIP plan entry",
+     "side": "long",
+     "symbol": "QZAB"
+    },
+    {
+     "closed": "2026-12-15T10:45:00",
+     "entry": 15.0,
+     "exit": 15.75,
+     "exit_reason": "target 1",
+     "opened": "2026-12-15T09:45:00",
+     "pnl": 75.0,
+     "pnl_pct": 5.0,
+     "qty": 100,
+     "reason": "SIP plan entry",
+     "side": "long",
+     "symbol": "QZAE"
+    },
+    {
+     "closed": "2026-12-16T10:12:00",
+     "entry": 8.0,
+     "exit": 8.8,
+     "exit_reason": "target 1",
+     "opened": "2026-12-15T09:40:00",
+     "pnl": 200.0,
+     "pnl_pct": 10.0,
+     "qty": 250,
+     "reason": "SIP plan entry",
+     "side": "long",
+     "symbol": "QZAC"
+    }
+   ]
+  },
+  {
+   "code_name": "phobos",
+   "currency": "USD",
+   "days": [
+    {
+     "date": "2026-12-11",
+     "equity": 49965.0,
+     "realized": 0.0,
+     "unrealized": -35.0
+    },
+    {
+     "date": "2026-12-14",
+     "equity": 50095.0,
+     "realized": 180.0,
+     "unrealized": -85.0
+    },
+    {
+     "date": "2026-12-15",
+     "equity": 49952.35,
+     "realized": -30.0,
+     "unrealized": -17.65
+    }
+   ],
+   "description": "Fixed rules, no AI: holds stocks from the TAM swing top 10 for days to weeks, with an entry, average-down levels, sell points and a stop. Virtual account.",
+   "key": "tam_rules",
+   "kind": "rules",
+   "label": "TAM Rule Based Trader",
+   "link": "/stocks/tam/",
+   "mode": "virtual",
+   "model": "TAM",
+   "positions": [
+    {
+     "entry": 24.8,
+     "mark": 25.3,
+     "opened": "2026-12-14T09:42:00",
+     "qty": 100,
+     "side": "long",
+     "stop": 21.9,
+     "symbol": "QZT1",
+     "targets": [
+      26.4,
+      27.9,
+      29.6
+     ],
+     "unrealized": 50.0,
+     "unrealized_pct": 2.02
+    },
+    {
+     "entry": 9.95,
+     "mark": 9.6,
+     "opened": "2026-12-15T09:44:00",
+     "qty": 251,
+     "side": "long",
+     "stop": 8.8,
+     "symbol": "QZT2",
+     "targets": [
+      10.7,
+      11.3,
+      12.1
+     ],
+     "unrealized": -87.85,
+     "unrealized_pct": -3.52
+    }
+   ],
+   "running": false,
+   "score": {
+    "closes": 2,
+    "entries": 4,
+    "equity": 49932.15,
+    "fees": 0,
+    "losses": 1,
+    "max_drawdown": 162.85,
+    "pnl": -67.85,
+    "realized": -30.0,
+    "today_pnl": -20.2,
+    "unrealized": -37.85,
+    "win_rate": 50.0,
+    "wins": 1
+   },
+   "started": "2026-12-11T09:40:20",
+   "starting_cash": 50000.0,
+   "status": "active",
+   "trades": [
+    {
+     "closed": "2026-12-14T11:10:00",
+     "entry": 24.0,
+     "exit": 25.8,
+     "exit_reason": "target",
+     "opened": "2026-12-11T09:45:00",
+     "pnl": 180.0,
+     "pnl_pct": 7.5,
+     "qty": 100,
+     "side": "long",
+     "symbol": "QZT4"
+    },
+    {
+     "closed": "2026-12-15T09:41:00",
+     "entry": 20.0,
+     "exit": 18.32,
+     "exit_reason": "Sell signal: Daily close under the 50 day average: the swing trend is broken",
+     "opened": "2026-12-11T09:50:00",
+     "pnl": -210.0,
+     "pnl_pct": -8.4,
+     "qty": 125,
+     "side": "long",
+     "symbol": "QZT5"
+    }
+   ]
+  },
+  {
+   "code_name": "phobos",
+   "currency": "USD",
+   "days": [
+    {
+     "date": "2026-12-11",
+     "equity": 99965.0,
+     "realized": 0.0,
+     "unrealized": -35.0
+    },
+    {
+     "date": "2026-12-14",
+     "equity": 100095.0,
+     "realized": 180.0,
+     "unrealized": -85.0
+    },
+    {
+     "date": "2026-12-15",
+     "equity": 99934.9,
+     "realized": -30.0,
+     "unrealized": -35.1
+    }
+   ],
+   "description": "Fixed rules, no AI: holds stocks from the FAM long-hold top 10 for weeks to months, with an entry, average-down levels, sell points and a stop. Virtual account.",
+   "key": "fam_rules",
+   "kind": "rules",
+   "label": "FAM Rule Based Trader",
+   "link": "/stocks/fam/",
+   "mode": "virtual",
+   "model": "FAM",
+   "positions": [
+    {
+     "entry": 24.8,
+     "mark": 25.3,
+     "opened": "2026-12-14T09:42:00",
+     "qty": 201,
+     "side": "long",
+     "stop": 21.9,
+     "symbol": "QZF1",
+     "targets": [
+      26.4,
+      27.9,
+      29.6
+     ],
+     "unrealized": 100.5,
+     "unrealized_pct": 2.02
+    },
+    {
+     "entry": 9.95,
+     "mark": 9.6,
+     "opened": "2026-12-15T09:44:00",
+     "qty": 502,
+     "side": "long",
+     "stop": 8.8,
+     "symbol": "QZF2",
+     "targets": [
+      10.7,
+      11.3,
+      12.1
+     ],
+     "unrealized": -175.7,
+     "unrealized_pct": -3.52
+    }
+   ],
+   "running": false,
+   "score": {
+    "closes": 2,
+    "entries": 4,
+    "equity": 99894.8,
+    "fees": 0,
+    "losses": 1,
+    "max_drawdown": 200.2,
+    "pnl": -105.2,
+    "realized": -30.0,
+    "today_pnl": -40.1,
+    "unrealized": -75.2,
+    "win_rate": 50.0,
+    "wins": 1
+   },
+   "started": "2026-12-11T09:40:20",
+   "starting_cash": 100000.0,
+   "status": "active",
+   "trades": [
+    {
+     "closed": "2026-12-14T11:10:00",
+     "entry": 24.0,
+     "exit": 25.8,
+     "exit_reason": "target",
+     "opened": "2026-12-11T09:45:00",
+     "pnl": 180.0,
+     "pnl_pct": 7.5,
+     "qty": 100,
+     "side": "long",
+     "symbol": "QZF4"
+    },
+    {
+     "closed": "2026-12-15T09:41:00",
+     "entry": 20.0,
+     "exit": 18.32,
+     "exit_reason": "Sell signal: Daily close under the 50 day average: the swing trend is broken",
+     "opened": "2026-12-11T09:50:00",
+     "pnl": -210.0,
+     "pnl_pct": -8.4,
+     "qty": 125,
+     "side": "long",
+     "symbol": "QZF5"
+    }
+   ]
+  },
+  {
+   "code_name": "deimos",
+   "currency": "USD",
+   "days": [
+    {
+     "date": "2026-12-15",
+     "equity": 25055.0,
+     "pnl": 55.0,
+     "realized": 55.0,
+     "trades": 1
+    }
+   ],
+   "description": "Fully AI, no fixed rules: plans its own day trades from the SIP stocks in play list, each with an entry, a stop and targets. Virtual account.",
+   "key": "sip_ai",
+   "kind": "ai",
+   "label": "SIP AI Trader",
+   "link": "/stocks/",
+   "mode": "virtual",
+   "model": "SIP",
+   "positions": [],
+   "running": false,
+   "score": {
+    "ai_cost": 2.25,
+    "closes": 2,
+    "entries": 2,
+    "equity": 25025.0,
+    "fees": 0,
+    "losses": 1,
+    "max_drawdown": 30.0,
+    "net_after_ai": 22.75,
+    "pnl": 25.0,
+    "realized": 25.0,
+    "today_pnl": -30.0,
+    "unrealized": 0.0,
+    "win_rate": 50.0,
+    "wins": 1
+   },
+   "started": "2026-12-15T04:00:00",
+   "starting_cash": 25000.0,
+   "status": "active",
+   "trades": [
+    {
+     "closed": "2026-12-15T11:02:00",
+     "entry": 20.0,
+     "exit": 21.1,
+     "exit_reason": "target 1",
+     "opened": "2026-12-15T09:48:00",
+     "pnl": 55.0,
+     "pnl_pct": 5.5,
+     "qty": 50,
+     "reason": "over the premarket high on rising volume",
+     "side": "long",
+     "symbol": "QZAG"
+    },
+    {
+     "closed": "2026-12-16T10:05:00",
+     "entry": 4.1,
+     "exit": 3.95,
+     "exit_reason": "stop",
+     "opened": "2026-12-16T09:41:00",
+     "pnl": -30.0,
+     "pnl_pct": -3.66,
+     "qty": 200,
+     "reason": "holds the open's range",
+     "side": "long",
+     "symbol": "QZAH"
+    }
+   ]
+  }
+ ],
+ "generated_epoch": 1797456600,
+ "generated_utc": "2026-12-16T21:30:00Z",
+ "project": "osa",
+ "public_names": true,
+ "schema": "ocacore-site/1",
+ "show_ai": true
+}

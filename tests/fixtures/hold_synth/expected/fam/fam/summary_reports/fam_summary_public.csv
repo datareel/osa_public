@@ -1,0 +1,7 @@
+Rank,Ticker,Report,FAM_Score,FAM_Rating,Coverage,Score_Profitability,Score_Valuation,Score_Financial_health,Score_Growth,Score_Analyst_view,Toxic_Status,Toxic_Reasons,Price,Generated,FAM_Points,FAM_Points_Available,Company,Exchange,Sector,Industry
+1,QZA0,QZA0/QZA0.html,88.0,Strong,1.0,88.0,88.0,88.0,88.0,88.0,,,149.57,2026-12-14 10:50:00,88,100,Quartzline Systems,NMS,Technology,Software - Application
+2,QZB0,QZB0/QZB0.html,88.0,Strong,1.0,88.0,88.0,88.0,88.0,88.0,,,223.86,2026-12-14 10:50:00,88,100,Brightmoor Devices,NMS,Technology,Semiconductors
+3,QZC0,QZC0/QZC0.html,88.0,Strong,1.0,88.0,88.0,88.0,88.0,88.0,,,258.64,2026-12-14 10:50:00,88,100,Cobalt Ridge Energy,NMS,Energy,Oil & Gas E&P
+4,QZF0,QZF0/QZF0.html,88.0,Strong,1.0,88.0,88.0,88.0,88.0,88.0,,,553.58,2026-12-14 10:50:00,88,100,Fernbank Logistics,NMS,Industrials,Trucking
+5,QZH0,QZH0/QZH0.html,88.0,Strong,1.0,88.0,88.0,88.0,88.0,88.0,,,125.07,2026-12-14 10:50:00,88,100,Harborlight Finance,NMS,Financial Services,Banks - Regional
+6,QZM0,QZM0/QZM0.html,62.0,Fair,1.0,62.0,62.0,62.0,62.0,62.0,,,111.84,2026-12-14 10:50:00,62,100,Meadowgate Homes,NMS,Real Estate,Residential Construction

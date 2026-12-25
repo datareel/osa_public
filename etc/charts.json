@@ -1,0 +1,7 @@
+{
+ "comment": "SIP per-ticker charts (docs/sip_charts.md): read at every run, a change applies at the next run. retention_days: dated chart copies and charts not redrawn for this many days are removed by 'osa_services sip charts prune' (job sip_chart_retention), 1..90. archive_copies: the dated copy of each card chart. plan_charts: the <T>_plan_<list>_public charts (.svg in the public twin, .png in the engine). dpi: 72..220.",
+ "retention_days": 7,
+ "archive_copies": true,
+ "plan_charts": true,
+ "dpi": 110
+}

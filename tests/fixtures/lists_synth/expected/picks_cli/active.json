@@ -1,0 +1,31 @@
+{
+ "generated": "2026-12-14T21:10:00",
+ "picks": [
+  {
+   "id": "20261214210100-QZB1-abc123",
+   "ticker": "QZB1",
+   "side": "short",
+   "reason": "",
+   "source": "manual:tester",
+   "created": "2026-12-14T21:01:00",
+   "expires": "post",
+   "expires_at": "2026-12-15T20:00:00",
+   "size_factor": 2.0,
+   "sessions": [
+    "pre",
+    "post"
+   ],
+   "priority": 7,
+   "action": "add"
+  }
+ ],
+ "blocked": {
+  "QZA1": "2026-12-15T20:00:00"
+ },
+ "counts": {
+  "active": 1,
+  "manual": 1,
+  "feed": 0,
+  "requests": 3
+ }
+}

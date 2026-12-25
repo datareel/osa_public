@@ -1,0 +1,36 @@
+{
+  "name": "public",
+  "description": "The production SIP core: plan rows all day and in the extended sessions, 4 positions, exit trail from 0.5R (1R trailing stop, 2 closes under the EMA9).",
+  "enabled": true,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "sip_rules",
+  "regime": "bull",
+  "settings": {
+    "virtual_cash": 25000, "max_position_dollars": 8250, "max_risk_per_trade": 250, "max_daily_loss": 1000000,
+    "max_total_exposure": 25000, "max_open_positions": 4, "max_trades_per_day": 0, "max_losses_per_day": 0,
+    "max_shares": 100000, "min_price": 0.01, "max_price": 500, "min_day_trade_score": 30,
+    "min_entry_reward_risk": 0, "min_stop_pct": 0, "max_stop_pct": 0,
+    "regular_entry_not_before": "09:35", "entry_end": "15:30", "flatten_at": "15:55", "pre_list_carry_until": "10:30", "extended_hours": true,
+    "pre_entry_not_before": "04:00", "pre_entry_end": "09:25", "post_entry_end": "19:30", "post_flatten_at": "19:55",
+    "entry_ttl_min": 15, "entry_ttl_away_pct": 1.5, "entry_ttl_hard_min": 30, "missed_entry": "half",
+    "no_reentry_after_stop": false, "split_min_reward_risk": 99,
+    "exit_trail": true, "trail_activate_r": 0.5, "trail_stop_r": 1.0, "trail_closes": 2, "breakeven_at_r": 0,
+    "price_qty_tiers": "100:10,20:50,5:100,0:500", "stop_tiers": "3,7,10", "target_mode": "realistic",
+    "big_day_gain_pct": 100, "sub1_min_dollar_volume": 250000, "max_limit_drift_pct": 10
+  },
+  "memory": {
+    "enabled": true,
+    "mode": "shadow",
+    "lookback_days": 60,
+    "min_samples": 10,
+    "min_win_rate": 0.35,
+    "min_avg_r": 0.0,
+    "action": "skip",
+    "keys": [
+      "setup",
+      "entry_bucket",
+      "price_band"
+    ]
+  }
+}

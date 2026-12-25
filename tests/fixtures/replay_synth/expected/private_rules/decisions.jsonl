@@ -1,0 +1,24 @@
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T04:06:00","why":"the last price is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAB","time":"2026-12-16T04:06:00","why":"outside the entry window (pre)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAC","time":"2026-12-16T04:06:00","why":"outside the entry window (pre)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:19:00","why":"the last bar's low is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:28:00","why":"the last price is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:34:00","why":"the last bar's low is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:46:00","why":"outside the entry window (pre)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:49:00","why":"the last bar's low is at or under the stop"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T06:52:00","why":"outside the entry window (pre)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAA","time":"2026-12-16T09:30:00","why":"outside the entry window (regular)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAB","time":"2026-12-16T09:30:00","why":"outside the entry window (regular)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAC","time":"2026-12-16T09:30:00","why":"outside the entry window (regular)"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAD","time":"2026-12-16T09:32:00","why":"outside the entry window (regular)"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAA","time":"2026-12-16T09:35:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAB","time":"2026-12-16T09:35:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAC","time":"2026-12-16T09:35:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAD","time":"2026-12-16T09:35:00","why":"max_open_positions reached"}
+{"model":"sip_rules","origin":"replay","result":"waiting","symbol":"QZAE","time":"2026-12-16T09:37:00","why":"max_open_positions reached"}
+{"action":"entry_expired","age_min":15,"origin":"replay","symbol":"QZAA","time":"2026-12-16T09:50:00"}
+{"action":"entry_expired","age_min":15,"origin":"replay","symbol":"QZAC","time":"2026-12-16T09:50:00"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAD","time":"2026-12-16T09:50:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAE","time":"2026-12-16T09:50:00","why":"placed"}
+{"model":"sip_rules","origin":"replay","result":"placed","symbol":"QZAF","time":"2026-12-16T10:02:00","why":"placed"}
+{"action":"entry_expired","age_min":30,"no_bars":true,"origin":"replay","symbol":"QZAE","time":"2026-12-16T10:20:00"}

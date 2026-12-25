@@ -1,0 +1,594 @@
+{
+ "active": {
+  "QZC0": {
+   "id": "fam-QZC0-202612142151",
+   "model": "fam",
+   "product": "QZC0",
+   "name": "Cobalt Ridge Energy",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 258.64,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 88/100 (strong); 4% under its 5 year high; 1.10x the 200 day average; 1y +22% vs SPY; trend +77% a year",
+   "entry_low": 240.5352,
+   "entry_high": 258.64,
+   "entry_by": "2026-12-30T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 227.6032,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 196.5664,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 167.08144,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 310.368,
+     "part": 0.25,
+     "eta": "2027-07-02T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 465.55199999999996,
+     "part": 0.3333333333333333,
+     "eta": "2028-09-15T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 646.5999999999999,
+     "part": 0.5,
+     "eta": "2029-09-10T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 88.0,
+    "pace": 0.4
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-12-14T21:51:45.500000-05:00",
+   "current_stop": 167.08144,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 129.32,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 258.64",
+     "price": 258.64
+    },
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 258.64",
+     "price": 258.64
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZH0": {
+   "id": "fam-QZH0-202612142151",
+   "model": "fam",
+   "product": "QZH0",
+   "name": "Harborlight Finance",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 125.07,
+   "score": 86.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 88/100 (strong); at its 5 year high; 1.07x the 200 day average; 1y +14% vs SPY; trend +57% a year",
+   "entry_low": 116.3151,
+   "entry_high": 125.07,
+   "entry_by": "2026-12-30T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 110.0616,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 95.05319999999999,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 80.79521999999999,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 150.08399999999997,
+     "part": 0.25,
+     "eta": "2027-07-02T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 225.126,
+     "part": 0.3333333333333333,
+     "eta": "2028-09-15T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 312.67499999999995,
+     "part": 0.5,
+     "eta": "2029-09-10T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 88.0,
+    "pace": 0.4
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-12-14T21:51:45.500000-05:00",
+   "current_stop": 80.79521999999999,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 62.535,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 125.07",
+     "price": 125.07
+    },
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 125.07",
+     "price": 125.07
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZB0": {
+   "id": "fam-QZB0-202612142151",
+   "model": "fam",
+   "product": "QZB0",
+   "name": "Brightmoor Devices",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 223.86,
+   "score": 77.0,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 88/100 (strong); at its 5 year high; 1.29x the 200 day average; 1y +42% vs SPY; trend +88% a year",
+   "entry_low": 168.692603,
+   "entry_high": 191.30089,
+   "entry_by": "2027-02-12T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 168.34478320000002,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 145.3886764,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 123.58037494,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 264.15,
+     "part": 0.25,
+     "eta": "2027-12-01T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 344.341602,
+     "part": 0.3333333333333333,
+     "eta": "2028-09-15T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 478.252225,
+     "part": 0.5,
+     "eta": "2029-09-10T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 88.0,
+    "pace": 0.4
+   },
+   "cooldown_days": 14.0,
+   "status": "WAITING",
+   "entered": null,
+   "current_stop": 123.58037494,
+   "held": 0.0,
+   "filled_weight": 0.0,
+   "cost": 0.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 223.86",
+     "price": 223.86
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZF0": {
+   "id": "fam-QZF0-202612142151",
+   "model": "fam",
+   "product": "QZF0",
+   "name": "Fernbank Logistics",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 553.58,
+   "score": 77.0,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 88/100 (strong); 5% under its 5 year high; 1.26x the 200 day average; 1y +90% vs SPY; trend +105% a year",
+   "entry_low": 424.9824625,
+   "entry_high": 481.93887500000005,
+   "entry_by": "2027-02-12T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 424.10621000000003,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 366.27354500000007,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 311.33251325000003,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 653.22,
+     "part": 0.25,
+     "eta": "2027-11-10T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 867.4899750000001,
+     "part": 0.3333333333333333,
+     "eta": "2028-09-15T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 1204.8471875,
+     "part": 0.5,
+     "eta": "2029-09-10T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 88.0,
+    "pace": 0.4
+   },
+   "cooldown_days": 14.0,
+   "status": "WAITING",
+   "entered": null,
+   "current_stop": 311.33251325000003,
+   "held": 0.0,
+   "filled_weight": 0.0,
+   "cost": 0.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 553.58",
+     "price": 553.58
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZA0": {
+   "id": "fam-QZA0-202612142151",
+   "model": "fam",
+   "product": "QZA0",
+   "name": "Quartzline Systems",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 149.57,
+   "score": 74.0,
+   "rating": "ACCUMULATE",
+   "reasons": "fundamentals 88/100 (strong); at its 5 year high; 1.35x the 200 day average; 1y +46% vs SPY; trend +76% a year",
+   "entry_low": 107.63808700000001,
+   "entry_high": 122.06381000000003,
+   "entry_by": "2027-02-12T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 107.41615280000003,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 92.76849560000002,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 78.85322126000001,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 176.49,
+     "part": 0.25,
+     "eta": "2028-01-21T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 229.437,
+     "part": 0.3333333333333333,
+     "eta": "2028-10-31T16:00:00-04:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 309.73995,
+     "part": 0.5,
+     "eta": "2029-09-25T16:00:00-04:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 88.0,
+    "pace": 0.4
+   },
+   "cooldown_days": 14.0,
+   "status": "WAITING",
+   "entered": null,
+   "current_stop": 78.85322126000001,
+   "held": 0.0,
+   "filled_weight": 0.0,
+   "cost": 0.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 149.57",
+     "price": 149.57
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZM0": {
+   "id": "fam-QZM0-202612142151",
+   "model": "fam",
+   "product": "QZM0",
+   "name": "Meadowgate Homes",
+   "issued": "2026-12-14T21:51:45.500000-05:00",
+   "issued_price": 111.84,
+   "score": 70.0,
+   "rating": "BUY",
+   "reasons": "fundamentals 62/100 (fair); 8% under its 5 year high; 1.12x the 200 day average; 1y -4% vs SPY; trend +2% a year",
+   "entry_low": 104.0112,
+   "entry_high": 111.84,
+   "entry_by": "2026-12-30T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 98.4192,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 82.8546,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 70.42641,
+   "stop_rule": "weekly_close",
+   "stop_text": "a weekly close (the week's last trading day, 16:00 ET) under it sells everything: the thesis is broken",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 134.208,
+     "part": 0.25,
+     "eta": "2028-12-15T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 201.312,
+     "part": 0.3333333333333333,
+     "eta": "2029-12-18T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 279.6,
+     "part": 0.5,
+     "eta": "2031-11-21T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": "The last quarter rides until a SELL warning (2 weekly closes under the 50 week average after Sell 1, 1.8x the 200 day average, broken fundamentals) or the max hold.",
+   "time_stop": null,
+   "time_stop_text": "",
+   "max_hold": "2031-12-22T16:00:00-05:00",
+   "reviews": [
+    "2027-03-18T16:00:00-04:00",
+    "2027-06-17T16:00:00-04:00",
+    "2027-09-17T16:00:00-04:00",
+    "2027-12-16T16:00:00-05:00"
+   ],
+   "breakeven_after": null,
+   "notes": [
+    "Review the company after each quarterly report: the fundamentals score is checked every run."
+   ],
+   "meta": {
+    "fund": 62.0,
+    "pace": 0.08
+   },
+   "cooldown_days": 14.0,
+   "status": "OPEN",
+   "entered": "2026-12-14T21:51:45.500000-05:00",
+   "current_stop": 70.42641,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 55.92,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 111.84",
+     "price": 111.84
+    },
+    {
+     "time": "2026-12-14T21:51:45.500000-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 111.84",
+     "price": 111.84
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T21:51:45.500000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  }
+ },
+ "closed": [],
+ "cooldown": {}
+}

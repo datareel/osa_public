@@ -1,0 +1,203 @@
+{
+ "epoch": 1797263555.75,
+ "row": {
+  "Ticker": "QZK0",
+  "Report": "QZK0/QZK0.html",
+  "FAM_Score": 62.0,
+  "FAM_Rating": "Fair",
+  "Coverage": 1.0,
+  "Score_Profitability": 62.0,
+  "Score_Valuation": 62.0,
+  "Score_Financial_health": 62.0,
+  "Score_Growth": 62.0,
+  "Score_Analyst_view": 62.0,
+  "Toxic_Status": "",
+  "Toxic_Reasons": "",
+  "Price": 61.38,
+  "Generated": "2026-12-14 10:50:00",
+  "FAM_Points": 62,
+  "FAM_Points_Available": 100,
+  "Trailing_EPS": 3.07,
+  "Forward_EPS": 3.41,
+  "Trailing_PE": 20.0,
+  "Forward_PE": 18.0,
+  "PEG": 1.1,
+  "Price_To_Book": 3.1,
+  "Book_Value": 19.8,
+  "EV_To_EBITDA": 11.0,
+  "ROE": 0.07,
+  "ROA": 0.06,
+  "Profit_Margin": 0.12,
+  "Operating_Margin": 0.18,
+  "Gross_Margin": 0.41,
+  "Revenue_Growth": 0.09,
+  "Earnings_Growth": 0.11,
+  "Free_Cash_Flow": 1600000000.0,
+  "Operating_Cash_Flow": 2400000000.0,
+  "Current_Ratio": 1.8,
+  "Total_Cash": 2000000000.0,
+  "Total_Debt": 8000000000.0,
+  "Total_Revenue": 20000000000.0,
+  "EBITDA": 3600000000.0,
+  "Enterprise_Value": 46000000000.0,
+  "Market_Cap": 40000000000.0,
+  "Dividend_Yield": 0.012,
+  "Payout_Ratio": 0.25,
+  "Target_Mean": 72.43,
+  "Target_High": null,
+  "Target_Low": null,
+  "Analyst_Count": 12.0,
+  "High_52W": null,
+  "Low_52W": null,
+  "Float_Shares": 638644509.6122515,
+  "Short_Percent_Of_Float": 0.021,
+  "Company": "Keystone Utilities",
+  "Exchange": "NMS",
+  "Sector": "Utilities",
+  "Industry": "Utilities - Regulated Electric",
+  "City": "",
+  "State": "",
+  "Country": "United States",
+  "Website": "https://www.example.com/qzk0",
+  "Recommendation": "buy",
+  "Debt_To_Equity": 0.4
+ },
+ "checks": [
+  {
+   "Category": "Profitability",
+   "Check": "EPS (ttm)",
+   "Value": "0.61",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Return on equity",
+   "Value": "1.23",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Net profit margin",
+   "Value": "1.84",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Forward P/E",
+   "Value": "2.46",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Price / book",
+   "Value": "3.07",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "EV / EBITDA",
+   "Value": "3.68",
+   "Points": 3,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Debt / equity",
+   "Value": "4.30",
+   "Points": 6,
+   "Max": 10,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Current ratio",
+   "Value": "4.91",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Free cash flow",
+   "Value": "5.52",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Revenue growth",
+   "Value": "6.14",
+   "Points": 5,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Earnings growth",
+   "Value": "6.75",
+   "Points": 4,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Upside to mean target",
+   "Value": "7.37",
+   "Points": 4,
+   "Max": 6,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Recommendation (1 buy - 5 sell)",
+   "Value": "7.98",
+   "Points": 2,
+   "Max": 4,
+   "Verdict": "good"
+  }
+ ],
+ "signals": [
+  {
+   "Group": "Reverse split",
+   "Signal": "Reverse split in the last 12 months",
+   "Value": "none found",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Cash runway under 12 months",
+   "Value": "not burning cash",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Altman Z'' under 1.1",
+   "Value": "",
+   "Hit": null
+  },
+  {
+   "Group": "Delisting",
+   "Signal": "Price under $1 (exchange minimum bid)",
+   "Value": "61.38",
+   "Hit": false
+  },
+  {
+   "Group": "Warning sign",
+   "Signal": "Current ratio under 1",
+   "Value": "1.80",
+   "Hit": false
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"chain": {"level": "NONE", "provider": "", "event": "", "tried": []}, "pool": "", "symbols": 2, "fresh": 2, "written": 0, "failed": {}, "files": [], "log": ["2 companies, 2 fresh, 0 to read"]}

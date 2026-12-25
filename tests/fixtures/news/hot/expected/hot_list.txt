@@ -1,0 +1,3 @@
+1797238871 rc=0 {"kind":"list","file":"/data/osa_data/hot_list.json","entries":22,"up":17,"down":5,"facts_table":"no Finviz Elite table (var/osa_market_reader/finviz_info.csv)"}
+1797268000 rc=0 {"kind":"list","file":"/data/osa_data/hot_list.json","entries":86,"up":78,"down":8,"facts_table":"no Finviz Elite table (var/osa_market_reader/finviz_info.csv)"}
+1797296368 rc=0 {"kind":"list","file":"/data/osa_data/hot_list.json","entries":99,"up":88,"down":11,"facts_table":"no Finviz Elite table (var/osa_market_reader/finviz_info.csv)"}

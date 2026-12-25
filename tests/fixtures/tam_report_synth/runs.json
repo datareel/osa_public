@@ -1,0 +1,38 @@
+[
+ {
+  "prod_root": "prod_root",
+  "out": "out",
+  "argv": [
+   "replay",
+   "tam-report",
+   "--now",
+   "1796772600",
+   "--symbols",
+   "QZTA,QZTB,QZTC,QZTD,QZTE,bad!"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "out": "out",
+  "argv": [
+   "replay",
+   "tam-report",
+   "--now",
+   "1796774400",
+   "--extra",
+   "{in}/tam_top10.csv"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yfund",
+  "out": "out_yfund",
+  "argv": [
+   "replay",
+   "tam-report",
+   "--now",
+   "1796772600",
+   "--symbols",
+   "QZTA,QZTC,QZTZ"
+  ]
+ }
+]

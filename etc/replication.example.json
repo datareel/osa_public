@@ -1,0 +1,26 @@
+{
+ "description": "The memory databases' replication to the backup node (A26, A31; docs/memory_replication.md). Copy to $OSA_PROD_DATA/etc/replication.json on the PRIMARY node and set enabled to true only with the owner's go; the job memory_repl_send in etc/jobs.json runs `osa memory repl send` every minute once it is enabled too. The command reaches the backup node with the existing `backup` ssh alias and runs `osa memory repl` there. databases: \"*\" = every memory database under memory/ (the trades, each AI core's, the learning database); or names. automate/osa_standby.sh replication on writes this file.",
+ "enabled": false,
+ "databases": [
+  "*"
+ ],
+ "backup": {
+  "description": "ssh to the backup node: replace backup.example.invalid with your backup node's host or ssh alias (an ssh config alias keeps the user and key out of this file). Batch mode, so a missing key or host key fails at once instead of asking. The remote command starts in the backup user's home folder, so the data root and the osa program are given relative to it: osa_prod_data and the osa_public checkout's osa_prod/cpp/bin/osa (built on the primary and copied there). osa gets status|apply --db NAME after these words; apply reads the batch on stdin.",
+  "command": [
+   "ssh",
+   "-o",
+   "BatchMode=yes",
+   "-o",
+   "ConnectTimeout=15",
+   "backup.example.invalid",
+   "env",
+   "OSA_PROD_DATA=osa_prod_data",
+   "osa_public/osa_prod/cpp/bin/osa",
+   "memory",
+   "repl"
+  ],
+  "timeout_sec": 120
+ },
+ "batch": 500,
+ "max_lag": 100
+}

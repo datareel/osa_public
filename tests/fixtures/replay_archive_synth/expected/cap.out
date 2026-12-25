@@ -1,0 +1,5 @@
+cap: would remove 2025/01/06/sip_run_inputs/production.t2.tar.gz (age tier 3: no run-input sets)
+cap: would repack 2025/01/07/sip_run_inputs/production.t1.tar.gz -> production.t2.tar.gz (age tier 3)
+cap: would repack 2026/09/01/sip_run_inputs/production.t1.tar.gz -> production.t2.tar.gz (age tier 2)
+cap: would repack 2026/09/01/sip_run_inputs/v2.t1.tar.gz -> v2.t2.tar.gz (age tier 2)
+cap: size 0 MB within the cap (150 GB)

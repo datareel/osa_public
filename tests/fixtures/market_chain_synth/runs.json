@@ -1,0 +1,172 @@
+[
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "quotes",
+   "--now",
+   "1796742030",
+   "--usec",
+   "616739"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "snapshots",
+   "--now",
+   "1796742030",
+   "--feed",
+   "sip"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "snapshots",
+   "--now",
+   "1796742030",
+   "--feed",
+   "boats"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "gainers",
+   "--now",
+   "1796742030"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "screener",
+   "--now",
+   "1796742030"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "fundamentals",
+   "--now",
+   "1796742030",
+   "--symbols",
+   "QZEE"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "argv": [
+   "replay",
+   "screener",
+   "--now",
+   "1796742630"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yahoo",
+  "out": "out_yahoo",
+  "argv": [
+   "replay",
+   "snapshots",
+   "--now",
+   "1796742090",
+   "--feed",
+   "sip"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yahoo",
+  "out": "out_yahoo",
+  "argv": [
+   "replay",
+   "gainers",
+   "--now",
+   "1796742090"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yahoo",
+  "out": "out_yahoo",
+  "argv": [
+   "replay",
+   "screener",
+   "--now",
+   "1796749230"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yahoo",
+  "out": "out_yahoo",
+  "argv": [
+   "replay",
+   "fundamentals",
+   "--now",
+   "1796749230",
+   "--symbols",
+   "QZEE"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "out": "out_fam",
+  "argv": [
+   "replay",
+   "fam-fundamentals",
+   "--now",
+   "1796742030",
+   "--no-pool",
+   "--symbols",
+   "QZMA,QZMB,qzmc,QZMD,QZME,QZMF,SPY,QZMA,QZMZ"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "out": "out_fam",
+  "argv": [
+   "replay",
+   "fam-fundamentals",
+   "--now",
+   "1796745630",
+   "--no-pool",
+   "--symbols",
+   "QZMA,QZMB",
+   "--epoch",
+   "1796742030.75"
+  ]
+ },
+ {
+  "prod_root": "prod_root",
+  "out": "out_fam",
+  "argv": [
+   "replay",
+   "fam-fundamentals",
+   "--now",
+   "1796749230",
+   "--max-age-h",
+   "1.5",
+   "--symbols",
+   "QZMD"
+  ]
+ },
+ {
+  "prod_root": "prod_root_yahoo",
+  "out": "out_fam_yahoo",
+  "argv": [
+   "replay",
+   "fam-fundamentals",
+   "--now",
+   "1796742030",
+   "--no-pool",
+   "--symbols",
+   "QZMA,QZMC,QZMF,QZMZ"
+  ]
+ }
+]

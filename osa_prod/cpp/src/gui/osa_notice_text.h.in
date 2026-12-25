@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// osa_notice_text.h.in: CMake writes <build>/generated/osa_notice_text.h from this, with the repo's NOTICE and
+// version.txt, for the Help menu's Legal Notices and About items (view_common.cpp AddOsaHelpMenu).
+#pragma once
+
+static const char OSA_NOTICE_TEXT[] = R"OSA_NOTICE(@OSA_NOTICE_TEXT@)OSA_NOTICE";
+static const char OSA_VERSION_TEXT[] = "@OSA_VERSION_TEXT@";

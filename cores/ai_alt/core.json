@@ -1,0 +1,27 @@
+{
+  "name": "ai_alt",
+  "description": "A second AI SIP core, shipped DISABLED as a stub. An AI model decides trade_plan/1 entries from the SIP candidates through the api backend (osa_prod/cpp/src/cores/api_model.h: one HTTPS request per decision, the key from the key store record ai/alt); the same executor places them. The same AI-core rules as ai_trader: in virtual it sets its own risk (D18), only the cash, the plan check, ai.max_cost_usd_per_day and the kill switch apply; its own AI memory. This public build ships no vendor transport and no prompts: the core makes no AI call until you add your own (docs/ai_cores.md \"The api backend\"). Not in the registry, never on the site.",
+  "enabled": false,
+  "run_mode": "virtual",
+  "osa_core": "ai_alt_trader",
+  "model": "ai_trader",
+  "regime": "any",
+  "settings": {
+    "virtual_cash": 25000, "max_position_dollars": 1000, "max_risk_per_trade": 25, "max_daily_loss": 10000000,
+    "max_total_exposure": 25000, "max_open_positions": 2, "max_trades_per_day": 0, "max_losses_per_day": 0,
+    "max_shares": 100000000, "min_price": 0.0001, "max_price": 1000000, "min_day_trade_score": 65,
+    "min_entry_reward_risk": 2.5, "min_stop_pct": 0, "max_stop_pct": 0,
+    "regular_entry_not_before": "09:30", "entry_end": "15:55", "flatten_at": "15:55", "pre_list_carry_until": "10:30", "extended_hours": true,
+    "pre_entry_not_before": "04:00", "pre_entry_end": "09:29", "post_entry_end": "19:40", "post_flatten_at": "19:55",
+    "entry_ttl_min": 30, "entry_ttl_away_pct": 0, "entry_ttl_hard_min": 0, "missed_entry": "half",
+    "no_reentry_after_stop": false, "split_min_reward_risk": 99,
+    "exit_trail": false, "breakeven_at_r": 0, "max_limit_drift_pct": 100
+  },
+  "ai": {
+    "backend": "api", "model": "example-model", "timeout_sec": 300, "every_min": 5, "every_min_ext": 5,
+    "max_cost_usd_per_day": 3, "price_in_usd_per_mtok": 0.30, "price_out_usd_per_mtok": 2.50,
+    "entry_ttl_min": 30, "marketable_pct": 0.1, "window_start": "08:00", "window_end": "11:00", "prompt_file": "trade_plan.md",
+    "memory": true, "review_at": "16:30", "review_prompt_file": "daily_review.md", "max_notes_kb": 16,
+    "max_setups_kb": 16, "memory_trades_in_context": 30, "memory_share_from": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "charts": 0,
+ "errors": [],
+ "files": [
+  "screeners/sip/reports/sip_daytrade_pre.inc.html",
+  "screeners/sip/reports/sip_movers_pre.inc.html",
+  "screeners/sip/reports/sip_daytrade_regular.inc.html",
+  "screeners/sip/reports/sip_daytrade_post.inc.html",
+  "screeners/sip/reports/sip_movers_post.inc.html",
+  "screeners/sip/reports/sip_daytrade_night.inc.html",
+  "screeners/sip/reports/sip_report.inc.html"
+ ],
+ "from": "@TMP@/from",
+ "legacy_columns": false,
+ "missing": [
+  "sip_movers_regular.csv"
+ ],
+ "out": "@TMP@/pages_one"
+}

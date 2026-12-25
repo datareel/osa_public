@@ -1,0 +1,7 @@
+{
+ "description": "ocacore.com /stocks: which cores are published and under which code name (osa export site). The reviewed copy; the one in use is $OSA_PUBLIC_DATA/etc/ocacore_site.json. A core with no code name here is never published. show_ai false leaves the AI Trader out of the file. private_words: more words never published (names of people or private cores).",
+ "show_ai": true,
+ "ai_core": "ai_trader",
+ "code_names": {"public": "phobos", "ai_trader": "deimos"},
+ "private_words": []
+}

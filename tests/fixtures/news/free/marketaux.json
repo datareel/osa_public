@@ -1,0 +1,3 @@
+{"meta": {"found": 2, "returned": 2, "limit": 3, "page": 1}, "data": [
+ {"uuid": "x1", "title": "Efgh Corp raises its full year forecast", "description": "", "snippet": "Efgh now sees higher sales.", "url": "https://example.invalid/x1", "published_at": "2026-12-11T14:05:00.000000Z", "source": "example.invalid", "entities": [{"symbol": "EFGH"}, {"symbol": "OTHR"}]},
+ {"uuid": "x2", "title": "A story about a stock nobody asked for", "description": "x", "url": "https://example.invalid/x2", "published_at": "2026-12-11T14:06:00.000000Z", "source": "example.invalid", "entities": [{"symbol": "OTHR"}]}]}

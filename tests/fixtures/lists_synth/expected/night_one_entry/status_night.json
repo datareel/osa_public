@@ -1,0 +1,11 @@
+{
+ "failures_in_row": 0,
+ "file": "@TMP@/night_one_entry/prod_root/staging/osa_data/screeners/sip/reports/sip_daytrade_night.inc.html",
+ "last_message": "night list: 3 picks written (@TMP@/night_one_entry/prod_root/staging/osa_data/screeners/sip/reports/sip_daytrade_top10_night.csv)\n    night QZM1 refused: technical check failed: RSI 88 > 85 (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=pass;rsi=fail;trend=pass)\n    night QZM2 refused: technical check failed: daily trend bearish (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=pass;rsi=pass;trend=fail)\n    night QZN5 refused: insufficient technical data (2 of 3 checks have data) (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=na;rsi=pass;trend=na)\n    night QZP1 refused: insufficient technical data (1 of 3 checks have data) (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=na;rsi=na;trend=na)",
+ "last_rc": 0,
+ "last_source": "recorded recorded_full.csv",
+ "last_success": "2026-12-14T22:30:03",
+ "last_try": "2026-12-14T22:30:03",
+ "list": "night",
+ "rows": 3
+}

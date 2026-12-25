@@ -1,0 +1,1 @@
+{"chain": {"level": "PASS", "provider": "yfinance", "event": "", "tried": ["yfinance: ok"]}, "symbols": 4, "answered": 4, "files": ["market/inputs/inputs.json"], "log": ["yfinance: 4 of 4 symbols answered"]}

@@ -1,0 +1,24 @@
+{
+ "call_put_ratio": 99.0,
+ "call_volume": 1000,
+ "epoch": 1797001140,
+ "flags": [
+  "heavy_call_volume",
+  "otm_call_buying"
+ ],
+ "near_call_volume": 900,
+ "near_put_volume": 0,
+ "otm_call_volume": 0,
+ "otm_put_volume": 0,
+ "put_volume": 0,
+ "schema": "ooa_options_activity/1",
+ "spot": 10.0,
+ "ticker": "GGG",
+ "time": "2026-12-11T09:59:00",
+ "unusual": [],
+ "unusual_call_at_ask": 0,
+ "unusual_call_volume": 0,
+ "unusual_contracts": 0,
+ "unusual_put_at_ask": 0,
+ "unusual_put_volume": 0
+}

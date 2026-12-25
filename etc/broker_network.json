@@ -1,0 +1,5 @@
+{
+ "schema": "broker_network/1",
+ "enabled": false,
+ "description": "The broker HTTPS transport's global switch (docs/live_path.md, Network transport). Off as shipped: no broker call can leave the process. The owner turns it on in $OSA_PROD_DATA/etc/broker_network.json (that copy counts first); even then a call goes only for a PROD core whose run_mode, live_limits, promotion and switch hold for the host's mode (paper hosts need paper, live hosts need live). Only true or false; any other key or value counts as off."
+}

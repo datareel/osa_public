@@ -1,0 +1,1 @@
+{"chain": {"level": "PASS", "provider": "finviz_elite", "event": "", "tried": ["finviz_elite: ok"]}, "symbols": 4, "answered": 4, "files": ["var/stock_market_data/finvizelite_profile_stock_table_20261208_100030_1796742030.csv", "market/inputs/inputs.json"], "log": ["finviz profile: downloaded (8 rows)"]}

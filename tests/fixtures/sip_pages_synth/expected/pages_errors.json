@@ -1,0 +1,19 @@
+{
+ "charts": 0,
+ "errors": [
+  "sip_daytrade_top10_post.csv: no archived run for it"
+ ],
+ "files": [],
+ "from": "@TMP@/from2",
+ "legacy_columns": true,
+ "missing": [
+  "sip_daytrade_top10_pre.csv",
+  "sip_movers_pre.csv",
+  "sip_daytrade_top10_regular.csv",
+  "sip_movers_regular.csv",
+  "sip_movers_post.csv",
+  "sip_daytrade_top10_night.csv",
+  "sip_daytrade_top10.csv / sip_candidates.csv"
+ ],
+ "out": "@TMP@/pages_errors"
+}

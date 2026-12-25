@@ -1,0 +1,586 @@
+{
+ "stamp": "20261208_133000",
+ "now": "2026-12-08T13:30:00",
+ "now_ns": 1796754600000000000,
+ "now_wall_ns": 1796736600000000000,
+ "phase": "regular",
+ "tickers": [
+  "QGXL",
+  "QGXS",
+  "QGPR"
+ ],
+ "settings": {
+  "source": "auto",
+  "finviz_tables": [
+   "overview",
+   "technical",
+   "performance",
+   "ownership"
+  ],
+  "finviz_avg_volume": "Over 2M",
+  "finviz_max_age": 8.0,
+  "finviz_sleep": 2.0,
+  "finviz_retries": 3,
+  "finviz_retry_wait": 60.0,
+  "finviz_timeout": 3600.0,
+  "yahoo_screens": [
+   "most_actives",
+   "day_gainers",
+   "day_losers",
+   "small_cap_gainers"
+  ],
+  "yahoo_count": 100,
+  "include_etfs": false,
+  "min_price": 2.0,
+  "news_min_price": 0.01,
+  "max_price": 150.0,
+  "min_avg_volume": 1000000,
+  "candidates": 6,
+  "movers_screen": true,
+  "movers_avg_volume": "Over 300K",
+  "movers_min_rel_volume": 1.5,
+  "movers_min_price": 3.0,
+  "movers_top": 25,
+  "movers_min_change": 0.02,
+  "gainers_screen": true,
+  "finviz_countries": "auto",
+  "gainers_avg_volume": "Over 100K",
+  "gainers_min_price": 3.0,
+  "alpaca_gainers": true,
+  "alpaca_gainers_min_price": 2.0,
+  "alpaca_gainers_min_dollar_volume": 3000000.0,
+  "alpaca_gainers_max_spread_pct": 3.0,
+  "alpaca_gainers_top": 3,
+  "bar_cache": true,
+  "alpaca_losers": true,
+  "afterhours_min_volume": 10000,
+  "history": "2mo",
+  "min_bars": 40,
+  "fresh_bars": 5,
+  "news_days": 3,
+  "min_score": 50.0,
+  "list_min_score": 30.0,
+  "top": 10,
+  "show_swing_lists": false,
+  "daytrade_top": 10,
+  "daytrade_candidates": 25,
+  "daytrade_mover_bars": 10,
+  "daytrade_gainers": 4,
+  "daytrade_gainer_slots": 5,
+  "session_gainer_slots": -1,
+  "session_gainer_min_move": 0.2,
+  "daytrade_min_score": 30.0,
+  "news_hot": true,
+  "daytrade_news_slots": 3,
+  "news_hot_max_age_min": 300,
+  "profile_source": "yahoo",
+  "fetch_source": "cpp",
+  "separate_finviz_exports": false,
+  "model_params": {
+   "volume_steps": [
+    [
+     4,
+     25
+    ],
+    [
+     3,
+     21
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     1.5,
+     10
+    ],
+    [
+     1.2,
+     5
+    ]
+   ],
+   "move_steps": [
+    [
+     0.1,
+     15
+    ],
+    [
+     0.06,
+     12
+    ],
+    [
+     0.03,
+     8
+    ],
+    [
+     0.015,
+     4
+    ]
+   ],
+   "range_steps": [
+    [
+     0.06,
+     10
+    ],
+    [
+     0.04,
+     7
+    ],
+    [
+     0.025,
+     4
+    ],
+    [
+     0.015,
+     2
+    ]
+   ],
+   "short_steps": [
+    [
+     0.2,
+     4
+    ],
+    [
+     0.1,
+     2
+    ]
+   ],
+   "catalyst_tagged": 10,
+   "catalyst_news": 6,
+   "sar_fresh": 10,
+   "sar_aligned": 4,
+   "macd_fresh": 10,
+   "macd_rising": 6,
+   "macd_aligned": 3,
+   "trend_strong_adx": 25,
+   "trend_adx": 20,
+   "trend_strong": 8,
+   "trend_aligned": 5,
+   "trend_weak": 2,
+   "breakout_full": 8,
+   "breakout_near": 3,
+   "breakout_near_long": 0.98,
+   "breakout_near_short": 1.02,
+   "squeeze_max": 4,
+   "small_float": 20000000.0,
+   "small_float_points": 2,
+   "stop_atr": 1.5,
+   "direction_votes": 2,
+   "sip": {
+    "dt_move_steps": [
+     [
+      0.12,
+      25
+     ],
+     [
+      0.08,
+      20
+     ],
+     [
+      0.05,
+      14
+     ],
+     [
+      0.03,
+      8
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "dt_volume_steps": [
+     [
+      5,
+      15
+     ],
+     [
+      3,
+      12
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      1.5,
+      5
+     ]
+    ],
+    "dt_catalyst_tagged": 15,
+    "dt_catalyst_news": 8,
+    "dt_catalyst_earnings": 10,
+    "dt_catalyst_max": 15.0,
+    "dt_momentum_ext_steps": [
+     [
+      0.05,
+      15
+     ],
+     [
+      0.02,
+      10
+     ],
+     [
+      1e-06,
+      5
+     ]
+    ],
+    "dt_momentum_close_steps": [
+     [
+      0.8,
+      8
+     ],
+     [
+      0.6,
+      4
+     ]
+    ],
+    "dt_setup_points": 10,
+    "dt_setup_scale": 40,
+    "dt_small_float": 20000000.0,
+    "dt_small_float_points": 5,
+    "dt_short_float": 0.15,
+    "dt_short_points": 5,
+    "dt_squeeze_max": 10.0,
+    "dt_price_bands": [
+     [
+      1,
+      10,
+      10.0
+     ],
+     [
+      10,
+      20,
+      7.0
+     ],
+     [
+      20,
+      50,
+      3.0
+     ]
+    ],
+    "dt_rsi_overbought": 85,
+    "dt_rsi_penalty": 8,
+    "dt_gap_adr_x": 2,
+    "dt_gap_penalty": 8,
+    "dt_ah_fade": -0.03,
+    "dt_ah_penalty": 15,
+    "dt_dilution_penalty": 15,
+    "dt_bearish_penalty": 10,
+    "dt_high_risk_penalty": 15,
+    "dt_high_risk_warnings": 2,
+    "dt_pre_market_ext": 0.02,
+    "dt_session_rvol": 1.5,
+    "toxicity_scoring": "info",
+    "open_gainer_carry": true,
+    "provisional_bar": true,
+    "etf_spots": 2,
+    "etf_spot_min_change": 0.05,
+    "etf_list_rule": false,
+    "premium_seed": [],
+    "premium_allowlist": [],
+    "premium_denylist": [],
+    "premium_max": 20,
+    "premium_min_price": 20.0,
+    "premium_min_atr_usd": 4.0,
+    "premium_min_dollar_volume": 500000000.0,
+    "premium_min_market_cap": 2000000000.0,
+    "premium_atr_days": 14,
+    "premium_volume_days": 20,
+    "premium_max_age_hours": 84.0,
+    "premium_add_to_run": true,
+    "premium_from_universe": true,
+    "premium_spots": 3,
+    "premium_vwap_closes": 2,
+    "premium_range_points": 5.0,
+    "premium_range_cap_usd": 5.0,
+    "premium_spots_reserved": 2,
+    "premium_min_room_usd": 4.0,
+    "premium_stop_atr": 0.5,
+    "premium_stop_daily_atr": 0.25,
+    "premium_regime": "on",
+    "premium_regime_breadth": 0.5,
+    "premium_regime_spy_crash": -0.015,
+    "premium_regime_group_crash": -0.04,
+    "premium_regime_sync_share": 0.6,
+    "premium_regime_sync_bars": 6,
+    "premium_regime_symbols": [
+     "QGIA",
+     "QGIB",
+     "QGIC"
+    ],
+    "premium_regime_spy": "up_or_vwap",
+    "premium_start": "09:45",
+    "premium_crowded": [
+     "NVDA",
+     "AMD",
+     "MU",
+     "AVGO",
+     "ALAB",
+     "CRDO",
+     "ARM",
+     "MRVL",
+     "SMCI",
+     "LITE",
+     "SNDK",
+     "INTC",
+     "NBIS",
+     "CRWV",
+     "SOXX"
+    ],
+    "price_tier_max": 10.0,
+    "price_tier_sessions": "all",
+    "price_tier_exempt": "gainer,news,etf,pick",
+    "entry_full_score": 55,
+    "entry_full_rr": 1.5,
+    "plan_add_atr": 0.1,
+    "plan_stop_atr": 0.25,
+    "plan_t1_atr": 0.25,
+    "plan_t_step_atr": 0.1,
+    "session_move_steps": [
+     [
+      0.2,
+      35
+     ],
+     [
+      0.1,
+      30
+     ],
+     [
+      0.05,
+      22
+     ],
+     [
+      0.02,
+      14
+     ],
+     [
+      1e-06,
+      6
+     ]
+    ],
+    "session_catalyst": 10.0,
+    "session_day_weight": 0.5,
+    "session_news_weight": 0.5,
+    "sl_dip_share": 0.5,
+    "sl_dip_fallback": 0.01,
+    "sl_swing_share": 0.5,
+    "sl_swing_fallback": 0.04,
+    "sl_dip_min": 0.003,
+    "sl_dip_max": 0.08,
+    "sl_swing_min": 0.01,
+    "sl_swing_max": 0.25,
+    "sl_stop_swing": 0.6,
+    "sl_stop_min": 0.015,
+    "sl_add": 0.4,
+    "sl_targets": [
+     0.5,
+     1.0,
+     1.5,
+     2.0
+    ],
+    "etf_pool_3x": [
+     "SOXL",
+     "SOXS",
+     "TECL",
+     "TECS",
+     "TQQQ",
+     "SQQQ",
+     "SPXL",
+     "SPXS",
+     "UPRO",
+     "SPXU",
+     "UDOW",
+     "SDOW",
+     "TNA",
+     "TZA",
+     "URTY",
+     "SRTY",
+     "LABU",
+     "LABD",
+     "FNGU",
+     "FNGD",
+     "BULZ",
+     "BERZ",
+     "GDXU",
+     "GDXD",
+     "YINN",
+     "YANG",
+     "OILU",
+     "OILD",
+     "NRGU",
+     "WTID",
+     "FAS",
+     "FAZ",
+     "DPST",
+     "EDC",
+     "EDZ",
+     "TMF",
+     "TMV",
+     "DRN",
+     "DRV",
+     "CURE",
+     "PILL",
+     "NAIL",
+     "RETL",
+     "KORU",
+     "WEBL",
+     "DFEN",
+     "SHNY",
+     "HIBS",
+     "UTSL",
+     "JETD"
+    ],
+    "etf_allowlist": [],
+    "etf_denylist": [],
+    "etf_lookback": 10,
+    "etf_norm_lookback": 20,
+    "etf_max": 6,
+    "etf_min_atr_pct": 4.0,
+    "etf_min_intraday_range_pct": 3.5,
+    "etf_min_avg_volume": 1000000,
+    "etf_min_dollar_volume": 100000000,
+    "etf_max_age_hours": 36,
+    "etf_add_to_run": true,
+    "pick_slots": 3,
+    "pick_min_score": 0.0,
+    "finviz_picks_max": 5,
+    "finviz_picks_min_change": 0.1,
+    "finviz_picks_min_price": -1.0,
+    "finviz_picks_min_dollar_volume": 1000000.0,
+    "finviz_check_top": 20
+   }
+  },
+  "etf_effective": {
+   "file": "@TMP@/in/var/osa_sip_run_cpp/etf_effective.json",
+   "generated": "2026-12-08T09:20:00",
+   "age_hours": 4.167,
+   "selected": [
+    "QGXL",
+    "QGXS"
+   ],
+   "error": ""
+  },
+  "etf_overrides": {
+   "RFIX": {
+    "leverage": 1.0,
+    "inverse": false,
+    "note": "Simplify Bond Bull ETF: a bond fund, 'Bull' is not a leverage word here"
+   },
+   "FIAT": {
+    "leverage": 1.0,
+    "inverse": true,
+    "note": "YieldMax Short COIN Option Income: short COIN exposure through options (inverse, unleveraged)"
+   },
+   "WNTR": {
+    "leverage": 1.0,
+    "inverse": true,
+    "note": "YieldMax MSTR Short Option Income: short MSTR exposure through options (inverse, unleveraged)"
+   },
+   "CRSH": {
+    "leverage": 1.0,
+    "inverse": true,
+    "note": "YieldMax Short TSLA Option Income: short TSLA exposure through options"
+   },
+   "DIPS": {
+    "leverage": 1.0,
+    "inverse": true,
+    "note": "YieldMax Short NVDA Option Income: short NVDA exposure through options"
+   },
+   "SQQQ": {
+    "leverage": 3.0,
+    "inverse": true,
+    "note": "ProShares UltraPro Short QQQ"
+   },
+   "TQQQ": {
+    "leverage": 3.0,
+    "inverse": false,
+    "note": "ProShares UltraPro QQQ"
+   },
+   "SOXL": {
+    "leverage": 3.0,
+    "inverse": false,
+    "note": "Direxion Daily Semiconductor Bull 3X"
+   },
+   "SOXS": {
+    "leverage": 3.0,
+    "inverse": true,
+    "note": "Direxion Daily Semiconductor Bear 3X"
+   }
+  },
+  "premium_effective": {
+   "file": "@TMP@/in/var/osa_sip_run_cpp/premium_effective.json",
+   "generated": "{\"by\":\"list builder\"}",
+   "age_hours": 28.167,
+   "selected": [
+    "QGPR"
+   ],
+   "error": ""
+  },
+  "employees_effective": null,
+  "tiny_staff_max_employees": 50,
+  "crowdfunding_effective": null,
+  "market_regime": {},
+  "macro_tag": true,
+  "macro_list_events": "true",
+  "macro_pre_score_factor": 1.0,
+  "macro_record": null,
+  "profile_avg_volume": "Over 50K",
+  "profile_exchanges": "",
+  "finviz_exchanges": "",
+  "news_hot_min_score": 35.0,
+  "news_hot_block_down": true,
+  "news_hot_all": true,
+  "news_hot_all_max": 0,
+  "tech_gate": false,
+  "tech_min_rvol": 1.5,
+  "tech_min_hold": 0.5,
+  "tech_max_adr": 5.0,
+  "tech_max_rsi": 85.0,
+  "tech_low_slack": 0.002,
+  "tech_min_bars": 6,
+  "tech_min_coverage": 0.5,
+  "tech_min_data": 3,
+  "tech_required": [
+   "vwap",
+   "hold",
+   "rvol",
+   "higher_lows",
+   "extension",
+   "rsi",
+   "trend"
+  ],
+  "daytrade_lookback": 60,
+  "session_lists": true,
+  "session_min_score": 30.0,
+  "short_top": 0,
+  "short_min_score": 40.0,
+  "intraday": true,
+  "intraday_period": "2d",
+  "intraday_interval": "5m",
+  "market_index_symbols": [
+   "SPY",
+   "QQQ",
+   "SOXX"
+  ],
+  "intraday_timing": true,
+  "intraday_lookback_days": 10,
+  "chase_mode": "halfway",
+  "charts": true,
+  "chart_dpi": 110,
+  "bars_source": "auto",
+  "quote_band_pad": 0.25,
+  "quote_keep_days": 15,
+  "shares": 1000,
+  "confidence_lookback": 60,
+  "retries": 3,
+  "retry_wait": 2.0,
+  "request_delay": 2.0,
+  "batch_downloads": true,
+  "batch_chunk": 40,
+  "download_workers": 2,
+  "keep_runs": 60,
+  "site_url": "https://ocacore.com/stocks/sip",
+  "extra": {}
+ }
+}

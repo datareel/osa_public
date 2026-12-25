@@ -1,0 +1,1 @@
+{"corporate_actions": {"reverse_splits": [{"symbol": "QZMB", "new_rate": 1, "old_rate": 10, "ex_date": "2026-03-02", "process_date": "2026-03-02"}, {"symbol": "QZMB", "new_rate": 1, "old_rate": 20, "ex_date": "2027-01-04", "process_date": "2027-01-04"}]}, "next_page_token": null}

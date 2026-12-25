@@ -1,0 +1,1 @@
+{"chain": {"level": "PASS", "provider": "yfinance_screens", "event": "", "tried": ["yfinance_screens: ok"]}, "rows": 8, "files": ["var/osa_screener/universe.csv"], "log": ["Yahoo most_actives: 8 stocks", "Yahoo day_gainers: 6 stocks", "Yahoo day_losers: 2 stocks", "yfinance_screens small_cap_gainers: Yahoo: no such screen"]}

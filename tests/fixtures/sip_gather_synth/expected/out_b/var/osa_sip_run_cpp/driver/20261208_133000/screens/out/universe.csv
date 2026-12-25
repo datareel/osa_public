@@ -1,0 +1,7 @@
+Ticker,Company,Sector,Industry,Price,Change,Volume,Avg_Volume,Market_Cap,Source,Pre_Score
+QGAC,Corvale Genomics,Healthcare,Biotechnology,6.35,0.2451,22000000.0,3500000.0,158750000.0,Nasdaq screener,70.0
+QGAF,Fenwold Mining,Basic Materials,Gold,3.05,0.1296,9000000.0,1200000.0,76250000.0,Nasdaq screener,65.9
+QGAJ,Jessamy Solar,Technology,Solar,23.4,0.1584,7600000.0,1800000.0,585000000.0,Nasdaq screener,63.8
+QGAB,Ashbrook Turbines,Industrials,Specialty Machinery,14.2,0.127,4800000.0,2100000.0,355000000.0,Nasdaq screener,43.7
+QGAE,Elmscar Software,Technology,Software - Application,88.5,0.1062,6100000.0,2500000.0,2212500000.0,Nasdaq screener,40.8
+QGAK,Kestrow Banks,Financial,Banks - Regional,32.1,-0.0093,900000.0,1500000.0,802500000.0,Nasdaq screener,6.7

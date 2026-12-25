@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "osa"
+version = "2026.208a1"
+description = "OSA, the Python code base: the Open Stock Analysis engine's rules in plain Python (development only, no trading)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "GPL-3.0-or-later"}
+authors = [{name = "DataReel Software Development"}]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+    "Operating System :: POSIX",
+]
+
+[project.scripts]
+osa = "osa.cli.osa_cli:main"
+osa_services = "osa.cli.osa_services:main"
+
+[project.optional-dependencies]
+crosscheck = ["pandas", "numpy"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["osa*"]

@@ -1,0 +1,9 @@
+{
+  "name": "tqqq_trend",
+  "description": "A placeholder for a private edge core: its rules and settings are not published (docs/engine/edge_cores.md). The model edge_rules is a private core stub in this tree: it places no order. Off.",
+  "enabled": false,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "edge_rules",
+  "edge": { "setup": "index_trend" }
+}

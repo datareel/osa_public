@@ -1,0 +1,1 @@
+{"chain": {"level": "PASS", "provider": "alpaca_sip", "event": "", "tried": ["alpaca_sip: ok"]}, "feed": "sip", "symbols": 8, "file": "{out}/market/snapshots/sip/1796742030.json"}

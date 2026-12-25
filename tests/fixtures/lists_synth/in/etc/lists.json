@@ -1,0 +1,29 @@
+{
+ "_comment": "synthetic lists settings",
+ "etf_pool_3x": [
+  "QZA1",
+  "QZB1",
+  "QZC1",
+  "QZD1",
+  "QZE1",
+  "QZF1",
+  "QZG1",
+  "QZH1"
+ ],
+ "etf_max": 3,
+ "etf_min_avg_volume": 200000,
+ "etf_min_dollar_volume": 5000000,
+ "premium_seed": [
+  "QZS1",
+  "QZS2"
+ ],
+ "premium_allowlist": [
+  "QZS3"
+ ],
+ "premium_denylist": [
+  "QZS9"
+ ],
+ "premium_max": 4,
+ "asset_names_min": 3,
+ "night_top": 4
+}

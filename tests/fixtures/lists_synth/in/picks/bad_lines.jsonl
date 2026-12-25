@@ -1,0 +1,4 @@
+not json
+{"action": "add"}
+
+{"id": "20261214080000-QZA1-000001", "ticker": "QZA1", "side": "long", "reason": "", "source": "finviz:gainers", "created": "2026-12-14T08:00:00", "expires": "day", "expires_at": "2026-12-14T20:00:00", "size_factor": 1.0, "sessions": ["pre", "regular", "post"], "priority": 1, "action": "add"}

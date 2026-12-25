@@ -1,0 +1,36 @@
+{
+ "model": "tam",
+ "generated": "2026-12-14 20:30:01",
+ "kind": "full",
+ "analyzed": 16,
+ "failed": 1,
+ "universe": "tables",
+ "top10": [
+  "QZN0",
+  "QZG0",
+  "QZE0"
+ ],
+ "active_plans": 3,
+ "open_positions": 3,
+ "closed_plans": 0,
+ "pool": [
+  "QZB0",
+  "QZG0",
+  "QZF0",
+  "QZC0",
+  "QZA0",
+  "QZD0",
+  "QZH0",
+  "QZL0",
+  "QZO0",
+  "QZE0",
+  "QZN0",
+  "QZM0",
+  "QZJ0",
+  "QZS0",
+  "QZK0",
+  "QZI0",
+  "QZT0"
+ ],
+ "full_run": "2026-12-14 20:30:01"
+}

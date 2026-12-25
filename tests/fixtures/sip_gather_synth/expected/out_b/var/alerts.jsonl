@@ -1,0 +1,1 @@
+{"day":"2026-12-08","key":"sip_gather_profile_missing","level":"error","source":"osa_data_sip_gather","text":"sip gather: WARN the Finviz profile table is missing: no profile table in the last 90 minutes; check the market_fundamentals job","time":"2026-12-08T13:30:00"}

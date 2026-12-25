@@ -1,0 +1,57 @@
+<!-- OSA TAM report (index), Datareel Software Development. Include file: style with osa_trend.css; see https://ocacore.com/stocks/ -->
+<div class="osa osa-index">
+<nav class="osa-crumbs" aria-label="Breadcrumb"><a href="https://ocacore.com/stocks/">OSA</a><span aria-hidden="true">/</span><a href="../../../all_stocks/summary_reports/all_stocks_summary.html">All stocks</a><span aria-hidden="true">/</span><span>qz watch lists</span></nav>
+<div id="osa-wl-index">
+<h1>qz watch lists</h1>
+<p class="osa-sub">1 watch lists, 2 tickers. Open a watch list for its buy and sell targets,
+most bullish first;
+click a column heading to sort by it. Updated 2026-12-08 19:00:00.</p>
+<p class="osa-runinfo">Last run 2026-12-08 19:00:00: 3 of 3 tickers analyzed.</p><div class="osa-wl-tools" hidden><button type="button" data-osa-wl="open">Expand all</button>
+<button type="button" data-osa-wl="close">Collapse all</button></div>
+<details class="osa-wl"><summary><span class="osa-wl-name">Swing</span><span class="osa-wl-count">2 tickers</span><span class="osa-wl-badges"><span class="osa-badge osa-sell">2 SELL</span></span><a class="osa-wl-link" href="swing.html">Full report</a></summary>
+<div class="osa-wl-body"><table class="osa-wl-table"><thead><tr><th data-sort="text" aria-sort="none"><button type="button">Ticker</button></th><th data-sort="text" aria-sort="none"><button type="button">Action</button></th><th data-sort="text" aria-sort="none"><button type="button">Trend</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Close</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Buy 1</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Buy 2</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Sell 1</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Sell 2</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Stop</button></th><th data-sort="text" aria-sort="none"><button type="button">Trend end</button></th><th class="osa-num" data-sort="num" aria-sort="none"><button type="button">Price at end</button></th><th data-sort="text" aria-sort="none"><button type="button">Earnings</button></th><th data-sort="text" aria-sort="none"><button type="button">As of</button></th></tr></thead><tbody><tr><td class="osa-tick"><a href="../../../all_stocks/QZTA/QZTA.html">QZTA</a></td><td data-v="2"><span class="osa-badge osa-sell">SELL</span></td><td data-v="0"><span class="osa-badge osa-buy">Bullish</span></td><td class="osa-num" data-v="34.6307">34.63</td><td class="osa-num" data-v="32.719">32.72</td><td class="osa-num" data-v="">&ndash;</td><td class="osa-num" data-v="35.058">35.06</td><td class="osa-num" data-v="35.4853">35.49</td><td class="osa-num" data-v="33.2951">33.30</td><td data-v="">&ndash;</td><td class="osa-num" data-v="">&ndash;</td><td data-v="2026-12-18">2026-12-18</td><td data-v="2026-12-08">2026-12-08</td></tr><tr><td class="osa-tick"><a href="../../../all_stocks/QZTE/QZTE.html">QZTE</a></td><td data-v="2"><span class="osa-badge osa-sell">SELL</span></td><td data-v="0"><span class="osa-badge osa-buy">Bullish</span></td><td class="osa-num" data-v="325.5268">325.53</td><td class="osa-num" data-v="303.5544">303.55</td><td class="osa-num" data-v="">&ndash;</td><td class="osa-num" data-v="329.5872">329.59</td><td class="osa-num" data-v="333.6476">333.65</td><td class="osa-num" data-v="315.1646">315.16</td><td data-v="">&ndash;</td><td class="osa-num" data-v="">&ndash;</td><td data-v="">&ndash;</td><td data-v="2026-12-08">2026-12-08</td></tr></tbody></table></div></details>
+<p class="osa-note">Buy targets are where to buy on a pull back or down trend, sell targets where to take profit on an
+up trend. Trend end is the projected end of the current trend and Price at end the projected price then.</p>
+</div>
+<script>(function () {
+  var root = document.getElementById('osa-wl-index');
+  if (!root) return;
+  var tools = root.querySelector('.osa-wl-tools');
+  tools.hidden = false;
+  tools.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var open = b.getAttribute('data-osa-wl') === 'open';
+    root.querySelectorAll('details.osa-wl').forEach(function (d) { d.open = open; });
+  });
+  // Sort a watch list table by a column heading, click again to reverse. Cells carry their sort value
+  // in data-v ('' is blank, always last); ties keep the most bullish first order of the page.
+  function key(td, num) {
+    var v = td.hasAttribute('data-v') ? td.getAttribute('data-v') : td.textContent.trim();
+    if (v === '') return null;
+    if (!num) return v;
+    var x = Number(v); return isFinite(x) ? x : null;
+  }
+  root.querySelectorAll('table.osa-wl-table').forEach(function (table) {
+    var tbody = table.tBodies[0];
+    Array.prototype.forEach.call(tbody.rows, function (tr, i) { tr.setAttribute('data-i', i); });
+    table.tHead.addEventListener('click', function (e) {
+      var th = e.target.closest('th'); if (!th) return;
+      var col = th.cellIndex, num = th.getAttribute('data-sort') === 'num';
+      var dir = th.getAttribute('aria-sort') === 'none' ? (num ? -1 : 1)
+              : th.getAttribute('aria-sort') === 'ascending' ? -1 : 1;
+      table.tHead.querySelectorAll('th').forEach(function (h) { h.setAttribute('aria-sort', 'none'); });
+      th.setAttribute('aria-sort', dir < 0 ? 'descending' : 'ascending');
+      var rows = Array.prototype.slice.call(tbody.rows);
+      rows.sort(function (a, b) {
+        var va = key(a.cells[col], num), vb = key(b.cells[col], num);
+        var d = 0;
+        if (va === null || vb === null) d = va === vb ? 0 : va === null ? 1 : -1;   // blanks last
+        else d = (num ? va - vb : va.localeCompare(vb, undefined, {numeric: true, sensitivity: 'base'})) * dir;
+        return d || a.getAttribute('data-i') - b.getAttribute('data-i');
+      });
+      rows.forEach(function (tr) { tbody.appendChild(tr); });
+    });
+  });
+})();</script>
+<p class="osa-footer"><a href="https://ocacore.com/stocks/">OSA TAM</a> (Open Stock Analysis Technical Analysis Model) by Datareel Software Development. Rules based estimate from public market data. It is not financial advice and it cannot foresee events that move a stock. Do your own research.</p>
+</div>

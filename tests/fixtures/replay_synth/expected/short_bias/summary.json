@@ -1,0 +1,22 @@
+{
+ "core": "short_bias",
+ "day": "2026-12-16",
+ "fills": 4,
+ "losses": 1,
+ "realized": 343.23,
+ "refusals": 0,
+ "round_trips": 2,
+ "trades": [
+  {
+   "pnl": -241.57,
+   "side": "short",
+   "symbol": "QZSB"
+  },
+  {
+   "pnl": 584.8,
+   "side": "short",
+   "symbol": "QZSA"
+  }
+ ],
+ "wins": 1
+}

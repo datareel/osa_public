@@ -1,0 +1,14 @@
+Rank,Ticker,Company,Sector,Industry,Country,Gap,Avg_Volume,Rel_Volume,Price,Change,Volume,AH_Change,AH_Close,AH_Volume,Day_Change,Day_Close,Source,Dollar_Volume,Spread_Pct,Reference_Close,Exchange
+1,QYG1,Ashgrove Therapeutics,Healthcare,Biotechnology,USA,0.0487,3219380.0,4.56,4.99,0.3785,14681583.0,0.3785,4.99,1761789.0,0.1753,3.62,Finviz after-hours gainers,,,,
+2,QYH3,Larchmont Devices,Technology,Computer Hardware,USA,0.0436,4671001.0,4.53,16.66,0.3201,21155970.0,,,,,,Alpaca SIP gainers,320301385.8,0.4,12.62,NASDAQ
+3,QYG3,Copperleaf Media,Communication Services,Internet Content & Information,China,-0.0335,2152100.0,4.5,3.13,0.3096,9683472.0,0.3096,3.13,1162016.0,-0.1115,2.39,Finviz after-hours gainers,,,,
+4,QYH2,Kestrel Point Software,Technology,Software - Application,USA,0.0261,2829991.0,4.65,43.89,0.2751,13149650.0,,,,,,Alpaca SIP gainers,506261525.0,0.4,34.42,NASDAQ
+5,QYG2,Birchline Robotics,Industrials,Specialty Industrial Machinery,USA,-0.0053,2427532.0,4.67,9.92,0.2702,11331889.0,0.2702,9.92,1359826.0,0.0441,7.81,Finviz after-hours gainers,,,,
+6,QYG9,Ivybridge Labs,Healthcare,Diagnostics & Research,USA,0.1189,3873653.0,4.55,7.8,0.2401,17628601.0,0.2401,7.8,2115432.0,0.4662,6.29,Finviz after-hours gainers,,,,
+7,QYG5,Elmstead Bio,Healthcare,Biotechnology,USA,0.0888,2999090.0,4.44,6.05,0.1886,13320234.0,0.1886,6.05,1598428.0,0.329,5.09,Finviz after-hours gainers,,,,
+8,QYG4,Dunmore Energy,Energy,Oil & Gas E&P,USA,0.0047,4911586.0,4.49,15.33,0.1605,22054215.0,0.1605,15.33,2646505.0,0.0345,13.21,Finviz after-hours gainers,,,,
+9,QYG6,Foxmoor Payments,Financial Services,Credit Services,USA,0.0047,6492953.0,4.73,19.29,0.1202,30681576.0,0.1202,19.29,3681789.0,0.0147,17.22,Finviz after-hours gainers,,,,
+10,QYG7,Glenrock Semis,Technology,Semiconductors,USA,0.0301,6032907.0,4.74,27.63,0.1096,28575828.0,0.1096,27.63,3429099.0,0.1023,24.9,Finviz after-hours gainers,,,,
+11,QYH4,Maplecrest Health,Healthcare,Medical Devices,USA,-0.0132,2105884.0,4.34,19.94,0.098,9141922.0,,,,,,Alpaca SIP gainers,170405426.1,0.4,18.16,NASDAQ
+12,QYG8,Hazelport Foods,Consumer Defensive,Packaged Foods,USA,-0.0029,2787069.0,4.43,11.0,0.0891,12344530.0,0.0891,11.0,1481343.0,-0.0223,10.1,Finviz after-hours gainers,,,,
+13,QYH1,Juniper Quay Mining,Basic Materials,Gold,Canada,0.0209,3633099.0,4.69,13.96,0.0805,17055040.0,0.0805,13.96,2046604.0,0.0821,12.92,Finviz after-hours gainers,,,,

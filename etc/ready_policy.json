@@ -1,0 +1,11 @@
+{
+ "schema": "ready_policy/1",
+ "description": "The readiness rules (CHANGELOG A497, docs/readiness.md \"The rules script\"): osa_prod/automate/osa_ready_policy.py reads the facts of `osa ready --print --json` and decides each row's level here, with no rebuild. $OSA_PROD_DATA/etc/ready_policy.json wins over this copy. news_pool: the owner's rule of 12/23, \"When all the sources fail we fail the readiness check otherwise just degraded state warning\": a news source down (the mailbox source email included) is a WARN that names every source down while any other news source in use answers, and a FAIL only when every one is down. levels: one row's level changed by hand, each {\"id\": \"key:benzinga\" (a shell pattern), \"from\": \"FAIL\", \"to\": \"WARN\", \"why\": \"...\"}; applied after news_pool.",
+ "news_pool": {
+  "enabled": true,
+  "groups": [
+   "news"
+  ]
+ },
+ "levels": []
+}

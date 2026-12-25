@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "mailbox": "INBOX",
+  "screen_inbox": true,
+  "mark_seen": true,
+  "processed_mailbox": "OSA/processed_news",
+  "max_messages": 2000,
+  "rules": [
+    {
+      "name": "Benzinga Alerts",
+      "mailbox": "Benzinga_Alerts",
+      "senders": [
+        "alerts@alerts.example.com"
+      ],
+      "format": "benzinga",
+      "publisher": "Benzinga Alerts"
+    },
+    {
+      "name": "Wellstreet Bets",
+      "mailbox": "Wallstreet Bets",
+      "senders": [
+        "donotreply@letters.example.com",
+        "list-id:stockmarketloop.com>"
+      ],
+      "publisher": "Wallstreet Bets",
+      "body_tickers": false
+    }
+  ]
+}

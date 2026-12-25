@@ -1,0 +1,6 @@
+rc 0
+night list: 3 picks written (@TMP@/night_one_entry/prod_root/staging/osa_data/screeners/sip/reports/sip_daytrade_top10_night.csv)
+    night QZM1 refused: technical check failed: RSI 88 > 85 (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=pass;rsi=fail;trend=pass)
+    night QZM2 refused: technical check failed: daily trend bearish (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=pass;rsi=pass;trend=fail)
+    night QZN5 refused: insufficient technical data (2 of 3 checks have data) (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=na;rsi=pass;trend=na)
+    night QZP1 refused: insufficient technical data (1 of 3 checks have data) (vwap=na;hold=pass;rvol=na;higher_lows=na;extension=na;rsi=na;trend=na)

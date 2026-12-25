@@ -1,0 +1,2 @@
+{"id":1,"origin":"replay","price":40000,"purpose":"entry","qty":100,"side":"BUY","symbol":"QZRP","t":0,"tag":"b1","time":"2026-12-12T09:45:00","type":"fill"}
+{"id":2,"origin":"replay","price":44000,"purpose":"target","qty":100,"side":"SELL","symbol":"QZRP","t":0,"tag":"t1","time":"2026-12-12T10:30:00","type":"fill"}

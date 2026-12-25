@@ -1,0 +1,203 @@
+{
+ "epoch": 1797263555.75,
+ "row": {
+  "Ticker": "QZF0",
+  "Report": "QZF0/QZF0.html",
+  "FAM_Score": 88.0,
+  "FAM_Rating": "Strong",
+  "Coverage": 1.0,
+  "Score_Profitability": 88.0,
+  "Score_Valuation": 88.0,
+  "Score_Financial_health": 88.0,
+  "Score_Growth": 88.0,
+  "Score_Analyst_view": 88.0,
+  "Toxic_Status": "",
+  "Toxic_Reasons": "",
+  "Price": 553.58,
+  "Generated": "2026-12-14 10:50:00",
+  "FAM_Points": 88,
+  "FAM_Points_Available": 100,
+  "Trailing_EPS": 27.68,
+  "Forward_EPS": 30.754444444444445,
+  "Trailing_PE": 20.0,
+  "Forward_PE": 18.0,
+  "PEG": 1.1,
+  "Price_To_Book": 3.1,
+  "Book_Value": 178.57,
+  "EV_To_EBITDA": 11.0,
+  "ROE": 0.18,
+  "ROA": 0.06,
+  "Profit_Margin": 0.12,
+  "Operating_Margin": 0.18,
+  "Gross_Margin": 0.41,
+  "Revenue_Growth": 0.09,
+  "Earnings_Growth": 0.11,
+  "Free_Cash_Flow": 1400000000.0,
+  "Operating_Cash_Flow": 2100000000.0,
+  "Current_Ratio": 1.8,
+  "Total_Cash": 1750000000.0,
+  "Total_Debt": 7000000000.0,
+  "Total_Revenue": 17500000000.0,
+  "EBITDA": 3150000000.0,
+  "Enterprise_Value": 40250000000.0,
+  "Market_Cap": 35000000000.0,
+  "Dividend_Yield": 0.012,
+  "Payout_Ratio": 0.25,
+  "Target_Mean": 653.22,
+  "Target_High": null,
+  "Target_Low": null,
+  "Analyst_Count": 12.0,
+  "High_52W": null,
+  "Low_52W": null,
+  "Float_Shares": 61960330.93681129,
+  "Short_Percent_Of_Float": 0.021,
+  "Company": "Fernbank Logistics",
+  "Exchange": "NMS",
+  "Sector": "Industrials",
+  "Industry": "Trucking",
+  "City": "",
+  "State": "",
+  "Country": "United States",
+  "Website": "https://www.example.com/qzf0",
+  "Recommendation": "buy",
+  "Debt_To_Equity": 0.4
+ },
+ "checks": [
+  {
+   "Category": "Profitability",
+   "Check": "EPS (ttm)",
+   "Value": "5.54",
+   "Points": 5,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Return on equity",
+   "Value": "11.07",
+   "Points": 8,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Profitability",
+   "Check": "Net profit margin",
+   "Value": "16.61",
+   "Points": 7,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Forward P/E",
+   "Value": "22.14",
+   "Points": 8,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "Price / book",
+   "Value": "27.68",
+   "Points": 5,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Valuation",
+   "Check": "EV / EBITDA",
+   "Value": "33.21",
+   "Points": 5,
+   "Max": 5,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Debt / equity",
+   "Value": "38.75",
+   "Points": 10,
+   "Max": 10,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Current ratio",
+   "Value": "44.29",
+   "Points": 7,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Financial health",
+   "Check": "Free cash flow",
+   "Value": "49.82",
+   "Points": 8,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Revenue growth",
+   "Value": "55.36",
+   "Points": 8,
+   "Max": 8,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Growth",
+   "Check": "Earnings growth",
+   "Value": "60.89",
+   "Points": 7,
+   "Max": 7,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Upside to mean target",
+   "Value": "66.43",
+   "Points": 6,
+   "Max": 6,
+   "Verdict": "good"
+  },
+  {
+   "Category": "Analyst view",
+   "Check": "Recommendation (1 buy - 5 sell)",
+   "Value": "71.97",
+   "Points": 4,
+   "Max": 4,
+   "Verdict": "good"
+  }
+ ],
+ "signals": [
+  {
+   "Group": "Reverse split",
+   "Signal": "Reverse split in the last 12 months",
+   "Value": "none found",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Cash runway under 12 months",
+   "Value": "not burning cash",
+   "Hit": false
+  },
+  {
+   "Group": "Severe distress",
+   "Signal": "Altman Z'' under 1.1",
+   "Value": "",
+   "Hit": null
+  },
+  {
+   "Group": "Delisting",
+   "Signal": "Price under $1 (exchange minimum bid)",
+   "Value": "553.58",
+   "Hit": false
+  },
+  {
+   "Group": "Warning sign",
+   "Signal": "Current ratio under 1",
+   "Value": "1.80",
+   "Hit": false
+  }
+ ]
+}

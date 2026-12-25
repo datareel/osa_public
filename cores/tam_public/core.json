@@ -1,0 +1,39 @@
+{
+  "name": "tam_public",
+  "description": "TAM swing holds: the main TAM plan book, held over days (5-minute stops, daily fallback); 10 plans.",
+  "enabled": true,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "tam_rules",
+  "hold": {
+    "virtual_cash": 50000,
+    "plan_dollars": 5000,
+    "max_open_plans": 10,
+    "max_exposure": 50000,
+    "min_price": 1,
+    "buy_pad_pct": 1,
+    "sell_pad_pct": 1,
+    "start_day": "",
+    "open_at": "09:40",
+    "close_delay_min": 40,
+    "sell_on_drop": true,
+    "average_down": true,
+    "stop_rule": "disaster",
+    "stop_wider_mult": 2.0,
+    "disaster_stop_pct": 10
+  },
+  "memory": {
+    "enabled": true,
+    "mode": "shadow",
+    "lookback_days": 365,
+    "min_samples": 10,
+    "min_win_rate": 0.35,
+    "min_avg_r": 0.0,
+    "action": "skip",
+    "keys": [
+      "model",
+      "setup",
+      "price_band"
+    ]
+  }
+}

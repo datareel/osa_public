@@ -1,0 +1,5 @@
+{"model":"ai_trader","origin":"replay","reason":"[momentum long] over the premarket high on rising volume, 2.7R.","result":"placed","symbol":"QZAA","time":"2026-12-16T09:39:00","why":"placed"}
+{"model":"ai_trader","origin":"replay","reason":"[momentum long] holds the open's range, ~2R.","result":"placed","symbol":"QZAB","time":"2026-12-16T09:39:00","why":"placed"}
+{"model":"ai_trader","origin":"replay","reason":"[inverse fund] over its VWAP, ~2.9R.","result":"placed","symbol":"QZIX","time":"2026-12-16T13:11:00","why":"placed"}
+{"action":"flatten_skipped","origin":"replay","time":"2026-12-16T15:55:00","why":"flatten_at 15:55: an AI core in virtual is not flattened (C8)"}
+{"action":"flatten_skipped","origin":"replay","time":"2026-12-16T19:55:00","why":"post_flatten_at 19:55: an AI core in virtual is not flattened (C8)"}

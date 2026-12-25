@@ -1,0 +1,20 @@
+{
+ "core": "open_momentum",
+ "day": "2026-12-16",
+ "fills": 4,
+ "losses": 1,
+ "realized": -125.25,
+ "refusals": 10,
+ "round_trips": 2,
+ "trades": [
+  {
+   "pnl": -244.44,
+   "symbol": "QZAB"
+  },
+  {
+   "pnl": 119.19,
+   "symbol": "QZAF"
+  }
+ ],
+ "wins": 1
+}

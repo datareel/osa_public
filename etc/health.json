@@ -1,0 +1,6 @@
+{
+  "description": "The manager's health checks (osa.manager.health). Re-read every cycle; unknown keys are refused.",
+  "refusal_check_at": "11:00",
+  "refusal_min": 20,
+  "alert_daily_cap": 3
+}

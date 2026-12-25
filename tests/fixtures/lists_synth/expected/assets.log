@@ -1,0 +1,2 @@
+rc 0
+asset names: 5 names from Alpaca trading API /v2/assets (5 names) -> @TMP@/assets/prod_root/staging/osa_data/var/osa_sip_run_cpp/asset_names.json

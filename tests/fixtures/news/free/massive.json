@@ -1,0 +1,3 @@
+{"status": "OK", "count": 2, "results": [
+ {"id": "m1", "publisher": {"name": "Example Wire"}, "title": "Abcd Inc wins a $40 million contract", "published_utc": "2026-12-11T14:01:00Z", "article_url": "https://example.invalid/m1", "tickers": ["ABCD"], "description": "The award runs two years."},
+ {"id": "m2", "title": "Abcd Inc to present at a conference", "published_utc": "2026-12-11T13:30:00Z", "article_url": "https://example.invalid/m2", "tickers": ["ABCD", "ZZZZ"]}]}

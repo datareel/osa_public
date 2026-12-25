@@ -1,0 +1,182 @@
+{
+ "active": {
+  "QZW0": {
+   "id": "tam-QZW0-202612142030",
+   "model": "tam",
+   "product": "QZW0",
+   "name": "",
+   "issued": "2026-12-14T20:30:01.250000-05:00",
+   "issued_price": 170.29,
+   "score": 70.1,
+   "rating": "PULLBACK",
+   "reasons": "above the 50 and 200 day averages; 30d -4% vs SPY; broke the 55 day high; at a 52 week high",
+   "entry_low": 162.56526278648482,
+   "entry_high": 166.5471958203741,
+   "entry_by": "2026-12-24T13:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 160.97248957292913,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 156.99055653903986,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 153.80501011192845,
+   "stop_rule": "low",
+   "stop_text": "a trade at or under it sells everything",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 172.91828867459694,
+     "part": 0.3333333333333333,
+     "eta": "2027-01-06T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 179.28938152881977,
+     "part": 0.5,
+     "eta": "2027-01-26T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 188.84602081015402,
+     "part": 1.0,
+     "eta": "2027-02-24T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": null,
+   "time_stop": "2027-01-27T16:00:00-05:00",
+   "time_stop_text": "sell everything if Sell 1 has not been reached by then",
+   "max_hold": "2027-03-24T16:00:00-04:00",
+   "reviews": [],
+   "breakeven_after": 1,
+   "notes": [],
+   "meta": {},
+   "cooldown_days": 3.0,
+   "status": "WAITING",
+   "entered": null,
+   "current_stop": 153.80501011192845,
+   "held": 0.0,
+   "filled_weight": 0.0,
+   "cost": 0.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T20:30:01.250000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 170.29",
+     "price": 170.29
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T20:30:01.250000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  },
+  "QZG0": {
+   "id": "tam-QZG0-202612142030",
+   "model": "tam",
+   "product": "QZG0",
+   "name": "Glasshouse Media",
+   "issued": "2026-12-14T20:30:01.250000-05:00",
+   "issued_price": 126.0,
+   "score": 64.5,
+   "rating": "BUY",
+   "reasons": "above the 50 and 200 day averages; 30d -5% vs SPY; pulled back to the 21 day EMA; 2.1 ATR to the 52 week high",
+   "entry_low": 124.45111755230947,
+   "entry_high": 126.0,
+   "entry_by": "2026-12-18T16:00:00-05:00",
+   "entry_weight": 0.5,
+   "adds": [
+    {
+     "label": "Average down 1",
+     "price": 121.52682427638544,
+     "weight": 0.25,
+     "filled": null
+    },
+    {
+     "label": "Average down 2",
+     "price": 118.3316987595179,
+     "weight": 0.25,
+     "filled": null
+    }
+   ],
+   "stop": 115.77559834602387,
+   "stop_rule": "low",
+   "stop_text": "a trade at or under it sells everything",
+   "targets": [
+    {
+     "label": "Sell 1",
+     "price": 129.71815,
+     "part": 0.3333333333333333,
+     "eta": "2026-12-30T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 2",
+     "price": 136.22440165397614,
+     "part": 0.5,
+     "eta": "2027-01-26T16:00:00-05:00",
+     "hit": null
+    },
+    {
+     "label": "Sell 3",
+     "price": 143.89270289445824,
+     "part": 1.0,
+     "eta": "2027-02-24T16:00:00-05:00",
+     "hit": null
+    }
+   ],
+   "runner": null,
+   "time_stop": "2027-01-14T16:00:00-05:00",
+   "time_stop_text": "sell everything if Sell 1 has not been reached by then",
+   "max_hold": "2027-03-24T16:00:00-04:00",
+   "reviews": [],
+   "breakeven_after": 1,
+   "notes": [],
+   "meta": {},
+   "cooldown_days": 3.0,
+   "status": "OPEN",
+   "entered": "2026-12-14T20:30:01.250000-05:00",
+   "current_stop": 115.77559834602387,
+   "held": 0.5,
+   "filled_weight": 0.5,
+   "cost": 63.0,
+   "proceeds": 0.0,
+   "events": [
+    {
+     "time": "2026-12-14T20:30:01.250000-05:00",
+     "kind": "issued",
+     "text": "Plan issued at 126.00",
+     "price": 126.0
+    },
+    {
+     "time": "2026-12-14T20:30:01.250000-05:00",
+     "kind": "buy",
+     "text": "Entry: bought 50% of the full size at 126.00",
+     "price": 126.0
+    }
+   ],
+   "warnings": {},
+   "checked": "2026-12-14T20:30:01.250000-05:00",
+   "closed": null,
+   "close_reason": "",
+   "close_price": null,
+   "result_pct": null
+  }
+ },
+ "closed": [],
+ "cooldown": {}
+}

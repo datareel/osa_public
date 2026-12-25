@@ -1,0 +1,779 @@
+{
+ "schema": "ready_config/1",
+ "description": "osa ready (docs/readiness.md), one file for both code bases: the C++ engine (osa ready) and the Python twin (osa.ready). Copy to $OSA_PROD_DATA/etc/ready.json (the twin: $OSA_PUBLIC_DATA/etc/ready.json) to change it. Key NAMES only, never a value. The thresholds, the data services' hours and the providers (paid first, then free) are read by both: a paid primary on a fallback is a FAIL, a free one a WARN. The engine also reads live_probes, broker_probes, first_broker, ai_timeout_sec, ssh_keys, site_pages and each provider's keys, logs, status_file, probe, log_tag, broker, mode and quota_tight; the twin accepts and ignores them (it runs no key, probe, broker, AI login, ssh or site page check: those rows SKIP). live_probes and broker_probes stay false as shipped: no probe leaves the host. site_pages.base_url is a placeholder: set your own site there.",
+ "live_probes": false,
+ "broker_probes": false,
+ "first_broker": "webull",
+ "disk_fail_gb": 10,
+ "disk_warn_gb": 25,
+ "bars_max_age_min": 20,
+ "news_max_age_min": 60,
+ "ooa_max_age_min": 30,
+ "ooa_from": "09:30",
+ "ooa_to": "16:15",
+ "ai_timeout_sec": 60,
+ "site_max_age_min": 45,
+ "site_from": "04:00",
+ "site_to": "20:15",
+ "feed_probe_after": "03:30",
+ "feed_probe_due": "03:40",
+ "fetcher_job_prefixes": [
+  "news_source_",
+  "news_chain",
+  "news_calendar",
+  "news_facts",
+  "lists_",
+  "market_feed",
+  "market_hourly_bars",
+  "market_hv_picks",
+  "market_tech_bars",
+  "market_history_",
+  "market_info_table",
+  "market_screener",
+  "market_fundamentals",
+  "market_gainers",
+  "market_snapshots",
+  "sip_quote_poller",
+  "feed_probe"
+ ],
+ "services": {
+  "news": {
+   "interval_sec": 300,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "the news service's hours; its status is written every few minutes (A156: 60 s failed a check between two writes)"
+  },
+  "screener": {
+   "interval_sec": 1800,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_screener every 30 min (04:00-20:00 trading days)"
+  },
+  "fundamentals": {
+   "interval_sec": 1800,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_fundamentals every 30 min (04:00-20:00 trading days)"
+  },
+  "calendar": {
+   "interval_sec": 14400,
+   "from": "04:00",
+   "to": "20:00",
+   "alert_only": true,
+   "description": "A156: news_calendar at 05:45, 12:45, 18:45 (stale after 12 h). A230: alert only (one free source, no paid or keyless economic calendar to fall back to): a FAIL is a WARN here and the chain alerts provider_down:calendar"
+  },
+  "fundamentals_facts": {
+   "interval_sec": 43200,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: news_facts once a day at 02:40 (stale after 36 h)"
+  },
+  "quotes_history_tam": {
+   "interval_sec": 43200,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_history_tam at 02:25 and 19:55, its follow-ups in market hours (stale after 36 h)"
+  },
+  "quotes_tam_report": {
+   "interval_sec": 43200,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_tam_report at 03:00 and 20:30 on weekdays (stale after 36 h)"
+  },
+  "fundamentals_tam_report": {
+   "interval_sec": 43200,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_tam_report at 03:00 and 20:30 on weekdays (stale after 36 h)"
+  },
+  "options_tam_report": {
+   "interval_sec": 43200,
+   "from": "04:00",
+   "to": "20:00",
+   "description": "A156: market_tam_report at 03:00 and 20:30 on weekdays (stale after 36 h)"
+  },
+  "quotes_history_fam": {
+   "interval_sec": 43200,
+   "nightly_at": "20:55",
+   "grace_min": 60,
+   "description": "A229: market_history_fam at 20:55 on trading days (its follow-ups add updates in market hours): judged by its nightly run (stale when not written since the last due 20:55 run, 60 min grace), not by 3 x 300 s"
+  },
+  "fundamentals_fam": {
+   "interval_sec": 43200,
+   "nightly_at": "20:45",
+   "grace_min": 60,
+   "description": "A229: market_fam_fundamentals at 20:45 on trading days: judged by its nightly run (stale when not written since the last due 20:45 run, 60 min grace), not by 3 x 300 s"
+  },
+  "quotes_snapshots_boats": {
+   "interval_sec": 300,
+   "from": "00:00",
+   "to": "04:00",
+   "description": "A156: the overnight (Blue Ocean) snapshots run 20:00-04:00 only: judged 00:00-04:00"
+  }
+ },
+ "providers": [
+  {
+   "name": "finviz",
+   "title": "Finviz Elite news",
+   "group": "news",
+   "paid": true,
+   "feed": "news/finviz",
+   "keys": [
+    {
+     "name": "FINVIZ_AUTH_TOKEN",
+     "from": "key_store",
+     "record": "news/finviz"
+    }
+   ],
+   "job": "news_chain",
+   "logs": [
+    "logs/jobs/news_chain.log"
+   ],
+   "status_file": "news/status/finviz.json",
+   "backup": [],
+   "probe": [],
+   "log_tag": "\"source\":\"finviz\""
+  },
+  {
+   "name": "alpaca",
+   "title": "Alpaca news",
+   "group": "news",
+   "paid": true,
+   "feed": "news/alpaca",
+   "keys": [
+    {
+     "name": "APCA_API_KEY_ID",
+     "from": "key_store",
+     "record": "news/alpaca"
+    },
+    {
+     "name": "APCA_API_SECRET_KEY",
+     "from": "key_store",
+     "record": "news/alpaca"
+    }
+   ],
+   "job": "news_chain",
+   "logs": [
+    "logs/jobs/news_chain.log"
+   ],
+   "status_file": "news/status/alpaca.json",
+   "backup": [],
+   "probe": [],
+   "log_tag": "\"source\":\"alpaca\""
+  },
+  {
+   "name": "benzinga",
+   "title": "Benzinga news",
+   "group": "news",
+   "paid": true,
+   "feed": "news/benzinga",
+   "keys": [
+    {
+     "name": "BENZINGA_API_KEY",
+     "from": "key_store",
+     "record": "news/benzinga"
+    }
+   ],
+   "job": "news_chain",
+   "logs": [
+    "logs/jobs/news_chain.log"
+   ],
+   "status_file": "news/status/benzinga.json",
+   "backup": [],
+   "probe": [],
+   "log_tag": "\"source\":\"benzinga\""
+  },
+  {
+   "name": "sec",
+   "title": "SEC EDGAR filings",
+   "group": "news",
+   "paid": false,
+   "feed": "news/sec",
+   "keys": [
+    {
+     "name": "OSA_SEC_USER_AGENT",
+     "from": "key_store",
+     "record": "news/sec"
+    }
+   ],
+   "job": "news_source_sec",
+   "logs": [
+    "logs/jobs/news_source_sec.log"
+   ],
+   "status_file": "news/status/sec.json",
+   "backup": [],
+   "probe": [],
+   "note": "the one source of the filings"
+  },
+  {
+   "name": "nasdaq_halts",
+   "title": "Nasdaq Trader halts",
+   "group": "news",
+   "paid": false,
+   "feed": "news/nasdaq_halts",
+   "keys": [],
+   "job": "news_source_nasdaq_halts",
+   "logs": [
+    "logs/jobs/news_source_nasdaq_halts.log"
+   ],
+   "status_file": "news/status/nasdaq_halts.json",
+   "backup": [],
+   "probe": []
+  },
+  {
+   "name": "wires",
+   "title": "Press release wires",
+   "group": "news",
+   "paid": false,
+   "feed": "news/wires",
+   "keys": [],
+   "job": "news_source_wires",
+   "logs": [
+    "logs/jobs/news_source_wires.log"
+   ],
+   "status_file": "news/status/wires.json",
+   "backup": [
+    "finviz",
+    "alpaca"
+   ],
+   "probe": []
+  },
+  {
+   "name": "finnhub",
+   "title": "Finnhub company news",
+   "group": "news",
+   "paid": false,
+   "feed": "news/finnhub",
+   "keys": [
+    {
+     "name": "FINNHUB_API_KEY",
+     "from": "key_store",
+     "record": "news/finnhub"
+    }
+   ],
+   "job": "news_source_finnhub",
+   "logs": [
+    "logs/jobs/news_source_finnhub.log"
+   ],
+   "status_file": "news/status/finnhub.json",
+   "backup": [
+    "finviz",
+    "alpaca",
+    "nasdaq",
+    "google"
+   ],
+   "probe": []
+  },
+  {
+   "name": "nasdaq",
+   "title": "Nasdaq company news",
+   "group": "news",
+   "paid": false,
+   "feed": "news/nasdaq",
+   "keys": [],
+   "job": "news_chain",
+   "logs": [
+    "logs/jobs/news_chain.log"
+   ],
+   "status_file": "news/status/nasdaq.json",
+   "log_tag": "\"source\":\"nasdaq\"",
+   "backup": [
+    "finviz",
+    "alpaca",
+    "finnhub",
+    "google"
+   ],
+   "probe": []
+  },
+  {
+   "name": "google",
+   "title": "Google News search",
+   "group": "news",
+   "paid": false,
+   "feed": "news/google",
+   "keys": [],
+   "job": "news_source_google",
+   "logs": [
+    "logs/jobs/news_source_google.log"
+   ],
+   "status_file": "news/status/google.json",
+   "backup": [
+    "finviz",
+    "alpaca",
+    "finnhub",
+    "nasdaq"
+   ],
+   "probe": []
+  },
+  {
+   "name": "massive",
+   "title": "Massive",
+   "group": "news",
+   "paid": false,
+   "feed": "news/massive",
+   "keys": [
+    {
+     "name": "MASSIVE_API_KEY",
+     "from": "key_store",
+     "record": "news/massive"
+    }
+   ],
+   "job": "news_source_massive",
+   "logs": [
+    "logs/jobs/news_source_massive.log"
+   ],
+   "status_file": "news/status/massive.json",
+   "backup": [
+    "finviz",
+    "alpaca"
+   ],
+   "probe": []
+  },
+  {
+   "name": "marketaux",
+   "title": "Marketaux",
+   "group": "news",
+   "paid": false,
+   "feed": "news/marketaux",
+   "keys": [
+    {
+     "name": "MARKETAUX_API_TOKEN",
+     "from": "key_store",
+     "record": "news/marketaux"
+    }
+   ],
+   "job": "news_source_marketaux",
+   "logs": [
+    "logs/jobs/news_source_marketaux.log"
+   ],
+   "status_file": "news/status/marketaux.json",
+   "backup": [
+    "finviz",
+    "alpaca"
+   ],
+   "quota_tight": true,
+   "probe": [],
+   "note": "daily quota"
+  },
+  {
+   "name": "alphavantage",
+   "title": "Alpha Vantage",
+   "group": "news",
+   "paid": false,
+   "keys": [
+    {
+     "name": "ALPHAVANTAGE_API_KEY",
+     "from": "key_store",
+     "record": "news/alphavantage"
+    }
+   ],
+   "job": "",
+   "backup": [
+    "finviz",
+    "alpaca"
+   ],
+   "quota_tight": true,
+   "probe": [],
+   "note": "not ported to osa_prod; daily quota"
+  },
+  {
+   "name": "fred",
+   "title": "FRED",
+   "group": "news",
+   "paid": false,
+   "feed": "market/fred",
+   "keys": [
+    {
+     "name": "FRED_API_KEY",
+     "from": "key_store",
+     "record": "news/fred"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "not ported to osa_prod (the macro calendar stays in the old OSA)"
+  },
+  {
+   "name": "email",
+   "title": "News email (IMAP)",
+   "group": "news",
+   "paid": false,
+   "feed": "news/email",
+   "keys": [
+    {
+     "name": "OSA_GMAIL_USER",
+     "from": "key_store",
+     "record": "alerts/gmail"
+    },
+    {
+     "name": "OSA_GMAIL_APP_PASSWORD",
+     "from": "key_store",
+     "record": "alerts/gmail"
+    }
+   ],
+   "job": "news_source_email",
+   "logs": [
+    "logs/jobs/news_source_email.log"
+   ],
+   "status_file": "news/status/email.json",
+   "backup": [
+    "finviz",
+    "alpaca"
+   ],
+   "probe": [],
+   "note": "the Benzinga e-mail alerts and the other mailbox rules (docs/news_service.md)"
+  },
+  {
+   "name": "pushover",
+   "title": "Pushover alerts",
+   "group": "alerts",
+   "paid": false,
+   "keys": [
+    {
+     "name": "PUSHOVER_USER",
+     "from": "key_store",
+     "record": "alerts/pushover"
+    },
+    {
+     "name": "PUSHOVER_TOKEN",
+     "from": "key_store",
+     "record": "alerts/pushover"
+    }
+   ],
+   "job": "",
+   "backup": [
+    "alert_email"
+   ],
+   "probe": [],
+   "note": "the FAIL alerts go to the phone through the job alert_push and automate/osa_alert_push.sh, which reads this record at send time (no osa_prod process holds it; etc/notify.json alerts_push, docs/health.md Phone alerts)"
+  },
+  {
+   "name": "alert_email",
+   "title": "Alert email",
+   "group": "alerts",
+   "paid": false,
+   "keys": [
+    {
+     "name": "OSA_ALERT_EMAIL",
+     "from": "key_store",
+     "record": "alerts/email"
+    }
+   ],
+   "job": "",
+   "backup": [
+    "pushover"
+   ],
+   "probe": [],
+   "note": "osa_prod delivers no alert yet: every alert is a line of var/alerts.jsonl"
+  },
+  {
+   "name": "alpaca_paper",
+   "title": "Alpaca trading, paper",
+   "group": "broker",
+   "broker": "alpaca",
+   "mode": "paper",
+   "paid": false,
+   "keys": [
+    {
+     "name": "ALPACA_PAPER_KEY_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/alpaca-paper"
+    },
+    {
+     "name": "ALPACA_PAPER_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/alpaca-paper"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a paper core names alpaca; probe off (no network)"
+  },
+  {
+   "name": "alpaca_live",
+   "title": "Alpaca trading, live",
+   "group": "broker",
+   "broker": "alpaca",
+   "mode": "live",
+   "paid": false,
+   "keys": [
+    {
+     "name": "ALPACA_LIVE_KEY_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/alpaca-live"
+    },
+    {
+     "name": "ALPACA_LIVE_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/alpaca-live"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a live core names alpaca; probe off (no network)"
+  },
+  {
+   "name": "schwab_live",
+   "title": "Schwab trading (OAuth 2), live",
+   "group": "broker",
+   "broker": "schwab",
+   "mode": "live",
+   "paid": false,
+   "keys": [
+    {
+     "name": "SCHWAB_APP_KEY",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/schwab"
+    },
+    {
+     "name": "SCHWAB_APP_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/schwab"
+    },
+    {
+     "name": "SCHWAB_REFRESH_TOKEN",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/schwab"
+    },
+    {
+     "name": "SCHWAB_ACCOUNT_NUMBER",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/schwab"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a live core names schwab; probe off (no network)"
+  },
+  {
+   "name": "tradestation_paper",
+   "title": "TradeStation trading (OAuth 2), simulator",
+   "group": "broker",
+   "broker": "tradestation",
+   "mode": "paper",
+   "paid": false,
+   "keys": [
+    {
+     "name": "TRADESTATION_CLIENT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_CLIENT_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_REFRESH_TOKEN",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_PAPER_ACCOUNT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a paper core names tradestation; probe off (no network)"
+  },
+  {
+   "name": "tradestation_live",
+   "title": "TradeStation trading (OAuth 2), live",
+   "group": "broker",
+   "broker": "tradestation",
+   "mode": "live",
+   "paid": false,
+   "keys": [
+    {
+     "name": "TRADESTATION_CLIENT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_CLIENT_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_REFRESH_TOKEN",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    },
+    {
+     "name": "TRADESTATION_LIVE_ACCOUNT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/tradestation"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a live core names tradestation; probe off (no network)"
+  },
+  {
+   "name": "webull_paper",
+   "title": "Webull trading (SDK bridge), paper",
+   "group": "broker",
+   "broker": "webull",
+   "mode": "paper",
+   "paid": false,
+   "keys": [
+    {
+     "name": "WEBULL_PAPER_APP_KEY",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_PAPER_APP_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_PAPER_ACCOUNT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_PAPER_SESSION_TOKEN",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a paper core names webull; probe off (no network)"
+  },
+  {
+   "name": "webull_live",
+   "title": "Webull trading (SDK bridge), live",
+   "group": "broker",
+   "broker": "webull",
+   "mode": "live",
+   "paid": false,
+   "keys": [
+    {
+     "name": "WEBULL_LIVE_APP_KEY",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_LIVE_APP_SECRET",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_LIVE_ACCOUNT_ID",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    },
+    {
+     "name": "WEBULL_LIVE_SESSION_TOKEN",
+     "from": "env",
+     "process": "manager",
+     "record": "broker/webull"
+    }
+   ],
+   "job": "",
+   "backup": [],
+   "probe": [],
+   "note": "the PROD core's process (the manager) loads these from the key store record; SKIP unless a live core names webull; probe off (no network)"
+  }
+ ],
+ "ssh_keys": [
+  {
+   "name": "site_upload",
+   "path": "",
+   "used_by": "site_upload",
+   "description": "the ssh key of the site upload (automate/osa_upload.sh, job site_upload; the upload itself reads OSA_UPLOAD_KEY from etc/upload.env); set the path, e.g. $HOME/.ssh/<key>"
+  },
+  {
+   "name": "backup_node",
+   "path": "$HOME/.ssh/datareel_rsa_key",
+   "used_by": "backup_node",
+   "description": "the ssh key etc/replication.json's backup command uses; checked only while replication is enabled"
+  }
+ ],
+ "site_pages": {
+  "description": "Check 14, the LIVE /stocks pages (docs/readiness.md): one plain GET per page with the system curl (no JavaScript, so no analytics hit), only in premarket_ready's 09:00 run (--site-at 09:00) or with osa ready --site. The host's request filter answers 406 to a bare client: keep the browser-like user_agent, accept and accept_language. FAIL: no answer or not HTTP 200. WARN (trading days only): max_age_min > 0 and the page's first update stamp is older than that in trading-day time, or site_msgs and the page shows its own warning / error box. Each path once.",
+  "base_url": "https://site.example.invalid",
+  "timeout_sec": 20,
+  "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0",
+  "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+  "accept_language": "en-US,en;q=0.9",
+  "pages": [
+   {
+    "path": "/stocks/",
+    "description": "the OSA home page"
+   },
+   {
+    "path": "/stocks/status.php",
+    "max_age_min": 480,
+    "site_msgs": true,
+    "description": "TAM data status (runs 03:00 and 20:30 ET: at 09:00 the 03:00 run is about 6 h old)"
+   },
+   {
+    "path": "/stocks/sip/",
+    "description": "the SIP report"
+   },
+   {
+    "path": "/stocks/sip/status.php",
+    "max_age_min": 60,
+    "site_msgs": true,
+    "description": "SIP data status (runs every 15 min from 07:00 ET)"
+   },
+   {
+    "path": "/stocks/models/sip.php",
+    "description": "the SIP model page"
+   },
+   {
+    "path": "/stocks/tam/",
+    "description": "TAM swing trades (404 when the list is missing)"
+   },
+   {
+    "path": "/stocks/fam/",
+    "description": "FAM long holds (404 when the list is missing)"
+   },
+   {
+    "path": "/stocks/fam/status.php",
+    "max_age_min": 900,
+    "site_msgs": true,
+    "description": "FAM data status (runs 21:30 ET: at 09:00 about 11.5 h old in trading-day time)"
+   },
+   {
+    "path": "/stocks/models/fam.php",
+    "description": "the FAM model page"
+   }
+  ]
+ }
+}

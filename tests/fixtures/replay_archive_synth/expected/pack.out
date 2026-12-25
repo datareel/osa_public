@@ -1,0 +1,7 @@
+pack: 20251020 is not trimmed yet: not packed
+pack: 20260918 is not trimmed yet: not packed
+pack: would pack 20261208/production -> 2026/12/08/sip_run_inputs/production.t1.tar.gz
+pack: would pack 20261208/v2 -> 2026/12/08/sip_run_inputs/v2.t1.tar.gz
+./bars.jsonl: FAILED
+pack: 20261211 is not trimmed yet: not packed
+pack: 20261215 is not closed: not packed

@@ -1,0 +1,24 @@
+{
+ "time": 1797296368.29685,
+ "at": "2026-12-15T00:59:28Z",
+ "phase": "post",
+ "candidates": 33,
+ "with_bars": 14,
+ "runners": [
+  {
+   "Ticker": "SPRQ",
+   "Runner_Score": 3,
+   "Runner_Reasons": "volume surge; accelerating (+9.1% in 15 min); up-halt",
+   "Gain_Pct": 11.85,
+   "Last": 0.8053,
+   "Prev_Close": 0.72,
+   "Session_Volume": 113807949.0,
+   "Volume": 113807949.0,
+   "Gainer_Change": 0.1185,
+   "Phase": "post",
+   "Upside_Pct": null
+  }
+ ],
+ "seconds": 0.01,
+ "error": ""
+}

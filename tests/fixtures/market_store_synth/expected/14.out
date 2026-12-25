@@ -1,0 +1,4 @@
+osa_market --dump TICKER [--minute DAY] [--since YYYY-MM-DD]
+           | --export [--tickers A,B | --tickers-file F] [--bars N] [--since YYYY-MM-DD]
+           [--data DIR]
+osa_prod's reader of the market feed files (market/feed/<day>/bars.jsonl), osa_market's read modes

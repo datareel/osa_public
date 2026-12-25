@@ -1,0 +1,70 @@
+{
+ "hot": 2,
+ "hot_from": "@TMP@/in/news/hot/hot_list.json",
+ "picks": 2,
+ "symbols": 14,
+ "bar_lines": 602,
+ "bars_by_source": {
+  "yfinance": 1
+ },
+ "profile_table": "",
+ "profile_status": "missing",
+ "profile_why": "no profile table in the last 90 minutes",
+ "entries": 14,
+ "no_profile": [
+  "QGXL",
+  "QGXS",
+  "QGPR",
+  "QGAC",
+  "QGAF",
+  "QGAJ",
+  "QGAB",
+  "QGAE",
+  "QGAK",
+  "QGGO",
+  "QGMV",
+  "QGHT",
+  "QGPK"
+ ],
+ "profile_coverage": {
+  "checked": 13,
+  "with": 0,
+  "without": 13,
+  "pct": 0.0
+ },
+ "no_daily_bars": [],
+ "short_daily_bars": [
+  "QGSH"
+ ],
+ "news_symbols": 4,
+ "news_ties": 2,
+ "news_subjects": {
+  "about": 9,
+  "context": 1,
+  "no_subjects": 0
+ },
+ "corrections": "none (osa_prod applies no regression corrections)",
+ "stamp": "20261208_133000",
+ "phase": "regular",
+ "pool_requested": 16,
+ "pool_answered": 16,
+ "screens": {
+  "level": "FAIL",
+  "provider": "yfinance_screens",
+  "event": "fallback",
+  "log": [
+   "finviz overview: no table file in the last 8 hours (the market_screener job saves them): left out",
+   "finviz technical: no table file in the last 8 hours (the market_screener job saves them): left out",
+   "finviz performance: no table file in the last 8 hours (the market_screener job saves them): left out",
+   "finviz ownership: no table file in the last 8 hours (the market_screener job saves them): left out",
+   "WARNING no Finviz table could be read, trying the screener chain's universe",
+   "screener chain universe: 9 stocks (Nasdaq screener)",
+   "Yahoo day_gainers (the backup): 12 gainers"
+  ]
+ },
+ "bars_chain": {
+  "level": "PASS",
+  "provider": "yfinance",
+  "event": ""
+ }
+}

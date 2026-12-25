@@ -1,0 +1,10 @@
+{
+ "schema": "webull_depth/1",
+ "description": "The Webull Level 2 shadow read (docs/brokers.md \"Level 2 shadow\", CHANGELOG A90): the old OSA's API settings depth_shadow and depth_levels and its depth rate window. A shadow only: the read is recorded as buckets in <output root>/proc/osa_forecast/<day>/level2.jsonl and never feeds a decision. Nothing is read unless depth_shadow is true, there is no HALT, the owner's Webull live switch ($OSA_PROD_DATA/etc/broker_switches.json) is view or on and the broker network switch is on; the job webull_depth_shadow is disabled as shipped. The data root's copy of this file counts first. depth_levels 1-50 (the old OSA's default is 20; the owner: 50), rate_calls 1-60 a rate_window_sec of 60-600, max_symbols 1-15 a run. wanted_list (default false): read the stocks a core's entry was refused for with no fresh book (var/level2/wanted_<day>.json, written only while the data root's copy says true) right after the held ones. No key goes in this file (refused).",
+ "depth_shadow": true,
+ "depth_levels": 50,
+ "rate_calls": 60,
+ "rate_window_sec": 60,
+ "max_symbols": 4,
+ "wanted_list": false
+}

@@ -1,0 +1,14 @@
+{"entry_by":"2026-12-12T16:00:00","entry_high":24.3,"plan_id":"tam-QZF4-202612102030","score":77.0,"stop":21.6,"symbol":"QZF4","time":"2026-12-11T09:40:20","type":"adopt"}
+{"cash_after":97600.0,"id":1,"leg":"e","plan_id":"tam-QZF4-202612102030","price":24.0,"qty":100,"shares_after":100,"side":"BUY","symbol":"QZF4","time":"2026-12-11T09:45:00","type":"fill"}
+{"cash_after":100180.0,"id":2,"leg":"t3","plan_id":"tam-QZF4-202612102030","price":25.8,"qty":100,"shares_after":0,"side":"SELL","symbol":"QZF4","time":"2026-12-14T11:10:00","type":"fill"}
+{"cash_after":97680.0,"id":3,"leg":"e","plan_id":"tam-QZF5-202612102030","price":20.0,"qty":125,"shares_after":125,"side":"BUY","symbol":"QZF5","time":"2026-12-11T09:50:00","type":"fill"}
+{"cash":95100.0,"closed":0,"day":"2026-12-11","equity":99965.0,"held_cost":4900.0,"holdings_value":4865.0,"positions_open":2,"positions_waiting":0,"realized":0.0,"time":"2026-12-11T16:40:00","type":"equity","unrealized":-35.0}
+{"invested":0.0,"plan_id":"tam-QZF6-202612102030","realized":0.0,"symbol":"QZF6","time":"2026-12-14T16:40:00","type":"retire","why":"buy-by passed"}
+{"cash":97860.0,"closed":2,"day":"2026-12-14","equity":100095.0,"held_cost":2500.0,"holdings_value":2415.0,"positions_open":1,"positions_waiting":0,"realized":180.0,"time":"2026-12-14T16:40:00","type":"equity","unrealized":-85.0}
+{"cash_after":0.0,"id":4,"leg":"e","plan_id":"tam-QZF1-202612112030","price":24.8,"qty":201,"shares_after":201,"side":"BUY","symbol":"QZF1","time":"2026-12-14T09:42:00","type":"fill"}
+{"at":"the next open","plan_id":"tam-QZF5-202612102030","shares":125,"symbol":"QZF5","time":"2026-12-14T16:40:00","type":"exit","why":"the model ended the plan: Sell signal"}
+{"cash_after":0.0,"id":5,"leg":"x","plan_id":"tam-QZF5-202612102030","price":18.32,"qty":125,"shares_after":0,"side":"SELL","symbol":"QZF5","time":"2026-12-15T09:41:00","type":"fill"}
+{"cash_after":0.0,"id":6,"leg":"e","plan_id":"tam-QZF2-202612142030","price":9.95,"qty":502,"shares_after":502,"side":"BUY","symbol":"QZF2","time":"2026-12-15T09:44:00","type":"fill"}
+{"cash":89990.3,"closed":3,"day":"2026-12-15","equity":99934.9,"held_cost":9979.7,"holdings_value":9944.6,"positions_open":2,"positions_waiting":0,"realized":-30.0,"time":"2026-12-15T16:40:00","type":"equity","unrealized":-35.1}
+{"entry_by":"2026-12-18T16:00:00","entry_high":52.2,"plan_id":"tam-QZF3-202612152030","score":81.0,"stop":46.4,"symbol":"QZF3","time":"2026-12-16T09:40:20","type":"adopt"}
+{"id":9,"kind":"LIMIT","leg":"e","limit":52.2,"plan_id":"tam-QZF3-202612152030","qty":95,"side":"BUY","symbol":"QZF3","time":"2026-12-16T09:40:20","type":"order"}

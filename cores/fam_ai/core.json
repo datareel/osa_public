@@ -1,0 +1,20 @@
+{
+  "name": "fam_ai",
+  "description": "The AI hold core on the FAM book. It makes its own rules (A468): it picks any US stock, sets each buy, size, stop, target and last day as it likes, changes them either way, and is shown the main FAM plan book as ideas only. Limits in virtual: the cash and ai.max_cost_usd_per_day; max_exposure, max_open_plans and min_price apply in paper / live only. It trades from 04:00 to 20:00 (hold.extended_hours, A488). 2 AI calls a trading day at planned times it may move (ai.hold_call_times), started and polled, never waited on; ai.memory true adds the evening review under the same cap. Starts with a clean book (A223). Off by default.",
+  "enabled": false,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "hold_ai",
+  "regime": "any",
+  "hold": {
+    "virtual_cash": 100000, "plan_dollars": 10000, "max_open_plans": 10, "max_exposure": 100000,
+    "min_price": 1, "buy_pad_pct": 1, "sell_pad_pct": 1, "start_day": "", "open_at": "09:30", "close_delay_min": 15,
+    "extended_hours": true,
+    "book": "fam"
+  },
+  "ai": {
+    "backend": "recorded", "timeout_sec": 300, "max_cost_usd_per_day": 50,
+    "hold_call_times": ["15:25"], "prompt_file": "hold_plan.md", "memory": false, "review_prompt_file": "daily_review.md", "max_notes_kb": 16,
+    "max_setups_kb": 16, "memory_trades_in_context": 30, "memory_share_from": []
+  }
+}

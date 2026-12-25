@@ -1,0 +1,44 @@
+{
+ "comment": "The market data service's settings (docs/market_data.md); every field is typed and checked on load. No keys here: the key store only.",
+ "feed": {
+  "every_sec": 60,
+  "recent_days": 5,
+  "history_period": "1y",
+  "prior_period": "5d",
+  "index_symbols": [
+   "SPY",
+   "QQQ",
+   "SOXX"
+  ],
+  "bars_chain": [
+   "alpaca_sip"
+  ],
+  "bars1m_keep_days": 30,
+  "sip_cache": true,
+  "sip_cache_symbols": "candidates",
+  "htf_refresh_sec": 1800,
+  "alert_after_failed_polls": 3
+ },
+ "quotes": {
+  "band_pad": 0.25,
+  "keep_days": 15,
+  "avg_volume_filter": "sh_avgvol_o2000",
+  "retries": 3
+ },
+ "tam_options": {
+  "max_symbols": 200,
+  "rate_per_min": 150,
+  "connect_timeout_sec": 10,
+  "request_timeout_sec": 30,
+  "max_retries": 3,
+  "backoff_base_sec": 5,
+  "backoff_cap_sec": 120,
+  "max_pages": 50,
+  "snapshot_feed": "paid"
+ },
+ "gainers": {
+  "pool": 120,
+  "pool_min_price": 0,
+  "pool_min_dollar_volume": 500000
+ }
+}

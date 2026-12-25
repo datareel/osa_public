@@ -1,0 +1,47 @@
+Content-Type: multipart/alternative;
+ boundary="===============4159069299345766859=="
+MIME-Version: 1.0
+From: Benzinga Alerts <alerts@alerts.example.com>
+Subject: PreMarket Summary On Your Watchlist, Sample List B
+Date: Thu, 10 Dec 2026 12:42:25 +0000 (UTC)
+Message-ID: <Synth12MsgIdxxxxxxxxxx@mail.example.invalid>
+
+--===============4159069299345766859==
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+    =20
+
+BENZINGA PreMarket Summary
+
+PreMarket Summary On Your Watchlist, Sample List B
+
+7:42 am ET, December 10, 2026
+
+ KSTQ ( https://benzinga.com/quote/KSTQ )  -3.30%  Sample premarket note
+ LNCQ ( https://benzinga.com/quote/LNCQ )  -2.20%  Sample premarket note
+
+
+Reply back and let us know how we can make your investing life easier. ( ht=
+tps://example.com/support )
+
+Update your email preferences ( https://example.com/preferences )   | Unsub=
+scribe ( https://example.com/removed )=20
+
+--===============4159069299345766859==
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE html>
+<html><head><meta charset=3D"UTF-8"><title>Benzinga Alert</title></head><bo=
+dy>
+<h2>PreMarket Summary On Your Watchlist, Sample List B</h2>
+<p>7:42 am ET, December 10, 2026</p>
+<p><a href=3D"https://benzinga.com/quote/KSTQ">KSTQ</a> <a href=3D"https://=
+benzinga.com/quote/LNCQ">LNCQ</a></p>
+<p><a href=3D"https://example.com/removed">Unsubscribe</a></p>
+</body></html>
+
+--===============4159069299345766859==--

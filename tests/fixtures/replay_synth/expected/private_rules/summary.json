@@ -1,0 +1,24 @@
+{
+ "core": "private_rules",
+ "day": "2026-12-16",
+ "fills": 6,
+ "losses": 1,
+ "realized": -64.14,
+ "refusals": 9,
+ "round_trips": 3,
+ "trades": [
+  {
+   "pnl": -183.33,
+   "symbol": "QZAB"
+  },
+  {
+   "pnl": 0.0,
+   "symbol": "QZAD"
+  },
+  {
+   "pnl": 119.19,
+   "symbol": "QZAF"
+  }
+ ],
+ "wins": 1
+}

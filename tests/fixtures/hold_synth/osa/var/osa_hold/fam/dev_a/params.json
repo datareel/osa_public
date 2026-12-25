@@ -1,0 +1,7 @@
+{
+ "_comment": "a dev core: a shorter history, a smaller top list",
+ "params": {
+  "history_days": 800,
+  "top": 6
+ }
+}

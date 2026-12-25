@@ -1,0 +1,2 @@
+{"id":1,"price":61000,"purpose":"entry","qty":100,"side":"BUY","symbol":"QZAA","t":0,"tag":"b1","time":"2026-12-16T09:36:00","type":"fill"}
+{"id":2,"price":63500,"purpose":"target","qty":100,"side":"SELL","symbol":"QZAA","t":0,"tag":"t1","time":"2026-12-16T10:01:00","type":"fill"}

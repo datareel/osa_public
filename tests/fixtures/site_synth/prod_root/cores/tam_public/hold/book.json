@@ -1,0 +1,297 @@
+{
+ "ai_cost": 0.0,
+ "ai_day": "",
+ "cash": 449925500,
+ "closed": [
+  {
+   "adopted": "2026-12-11",
+   "closed": "2026-12-14",
+   "invested": 24000000,
+   "memory": {
+    "bought": 100,
+    "entered": "2026-12-11",
+    "rating": "BUY",
+    "risk": 2400000,
+    "score": 77.0
+   },
+   "plan_id": "tam-QZT4-202612102030",
+   "realized": 1800000,
+   "reason": "target 3 reached",
+   "symbol": "QZT4"
+  },
+  {
+   "adopted": "2026-12-11",
+   "closed": "2026-12-15",
+   "invested": 25000000,
+   "memory": {
+    "bought": 125,
+    "entered": "2026-12-11",
+    "rating": "BUY",
+    "risk": 2500000,
+    "score": 72.0
+   },
+   "plan_id": "tam-QZT5-202612102030",
+   "realized": -2100000,
+   "reason": "the model ended the plan: Sell signal: Daily close under the 50 day average: the swing trend is broken",
+   "symbol": "QZT5"
+  },
+  {
+   "adopted": "2026-12-11",
+   "closed": "2026-12-14",
+   "invested": 0,
+   "memory": {
+    "bought": 0,
+    "entered": "",
+    "rating": "BUY",
+    "risk": 0,
+    "score": 70.5
+   },
+   "plan_id": "tam-QZT6-202612102030",
+   "realized": 0,
+   "reason": "buy-by passed",
+   "symbol": "QZT6"
+  }
+ ],
+ "last_close": "2026-12-15",
+ "last_open": "2026-12-16",
+ "marks": {
+  "QZT1": 253000,
+  "QZT2": 96000,
+  "QZT3": 531000
+ },
+ "orders": [
+  {
+   "id": 9,
+   "limit": 522000,
+   "placed": 1797435600,
+   "plan_id": "tam-QZT3-202612152030",
+   "purpose": "entry",
+   "qty": 47,
+   "side": "BUY",
+   "stop": 0,
+   "symbol": "QZT3",
+   "tag": "e",
+   "type": "LIMIT"
+  }
+ ],
+ "positions": {
+  "tam-QZT1-202612112030": {
+   "adopted": "2026-12-14",
+   "bought": 100,
+   "cost": 24800000,
+   "entered": "2026-12-14",
+   "exiting": "",
+   "filled": [
+    "e"
+   ],
+   "invested": 24800000,
+   "open": true,
+   "plan": {
+    "adds": [
+     {
+      "price": 23.232,
+      "weight": 0.25
+     },
+     {
+      "price": 22.506,
+      "weight": 0.25
+     }
+    ],
+    "breakeven_after": 1,
+    "close_reason": "",
+    "closed": null,
+    "entry_by": "2026-12-18T16:00:00",
+    "entry_high": 24.8,
+    "entry_low": 24.2,
+    "entry_weight": 0.5,
+    "id": "tam-QZT1-202612112030",
+    "issued": "2026-12-11T20:30:00",
+    "max_hold": "2027-03-15T16:00:00",
+    "model": "tam",
+    "product": "QZT1",
+    "rating": "BUY",
+    "score": 78.5,
+    "status": "OPEN",
+    "stop": 21.9,
+    "stop_rule": "low",
+    "targets": [
+     {
+      "part": 0.3333333333333333,
+      "price": 26.4
+     },
+     {
+      "part": 0.5,
+      "price": 27.9
+     },
+     {
+      "part": 1.0,
+      "price": 29.6
+     }
+    ],
+    "time_stop": "2027-01-20T16:00:00"
+   },
+   "proceeds": 0,
+   "realized": 0,
+   "shares": 100,
+   "sold_by": "",
+   "stop": 219000
+  },
+  "tam-QZT2-202612142030": {
+   "adopted": "2026-12-15",
+   "bought": 251,
+   "cost": 24974500,
+   "entered": "2026-12-15",
+   "exiting": "",
+   "filled": [
+    "e"
+   ],
+   "invested": 24974500,
+   "open": true,
+   "plan": {
+    "adds": [
+     {
+      "price": 9.312,
+      "weight": 0.25
+     },
+     {
+      "price": 9.021,
+      "weight": 0.25
+     }
+    ],
+    "breakeven_after": 1,
+    "close_reason": "",
+    "closed": null,
+    "entry_by": "2026-12-18T16:00:00",
+    "entry_high": 9.95,
+    "entry_low": 9.7,
+    "entry_weight": 0.5,
+    "id": "tam-QZT2-202612142030",
+    "issued": "2026-12-14T20:30:00",
+    "max_hold": "2027-03-15T16:00:00",
+    "model": "tam",
+    "product": "QZT2",
+    "rating": "PULLBACK",
+    "score": 74.0,
+    "status": "OPEN",
+    "stop": 8.8,
+    "stop_rule": "low",
+    "targets": [
+     {
+      "part": 0.3333333333333333,
+      "price": 10.7
+     },
+     {
+      "part": 0.5,
+      "price": 11.3
+     },
+     {
+      "part": 1.0,
+      "price": 12.1
+     }
+    ],
+    "time_stop": "2027-01-20T16:00:00"
+   },
+   "proceeds": 0,
+   "realized": 0,
+   "shares": 251,
+   "sold_by": "",
+   "stop": 88000
+  },
+  "tam-QZT3-202612152030": {
+   "adopted": "2026-12-16",
+   "bought": 0,
+   "cost": 0,
+   "entered": "",
+   "exiting": "",
+   "filled": [],
+   "invested": 0,
+   "open": false,
+   "plan": {
+    "adds": [
+     {
+      "price": 48.96,
+      "weight": 0.25
+     },
+     {
+      "price": 47.43,
+      "weight": 0.25
+     }
+    ],
+    "breakeven_after": 1,
+    "close_reason": "",
+    "closed": null,
+    "entry_by": "2026-12-18T16:00:00",
+    "entry_high": 52.2,
+    "entry_low": 51.0,
+    "entry_weight": 0.5,
+    "id": "tam-QZT3-202612152030",
+    "issued": "2026-12-15T20:30:00",
+    "max_hold": "2027-03-15T16:00:00",
+    "model": "tam",
+    "product": "QZT3",
+    "rating": "BUY",
+    "score": 81.0,
+    "status": "OPEN",
+    "stop": 46.4,
+    "stop_rule": "low",
+    "targets": [
+     {
+      "part": 0.3333333333333333,
+      "price": 56.0
+     },
+     {
+      "part": 0.5,
+      "price": 59.0
+     },
+     {
+      "part": 1.0,
+      "price": 63.0
+     }
+    ],
+    "time_stop": "2027-01-20T16:00:00"
+   },
+   "proceeds": 0,
+   "realized": 0,
+   "shares": 0,
+   "sold_by": "",
+   "stop": 0
+  }
+ },
+ "settings": {
+  "average_down": true,
+  "book": "",
+  "buy_pad_pct": 1.0,
+  "close_delay_min": 40,
+  "disaster_stop_pct": 10.0,
+  "manual_buys": false,
+  "max_exposure": 50000.0,
+  "max_open_plans": 10,
+  "min_price": 1.0,
+  "open_at": "09:40",
+  "plan_dollars": 5000.0,
+  "sell_on_drop": true,
+  "sell_pad_pct": 1.0,
+  "start_day": "",
+  "stop_rule": "disaster",
+  "stop_wider_mult": 2.0,
+  "virtual_cash": 50000.0
+ },
+ "skipped": {
+  "tam-QZT7-202612152030": "score under the floor"
+ },
+ "steps": 12,
+ "summary": {
+  "cash": 44992.55,
+  "closed": 3,
+  "equity": 49932.15,
+  "held_cost": 4977.45,
+  "holdings_value": 4939.6,
+  "positions_open": 2,
+  "positions_waiting": 1,
+  "realized": -30.0,
+  "unrealized": -37.85
+ },
+ "tickets": {},
+ "units": "1/10000 dollar",
+ "version": 1
+}

@@ -1,0 +1,6 @@
+Group,Signal,Value,Hit
+Reverse split,Reverse split in the last 12 months,none found,False
+Severe distress,Cash runway under 12 months,not burning cash,False
+Severe distress,Altman Z'' under 1.1,,
+Delisting,Price under $1 (exchange minimum bid),553.58,False
+Warning sign,Current ratio under 1,1.80,False

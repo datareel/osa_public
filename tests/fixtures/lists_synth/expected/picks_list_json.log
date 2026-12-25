@@ -1,0 +1,42 @@
+rc 0
+{
+ "now": "2026-12-14T21:05:00",
+ "picks": [
+  {
+   "id": "20261214210100-QZB1-abc123",
+   "ticker": "QZB1",
+   "side": "short",
+   "reason": "",
+   "source": "manual:tester",
+   "created": "2026-12-14T21:01:00",
+   "expires": "post",
+   "expires_at": "2026-12-15T20:00:00",
+   "size_factor": 2.0,
+   "sessions": [
+    "pre",
+    "post"
+   ],
+   "priority": 7,
+   "action": "add"
+  },
+  {
+   "id": "20261214210000-QZA1-abc123",
+   "ticker": "QZA1",
+   "side": "long",
+   "reason": "hot news",
+   "source": "manual:tester",
+   "created": "2026-12-14T21:00:00",
+   "expires": "day",
+   "expires_at": "2026-12-15T20:00:00",
+   "size_factor": 1.0,
+   "sessions": [
+    "pre",
+    "regular",
+    "post"
+   ],
+   "priority": 5,
+   "action": "add"
+  }
+ ],
+ "blocked": {}
+}

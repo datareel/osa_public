@@ -1,0 +1,9 @@
+{
+  "name": "fam_private",
+  "description": "A placeholder for a private fam_rules core: its rules and settings are not published. Off.",
+  "enabled": false,
+  "run_mode": "virtual",
+  "osa_core": "",
+  "model": "fam_rules",
+  "hold": {}
+}
